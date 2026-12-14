@@ -58,6 +58,14 @@ def cmd_build(args) -> int:
     return 1 if probs else 0
 
 
+def cmd_render(args) -> int:
+    from bits.render import run
+
+    stats = run()
+    print(", ".join(f"{k}: {v}" for k, v in stats.items()) + " (render/rejected.jsonl)")
+    return 0
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="bits")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -67,6 +75,7 @@ def main(argv=None) -> int:
     h.set_defaults(func=cmd_harvest)
     sub.add_parser("validate", help="validate normalize/ data").set_defaults(func=cmd_validate)
     sub.add_parser("build", help="dedup + overrides -> entities").set_defaults(func=cmd_build)
+    sub.add_parser("render", help="entities -> Bioschemas JSON-LD").set_defaults(func=cmd_render)
     args = ap.parse_args(argv)
     return args.func(args)
 
