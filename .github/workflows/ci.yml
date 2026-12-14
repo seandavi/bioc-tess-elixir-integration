@@ -22,5 +22,6 @@ jobs:
           uv run bits harvest --no-fetch
           uv run bits build
           uv run bits render
+          uv run bits report
           git status --porcelain
           git diff --exit-code

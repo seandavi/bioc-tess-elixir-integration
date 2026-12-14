@@ -66,6 +66,14 @@ def cmd_render(args) -> int:
     return 0
 
 
+def cmd_report(args) -> int:
+    from bits.report import OUT, run
+
+    run()
+    print(f"wrote {OUT.relative_to(OUT.parents[1])}")
+    return 0
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="bits")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -76,6 +84,7 @@ def main(argv=None) -> int:
     sub.add_parser("validate", help="validate normalize/ data").set_defaults(func=cmd_validate)
     sub.add_parser("build", help="dedup + overrides -> entities").set_defaults(func=cmd_build)
     sub.add_parser("render", help="entities -> Bioschemas JSON-LD").set_defaults(func=cmd_render)
+    sub.add_parser("report", help="write docs/status.md").set_defaults(func=cmd_report)
     args = ap.parse_args(argv)
     return args.func(args)
 
