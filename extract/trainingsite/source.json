@@ -1,0 +1,14 @@
+{
+ "commit": "651e762782d6314ab24ba2f185dbee3d256f0f6c",
+ "ref": "devel",
+ "repo": "Bioconductor/bioconductor-training",
+ "workshop_pages": [
+  "workshops/2025-03-Nairobi/index.qmd",
+  "workshops/2025-08-Addis-Ababa/index.qmd",
+  "workshops/2025-09-EuroBioC/rna-seq/index.qmd",
+  "workshops/2025-09-EuroBioC/scrna-seq/index.qmd",
+  "workshops/2025-11-Abomey-Calavi/index.qmd",
+  "workshops/2026-10-Limerick/index.qmd",
+  "workshops/2026-11-Addis-Ababa/index.qmd"
+ ]
+}

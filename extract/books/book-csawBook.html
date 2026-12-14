@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="" xml:lang="">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>The csaw Book</title>
+  <meta name="description" content="ChIP-seq Analysis with Windows. But it works on Mac and Linux too!" />
+  <meta name="generator" content="bookdown 0.46 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="The csaw Book" />
+  <meta property="og:type" content="book" />
+  
+  <meta property="og:description" content="ChIP-seq Analysis with Windows. But it works on Mac and Linux too!" />
+  <meta name="github-repo" content="LTLA/csawUsersGuide" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="The csaw Book" />
+  
+  <meta name="twitter:description" content="ChIP-seq Analysis with Windows. But it works on Mac and Linux too!" />
+  
+
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+
+<link rel="next" href="counting-reads-into-windows.html"/>
+<script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
+<link href="libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<script src="libs/accessible-code-block-0.0.1/empty-anchor.js"></script>
+<link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+<style type="text/css">
+code.sourceCode > span { display: inline-block; line-height: 1.25; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode { white-space: pre; position: relative; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+code.sourceCode { white-space: pre-wrap; }
+code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+    color: #aaaaaa;
+  }
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+code span.at { color: #7d9029; } /* Attribute */
+code span.bn { color: #40a070; } /* BaseN */
+code span.bu { } /* BuiltIn */
+code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+code span.ch { color: #4070a0; } /* Char */
+code span.cn { color: #880000; } /* Constant */
+code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+code span.dt { color: #902000; } /* DataType */
+code span.dv { color: #40a070; } /* DecVal */
+code span.er { color: #ff0000; font-weight: bold; } /* Error */
+code span.ex { } /* Extension */
+code span.fl { color: #40a070; } /* Float */
+code span.fu { color: #06287e; } /* Function */
+code span.im { } /* Import */
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+code span.op { color: #666666; } /* Operator */
+code span.ot { color: #007020; } /* Other */
+code span.pp { color: #bc7a00; } /* Preprocessor */
+code span.sc { color: #4070a0; } /* SpecialChar */
+code span.ss { color: #bb6688; } /* SpecialString */
+code span.st { color: #4070a0; } /* String */
+code span.va { color: #19177c; } /* Variable */
+code span.vs { color: #4070a0; } /* VerbatimString */
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+</style>
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="style.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="./">csaw User's Guide</a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="1" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i><b>1</b> Welcome</a><ul>
+<li class="chapter" data-level="1.1" data-path="index.html"><a href="index.html#introduction"><i class="fa fa-check"></i><b>1.1</b> Introduction</a></li>
+<li class="chapter" data-level="1.2" data-path="index.html"><a href="index.html#how-to-read-this-book"><i class="fa fa-check"></i><b>1.2</b> How to read this book</a></li>
+<li class="chapter" data-level="1.3" data-path="index.html"><a href="index.html#how-to-get-help"><i class="fa fa-check"></i><b>1.3</b> How to get help</a></li>
+<li class="chapter" data-level="1.4" data-path="index.html"><a href="index.html#how-to-cite-this-book"><i class="fa fa-check"></i><b>1.4</b> How to cite this book</a></li>
+<li class="chapter" data-level="1.5" data-path="index.html"><a href="index.html#quick-start"><i class="fa fa-check"></i><b>1.5</b> Quick start</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#session-information"><i class="fa fa-check"></i>Session information</a></li>
+</ul></li>
+<li class="part"><span><b>I Quantifying coverage</b></span></li>
+<li class="chapter" data-level="2" data-path="counting-reads-into-windows.html"><a href="counting-reads-into-windows.html"><i class="fa fa-check"></i><b>2</b> Counting reads into windows</a><ul>
+<li class="chapter" data-level="2.1" data-path="counting-reads-into-windows.html"><a href="counting-reads-into-windows.html#background"><i class="fa fa-check"></i><b>2.1</b> Background</a></li>
+<li class="chapter" data-level="2.2" data-path="counting-reads-into-windows.html"><a href="counting-reads-into-windows.html#obtaining-window-level-counts"><i class="fa fa-check"></i><b>2.2</b> Obtaining window-level counts</a></li>
+<li class="chapter" data-level="2.3" data-path="counting-reads-into-windows.html"><a href="counting-reads-into-windows.html#filtering-out-low-quality-reads"><i class="fa fa-check"></i><b>2.3</b> Filtering out low-quality reads</a></li>
+<li class="chapter" data-level="2.4" data-path="counting-reads-into-windows.html"><a href="counting-reads-into-windows.html#sec:ccf"><i class="fa fa-check"></i><b>2.4</b> Estimating the fragment length</a></li>
+<li class="chapter" data-level="2.5" data-path="counting-reads-into-windows.html"><a href="counting-reads-into-windows.html#sec:windowsize"><i class="fa fa-check"></i><b>2.5</b> Choosing a window size</a></li>
+<li class="chapter" data-level="" data-path="counting-reads-into-windows.html"><a href="counting-reads-into-windows.html#session-information-1"><i class="fa fa-check"></i>Session information</a></li>
+</ul></li>
+<li class="chapter" data-level="3" data-path="more-counting-options.html"><a href="more-counting-options.html"><i class="fa fa-check"></i><b>3</b> More counting options</a><ul>
+<li class="chapter" data-level="3.1" data-path="more-counting-options.html"><a href="more-counting-options.html#sec:problematic-regions"><i class="fa fa-check"></i><b>3.1</b> Avoiding problematic genomic regions</a></li>
+<li class="chapter" data-level="3.2" data-path="more-counting-options.html"><a href="more-counting-options.html#sec:efficiency"><i class="fa fa-check"></i><b>3.2</b> Increasing speed and memory efficiency</a></li>
+<li class="chapter" data-level="3.3" data-path="more-counting-options.html"><a href="more-counting-options.html#data:pet"><i class="fa fa-check"></i><b>3.3</b> Dealing with paired-end data</a></li>
+<li class="chapter" data-level="3.4" data-path="more-counting-options.html"><a href="more-counting-options.html#other-counting-strategies"><i class="fa fa-check"></i><b>3.4</b> Other counting strategies</a><ul>
+<li class="chapter" data-level="3.4.1" data-path="more-counting-options.html"><a href="more-counting-options.html#sec:binning"><i class="fa fa-check"></i><b>3.4.1</b> Assigning reads into bins</a></li>
+<li class="chapter" data-level="3.4.2" data-path="more-counting-options.html"><a href="more-counting-options.html#manually-specified-regions"><i class="fa fa-check"></i><b>3.4.2</b> Manually specified regions</a></li>
+<li class="chapter" data-level="3.4.3" data-path="more-counting-options.html"><a href="more-counting-options.html#strand-specific-counting"><i class="fa fa-check"></i><b>3.4.3</b> Strand-specific counting</a></li>
+</ul></li>
+<li class="chapter" data-level="3.5" data-path="more-counting-options.html"><a href="more-counting-options.html#sec:coercelen"><i class="fa fa-check"></i><b>3.5</b> Handling variable fragment lengths</a></li>
+<li class="chapter" data-level="" data-path="more-counting-options.html"><a href="more-counting-options.html#session-information-2"><i class="fa fa-check"></i>Session information</a></li>
+</ul></li>
+<li class="part"><span><b>II Pre-processing the counts</b></span></li>
+<li class="chapter" data-level="4" data-path="chap-filter.html"><a href="chap-filter.html"><i class="fa fa-check"></i><b>4</b> Filtering out uninteresting windows</a><ul>
+<li class="chapter" data-level="4.1" data-path="chap-filter.html"><a href="chap-filter.html#overview"><i class="fa fa-check"></i><b>4.1</b> Overview</a></li>
+<li class="chapter" data-level="4.2" data-path="chap-filter.html"><a href="chap-filter.html#by-count-size"><i class="fa fa-check"></i><b>4.2</b> By count size</a></li>
+<li class="chapter" data-level="4.3" data-path="chap-filter.html"><a href="chap-filter.html#by-proportion"><i class="fa fa-check"></i><b>4.3</b> By proportion</a></li>
+<li class="chapter" data-level="4.4" data-path="chap-filter.html"><a href="chap-filter.html#sec:global-filter"><i class="fa fa-check"></i><b>4.4</b> By global enrichment</a></li>
+<li class="chapter" data-level="4.5" data-path="chap-filter.html"><a href="chap-filter.html#by-local-enrichment"><i class="fa fa-check"></i><b>4.5</b> By local enrichment</a><ul>
+<li class="chapter" data-level="4.5.1" data-path="chap-filter.html"><a href="chap-filter.html#mimicking-single-sample-peak-callers"><i class="fa fa-check"></i><b>4.5.1</b> Mimicking single-sample peak callers</a></li>
+<li class="chapter" data-level="4.5.2" data-path="chap-filter.html"><a href="chap-filter.html#identifying-local-maxima-seclocalmax"><i class="fa fa-check"></i><b>4.5.2</b> Identifying local maxima {sec:localmax}</a></li>
+</ul></li>
+<li class="chapter" data-level="4.6" data-path="chap-filter.html"><a href="chap-filter.html#with-negative-controls"><i class="fa fa-check"></i><b>4.6</b> With negative controls</a></li>
+<li class="chapter" data-level="4.7" data-path="chap-filter.html"><a href="chap-filter.html#by-prior-information"><i class="fa fa-check"></i><b>4.7</b> By prior information</a></li>
+<li class="chapter" data-level="4.8" data-path="chap-filter.html"><a href="chap-filter.html#some-final-comments-about-filtering"><i class="fa fa-check"></i><b>4.8</b> Some final comments about filtering</a></li>
+<li class="chapter" data-level="" data-path="chap-filter.html"><a href="chap-filter.html#session-information-3"><i class="fa fa-check"></i>Session information</a></li>
+</ul></li>
+<li class="chapter" data-level="5" data-path="chap-norm.html"><a href="chap-norm.html"><i class="fa fa-check"></i><b>5</b> Normalizing for technical biases</a><ul>
+<li class="chapter" data-level="5.1" data-path="chap-norm.html"><a href="chap-norm.html#overview-1"><i class="fa fa-check"></i><b>5.1</b> Overview</a></li>
+<li class="chapter" data-level="5.2" data-path="chap-norm.html"><a href="chap-norm.html#sec:compo-norm"><i class="fa fa-check"></i><b>5.2</b> Eliminating composition biases</a><ul>
+<li class="chapter" data-level="5.2.1" data-path="chap-norm.html"><a href="chap-norm.html#using-the-tmm-method-on-binned-counts"><i class="fa fa-check"></i><b>5.2.1</b> Using the TMM method on binned counts</a></li>
+<li class="chapter" data-level="5.2.2" data-path="chap-norm.html"><a href="chap-norm.html#sec:normbinsize"><i class="fa fa-check"></i><b>5.2.2</b> Motivating the use of large bins</a></li>
+<li class="chapter" data-level="5.2.3" data-path="chap-norm.html"><a href="chap-norm.html#visualizing-normalization-with-ma-plots"><i class="fa fa-check"></i><b>5.2.3</b> Visualizing normalization with MA plots</a></li>
+</ul></li>
+<li class="chapter" data-level="5.3" data-path="chap-norm.html"><a href="chap-norm.html#sec:eff-norm"><i class="fa fa-check"></i><b>5.3</b> Eliminating efficiency biases</a><ul>
+<li class="chapter" data-level="5.3.1" data-path="chap-norm.html"><a href="chap-norm.html#filtering-windows-prior-to-normalization"><i class="fa fa-check"></i><b>5.3.1</b> Filtering windows prior to normalization</a></li>
+<li class="chapter" data-level="5.3.2" data-path="chap-norm.html"><a href="chap-norm.html#sec:eff-norm-ma"><i class="fa fa-check"></i><b>5.3.2</b> Visualizing normalization with MA plots</a></li>
+</ul></li>
+<li class="chapter" data-level="5.4" data-path="chap-norm.html"><a href="chap-norm.html#sec:normchoice"><i class="fa fa-check"></i><b>5.4</b> Choosing between normalization strategies</a></li>
+<li class="chapter" data-level="5.5" data-path="chap-norm.html"><a href="chap-norm.html#with-spike-in-chromatin"><i class="fa fa-check"></i><b>5.5</b> With spike-in chromatin</a></li>
+<li class="chapter" data-level="5.6" data-path="chap-norm.html"><a href="chap-norm.html#dealing-with-trended-biases"><i class="fa fa-check"></i><b>5.6</b> Dealing with trended biases</a></li>
+<li class="chapter" data-level="5.7" data-path="chap-norm.html"><a href="chap-norm.html#a-word-on-other-biases"><i class="fa fa-check"></i><b>5.7</b> A word on other biases</a></li>
+<li class="chapter" data-level="" data-path="chap-norm.html"><a href="chap-norm.html#session-information-4"><i class="fa fa-check"></i>Session information</a></li>
+</ul></li>
+<li class="part"><span><b>III Statistical modelling</b></span></li>
+<li class="chapter" data-level="6" data-path="chap-stats.html"><a href="chap-stats.html"><i class="fa fa-check"></i><b>6</b> Testing for per-window differences</a><ul>
+<li class="chapter" data-level="6.1" data-path="chap-stats.html"><a href="chap-stats.html#overview-2"><i class="fa fa-check"></i><b>6.1</b> Overview</a></li>
+<li class="chapter" data-level="6.2" data-path="chap-stats.html"><a href="chap-stats.html#setting-up-for-edger"><i class="fa fa-check"></i><b>6.2</b> Setting up for <em><span>edgeR</span></em></a></li>
+<li class="chapter" data-level="6.3" data-path="chap-stats.html"><a href="chap-stats.html#estimating-the-dispersions"><i class="fa fa-check"></i><b>6.3</b> Estimating the dispersions</a><ul>
+<li class="chapter" data-level="6.3.1" data-path="chap-stats.html"><a href="chap-stats.html#sec:dispest"><i class="fa fa-check"></i><b>6.3.1</b> Stabilising estimates with empirical Bayes</a></li>
+<li class="chapter" data-level="6.3.2" data-path="chap-stats.html"><a href="chap-stats.html#modelling-variable-dispersions-between-windows"><i class="fa fa-check"></i><b>6.3.2</b> Modelling variable dispersions between windows</a></li>
+</ul></li>
+<li class="chapter" data-level="6.4" data-path="chap-stats.html"><a href="chap-stats.html#testing-for-db-windows"><i class="fa fa-check"></i><b>6.4</b> Testing for DB windows</a></li>
+<li class="chapter" data-level="6.5" data-path="chap-stats.html"><a href="chap-stats.html#what-to-do-without-replicates"><i class="fa fa-check"></i><b>6.5</b> What to do without replicates</a></li>
+<li class="chapter" data-level="6.6" data-path="chap-stats.html"><a href="chap-stats.html#examining-replicate-similarity-with-mds-plots"><i class="fa fa-check"></i><b>6.6</b> Examining replicate similarity with MDS plots</a></li>
+<li class="chapter" data-level="" data-path="chap-stats.html"><a href="chap-stats.html#session-information-5"><i class="fa fa-check"></i>Session information</a></li>
+</ul></li>
+<li class="chapter" data-level="7" data-path="correction-for-multiple-testing.html"><a href="correction-for-multiple-testing.html"><i class="fa fa-check"></i><b>7</b> Correction for multiple testing</a><ul>
+<li class="chapter" data-level="7.1" data-path="correction-for-multiple-testing.html"><a href="correction-for-multiple-testing.html#overview-3"><i class="fa fa-check"></i><b>7.1</b> Overview</a></li>
+<li class="chapter" data-level="7.2" data-path="correction-for-multiple-testing.html"><a href="correction-for-multiple-testing.html#grouping-windows-into-regions"><i class="fa fa-check"></i><b>7.2</b> Grouping windows into regions</a><ul>
+<li class="chapter" data-level="7.2.1" data-path="correction-for-multiple-testing.html"><a href="correction-for-multiple-testing.html#sec:cluster"><i class="fa fa-check"></i><b>7.2.1</b> Quick and dirty clustering</a></li>
+<li class="chapter" data-level="7.2.2" data-path="correction-for-multiple-testing.html"><a href="correction-for-multiple-testing.html#using-external-information"><i class="fa fa-check"></i><b>7.2.2</b> Using external information</a></li>
+</ul></li>
+<li class="chapter" data-level="7.3" data-path="correction-for-multiple-testing.html"><a href="correction-for-multiple-testing.html#obtaining-per-region-p-value"><i class="fa fa-check"></i><b>7.3</b> Obtaining per-region <span class="math inline">\(p\)</span>-value</a><ul>
+<li class="chapter" data-level="7.3.1" data-path="correction-for-multiple-testing.html"><a href="correction-for-multiple-testing.html#combining-window-level-p-values"><i class="fa fa-check"></i><b>7.3.1</b> Combining window-level <span class="math inline">\(p\)</span>-values</a></li>
+<li class="chapter" data-level="7.3.2" data-path="correction-for-multiple-testing.html"><a href="correction-for-multiple-testing.html#sec:mostsig"><i class="fa fa-check"></i><b>7.3.2</b> Based on the most significant window</a></li>
+<li class="chapter" data-level="7.3.3" data-path="correction-for-multiple-testing.html"><a href="correction-for-multiple-testing.html#wrapper-functions"><i class="fa fa-check"></i><b>7.3.3</b> Wrapper functions</a></li>
+</ul></li>
+<li class="chapter" data-level="7.4" data-path="correction-for-multiple-testing.html"><a href="correction-for-multiple-testing.html#squeezing-out-more-detection-power"><i class="fa fa-check"></i><b>7.4</b> Squeezing out more detection power</a><ul>
+<li class="chapter" data-level="7.4.1" data-path="correction-for-multiple-testing.html"><a href="correction-for-multiple-testing.html#sec:bin-integrate"><i class="fa fa-check"></i><b>7.4.1</b> Integrating across multiple window sizes</a></li>
+<li class="chapter" data-level="7.4.2" data-path="correction-for-multiple-testing.html"><a href="correction-for-multiple-testing.html#weighting-windows-on-abundance"><i class="fa fa-check"></i><b>7.4.2</b> Weighting windows on abundance</a></li>
+<li class="chapter" data-level="7.4.3" data-path="correction-for-multiple-testing.html"><a href="correction-for-multiple-testing.html#filtering-after-testing-but-before-correction"><i class="fa fa-check"></i><b>7.4.3</b> Filtering after testing but before correction</a></li>
+</ul></li>
+<li class="chapter" data-level="7.5" data-path="correction-for-multiple-testing.html"><a href="correction-for-multiple-testing.html#fdr-control-in-difficult-situations"><i class="fa fa-check"></i><b>7.5</b> FDR control in difficult situations</a><ul>
+<li class="chapter" data-level="7.5.1" data-path="correction-for-multiple-testing.html"><a href="correction-for-multiple-testing.html#clustering-only-on-db-windows-for-diffuse-marks"><i class="fa fa-check"></i><b>7.5.1</b> Clustering only on DB windows for diffuse marks</a></li>
+<li class="chapter" data-level="7.5.2" data-path="correction-for-multiple-testing.html"><a href="correction-for-multiple-testing.html#using-the-empirical-fdr-for-noisy-data"><i class="fa fa-check"></i><b>7.5.2</b> Using the empirical FDR for noisy data</a></li>
+<li class="chapter" data-level="7.5.3" data-path="correction-for-multiple-testing.html"><a href="correction-for-multiple-testing.html#detecting-complex-db"><i class="fa fa-check"></i><b>7.5.3</b> Detecting complex DB</a></li>
+<li class="chapter" data-level="7.5.4" data-path="correction-for-multiple-testing.html"><a href="correction-for-multiple-testing.html#enforcing-a-minimal-number-of-db-windows"><i class="fa fa-check"></i><b>7.5.4</b> Enforcing a minimal number of DB windows</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="correction-for-multiple-testing.html"><a href="correction-for-multiple-testing.html#session-information-6"><i class="fa fa-check"></i>Session information</a></li>
+</ul></li>
+<li class="part"><span><b>IV Post-processing</b></span></li>
+<li class="chapter" data-level="8" data-path="annotation-and-visualization.html"><a href="annotation-and-visualization.html"><i class="fa fa-check"></i><b>8</b> Annotation and visualization</a><ul>
+<li class="chapter" data-level="8.1" data-path="annotation-and-visualization.html"><a href="annotation-and-visualization.html#sec:detail-ranges"><i class="fa fa-check"></i><b>8.1</b> Adding gene-based annotation</a></li>
+<li class="chapter" data-level="8.2" data-path="annotation-and-visualization.html"><a href="annotation-and-visualization.html#checking-bimodality-for-tf-studies"><i class="fa fa-check"></i><b>8.2</b> Checking bimodality for TF studies</a></li>
+<li class="chapter" data-level="8.3" data-path="annotation-and-visualization.html"><a href="annotation-and-visualization.html#saving-the-results-to-file"><i class="fa fa-check"></i><b>8.3</b> Saving the results to file</a></li>
+<li class="chapter" data-level="8.4" data-path="annotation-and-visualization.html"><a href="annotation-and-visualization.html#simple-visualization-of-genomic-coverage"><i class="fa fa-check"></i><b>8.4</b> Simple visualization of genomic coverage</a></li>
+<li class="chapter" data-level="" data-path="annotation-and-visualization.html"><a href="annotation-and-visualization.html#session-information-7"><i class="fa fa-check"></i>Session information</a></li>
+</ul></li>
+<li class="part"><span><b>V Workflows</b></span></li>
+<li class="chapter" data-level="9" data-path="h3k9ac-pro-b-versus-mature-b.html"><a href="h3k9ac-pro-b-versus-mature-b.html"><i class="fa fa-check"></i><b>9</b> H3K9ac, pro-B versus mature B</a><ul>
+<li class="chapter" data-level="9.1" data-path="h3k9ac-pro-b-versus-mature-b.html"><a href="h3k9ac-pro-b-versus-mature-b.html#overview-4"><i class="fa fa-check"></i><b>9.1</b> Overview</a></li>
+<li class="chapter" data-level="9.2" data-path="h3k9ac-pro-b-versus-mature-b.html"><a href="h3k9ac-pro-b-versus-mature-b.html#pre-processing-checks"><i class="fa fa-check"></i><b>9.2</b> Pre-processing checks</a><ul>
+<li class="chapter" data-level="9.2.1" data-path="h3k9ac-pro-b-versus-mature-b.html"><a href="h3k9ac-pro-b-versus-mature-b.html#examining-mapping-statistics"><i class="fa fa-check"></i><b>9.2.1</b> Examining mapping statistics</a></li>
+<li class="chapter" data-level="9.2.2" data-path="h3k9ac-pro-b-versus-mature-b.html"><a href="h3k9ac-pro-b-versus-mature-b.html#obtaining-the-encode-blacklist"><i class="fa fa-check"></i><b>9.2.2</b> Obtaining the ENCODE blacklist</a></li>
+<li class="chapter" data-level="9.2.3" data-path="h3k9ac-pro-b-versus-mature-b.html"><a href="h3k9ac-pro-b-versus-mature-b.html#setting-up-extraction-parameters"><i class="fa fa-check"></i><b>9.2.3</b> Setting up extraction parameters</a></li>
+</ul></li>
+<li class="chapter" data-level="9.3" data-path="h3k9ac-pro-b-versus-mature-b.html"><a href="h3k9ac-pro-b-versus-mature-b.html#quantifying-coverage"><i class="fa fa-check"></i><b>9.3</b> Quantifying coverage</a><ul>
+<li class="chapter" data-level="9.3.1" data-path="h3k9ac-pro-b-versus-mature-b.html"><a href="h3k9ac-pro-b-versus-mature-b.html#computing-the-average-fragment-length"><i class="fa fa-check"></i><b>9.3.1</b> Computing the average fragment length</a></li>
+<li class="chapter" data-level="9.3.2" data-path="h3k9ac-pro-b-versus-mature-b.html"><a href="h3k9ac-pro-b-versus-mature-b.html#counting-reads-into-windows-1"><i class="fa fa-check"></i><b>9.3.2</b> Counting reads into windows</a></li>
+</ul></li>
+<li class="chapter" data-level="9.4" data-path="h3k9ac-pro-b-versus-mature-b.html"><a href="h3k9ac-pro-b-versus-mature-b.html#filtering-windows-by-abundance"><i class="fa fa-check"></i><b>9.4</b> Filtering windows by abundance</a></li>
+<li class="chapter" data-level="9.5" data-path="h3k9ac-pro-b-versus-mature-b.html"><a href="h3k9ac-pro-b-versus-mature-b.html#normalizing-for-trended-biases"><i class="fa fa-check"></i><b>9.5</b> Normalizing for trended biases</a></li>
+<li class="chapter" data-level="9.6" data-path="h3k9ac-pro-b-versus-mature-b.html"><a href="h3k9ac-pro-b-versus-mature-b.html#statistical-modelling"><i class="fa fa-check"></i><b>9.6</b> Statistical modelling</a><ul>
+<li class="chapter" data-level="9.6.1" data-path="h3k9ac-pro-b-versus-mature-b.html"><a href="h3k9ac-pro-b-versus-mature-b.html#estimating-the-nb-dispersion"><i class="fa fa-check"></i><b>9.6.1</b> Estimating the NB dispersion</a></li>
+<li class="chapter" data-level="9.6.2" data-path="h3k9ac-pro-b-versus-mature-b.html"><a href="h3k9ac-pro-b-versus-mature-b.html#estimating-the-ql-dispersion"><i class="fa fa-check"></i><b>9.6.2</b> Estimating the QL dispersion</a></li>
+<li class="chapter" data-level="9.6.3" data-path="h3k9ac-pro-b-versus-mature-b.html"><a href="h3k9ac-pro-b-versus-mature-b.html#examining-the-data-with-mds-plots"><i class="fa fa-check"></i><b>9.6.3</b> Examining the data with MDS plots</a></li>
+</ul></li>
+<li class="chapter" data-level="9.7" data-path="h3k9ac-pro-b-versus-mature-b.html"><a href="h3k9ac-pro-b-versus-mature-b.html#testing-for-db"><i class="fa fa-check"></i><b>9.7</b> Testing for DB</a></li>
+<li class="chapter" data-level="9.8" data-path="h3k9ac-pro-b-versus-mature-b.html"><a href="h3k9ac-pro-b-versus-mature-b.html#interpreting-the-db-results"><i class="fa fa-check"></i><b>9.8</b> Interpreting the DB results</a><ul>
+<li class="chapter" data-level="9.8.1" data-path="h3k9ac-pro-b-versus-mature-b.html"><a href="h3k9ac-pro-b-versus-mature-b.html#adding-gene-centric-annotation"><i class="fa fa-check"></i><b>9.8.1</b> Adding gene-centric annotation</a></li>
+<li class="chapter" data-level="9.8.2" data-path="h3k9ac-pro-b-versus-mature-b.html"><a href="h3k9ac-pro-b-versus-mature-b.html#using-the-chippeakanno-package"><i class="fa fa-check"></i><b>9.8.2</b> Using the <em><span>ChIPpeakAnno</span></em> package</a></li>
+<li class="chapter" data-level="9.8.3" data-path="h3k9ac-pro-b-versus-mature-b.html"><a href="h3k9ac-pro-b-versus-mature-b.html#reporting-gene-based-results"><i class="fa fa-check"></i><b>9.8.3</b> Reporting gene-based results</a></li>
+</ul></li>
+<li class="chapter" data-level="9.9" data-path="h3k9ac-pro-b-versus-mature-b.html"><a href="h3k9ac-pro-b-versus-mature-b.html#visualizing-db-results"><i class="fa fa-check"></i><b>9.9</b> Visualizing DB results</a><ul>
+<li class="chapter" data-level="9.9.1" data-path="h3k9ac-pro-b-versus-mature-b.html"><a href="h3k9ac-pro-b-versus-mature-b.html#overview-5"><i class="fa fa-check"></i><b>9.9.1</b> Overview</a></li>
+<li class="chapter" data-level="9.9.2" data-path="h3k9ac-pro-b-versus-mature-b.html"><a href="h3k9ac-pro-b-versus-mature-b.html#simple-db-across-a-broad-region"><i class="fa fa-check"></i><b>9.9.2</b> Simple DB across a broad region</a></li>
+</ul></li>
+<li class="chapter" data-level="9.10" data-path="h3k9ac-pro-b-versus-mature-b.html"><a href="h3k9ac-pro-b-versus-mature-b.html#complex-db-across-a-broad-region"><i class="fa fa-check"></i><b>9.10</b> Complex DB across a broad region</a><ul>
+<li class="chapter" data-level="9.10.1" data-path="h3k9ac-pro-b-versus-mature-b.html"><a href="h3k9ac-pro-b-versus-mature-b.html#simple-db-across-a-small-region"><i class="fa fa-check"></i><b>9.10.1</b> Simple DB across a small region</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="h3k9ac-pro-b-versus-mature-b.html"><a href="h3k9ac-pro-b-versus-mature-b.html#session-information-8"><i class="fa fa-check"></i>Session information</a></li>
+</ul></li>
+<li class="chapter" data-level="10" data-path="cbp-wild-type-versus-knock-out.html"><a href="cbp-wild-type-versus-knock-out.html"><i class="fa fa-check"></i><b>10</b> CBP, wild-type versus knock-out</a><ul>
+<li class="chapter" data-level="10.1" data-path="cbp-wild-type-versus-knock-out.html"><a href="cbp-wild-type-versus-knock-out.html#background-1"><i class="fa fa-check"></i><b>10.1</b> Background</a></li>
+<li class="chapter" data-level="10.2" data-path="cbp-wild-type-versus-knock-out.html"><a href="cbp-wild-type-versus-knock-out.html#pre-processing"><i class="fa fa-check"></i><b>10.2</b> Pre-processing</a></li>
+<li class="chapter" data-level="10.3" data-path="cbp-wild-type-versus-knock-out.html"><a href="cbp-wild-type-versus-knock-out.html#quantifying-coverage-1"><i class="fa fa-check"></i><b>10.3</b> Quantifying coverage</a><ul>
+<li class="chapter" data-level="10.3.1" data-path="cbp-wild-type-versus-knock-out.html"><a href="cbp-wild-type-versus-knock-out.html#computing-the-average-fragment-length-1"><i class="fa fa-check"></i><b>10.3.1</b> Computing the average fragment length</a></li>
+<li class="chapter" data-level="10.3.2" data-path="cbp-wild-type-versus-knock-out.html"><a href="cbp-wild-type-versus-knock-out.html#counting-reads-into-windows-2"><i class="fa fa-check"></i><b>10.3.2</b> Counting reads into windows</a></li>
+</ul></li>
+<li class="chapter" data-level="10.4" data-path="cbp-wild-type-versus-knock-out.html"><a href="cbp-wild-type-versus-knock-out.html#filtering-of-low-abundance-windows"><i class="fa fa-check"></i><b>10.4</b> Filtering of low-abundance windows</a></li>
+<li class="chapter" data-level="10.5" data-path="cbp-wild-type-versus-knock-out.html"><a href="cbp-wild-type-versus-knock-out.html#normalization-for-composition-biases"><i class="fa fa-check"></i><b>10.5</b> Normalization for composition biases</a></li>
+<li class="chapter" data-level="10.6" data-path="cbp-wild-type-versus-knock-out.html"><a href="cbp-wild-type-versus-knock-out.html#sec:cbp-statistical-modelling"><i class="fa fa-check"></i><b>10.6</b> Statistical modelling</a></li>
+<li class="chapter" data-level="10.7" data-path="cbp-wild-type-versus-knock-out.html"><a href="cbp-wild-type-versus-knock-out.html#testing-for-db-1"><i class="fa fa-check"></i><b>10.7</b> Testing for DB</a></li>
+<li class="chapter" data-level="10.8" data-path="cbp-wild-type-versus-knock-out.html"><a href="cbp-wild-type-versus-knock-out.html#annotation-and-visualization-1"><i class="fa fa-check"></i><b>10.8</b> Annotation and visualization</a></li>
+<li class="chapter" data-level="" data-path="cbp-wild-type-versus-knock-out.html"><a href="cbp-wild-type-versus-knock-out.html#session-information-9"><i class="fa fa-check"></i>Session information</a></li>
+</ul></li>
+<li class="chapter" data-level="11" data-path="h3k27me3-wild-type-versus-knock-out.html"><a href="h3k27me3-wild-type-versus-knock-out.html"><i class="fa fa-check"></i><b>11</b> H3K27me3, wild-type versus knock-out</a><ul>
+<li class="chapter" data-level="11.1" data-path="h3k27me3-wild-type-versus-knock-out.html"><a href="h3k27me3-wild-type-versus-knock-out.html#overview-6"><i class="fa fa-check"></i><b>11.1</b> Overview</a></li>
+<li class="chapter" data-level="11.2" data-path="h3k27me3-wild-type-versus-knock-out.html"><a href="h3k27me3-wild-type-versus-knock-out.html#pre-processing-checks-1"><i class="fa fa-check"></i><b>11.2</b> Pre-processing checks</a></li>
+<li class="chapter" data-level="11.3" data-path="h3k27me3-wild-type-versus-knock-out.html"><a href="h3k27me3-wild-type-versus-knock-out.html#counting-reads-into-windows-3"><i class="fa fa-check"></i><b>11.3</b> Counting reads into windows</a></li>
+<li class="chapter" data-level="11.4" data-path="h3k27me3-wild-type-versus-knock-out.html"><a href="h3k27me3-wild-type-versus-knock-out.html#filtering-of-low-abundance-windows-1"><i class="fa fa-check"></i><b>11.4</b> Filtering of low-abundance windows</a></li>
+<li class="chapter" data-level="11.5" data-path="h3k27me3-wild-type-versus-knock-out.html"><a href="h3k27me3-wild-type-versus-knock-out.html#normalization-for-composition-biases-1"><i class="fa fa-check"></i><b>11.5</b> Normalization for composition biases</a></li>
+<li class="chapter" data-level="11.6" data-path="h3k27me3-wild-type-versus-knock-out.html"><a href="h3k27me3-wild-type-versus-knock-out.html#statistical-modelling-1"><i class="fa fa-check"></i><b>11.6</b> Statistical modelling</a></li>
+<li class="chapter" data-level="11.7" data-path="h3k27me3-wild-type-versus-knock-out.html"><a href="h3k27me3-wild-type-versus-knock-out.html#consolidating-results-from-multiple-window-sizes"><i class="fa fa-check"></i><b>11.7</b> Consolidating results from multiple window sizes</a></li>
+<li class="chapter" data-level="11.8" data-path="h3k27me3-wild-type-versus-knock-out.html"><a href="h3k27me3-wild-type-versus-knock-out.html#annotation-and-visualization-2"><i class="fa fa-check"></i><b>11.8</b> Annotation and visualization</a></li>
+<li class="chapter" data-level="" data-path="h3k27me3-wild-type-versus-knock-out.html"><a href="h3k27me3-wild-type-versus-knock-out.html#session-information-10"><i class="fa fa-check"></i>Session information</a></li>
+</ul></li>
+<li class="part"><span><b>VI Appendix</b></span></li>
+<li class="chapter" data-level="12" data-path="contributors.html"><a href="contributors.html"><i class="fa fa-check"></i><b>12</b> Contributors</a><ul>
+<li class="chapter" data-level="" data-path="contributors.html"><a href="contributors.html#aaron-lun"><i class="fa fa-check"></i><em>Aaron Lun</em></a></li>
+<li class="chapter" data-level="" data-path="contributors.html"><a href="contributors.html#gordon-smyth"><i class="fa fa-check"></i><em>Gordon Smyth</em></a></li>
+<li class="chapter" data-level="" data-path="contributors.html"><a href="contributors.html#other-entities"><i class="fa fa-check"></i>Other entities</a></li>
+<li class="chapter" data-level="" data-path="contributors.html"><a href="contributors.html#grant-information"><i class="fa fa-check"></i>Grant information</a></li>
+<li class="chapter" data-level="" data-path="contributors.html"><a href="contributors.html#acknowledgements"><i class="fa fa-check"></i>Acknowledgements</a></li>
+</ul></li>
+<li class="chapter" data-level="13" data-path="bibliography.html"><a href="bibliography.html"><i class="fa fa-check"></i><b>13</b> Bibliography</a></li>
+<li class="divider"></li>
+<li><a href="https://bioconductor.org" target="blank">Published by Bioconductor</a></li>
+
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">The csaw Book</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="header">
+<h1 class="title">The csaw Book</h1>
+<p class="date"><em><strong>Authors:</strong> Aaron Lun [aut, cre]<br/> <strong>Version:</strong> 1.21.0<br/> <strong>Modified:</strong> 2024-04-17<br/> <strong>Compiled:</strong> 2026-05-06<br/> <strong>Environment:</strong> R version 4.6.0 RC (2026-04-17 r89917), Bioconductor 3.24<br/> <strong>License:</strong> GPL-3<br/> <strong>Copyright:</strong> Bioconductor, 2020<br/> <strong>Source:</strong> <a href="https://github.com/LTLA/csawUsersGuide" class="uri">https://github.com/LTLA/csawUsersGuide</a></em></p>
+</div>
+<div id="welcome" class="section level1 hasAnchor">
+<h1><span class="header-section-number">Chapter 1</span> Welcome<a href="index.html#welcome" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<script>
+document.addEventListener("click", function (event) {
+    if (event.target.classList.contains("rebook-collapse")) {
+        event.target.classList.toggle("active");
+        var content = event.target.nextElementSibling;
+        if (content.style.display === "block") {
+            content.style.display = "none";
+        } else {
+            content.style.display = "block";
+        }
+    }
+})
+</script>
+<style>
+.rebook-collapse {
+  background-color: #eee;
+  color: #444;
+  cursor: pointer;
+  padding: 18px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+}
+
+.rebook-content {
+  padding: 0 18px;
+  display: none;
+  overflow: hidden;
+  background-color: #f1f1f1;
+}
+</style>
+<div id="introduction" class="section level2 hasAnchor">
+<h2><span class="header-section-number">1.1</span> Introduction<a href="index.html#introduction" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Chromatin immunoprecipitation with sequencing (ChIP-seq) is a widely used technique for identifying the genomic binding sites of a target protein.
+Conventional analyses of ChIP-seq data aim to detect absolute binding (i.e., the presence or absence of a binding site) based on peaks in the read coverage.
+An alternative analysis strategy is to detect of changes in the binding profile between conditions <span class="citation">(Ross-Innes et al. <a href="#ref-rossinnes2012differential" role="doc-biblioref">2012</a>; Pal et al. <a href="#ref-pal2013" role="doc-biblioref">2013</a>)</span>.
+These differential binding (DB) analyses involve counting reads into genomic intervals and testing those counts for significant differences between conditions.
+This defines a set of putative DB regions for further examination.
+DB analyses are statistically easier to perform than their conventional counterparts,
+as the effect of genomic biases is largely mitigated when counts for different libraries are compared at the same genomic region.
+DB regions may also be more relevant as the change in binding can be associated with the biological difference between conditions.</p>
+<p>This book describes the use of the <em><a href="https://bioconductor.org/packages/3.24/csaw">csaw</a></em> Bioconductor package to detect differential binding (DB) in ChIP-seq experiments with sliding windows <span class="citation">(Lun and Smyth <a href="#ref-lun2016csaw" role="doc-biblioref">2016</a>)</span>.
+In these analyses, we detect and summarize DB regions between conditions in a <em>de novo</em> manner, i.e., without making any prior assumptions about the location or width of bound regions.
+We demonstrate on data from a variety of real studies focusing on changes in transcription factor binding and histone mark enrichment.
+Our aim is to facilitate the practical implementation of window-based DB analyses by providing detailed code and expected output.
+The code here can be adapted to any dataset with multiple experimental conditions and with multiple biological samples within one or more of the conditions;
+it is similarly straightforward to accommodate batch effects, covariates and additional experimental factors.
+Indeed, though the book focuses on ChIP-seq, the same software can be adapted to data from any sequencing technique where reads represent coverage of enriched genomic regions.</p>
+</div>
+<div id="how-to-read-this-book" class="section level2 hasAnchor">
+<h2><span class="header-section-number">1.2</span> How to read this book<a href="index.html#how-to-read-this-book" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The descriptions in this book explore the theoretical and practical motivations behind each step of a <em><a href="https://bioconductor.org/packages/3.24/csaw">csaw</a></em> analysis.
+While all users are welcome to read it from start to finish, new users may prefer to examine the case studies presented in the later sections <span class="citation">(Lun and Smyth <a href="#ref-lun2015from" role="doc-biblioref">2015</a>)</span>,
+which provides the important information in a more concise format.
+Experienced users (or those looking for some nighttime reading!) are more likely to benefit from the in-depth discussions in this document.</p>
+<p>All of the workflows described here start from sorted and indexed BAM files in the <em><a href="https://bioconductor.org/packages/3.24/chipseqDBData">chipseqDBData</a></em> package.
+For application to user-specified data, the raw read sequences have to be aligned to the appropriate reference genome beforehand.
+Most aligners can be used for this purpose, but we have used <em><a href="https://bioconductor.org/packages/3.24/Rsubread">Rsubread</a></em> <span class="citation">(Liao, Smyth, and Shi <a href="#ref-liao2013" role="doc-biblioref">2013</a>)</span> due to the convenience of its R interface.
+It is also recommended to mark duplicate reads using tools like <code>Picard</code> prior to starting the workflow.</p>
+<p>The statistical methods described here are based upon those in the <em><a href="https://bioconductor.org/packages/3.24/edgeR">edgeR</a></em> package <span class="citation">(Robinson, McCarthy, and Smyth <a href="#ref-robinson2010" role="doc-biblioref">2010</a>)</span>.
+Knowledge of <em><a href="https://bioconductor.org/packages/3.24/edgeR">edgeR</a></em> is useful but not a prerequesite for reading this guide.</p>
+</div>
+<div id="how-to-get-help" class="section level2 hasAnchor">
+<h2><span class="header-section-number">1.3</span> How to get help<a href="index.html#how-to-get-help" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Most questions about <em><a href="https://bioconductor.org/packages/3.24/csaw">csaw</a></em> should be answered by the documentation.
+Every function mentioned in this guide has its own help page.
+For example, a detailed description of the arguments and output of the <code>windowCounts()</code> function can be obtained by typing <code>?windowCounts</code> or <code>help(windowCounts)</code> at the R prompt.
+Further detail on the methods or the underlying theory can be found in the references at the bottom of each help page.</p>
+<p>The authors of the package always appreciate receiving reports of bugs in the package functions or in the documentation.
+The same goes for well-considered suggestions for improvements.
+Other questions about how to use <em><a href="https://bioconductor.org/packages/3.24/csaw">csaw</a></em> are best sent to the <a href="https://support.bioconductor.org">Bioconductor support site</a>.
+Please send requests for general assistance and advice to the support site, rather than to the individual authors.
+Users posting to the support site for the first time may find it helpful to read the <a href="http://www.bioconductor.org/help/support/posting-guide">posting guide</a>.</p>
+</div>
+<div id="how-to-cite-this-book" class="section level2 hasAnchor">
+<h2><span class="header-section-number">1.4</span> How to cite this book<a href="index.html#how-to-cite-this-book" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Most users of <em><a href="https://bioconductor.org/packages/3.24/csaw">csaw</a></em> should cite the following in any publications:</p>
+<blockquote>
+<p>A. T. Lun and G. K. Smyth.
+csaw: a Bioconductor package for differential binding analysis of ChIP-seq data using sliding windows.
+<em>Nucleic Acids Res.</em>, 44(5):e45, Mar 2016</p>
+</blockquote>
+<p>To cite the workflows specifically, we can use:</p>
+<blockquote>
+<p>A. T. L. Lun and G. K. Smyth.
+From reads to regions: a Bioconductor workflow to detect differential binding in ChIP-seq data.
+<em>F1000Research</em>, 4, 2015</p>
+</blockquote>
+<p>For people interested in combined <span class="math inline">\(p\)</span>-values, their use in DB analyses was proposed in:</p>
+<blockquote>
+<p>A. T. Lun and G. K. Smyth.
+De novo detection of differentially bound regions for ChIP-seq data using peaks and windows: controlling error rates correctly.
+<em>Nucleic Acids Res.</em>, 42(11):e95, Jul 2014</p>
+</blockquote>
+<p>The DB analyses shown here use methods from the <em><a href="https://bioconductor.org/packages/3.24/edgeR">edgeR</a></em> package, which has its own citation recommendations.
+See the appropriate section of the <em><a href="https://bioconductor.org/packages/3.24/edgeR">edgeR</a></em> user’s guide for more details.</p>
+</div>
+<div id="quick-start" class="section level2 hasAnchor">
+<h2><span class="header-section-number">1.5</span> Quick start<a href="index.html#quick-start" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>A typical ChIP-seq analysis in <em><a href="https://bioconductor.org/packages/3.24/csaw">csaw</a></em> would look something like that described below.
+This assumes that a vector of file paths to sorted and indexed BAM files is provided in  and a design matrix in supplied in .
+The code is split across several steps:</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb1-1"><a href="index.html#cb1-1"></a><span class="kw">library</span>(chipseqDBData)</span>
+<span id="cb1-2"><a href="index.html#cb1-2"></a>tf.data &lt;-<span class="st"> </span><span class="kw">NFYAData</span>()</span>
+<span id="cb1-3"><a href="index.html#cb1-3"></a>tf.data &lt;-<span class="st"> </span><span class="kw">head</span>(tf.data, <span class="dv">-1</span>) <span class="co"># skip the input.</span></span>
+<span id="cb1-4"><a href="index.html#cb1-4"></a>bam.files &lt;-<span class="st"> </span>tf.data<span class="op">$</span>Path</span>
+<span id="cb1-5"><a href="index.html#cb1-5"></a></span>
+<span id="cb1-6"><a href="index.html#cb1-6"></a>cell.type &lt;-<span class="st"> </span><span class="kw">sub</span>(<span class="st">&quot;NF-YA ([^ ]+) .*&quot;</span>, <span class="st">&quot;</span><span class="ch">\\</span><span class="st">1&quot;</span>, tf.data<span class="op">$</span>Description)</span>
+<span id="cb1-7"><a href="index.html#cb1-7"></a>design &lt;-<span class="st"> </span><span class="kw">model.matrix</span>(<span class="op">~</span><span class="kw">factor</span>(cell.type))</span>
+<span id="cb1-8"><a href="index.html#cb1-8"></a><span class="kw">colnames</span>(design) &lt;-<span class="st"> </span><span class="kw">c</span>(<span class="st">&quot;intercept&quot;</span>, <span class="st">&quot;cell.type&quot;</span>)</span></code></pre></div>
+<ol style="list-style-type: decimal">
+<li><p>Loading in data from BAM files.</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb2-1"><a href="index.html#cb2-1"></a><span class="kw">library</span>(csaw)</span>
+<span id="cb2-2"><a href="index.html#cb2-2"></a>param &lt;-<span class="st"> </span><span class="kw">readParam</span>(<span class="dt">minq=</span><span class="dv">20</span>)</span>
+<span id="cb2-3"><a href="index.html#cb2-3"></a>data &lt;-<span class="st"> </span><span class="kw">windowCounts</span>(bam.files, <span class="dt">ext=</span><span class="dv">110</span>, <span class="dt">width=</span><span class="dv">10</span>, <span class="dt">param=</span>param)</span></code></pre></div></li>
+<li><p>Filtering out uninteresting regions.</p>
+<div class="sourceCode" id="cb3"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb3-1"><a href="index.html#cb3-1"></a>binned &lt;-<span class="st"> </span><span class="kw">windowCounts</span>(bam.files, <span class="dt">bin=</span><span class="ot">TRUE</span>, <span class="dt">width=</span><span class="dv">10000</span>, <span class="dt">param=</span>param)</span>
+<span id="cb3-2"><a href="index.html#cb3-2"></a>keep &lt;-<span class="st"> </span><span class="kw">filterWindowsGlobal</span>(data, binned)<span class="op">$</span>filter <span class="op">&gt;</span><span class="st"> </span><span class="kw">log2</span>(<span class="dv">5</span>)</span>
+<span id="cb3-3"><a href="index.html#cb3-3"></a>data &lt;-<span class="st"> </span>data[keep,]</span></code></pre></div></li>
+<li><p>Calculating normalization factors.</p>
+<div class="sourceCode" id="cb4"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb4-1"><a href="index.html#cb4-1"></a>data &lt;-<span class="st"> </span><span class="kw">normFactors</span>(binned, <span class="dt">se.out=</span>data)</span></code></pre></div></li>
+<li><p>Identifying DB windows.</p>
+<div class="sourceCode" id="cb5"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb5-1"><a href="index.html#cb5-1"></a><span class="kw">library</span>(edgeR)</span>
+<span id="cb5-2"><a href="index.html#cb5-2"></a>y &lt;-<span class="st"> </span><span class="kw">asDGEList</span>(data)</span>
+<span id="cb5-3"><a href="index.html#cb5-3"></a>y &lt;-<span class="st"> </span><span class="kw">estimateDisp</span>(y, design)</span>
+<span id="cb5-4"><a href="index.html#cb5-4"></a>fit &lt;-<span class="st"> </span><span class="kw">glmQLFit</span>(y, design, <span class="dt">robust=</span><span class="ot">TRUE</span>)</span>
+<span id="cb5-5"><a href="index.html#cb5-5"></a>results &lt;-<span class="st"> </span><span class="kw">glmQLFTest</span>(fit)</span></code></pre></div></li>
+<li><p>Correcting for multiple testing.</p>
+<div class="sourceCode" id="cb6"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb6-1"><a href="index.html#cb6-1"></a>merged &lt;-<span class="st"> </span><span class="kw">mergeResults</span>(data, results<span class="op">$</span>table, <span class="dt">tol=</span>1000L)</span></code></pre></div></li>
+</ol>
+</div>
+<div id="session-information" class="section level2 unnumbered hasAnchor">
+<h2>Session information<a href="index.html#session-information" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<button class="rebook-collapse">
+View session info
+</button>
+<div class="rebook-content">
+<pre><code>R version 4.6.0 RC (2026-04-17 r89917)
+Platform: x86_64-pc-linux-gnu
+Running under: Ubuntu 24.04.4 LTS
+
+Matrix products: default
+BLAS:   /home/biocbuild/bbs-3.24-bioc/R/lib/libRblas.so 
+LAPACK: /usr/lib/x86_64-linux-gnu/lapack/liblapack.so.3.12.0  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=en_US.UTF-8       LC_NUMERIC=C              
+ [3] LC_TIME=en_GB              LC_COLLATE=C              
+ [5] LC_MONETARY=en_US.UTF-8    LC_MESSAGES=en_US.UTF-8   
+ [7] LC_PAPER=en_US.UTF-8       LC_NAME=C                 
+ [9] LC_ADDRESS=C               LC_TELEPHONE=C            
+[11] LC_MEASUREMENT=en_US.UTF-8 LC_IDENTIFICATION=C       
+
+time zone: America/New_York
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+ [1] edgeR_4.11.0                limma_3.69.0               
+ [3] csaw_1.47.0                 SummarizedExperiment_1.43.0
+ [5] Biobase_2.73.1              MatrixGenerics_1.25.0      
+ [7] matrixStats_1.5.0           GenomicRanges_1.65.0       
+ [9] Seqinfo_1.3.0               IRanges_2.47.0             
+[11] S4Vectors_0.51.1            BiocGenerics_0.59.0        
+[13] generics_0.1.4              chipseqDBData_1.29.0       
+[15] BiocStyle_2.41.0           
+
+loaded via a namespace (and not attached):
+ [1] tidyselect_1.2.1     dplyr_1.2.1          blob_1.3.0          
+ [4] filelock_1.0.3       Biostrings_2.81.1    rebook_1.23.0       
+ [7] bitops_1.0-9         fastmap_1.2.0        BiocFileCache_3.3.0 
+[10] XML_3.99-0.23        digest_0.6.39        lifecycle_1.0.5     
+[13] statmod_1.5.1        KEGGREST_1.53.0      RSQLite_2.4.6       
+[16] magrittr_2.0.5       compiler_4.6.0       rlang_1.2.0         
+[19] sass_0.4.10          tools_4.6.0          yaml_2.3.12         
+[22] knitr_1.51           S4Arrays_1.13.0      bit_4.6.0           
+[25] curl_7.1.0           DelayedArray_0.39.1  abind_1.4-8         
+[28] BiocParallel_1.47.0  withr_3.0.2          purrr_1.2.2         
+[31] CodeDepends_0.6.7    grid_4.6.0           ExperimentHub_3.3.0 
+[34] cli_3.6.6            rmarkdown_2.31       crayon_1.5.3        
+[37] metapod_1.21.0       otel_0.2.0           httr_1.4.8          
+[40] DBI_1.3.0            cachem_1.1.0         parallel_4.6.0      
+[43] AnnotationDbi_1.75.0 BiocManager_1.30.27  XVector_0.53.0      
+[46] vctrs_0.7.3          Matrix_1.7-5         jsonlite_2.0.0      
+[49] dir.expiry_1.21.0    bookdown_0.46        bit64_4.8.0         
+[52] locfit_1.5-9.12      jquerylib_0.1.4      glue_1.8.1          
+[55] codetools_0.2-20     BiocVersion_3.24.0   tibble_3.3.1        
+[58] pillar_1.11.1        rappdirs_0.3.4       htmltools_0.5.9     
+[61] graph_1.91.0         R6_2.6.1             dbplyr_2.5.2        
+[64] httr2_1.2.2          evaluate_1.0.5       lattice_0.22-9      
+[67] AnnotationHub_4.3.0  png_0.1-9            Rsamtools_2.29.0    
+[70] memoise_2.0.1        bslib_0.10.0         Rcpp_1.1.1-1.1      
+[73] SparseArray_1.13.2   xfun_0.57            pkgconfig_2.0.3     </code></pre>
+</div>
+
+</div>
+</div>
+
+
+
+<h3> Bibliography<a href="bibliography.html#bibliography" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<div id="refs" class="references">
+<div id="ref-liao2013">
+<p>Liao, Y., G. K. Smyth, and W. Shi. 2013. “The Subread aligner: fast, accurate and scalable read mapping by seed-and-vote.” <em>Nucleic Acids Res.</em> 41 (10): e108.</p>
+</div>
+<div id="ref-lun2015from">
+<p>Lun, A. T. L., and G. K. Smyth. 2015. “From Reads to Regions: A Bioconductor Workflow to Detect Differential Binding in ChIP-Seq Data.” <em>F1000Research</em> 4.</p>
+</div>
+<div id="ref-lun2016csaw">
+<p>Lun, A. 2016. “csaw: a Bioconductor package for differential binding analysis of ChIP-seq data using sliding windows.” <em>Nucleic Acids Res.</em> 44 (5): e45.</p>
+</div>
+<div id="ref-pal2013">
+<p>Pal, B., T. Bouras, W. Shi, F. Vaillant, J. M. Sheridan, N. Fu, K. Breslin, et al. 2013. “Global changes in the mammary epigenome are induced by hormonal cues and coordinated by Ezh2.” <em>Cell Rep.</em> 3 (2): 411–26.</p>
+</div>
+<div id="ref-robinson2010">
+<p>Robinson, M. D., D. J. McCarthy, and G. K. Smyth. 2010. “edgeR: a Bioconductor package for differential expression analysis of digital gene expression data.” <em>Bioinformatics</em> 26 (1): 139–40.</p>
+</div>
+<div id="ref-rossinnes2012differential">
+<p>Ross-Innes, C. S., R. Stark, A. E. Teschendorff, K. A. Holmes, H. R. Ali, M. J. Dunning, G. D. Brown, et al. 2012. “Differential oestrogen receptor binding is associated with clinical outcome in breast cancer.” <em>Nature</em> 481 (7381): 389–93.</p>
+</div>
+</div>
+            </section>
+
+          </div>
+        </div>
+      </div>
+
+<a href="counting-reads-into-windows.html" class="navigation navigation-next navigation-unique" aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+  "sharing": {
+    "github": true,
+    "facebook": true,
+    "twitter": true,
+    "linkedin": true,
+    "weibo": false,
+    "instapaper": false,
+    "vk": false,
+    "whatsapp": false,
+    "all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
+  },
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": "https://github.com/LTLA/csawUsersGuide/edit/master/index.Rmd",
+    "text": "Edit"
+  },
+  "history": {
+    "link": "https://github.com/LTLA/csawUsersGuide/commits/master/index.Rmd",
+    "text": null
+  },
+  "view": {
+    "link": "https://github.com/LTLA/csawUsersGuide/blob/master/index.Rmd",
+    "text": null
+  },
+  "download": null,
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "subsection"
+  }
+});
+});
+</script>
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    var src = "true";
+    if (src === "" || src === "true") src = "https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/latest.js?config=TeX-MML-AM_CHTML";
+    if (location.protocol !== "file:")
+      if (/^https?:/.test(src))
+        src = src.replace(/^https?:/, '');
+    script.src = src;
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+</body>
+
+</html>

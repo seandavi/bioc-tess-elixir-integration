@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="" xml:lang="">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Orchestrating Single-Cell Analysis with Bioconductor</title>
+  <meta name="description" content="Or: how I learned to stop worrying and love the t-SNEs." />
+  <meta name="generator" content="bookdown 0.48 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="Orchestrating Single-Cell Analysis with Bioconductor" />
+  <meta property="og:type" content="book" />
+  <meta property="og:image" content="https://raw.githubusercontent.com/Bioconductor/BiocStickers/devel/Bioconductor/Bioconductor-serial.gif" />
+  <meta property="og:description" content="Or: how I learned to stop worrying and love the t-SNEs." />
+  <meta name="github-repo" content="OSCA-source/OSCA" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Orchestrating Single-Cell Analysis with Bioconductor" />
+  
+  <meta name="twitter:description" content="Or: how I learned to stop worrying and love the t-SNEs." />
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/Bioconductor/BiocStickers/devel/Bioconductor/Bioconductor-serial.gif" />
+
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+
+<link rel="next" href="book-contents.html"/>
+<script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
+<link href="libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="style.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="./">Orchestrating Single-Cell Analysis</a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Welcome</a>
+<ul>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#what-you-will-learn"><i class="fa fa-check"></i>What you will learn</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#what-you-wont-learn"><i class="fa fa-check"></i>What you won’t learn</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#who-we-wrote-this-for"><i class="fa fa-check"></i>Who we wrote this for</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#why-we-wrote-this"><i class="fa fa-check"></i>Why we wrote this</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="book-contents.html"><a href="book-contents.html"><i class="fa fa-check"></i>Book contents</a>
+<ul>
+<li class="chapter" data-level="" data-path="book-contents.html"><a href="book-contents.html#introduction"><i class="fa fa-check"></i>Introduction</a></li>
+<li class="chapter" data-level="" data-path="book-contents.html"><a href="book-contents.html#basics"><i class="fa fa-check"></i>Basics</a></li>
+<li class="chapter" data-level="" data-path="book-contents.html"><a href="book-contents.html#advanced"><i class="fa fa-check"></i>Advanced</a></li>
+<li class="chapter" data-level="" data-path="book-contents.html"><a href="book-contents.html#multi-sample"><i class="fa fa-check"></i>Multi-sample</a></li>
+<li class="chapter" data-level="" data-path="book-contents.html"><a href="book-contents.html#workflows"><i class="fa fa-check"></i>Workflows</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="contributors.html"><a href="contributors.html"><i class="fa fa-check"></i>Contributors</a>
+<ul>
+<li class="chapter" data-level="" data-path="contributors.html"><a href="contributors.html#aaron-lun-phd"><i class="fa fa-check"></i><em>Aaron Lun, PhD</em></a></li>
+<li class="chapter" data-level="" data-path="contributors.html"><a href="contributors.html#robert-amezquita-phd"><i class="fa fa-check"></i><em>Robert Amezquita, PhD</em></a></li>
+<li class="chapter" data-level="" data-path="contributors.html"><a href="contributors.html#stephanie-hicks-phd"><i class="fa fa-check"></i><em>Stephanie Hicks, PhD</em></a></li>
+<li class="chapter" data-level="" data-path="contributors.html"><a href="contributors.html#raphael-gottardo-phd"><i class="fa fa-check"></i><em>Raphael Gottardo, PhD</em></a></li>
+<li class="chapter" data-level="" data-path="contributors.html"><a href="contributors.html#acknowledgements"><i class="fa fa-check"></i>Acknowledgements</a></li>
+</ul></li>
+<li class="divider"></li>
+<li><a href="https://bioconductor.org" target="blank">Published by Bioconductor</a></li>
+
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Orchestrating Single-Cell Analysis with Bioconductor</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="header">
+<h1 class="title">Orchestrating Single-Cell Analysis with Bioconductor</h1>
+<p class="date"><em><strong>Authors:</strong> Robert Amezquita [aut], Aaron Lun [aut], Stephanie Hicks [aut], Raphael Gottardo [aut], Alan O’Callaghan [cre]<br/> <strong>Version:</strong> 1.24.0<br/> <strong>Modified:</strong> 2022-09-05<br/> <strong>Compiled:</strong> 2026-11-25<br/> <strong>Environment:</strong> R version 4.6.1 (2026-06-24), Bioconductor 3.24<br/> <strong>License:</strong> CC BY 4.0<br/> <strong>Copyright:</strong> Bioconductor, 2020<br/> <strong>Source:</strong> <a href="https://github.com/OSCA-source/OSCA" class="uri">https://github.com/OSCA-source/OSCA</a></em></p>
+</div>
+<div id="welcome" class="section level1 unnumbered hasAnchor">
+<h1>Welcome<a href="index.html#welcome" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<p><a href="https://bioconductor.org"><img src="https://raw.githubusercontent.com/Bioconductor/BiocStickers/devel/Bioconductor/Bioconductor-serial.gif" width="200" alt="Bioconductor Sticker" align="right" style="margin: 0 1em 0 1em" /></a></p>
+<p>This is the landing page for the <strong>“Orchestrating Single-Cell Analysis with Bioconductor”</strong> book,
+which teaches users some common workflows for the analysis of single-cell RNA-seq data (scRNA-seq).
+This book will show you how to make use of cutting-edge Bioconductor tools to process, analyze, visualize, and explore scRNA-seq data.
+Additionally, it serves as an online companion for the <a href="https://dx.doi.org/10.1038/s41592-019-0654-x">paper of the same name</a>.</p>
+<div id="what-you-will-learn" class="section level2 unnumbered hasAnchor">
+<h2>What you will learn<a href="index.html#what-you-will-learn" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The goal of this book is to provide a solid foundation in the usage of Bioconductor tools for single-cell RNA-seq analysis by walking through various steps of typical workflows using example datasets.
+We strive to tackle key concepts covered in the manuscript, <strong>“Orchestrating Single-Cell Analysis with Bioconductor”</strong>, with each workflow covering these in varying detail, as well as essential preliminaries that are important for following along with the workflows on your own.</p>
+</div>
+<div id="what-you-wont-learn" class="section level2 unnumbered hasAnchor">
+<h2>What you won’t learn<a href="index.html#what-you-wont-learn" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>The field of bioinformatic analysis is large and filled with many potential trajectories depending on the biological system being studied and technology being deployed. Here, we only briefly survey some of the many tools available for the analysis of scRNA-seq, focusing on Bioconductor packages. It is impossible to thoroughly review the plethora of tools available through R and Bioconductor for biological analysis in one book, but we hope to provide the means for further exploration on your own.</p>
+<p>Thus, it goes without saying that you may not learn the optimal workflow for your own data from our examples - while we strive to provide high quality templates, they should be treated as just that - a template from which to extend upon for your own analyses.</p>
+</div>
+<div id="who-we-wrote-this-for" class="section level2 unnumbered hasAnchor">
+<h2>Who we wrote this for<a href="index.html#who-we-wrote-this-for" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>We’ve written this book with the interested experimental biologist in mind, and do our best to make few assumptions on previous programming or statistical experience. Likewise, we also welcome more seasoned bioinformaticians who are looking for a starting point from which to dive into single-cell RNA-seq analysis. As such, we welcome any and all feedback for improving this book to help increase accessibility and refine technical details.</p>
+</div>
+<div id="why-we-wrote-this" class="section level2 unnumbered hasAnchor">
+<h2>Why we wrote this<a href="index.html#why-we-wrote-this" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>This book was conceived in the fall of 2018, as single-cell RNA-seq analysis continued its rise in prominence in the field of biology. With its rapid growth, and the ongoing developments within Bioconductor tailored specifically for scRNA-seq, it became apparent that an update to the <a href="https://www.nature.com/articles/nmeth.3252">Orchestrating high-throughput genomic analysis with Bioconductor</a> paper was necessary for the age of single-cell studies.</p>
+<p>We strive to highlight the fantastic software by people who call Bioconductor home for their tools, and in the process hope to showcase the Bioconductor community at large in continually pushing forward the field of biological analysis.</p>
+
+</div>
+</div>
+            </section>
+
+          </div>
+        </div>
+      </div>
+
+<a href="book-contents.html" class="navigation navigation-next navigation-unique" aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+  "sharing": {
+    "github": true,
+    "facebook": true,
+    "twitter": true,
+    "linkedin": true,
+    "weibo": false,
+    "instapaper": false,
+    "vk": false,
+    "whatsapp": false,
+    "all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
+  },
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": "https://github.com/OSCA-source/OSCA/edit/master/inst/book/index.Rmd",
+    "text": "Edit"
+  },
+  "history": {
+    "link": "https://github.com/OSCA-source/OSCA/commits/master/inst/book/index.Rmd",
+    "text": null
+  },
+  "view": {
+    "link": "https://github.com/OSCA-source/OSCA/blob/master/inst/book/index.Rmd",
+    "text": null
+  },
+  "download": null,
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "subsection"
+  }
+});
+});
+</script>
+
+</body>
+
+</html>
