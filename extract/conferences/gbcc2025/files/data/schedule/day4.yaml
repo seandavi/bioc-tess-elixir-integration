@@ -1,0 +1,46 @@
+title: "Day 4 – June 26 (Thurs.)"
+date: "2025-06-26" 
+rooms:
+  - id: grace
+    name: "Grace Auditorium"
+  - id: bush-auditorium
+    name: "Bush Auditorium"
+  - id: bush-fireplace
+    name: "Bush Fireplace"
+  - id: nicholls-biondi
+    name: "Nicholls Biondi"
+  - id: hawkins
+    name: "Hawkins"
+
+slots:
+  - time: "7:30 - 9:00"
+    span: true
+    event:
+      type: session-breakfast
+      title: "Breakfast"
+      loc: ""
+
+  - time: "9:00 – 10:00"
+    events:
+      grace:
+        type: session-keynote
+        title: "Conquest of Abundance: Genomics in a Time of Plenty"
+        speaker: "Jason Williams"
+        loc: ""
+
+  - time: "10:00 – 10:30"
+    break: true
+
+  - time: "10:30 – 12:00"
+    events:
+      grace:
+        type: session-oral
+        title: "Oral Session 5"
+        loc: ""
+
+  - time: "12:00 – 1:00"
+    span: true
+    event:
+      type: session-lunch
+      title: "Lunch + Departure"
+      loc: ""

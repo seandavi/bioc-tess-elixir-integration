@@ -1,0 +1,1829 @@
+{
+ "sha": "50c9692074f54b37c32a80ec69171428f564c1ea",
+ "tree": [
+  {
+   "mode": "100644",
+   "path": ".gitignore",
+   "sha": "a0c670369bf7e045a7b1ada4f36f08820f39b86f",
+   "size": 19,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/a0c670369bf7e045a7b1ada4f36f08820f39b86f"
+  },
+  {
+   "mode": "100644",
+   "path": "1_create_yaml.R",
+   "sha": "ab47dea4cde47f28f3c64007ed04b77360d007d9",
+   "size": 2828,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/ab47dea4cde47f28f3c64007ed04b77360d007d9"
+  },
+  {
+   "mode": "100755",
+   "path": "2_create_abstracts.sh",
+   "sha": "b87192871b038ca2ee8d3752b1a277ec4017f8cb",
+   "size": 710,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/b87192871b038ca2ee8d3752b1a277ec4017f8cb"
+  },
+  {
+   "mode": "100755",
+   "path": "3_create_tracks.sh",
+   "sha": "7a7c938f480c72e898368925dab9e83f5b08dba3",
+   "size": 794,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/7a7c938f480c72e898368925dab9e83f5b08dba3"
+  },
+  {
+   "mode": "100644",
+   "path": "LICENSE",
+   "sha": "f5b4bb5ecf046f166fcc879f87f7bc123f70fa36",
+   "size": 1073,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/f5b4bb5ecf046f166fcc879f87f7bc123f70fa36"
+  },
+  {
+   "mode": "100644",
+   "path": "README.md",
+   "sha": "9f96f44b13e6e5d4e38477e9542fc1c71c0388cf",
+   "size": 7983,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/9f96f44b13e6e5d4e38477e9542fc1c71c0388cf"
+  },
+  {
+   "mode": "040000",
+   "path": "archetypes",
+   "sha": "e7887540b79016d32f8c2c2f64555c173c96c010",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/e7887540b79016d32f8c2c2f64555c173c96c010"
+  },
+  {
+   "mode": "100644",
+   "path": "archetypes/abstracts.md",
+   "sha": "45243719a21331961a4bf23264c09df7111800a1",
+   "size": 84,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/45243719a21331961a4bf23264c09df7111800a1"
+  },
+  {
+   "mode": "100644",
+   "path": "archetypes/default.md",
+   "sha": "00e77bd79be44872c0b29256b03799c2fb00c10d",
+   "size": 84,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/00e77bd79be44872c0b29256b03799c2fb00c10d"
+  },
+  {
+   "mode": "100644",
+   "path": "config.toml",
+   "sha": "ad98152d6d010f7b363731232b2aa36b4cf49ad8",
+   "size": 7614,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/ad98152d6d010f7b363731232b2aa36b4cf49ad8"
+  },
+  {
+   "mode": "040000",
+   "path": "content",
+   "sha": "efee492d55a27b83c17b3ac94f076721c5a1485e",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/efee492d55a27b83c17b3ac94f076721c5a1485e"
+  },
+  {
+   "mode": "040000",
+   "path": "content/abstracts",
+   "sha": "8eeefdf2078331c9ab35f5399973f7e18ad79ea1",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/8eeefdf2078331c9ab35f5399973f7e18ad79ea1"
+  },
+  {
+   "mode": "100644",
+   "path": "content/abstracts/.DS_Store",
+   "sha": "5008ddfcf53c02e82d7eee2e57c38e5672ef89f6",
+   "size": 6148,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/5008ddfcf53c02e82d7eee2e57c38e5672ef89f6"
+  },
+  {
+   "mode": "100644",
+   "path": "content/abstracts/.md",
+   "sha": "ea17d4436d77fc0132010f16bd66ac4b3dd3ab99",
+   "size": 81,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/ea17d4436d77fc0132010f16bd66ac4b3dd3ab99"
+  },
+  {
+   "mode": "100644",
+   "path": "content/abstracts/_index.md",
+   "sha": "39f93326667ca636354e8f5fa1b19b6502ce316c",
+   "size": 40,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/39f93326667ca636354e8f5fa1b19b6502ce316c"
+  },
+  {
+   "mode": "100644",
+   "path": "content/abstracts/ataclone-scatac.md",
+   "sha": "a0dfb2cdc8208ff38b594e190877b8369069c9a7",
+   "size": 1806,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/a0dfb2cdc8208ff38b594e190877b8369069c9a7"
+  },
+  {
+   "mode": "100644",
+   "path": "content/abstracts/benchmarkinsights.md",
+   "sha": "99fda603af0957dbe67311a828884095758f0719",
+   "size": 1805,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/99fda603af0957dbe67311a828884095758f0719"
+  },
+  {
+   "mode": "100644",
+   "path": "content/abstracts/clustsignal-spatial-clustering.md",
+   "sha": "992ac629aa2119cb96547aed80ff3050a5bbf361",
+   "size": 1846,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/992ac629aa2119cb96547aed80ff3050a5bbf361"
+  },
+  {
+   "mode": "100644",
+   "path": "content/abstracts/domino-hoodscanr-scider.md",
+   "sha": "8c1b6bb2626fcc1e0126dbd1170eadda41a82ce2",
+   "size": 1963,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/8c1b6bb2626fcc1e0126dbd1170eadda41a82ce2"
+  },
+  {
+   "mode": "100644",
+   "path": "content/abstracts/making-sense-of-metagenomes.md",
+   "sha": "26944040b0d001ead36cf0beda689e4dc64cf7a8",
+   "size": 2302,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/26944040b0d001ead36cf0beda689e4dc64cf7a8"
+  },
+  {
+   "mode": "100644",
+   "path": "content/abstracts/mastr-smartid.md",
+   "sha": "28062b8127ffee23e3b7d2e7dcab031a152599c8",
+   "size": 2066,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/28062b8127ffee23e3b7d2e7dcab031a152599c8"
+  },
+  {
+   "mode": "100644",
+   "path": "content/abstracts/orchestrating-microbiome-bioconductor.md",
+   "sha": "04b0579ada4890d5eabdcaf293939f468df783ea",
+   "size": 1646,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/04b0579ada4890d5eabdcaf293939f468df783ea"
+  },
+  {
+   "mode": "100644",
+   "path": "content/abstracts/paper1.md",
+   "sha": "8c0e9307d2bc9667f1ea13c9505d8a83890ced8c",
+   "size": 156,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/8c0e9307d2bc9667f1ea13c9505d8a83890ced8c"
+  },
+  {
+   "mode": "100644",
+   "path": "content/abstracts/scdney-spatial-relationships.md",
+   "sha": "2c445c65ab09f40ce447e2a0d78d895655e8d62c",
+   "size": 3639,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/2c445c65ab09f40ce447e2a0d78d895655e8d62c"
+  },
+  {
+   "mode": "100644",
+   "path": "content/abstracts/spanorm-phispace-jazzpanda.md",
+   "sha": "f150a48a9bd0a1f1233ac452c270981f4df2fb4b",
+   "size": 1857,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/f150a48a9bd0a1f1233ac452c270981f4df2fb4b"
+  },
+  {
+   "mode": "100644",
+   "path": "content/abstracts/tidyomics-streamline.md",
+   "sha": "de1190dd2c3e882224769bd040a500c4e688fbd5",
+   "size": 1575,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/de1190dd2c3e882224769bd040a500c4e688fbd5"
+  },
+  {
+   "mode": "100644",
+   "path": "content/abstracts/track1.md",
+   "sha": "5d80eea557ea85e8d07bd4ab68ddf9e024c2ef10",
+   "size": 137,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/5d80eea557ea85e8d07bd4ab68ddf9e024c2ef10"
+  },
+  {
+   "mode": "100644",
+   "path": "content/code.md",
+   "sha": "d2f08132f8648ae5c805634e88d28a25e3147df5",
+   "size": 6248,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/d2f08132f8648ae5c805634e88d28a25e3147df5"
+  },
+  {
+   "mode": "100644",
+   "path": "content/conferences.md",
+   "sha": "a1c0ddfe2fc29601c4ed045291964503b4528674",
+   "size": 2073,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/a1c0ddfe2fc29601c4ed045291964503b4528674"
+  },
+  {
+   "mode": "100644",
+   "path": "content/contact.md",
+   "sha": "af2d4b1933acd8c80b6f016568af72d49360e617",
+   "size": 68,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/af2d4b1933acd8c80b6f016568af72d49360e617"
+  },
+  {
+   "mode": "040000",
+   "path": "content/news",
+   "sha": "3a1734c18eefd9542a316a38a86359c7da39a15c",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/3a1734c18eefd9542a316a38a86359c7da39a15c"
+  },
+  {
+   "mode": "100644",
+   "path": "content/news/2022-01-22-call_for_abstracts_opens.md",
+   "sha": "e3073789284b39d7e57cd25077d90ed59d7f0381",
+   "size": 194,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/e3073789284b39d7e57cd25077d90ed59d7f0381"
+  },
+  {
+   "mode": "100644",
+   "path": "content/news/_index.md",
+   "sha": "45e29b4cd7c2040f95e9c88e957624af207270a2",
+   "size": 35,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/45e29b4cd7c2040f95e9c88e957624af207270a2"
+  },
+  {
+   "mode": "100644",
+   "path": "content/organizers.md",
+   "sha": "22819a0cda9f723d599146e9bd0b33fd6f5a351d",
+   "size": 3591,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/22819a0cda9f723d599146e9bd0b33fd6f5a351d"
+  },
+  {
+   "mode": "100644",
+   "path": "content/package-demo.md",
+   "sha": "b372bd2135f68c216248322905588aa205f1b24f",
+   "size": 436,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/b372bd2135f68c216248322905588aa205f1b24f"
+  },
+  {
+   "mode": "040000",
+   "path": "content/posts",
+   "sha": "fc3f329c1100a9b84f196e0b380239b550a18d70",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/fc3f329c1100a9b84f196e0b380239b550a18d70"
+  },
+  {
+   "mode": "100644",
+   "path": "content/posts/my-first-post.md",
+   "sha": "71f55fb84bf1d47d46b8a1f5c84103f1556cdc80",
+   "size": 107,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/71f55fb84bf1d47d46b8a1f5c84103f1556cdc80"
+  },
+  {
+   "mode": "100644",
+   "path": "content/registration.md",
+   "sha": "82a09e8da754c5804b592f70af6489a64175a513",
+   "size": 78,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/82a09e8da754c5804b592f70af6489a64175a513"
+  },
+  {
+   "mode": "100644",
+   "path": "content/schedule.md",
+   "sha": "469cefd6e378484dfc249f3e39187d8ffeb7e430",
+   "size": 4860,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/469cefd6e378484dfc249f3e39187d8ffeb7e430"
+  },
+  {
+   "mode": "100644",
+   "path": "content/schedule_iframe.md",
+   "sha": "6dedbcf12dc7f8b1626491e514019143304a7f17",
+   "size": 68,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/6dedbcf12dc7f8b1626491e514019143304a7f17"
+  },
+  {
+   "mode": "100644",
+   "path": "content/socialnight.md",
+   "sha": "53b816ceff34b499e15252d7a7e5610ded3b10b5",
+   "size": 298,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/53b816ceff34b499e15252d7a7e5610ded3b10b5"
+  },
+  {
+   "mode": "100644",
+   "path": "content/sponsors.md",
+   "sha": "42dc3367128e58f9da4cfb1bcbfd1e05db7b0c0f",
+   "size": 6183,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/42dc3367128e58f9da4cfb1bcbfd1e05db7b0c0f"
+  },
+  {
+   "mode": "100644",
+   "path": "content/submissions.md",
+   "sha": "53bca3bbc208400768e222c09f29cde1fc2cc875",
+   "size": 849,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/53bca3bbc208400768e222c09f29cde1fc2cc875"
+  },
+  {
+   "mode": "100644",
+   "path": "content/workshops-status.md",
+   "sha": "1cec3efd79bf006fbedfc6f225a3f17fa3042226",
+   "size": 8740,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/1cec3efd79bf006fbedfc6f225a3f17fa3042226"
+  },
+  {
+   "mode": "100644",
+   "path": "content/workshops.md",
+   "sha": "910867aec4e0fbaf1dcbffd3cf5cd88e81dae21c",
+   "size": 488,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/910867aec4e0fbaf1dcbffd3cf5cd88e81dae21c"
+  },
+  {
+   "mode": "040000",
+   "path": "data",
+   "sha": "7a504171c2699ef76fa8d3b1561957359bccf8e0",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/7a504171c2699ef76fa8d3b1561957359bccf8e0"
+  },
+  {
+   "mode": "040000",
+   "path": "data/abstracts",
+   "sha": "194c1fe0342ef2522f83841672b87cda31e6d91b",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/194c1fe0342ef2522f83841672b87cda31e6d91b"
+  },
+  {
+   "mode": "100644",
+   "path": "data/abstracts/day1_0730_OpeningSession.yaml",
+   "sha": "1ea364f56cbed16e2837c929e117a58baaa8d330",
+   "size": 229,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/1ea364f56cbed16e2837c929e117a58baaa8d330"
+  },
+  {
+   "mode": "100644",
+   "path": "data/abstracts/day1_0800_Keynote.yaml",
+   "sha": "e7ad3ec7479e7b56bf5ff6123864063a7b160640",
+   "size": 278,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/e7ad3ec7479e7b56bf5ff6123864063a7b160640"
+  },
+  {
+   "mode": "100644",
+   "path": "data/abstracts/day1_0900_Shorttalk_paper31.yaml",
+   "sha": "d6acd14016b10c84a44e73c73ed78ed635ff84d8",
+   "size": 2382,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/d6acd14016b10c84a44e73c73ed78ed635ff84d8"
+  },
+  {
+   "mode": "100644",
+   "path": "data/abstracts/day1_0900_Shorttalkstrack_track1.yaml",
+   "sha": "8a735ff792d373c08502ecf4b9bbc68b1dbaa3b9",
+   "size": 579,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/8a735ff792d373c08502ecf4b9bbc68b1dbaa3b9"
+  },
+  {
+   "mode": "100644",
+   "path": "data/abstracts/day1_1200_Lunchbreak.yaml",
+   "sha": "a83d9f0162f2c0799b67babedb2c60a8cceadd60",
+   "size": 193,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/a83d9f0162f2c0799b67babedb2c60a8cceadd60"
+  },
+  {
+   "mode": "100644",
+   "path": "data/abstracts/day1_1315_Packagedemo_paper2.yaml",
+   "sha": "93adc8e15383dcccada57e7dd16c1d95f3b3984b",
+   "size": 1749,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/93adc8e15383dcccada57e7dd16c1d95f3b3984b"
+  },
+  {
+   "mode": "100644",
+   "path": "data/abstracts/day1_1315_Workshop_paper25.yaml",
+   "sha": "5e8c7538ef01ed565fe3a34bc831a99f67d0038a",
+   "size": 903,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/5e8c7538ef01ed565fe3a34bc831a99f67d0038a"
+  },
+  {
+   "mode": "040000",
+   "path": "data/carousel",
+   "sha": "090997e9b7a8c1f5ceab4bfb3810514feb973f91",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/090997e9b7a8c1f5ceab4bfb3810514feb973f91"
+  },
+  {
+   "mode": "100644",
+   "path": "data/carousel/multipurpose1.yaml",
+   "sha": "f42299479e00877e97212e75047d640b8818c8cf",
+   "size": 175,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/f42299479e00877e97212e75047d640b8818c8cf"
+  },
+  {
+   "mode": "100644",
+   "path": "data/carousel/multipurpose2.yaml",
+   "sha": "c714a549da8e480d263298c4755837c33cef8767",
+   "size": 154,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/c714a549da8e480d263298c4755837c33cef8767"
+  },
+  {
+   "mode": "100644",
+   "path": "data/carousel/multipurpose3.yaml",
+   "sha": "3fbd3be3ed781ca4b9be8d345d55ffa85c1a9e4f",
+   "size": 154,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/3fbd3be3ed781ca4b9be8d345d55ffa85c1a9e4f"
+  },
+  {
+   "mode": "040000",
+   "path": "data/clients",
+   "sha": "5a59033237fc0a05299469923fcc6f8c7fa5814b",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/5a59033237fc0a05299469923fcc6f8c7fa5814b"
+  },
+  {
+   "mode": "100644",
+   "path": "data/clients/010.genentechbiogen.gold.yaml",
+   "sha": "ba1d265f0b3946ca5cd62cae98eda4c5008c6bb6",
+   "size": 167,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/ba1d265f0b3946ca5cd62cae98eda4c5008c6bb6"
+  },
+  {
+   "mode": "040000",
+   "path": "data/features",
+   "sha": "868b7167b2f23b1c39d5f91882c7a6187bc01a45",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/868b7167b2f23b1c39d5f91882c7a6187bc01a45"
+  },
+  {
+   "mode": "100644",
+   "path": "data/features/consulting.yaml",
+   "sha": "4284222da99407c5166c6dec836ac01784fdf645",
+   "size": 219,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/4284222da99407c5166c6dec836ac01784fdf645"
+  },
+  {
+   "mode": "100644",
+   "path": "data/features/email.yaml",
+   "sha": "42c64990ea4b0ded7b80661e5489aee8815c6e2e",
+   "size": 219,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/42c64990ea4b0ded7b80661e5489aee8815c6e2e"
+  },
+  {
+   "mode": "100644",
+   "path": "data/features/print.yaml",
+   "sha": "6362fa335b2ce2211ac6a5c4ca1bea4dbe829567",
+   "size": 206,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/6362fa335b2ce2211ac6a5c4ca1bea4dbe829567"
+  },
+  {
+   "mode": "100644",
+   "path": "data/features/seo.yaml",
+   "sha": "29af3d352c8de9aafede516b4ee2d275271bf567",
+   "size": 221,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/29af3d352c8de9aafede516b4ee2d275271bf567"
+  },
+  {
+   "mode": "100644",
+   "path": "data/features/uiux.yaml",
+   "sha": "05338598c9a8aec4eb72936adcb68fd47cfbceed",
+   "size": 214,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/05338598c9a8aec4eb72936adcb68fd47cfbceed"
+  },
+  {
+   "mode": "100644",
+   "path": "data/features/webdesign.yaml",
+   "sha": "0731ce8ee0e7cbdc7354c7cc79002b85b3df3604",
+   "size": 216,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/0731ce8ee0e7cbdc7354c7cc79002b85b3df3604"
+  },
+  {
+   "mode": "040000",
+   "path": "data/speakers",
+   "sha": "c3acd6ac5ca8e0dac1842ddae8e05abf7d934333",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/c3acd6ac5ca8e0dac1842ddae8e05abf7d934333"
+  },
+  {
+   "mode": "100644",
+   "path": "data/speakers/1.yaml",
+   "sha": "ed7bf9568899cb67e04282324f858898de786d98",
+   "size": 212,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/ed7bf9568899cb67e04282324f858898de786d98"
+  },
+  {
+   "mode": "040000",
+   "path": "layouts",
+   "sha": "52f90ca2a043a427843803aa98d56a92e65d98ea",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/52f90ca2a043a427843803aa98d56a92e65d98ea"
+  },
+  {
+   "mode": "040000",
+   "path": "layouts/news",
+   "sha": "9bc00ccbbb25fae998656b678e6858e06c295a69",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/9bc00ccbbb25fae998656b678e6858e06c295a69"
+  },
+  {
+   "mode": "100644",
+   "path": "layouts/news/list.html",
+   "sha": "fe93d3bda82c2323936798ef9c2707bbf3cb9ec5",
+   "size": 4958,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/fe93d3bda82c2323936798ef9c2707bbf3cb9ec5"
+  },
+  {
+   "mode": "040000",
+   "path": "layouts/partials",
+   "sha": "b02d33461e36122faf0c22cd5414179641c88d3c",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/b02d33461e36122faf0c22cd5414179641c88d3c"
+  },
+  {
+   "mode": "100644",
+   "path": "layouts/partials/iframe.html",
+   "sha": "026e83b07f39c1c81498b878219d547a7fe2f1ec",
+   "size": 250,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/026e83b07f39c1c81498b878219d547a7fe2f1ec"
+  },
+  {
+   "mode": "100644",
+   "path": "layouts/partials/news.html",
+   "sha": "9acc827b09d44a6eafbfd3d8fe3d566f8a2bd0a0",
+   "size": 2940,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/9acc827b09d44a6eafbfd3d8fe3d566f8a2bd0a0"
+  },
+  {
+   "mode": "100644",
+   "path": "layouts/partials/speakers.html",
+   "sha": "f011d6ebefd27bf58508629008f360c2185375b1",
+   "size": 1515,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/f011d6ebefd27bf58508629008f360c2185375b1"
+  },
+  {
+   "mode": "040000",
+   "path": "layouts/shortcodes",
+   "sha": "7d074f60193931ad886463a88a2e3bf13d9bb6b1",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/7d074f60193931ad886463a88a2e3bf13d9bb6b1"
+  },
+  {
+   "mode": "100644",
+   "path": "layouts/shortcodes/abstracts.html",
+   "sha": "b66deedfd0559e8f4f8c7fe7e0b039c512b3e911",
+   "size": 2158,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/b66deedfd0559e8f4f8c7fe7e0b039c512b3e911"
+  },
+  {
+   "mode": "100644",
+   "path": "layouts/shortcodes/cochairs.html",
+   "sha": "107e5f45cab8509de5a7041dfc6200916b093d26",
+   "size": 430,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/107e5f45cab8509de5a7041dfc6200916b093d26"
+  },
+  {
+   "mode": "100644",
+   "path": "layouts/shortcodes/committee.html",
+   "sha": "275e321880738a5667d64f5116160ea954f52194",
+   "size": 394,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/275e321880738a5667d64f5116160ea954f52194"
+  },
+  {
+   "mode": "100644",
+   "path": "layouts/shortcodes/demos.html",
+   "sha": "3e8933e69c5a65076671ddf035b579070bcc6ac5",
+   "size": 1798,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/3e8933e69c5a65076671ddf035b579070bcc6ac5"
+  },
+  {
+   "mode": "100644",
+   "path": "layouts/shortcodes/iframe.html",
+   "sha": "d856d8d6ed4fd9f5acc5c6d2f00c81727a1f8bf1",
+   "size": 337,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/d856d8d6ed4fd9f5acc5c6d2f00c81727a1f8bf1"
+  },
+  {
+   "mode": "100644",
+   "path": "layouts/shortcodes/schedule.html",
+   "sha": "7c99b0986652a69f61fd45697731ecbb6d5bea90",
+   "size": 8155,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/7c99b0986652a69f61fd45697731ecbb6d5bea90"
+  },
+  {
+   "mode": "100644",
+   "path": "layouts/shortcodes/sponsors.html",
+   "sha": "23fa86a5543db154c8f592ed0d403dbfe73f0b45",
+   "size": 2550,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/23fa86a5543db154c8f592ed0d403dbfe73f0b45"
+  },
+  {
+   "mode": "100644",
+   "path": "layouts/shortcodes/tracks.html",
+   "sha": "f79b95ec1e6ee9a7ca3148c1531277bc60a11f31",
+   "size": 459,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/f79b95ec1e6ee9a7ca3148c1531277bc60a11f31"
+  },
+  {
+   "mode": "100644",
+   "path": "layouts/shortcodes/workshops.html",
+   "sha": "6e27328e4fdf4f435128ecdbd1865a2c4c20274b",
+   "size": 3111,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/6e27328e4fdf4f435128ecdbd1865a2c4c20274b"
+  },
+  {
+   "mode": "100644",
+   "path": "netlify.toml",
+   "sha": "a7c57c1398a0f519fe0cf2f777b706f3f509224d",
+   "size": 106,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/a7c57c1398a0f519fe0cf2f777b706f3f509224d"
+  },
+  {
+   "mode": "040000",
+   "path": "static",
+   "sha": "5330bc37c6bdf86df8a7e9b544a7cb85bbe38ba7",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/5330bc37c6bdf86df8a7e9b544a7cb85bbe38ba7"
+  },
+  {
+   "mode": "040000",
+   "path": "static/img",
+   "sha": "9a24ba7440035ec000d236a08f896f2e8a2d3854",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/9a24ba7440035ec000d236a08f896f2e8a2d3854"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/GitHub-Mark-32px.png",
+   "sha": "8b25551a97921681334176ee143b41510a117d86",
+   "size": 1714,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/8b25551a97921681334176ee143b41510a117d86"
+  },
+  {
+   "mode": "040000",
+   "path": "static/img/carousel",
+   "sha": "64ba5b2b8e4819cbb059e946efa3fc4d72a07f42",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/64ba5b2b8e4819cbb059e946efa3fc4d72a07f42"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/carousel/BioC2022.png",
+   "sha": "22b57bb7f26a12c98bd15070f327e0f1d6b54582",
+   "size": 80701,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/22b57bb7f26a12c98bd15070f327e0f1d6b54582"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/carousel/biocasia-2025_big.png",
+   "sha": "ff5727ead77dded3e8b7e872cc7299b7f23ff971",
+   "size": 729775,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/ff5727ead77dded3e8b7e872cc7299b7f23ff971"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/carousel/biocasia_2025.png",
+   "sha": "8df7e290b01eec766e9eda7e98c4b8fd62df2205",
+   "size": 222480,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/8df7e290b01eec766e9eda7e98c4b8fd62df2205"
+  },
+  {
+   "mode": "040000",
+   "path": "static/img/clients",
+   "sha": "f34b3164dedf9bdb63a6fba95be11d9724ccb15e",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/f34b3164dedf9bdb63a6fba95be11d9724ccb15e"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/Bluebird_resized.png",
+   "sha": "2389f85df8365b0130b0b2deb2746d0db73ef2f0",
+   "size": 40281,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/2389f85df8365b0130b0b2deb2746d0db73ef2f0"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/EMBL_logo_colour_RGB.eps",
+   "sha": "a479855426ac0fd0a6288d2090c95d5571475a02",
+   "size": 822926,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/a479855426ac0fd0a6288d2090c95d5571475a02"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/Genentech_Biogen_combined.png",
+   "sha": "0b6c74104f82c10b49fb8a0cfbca3dbaadd93aa6",
+   "size": 34571,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/0b6c74104f82c10b49fb8a0cfbca3dbaadd93aa6"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/Maze_Logo_Navy-04.png",
+   "sha": "ab2b675cb0c842588f3dba326eac588274d9a538",
+   "size": 5145,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/ab2b675cb0c842588f3dba326eac588274d9a538"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/Microsoft.jpg",
+   "sha": "f8973c01c933e24506566fafc7ba29147a5b2591",
+   "size": 91693,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/f8973c01c933e24506566fafc7ba29147a5b2591"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/Microsoft_resized.jpg",
+   "sha": "4692354c4bb7a7c932e0a5f9daf0ebf4e6a23704",
+   "size": 47991,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/4692354c4bb7a7c932e0a5f9daf0ebf4e6a23704"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/NanoString.png",
+   "sha": "75edbe864bfaa8c19d44c26ddc2147703803419c",
+   "size": 29947,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/75edbe864bfaa8c19d44c26ddc2147703803419c"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/NanoString_resized.png",
+   "sha": "a1c63b36200e366bced09a87bf3818c7c38060ab",
+   "size": 63006,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/a1c63b36200e366bced09a87bf3818c7c38060ab"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/README.md",
+   "sha": "c94bec69ef92b0b45f36ba351c2a731330958ba9",
+   "size": 70,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/c94bec69ef92b0b45f36ba351c2a731330958ba9"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/SevenBridges-Logo-BLUE-REGISTER-07JUN2021_resized.png",
+   "sha": "db4e7057f6ff270d52fba2c951e749150430e7da",
+   "size": 65019,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/db4e7057f6ff270d52fba2c951e749150430e7da"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/SevenBridges.png",
+   "sha": "ed3fc14fd372b74173c64cc08c3c2216ba309d4d",
+   "size": 65386,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/ed3fc14fd372b74173c64cc08c3c2216ba309d4d"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/SevenBridges_resized.png",
+   "sha": "ed3fc14fd372b74173c64cc08c3c2216ba309d4d",
+   "size": 65386,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/ed3fc14fd372b74173c64cc08c3c2216ba309d4d"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/StickerMule.png",
+   "sha": "e78b3df7a7f81a7da4c5de0fb76f3c6e0ddd8444",
+   "size": 46359,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/e78b3df7a7f81a7da4c5de0fb76f3c6e0ddd8444"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/StickerMule_resized.png",
+   "sha": "989cc1ba9fb7ba0c0521430eed664e62eda24416",
+   "size": 29412,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/989cc1ba9fb7ba0c0521430eed664e62eda24416"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/Tercen_weblogo4.png",
+   "sha": "d0b0cffdbf45e41b24570690410efc5bee2c9b2e",
+   "size": 3259,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/d0b0cffdbf45e41b24570690410efc5bee2c9b2e"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/Tercen_weblogo4_resized.png",
+   "sha": "5a0825fd608b310d1cbdc4cc29bf9c56b4c62d8d",
+   "size": 17777,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/5a0825fd608b310d1cbdc4cc29bf9c56b4c62d8d"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/background_for_logo (copy).svg",
+   "sha": "16615fe0db9ee0ec5586c88989e32604d038e87a",
+   "size": 1600,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/16615fe0db9ee0ec5586c88989e32604d038e87a"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/background_for_logo.svg",
+   "sha": "16615fe0db9ee0ec5586c88989e32604d038e87a",
+   "size": 1600,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/16615fe0db9ee0ec5586c88989e32604d038e87a"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/basebitlogo_resized.png",
+   "sha": "224fe64c63ce1f4e516aa5b6d3472a5a2ad3276f",
+   "size": 23444,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/224fe64c63ce1f4e516aa5b6d3472a5a2ad3276f"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/bluebird_logo.png",
+   "sha": "68bbc5479bf71e676d77f8e83ab8960c04ea6c82",
+   "size": 11065,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/68bbc5479bf71e676d77f8e83ab8960c04ea6c82"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/logo.png",
+   "sha": "ca914d60f530cbf3b6bb419e04f9e260d5ccd162",
+   "size": 14556,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/ca914d60f530cbf3b6bb419e04f9e260d5ccd162"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/logo.svg",
+   "sha": "333503ac6018def0887a6a3140435af6569f91f4",
+   "size": 5425,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/333503ac6018def0887a6a3140435af6569f91f4"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/logo_genetech_biogen.png",
+   "sha": "463a3a51e09025f54d2b06933fe343b8fdf3c902",
+   "size": 13189,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/463a3a51e09025f54d2b06933fe343b8fdf3c902"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/logo_mace.png",
+   "sha": "69e3e54d9546191da9f46c7bb635e348fa427964",
+   "size": 2571,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/69e3e54d9546191da9f46c7bb635e348fa427964"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/logo_microsoft.png",
+   "sha": "e5b9632a614905080c485939d6912de860ca19ab",
+   "size": 6313,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/e5b9632a614905080c485939d6912de860ca19ab"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/logo_moderna.png",
+   "sha": "13b7299d91c3fe2aaa08f8c5f1772aa83776b023",
+   "size": 9204,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/13b7299d91c3fe2aaa08f8c5f1772aa83776b023"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/logo_nanostring.png",
+   "sha": "7aa06eacdf3c4cec77aaf834bd1e3dec772ae473",
+   "size": 16043,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/7aa06eacdf3c4cec77aaf834bd1e3dec772ae473"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/logo_ronsortium.png",
+   "sha": "b9f0e791ecd63bc370eab9f9ff1e9f20854eef63",
+   "size": 10998,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/b9f0e791ecd63bc370eab9f9ff1e9f20854eef63"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/logo_seattle_childrens_hospital.png",
+   "sha": "2a19c47c818ab4647a34817dc7fb927302d53540",
+   "size": 16094,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/2a19c47c818ab4647a34817dc7fb927302d53540"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/logo_sevenbridges.png",
+   "sha": "108497831e07c44e95e2e919ddf467666a27c98b",
+   "size": 11635,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/108497831e07c44e95e2e919ddf467666a27c98b"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/logo_stickermule.png",
+   "sha": "1629451f16711257c1c3267136510649afedf751",
+   "size": 8643,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/1629451f16711257c1c3267136510649afedf751"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/logo_tercen.png",
+   "sha": "dd1fa148eaac2a1e1e008622a37077d4ff76a11a",
+   "size": 11213,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/dd1fa148eaac2a1e1e008622a37077d4ff76a11a"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/moderna-therapeutics-logo.png",
+   "sha": "7bdffe817acd749d2248953b01de01d8204d62ca",
+   "size": 44073,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/7bdffe817acd749d2248953b01de01d8204d62ca"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/clients/moderna-therapeutics-logo_resized.png",
+   "sha": "afb8c7e94fa7e9354c738c2445c138ae1aae7935",
+   "size": 41658,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/afb8c7e94fa7e9354c738c2445c138ae1aae7935"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/docker-vertical-logo-monochromatic.png",
+   "sha": "d83e54a7e9ce52d7d5208b0a4d42cfb5db9f7272",
+   "size": 50112,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/d83e54a7e9ce52d7d5208b0a4d42cfb5db9f7272"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/logo.png",
+   "sha": "df5ab9f3dea37da6c7da1a5ac5c2ccb67fa0e84f",
+   "size": 10786,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/df5ab9f3dea37da6c7da1a5ac5c2ccb67fa0e84f"
+  },
+  {
+   "mode": "040000",
+   "path": "static/img/organizers",
+   "sha": "47ca5ed04d9b5bbb8f5bb5dd7012d9733b78f47b",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/47ca5ed04d9b5bbb8f5bb5dd7012d9733b78f47b"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/organizers/EllisPatrick.png",
+   "sha": "ce9cd4df5217125bfc71a081171f2e4c3edb496a",
+   "size": 802681,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/ce9cd4df5217125bfc71a081171f2e4c3edb496a"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/organizers/KozoNishida.jpeg",
+   "sha": "aa88c765acd3f22079822c1526f5b55166f15f3e",
+   "size": 55879,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/aa88c765acd3f22079822c1526f5b55166f15f3e"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/organizers/LoriShepherd.png",
+   "sha": "ad6e73eea06755c4fd38bc8a687d871584c233ff",
+   "size": 421329,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/ad6e73eea06755c4fd38bc8a687d871584c233ff"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/organizers/MalvikaKharbanda.jpeg",
+   "sha": "f9fec4f183980c5e7536f731c10a9a204f8c6276",
+   "size": 54551,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/f9fec4f183980c5e7536f731c10a9a204f8c6276"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/organizers/MalvikaKharbanda.png",
+   "sha": "177b4c436535d0bfe5a16c9bbbde637c536eb51e",
+   "size": 568166,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/177b4c436535d0bfe5a16c9bbbde637c536eb51e"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/organizers/MariaDoyle.jpeg",
+   "sha": "d806abaa42933b65634c5073174dad59294e0e53",
+   "size": 130667,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/d806abaa42933b65634c5073174dad59294e0e53"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/organizers/PeterHickey.png",
+   "sha": "2a57fe937ea49e2868af0c09935e6ffa6ce61889",
+   "size": 1862507,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/2a57fe937ea49e2868af0c09935e6ffa6ce61889"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/organizers/StefanoMangiola.jpeg",
+   "sha": "160dc1e8e3bfb0c6f5f4bae4f8479cabcd873a17",
+   "size": 147140,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/160dc1e8e3bfb0c6f5f4bae4f8479cabcd873a17"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/organizers/SteviePederson.png",
+   "sha": "0370713e8fafff4b691016784d030836d0feb5be",
+   "size": 35660,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/0370713e8fafff4b691016784d030836d0feb5be"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/photogrid.jpg",
+   "sha": "f17711d21816af5b5ca86a1f3d3025c237a05f58",
+   "size": 154431,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/f17711d21816af5b5ca86a1f3d3025c237a05f58"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/photogrid.png",
+   "sha": "eebfb2e650e37c7abedb8099fad4d0bb483ca6b1",
+   "size": 497358,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/eebfb2e650e37c7abedb8099fad4d0bb483ca6b1"
+  },
+  {
+   "mode": "040000",
+   "path": "static/img/speakers",
+   "sha": "9ba2a755d01190242f5da019f7e0092ecc07eb6c",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/9ba2a755d01190242f5da019f7e0092ecc07eb6c"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/speakers/avatar.png",
+   "sha": "e17acb9ebcbb1b2ddc92927c76d7820b0db8e51b",
+   "size": 15556,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/e17acb9ebcbb1b2ddc92927c76d7820b0db8e51b"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/texture-bw.png",
+   "sha": "4215594c63cbf82cd5a62f1f180730753c2c5e6d",
+   "size": 136692,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/4215594c63cbf82cd5a62f1f180730753c2c5e6d"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/texture-green.png",
+   "sha": "21b92319849a130bacb56fb6ce944ae51045a06b",
+   "size": 160087,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/21b92319849a130bacb56fb6ce944ae51045a06b"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/texture-turquoise.png",
+   "sha": "8da535190a325726ae64a1e8e05af827210224b9",
+   "size": 168861,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/8da535190a325726ae64a1e8e05af827210224b9"
+  },
+  {
+   "mode": "100644",
+   "path": "static/img/texture-violet.png",
+   "sha": "81a4e1add446c8f1a9885f37d9d3a59bec9bedfa",
+   "size": 155236,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/81a4e1add446c8f1a9885f37d9d3a59bec9bedfa"
+  },
+  {
+   "mode": "100644",
+   "path": "static/workshops-status.Rmd",
+   "sha": "f0f5bfb19f870b304797ea6b24fa264e2c300f49",
+   "size": 5299,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/f0f5bfb19f870b304797ea6b24fa264e2c300f49"
+  },
+  {
+   "mode": "040000",
+   "path": "themes",
+   "sha": "5db4be315afe41a44349613484ec0b2ab7742a38",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/5db4be315afe41a44349613484ec0b2ab7742a38"
+  },
+  {
+   "mode": "040000",
+   "path": "themes/hugo-universal-theme",
+   "sha": "1b902fdd97f9523715b41368b91b889ed2f5c7f3",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/1b902fdd97f9523715b41368b91b889ed2f5c7f3"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/.eslintignore",
+   "sha": "2780efd0f42642e74ab5919cfd7c8a1d062735e1",
+   "size": 53,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/2780efd0f42642e74ab5919cfd7c8a1d062735e1"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/.eslintrc.yml",
+   "sha": "a3f524b4ef0608b2a18baa27782ff611ac3fc74b",
+   "size": 72,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/a3f524b4ef0608b2a18baa27782ff611ac3fc74b"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/.gitignore",
+   "sha": "9bf1d3a04f47b705fb7356bfedad202fdd78ec4e",
+   "size": 48,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/9bf1d3a04f47b705fb7356bfedad202fdd78ec4e"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/.travis.yml",
+   "sha": "31d6492b606ab682f4439da22843a0294cbbcf71",
+   "size": 478,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/31d6492b606ab682f4439da22843a0294cbbcf71"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/LICENSE",
+   "sha": "8ee942f4c68e2158c320cf3fb7ab092b5ffb090e",
+   "size": 1074,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/8ee942f4c68e2158c320cf3fb7ab092b5ffb090e"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/README.md",
+   "sha": "743468579cb929652c2782afeaa6e36c6cccbe0b",
+   "size": 17757,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/743468579cb929652c2782afeaa6e36c6cccbe0b"
+  },
+  {
+   "mode": "040000",
+   "path": "themes/hugo-universal-theme/archetypes",
+   "sha": "bec5465ef3561f020fa40fbcee0c7c201a76c852",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/bec5465ef3561f020fa40fbcee0c7c201a76c852"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/archetypes/default.md",
+   "sha": "e91511479268ef93122bfe9fd612ea89670cb748",
+   "size": 33,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/e91511479268ef93122bfe9fd612ea89670cb748"
+  },
+  {
+   "mode": "040000",
+   "path": "themes/hugo-universal-theme/i18n",
+   "sha": "25f9419a1eb46a281b572da87b0fbc504c71dcb7",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/25f9419a1eb46a281b572da87b0fbc504c71dcb7"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/i18n/ca.yaml",
+   "sha": "5ca1b2284ed3e8cfe99a636c7f00ecb19facfe97",
+   "size": 1377,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/5ca1b2284ed3e8cfe99a636c7f00ecb19facfe97"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/i18n/cs.yaml",
+   "sha": "5457b4cbd3e4063070230d558588f45d403cff81",
+   "size": 1169,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/5457b4cbd3e4063070230d558588f45d403cff81"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/i18n/da.yaml",
+   "sha": "162a51ef8239d900be9660e8a0fe5b110dea2afe",
+   "size": 1103,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/162a51ef8239d900be9660e8a0fe5b110dea2afe"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/i18n/de.yaml",
+   "sha": "46c08d24adae69cd2637c180cfdb3029b564c541",
+   "size": 1354,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/46c08d24adae69cd2637c180cfdb3029b564c541"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/i18n/en.yaml",
+   "sha": "56a34de7263fcb8c4439117b8e807456d8543833",
+   "size": 1283,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/56a34de7263fcb8c4439117b8e807456d8543833"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/i18n/es.yaml",
+   "sha": "5d4170736c60a27cba7e703dd27c29c45291c5cf",
+   "size": 1370,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/5d4170736c60a27cba7e703dd27c29c45291c5cf"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/i18n/fr.yaml",
+   "sha": "6512b74f601a029a54122e9558e05070ff41c6b5",
+   "size": 1364,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/6512b74f601a029a54122e9558e05070ff41c6b5"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/i18n/id.yaml",
+   "sha": "d6c81a7296b4d34eeee0f48ca9546bea90ebc9e6",
+   "size": 1319,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/d6c81a7296b4d34eeee0f48ca9546bea90ebc9e6"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/i18n/it.yaml",
+   "sha": "f302b3ebd3a633ff5fdc982fdc1c5069f18cef56",
+   "size": 1335,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/f302b3ebd3a633ff5fdc982fdc1c5069f18cef56"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/i18n/ja.yaml",
+   "sha": "33c4581b1ed348c8575307517f88dab54df72e2b",
+   "size": 1435,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/33c4581b1ed348c8575307517f88dab54df72e2b"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/i18n/nl.yaml",
+   "sha": "68a047761b5a5780f894bb53d06f4d32734a92b1",
+   "size": 1329,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/68a047761b5a5780f894bb53d06f4d32734a92b1"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/i18n/pt-br.yaml",
+   "sha": "81fb55e16086096fd206040761a917ebffc6d1b9",
+   "size": 1356,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/81fb55e16086096fd206040761a917ebffc6d1b9"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/i18n/ru.yaml",
+   "sha": "7456f7ee3801ea506b17ca4b3ebfac4564ad51ac",
+   "size": 1630,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/7456f7ee3801ea506b17ca4b3ebfac4564ad51ac"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/i18n/sv.yaml",
+   "sha": "ab17a84ce5266a8371669a41ca2d540cddb29fad",
+   "size": 1305,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/ab17a84ce5266a8371669a41ca2d540cddb29fad"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/i18n/zh.yaml",
+   "sha": "64545b998fdd2349bc223ff41fd43cf0a2667058",
+   "size": 1289,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/64545b998fdd2349bc223ff41fd43cf0a2667058"
+  },
+  {
+   "mode": "040000",
+   "path": "themes/hugo-universal-theme/layouts",
+   "sha": "50860ad03db0fc6acf25e00f17a9208ebbfc84ae",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/50860ad03db0fc6acf25e00f17a9208ebbfc84ae"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/layouts/404.html",
+   "sha": "dffac47b4b232b7420e8002f16a5b535568beff0",
+   "size": 940,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/dffac47b4b232b7420e8002f16a5b535568beff0"
+  },
+  {
+   "mode": "040000",
+   "path": "themes/hugo-universal-theme/layouts/_default",
+   "sha": "bb066da2d2494e61543ca6378c00fa48038877e3",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/bb066da2d2494e61543ca6378c00fa48038877e3"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/layouts/_default/list.html",
+   "sha": "eccd0fe2cbb9dd3b86bbea2b529ded64581a8188",
+   "size": 4823,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/eccd0fe2cbb9dd3b86bbea2b529ded64581a8188"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/layouts/_default/schedule.html",
+   "sha": "91e822b1362e96f9a439550242d72dfa7920c48a",
+   "size": 2151,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/91e822b1362e96f9a439550242d72dfa7920c48a"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/layouts/_default/single.html",
+   "sha": "22daf77128a8ac3ddd91724cbbeec692021dc9b8",
+   "size": 1880,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/22daf77128a8ac3ddd91724cbbeec692021dc9b8"
+  },
+  {
+   "mode": "040000",
+   "path": "themes/hugo-universal-theme/layouts/archetypes",
+   "sha": "5e5cd706c56bafaebbe6e5e4702cecf6bb57da86",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/5e5cd706c56bafaebbe6e5e4702cecf6bb57da86"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/layouts/archetypes/default.md",
+   "sha": "1ccf64c97fdc9a6e585f2352227f86aad61a1f3b",
+   "size": 98,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/1ccf64c97fdc9a6e585f2352227f86aad61a1f3b"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/layouts/index.html",
+   "sha": "94c52c24865981d0e71706757652156dc50ec21c",
+   "size": 644,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/94c52c24865981d0e71706757652156dc50ec21c"
+  },
+  {
+   "mode": "040000",
+   "path": "themes/hugo-universal-theme/layouts/page",
+   "sha": "046f39881f0617cc45f526a1744f07b9aea4992f",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/046f39881f0617cc45f526a1744f07b9aea4992f"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/layouts/page/single.html",
+   "sha": "2d1473c0c82daa6f4387f18ef777edfbec16e862",
+   "size": 1058,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/2d1473c0c82daa6f4387f18ef777edfbec16e862"
+  },
+  {
+   "mode": "040000",
+   "path": "themes/hugo-universal-theme/layouts/partials",
+   "sha": "3c398d1a02ac049c6b5985e790e66e7e21260159",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/3c398d1a02ac049c6b5985e790e66e7e21260159"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/layouts/partials/breadcrumbs.html",
+   "sha": "5418d36ee1f7910c0095a17fc59489418a76ca00",
+   "size": 211,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/5418d36ee1f7910c0095a17fc59489418a76ca00"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/layouts/partials/carousel.html",
+   "sha": "1fd1ec190e0517768d24bd66aaaa3b68fa7a74b5",
+   "size": 969,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/1fd1ec190e0517768d24bd66aaaa3b68fa7a74b5"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/layouts/partials/clients.html",
+   "sha": "fd68aeb4418a38c0373b441a5d62f3451cf2970a",
+   "size": 1278,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/fd68aeb4418a38c0373b441a5d62f3451cf2970a"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/layouts/partials/contact.html",
+   "sha": "df5b832ca93b12ed89fad57b2a3c7e1577cca0d3",
+   "size": 2417,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/df5b832ca93b12ed89fad57b2a3c7e1577cca0d3"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/layouts/partials/features.html",
+   "sha": "f41f2a14cfa9007be48803686054b2e5bf863026",
+   "size": 1249,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/f41f2a14cfa9007be48803686054b2e5bf863026"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/layouts/partials/footer.html",
+   "sha": "056f693e3b80b61c5c60fff028fa31e3413917ce",
+   "size": 3038,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/056f693e3b80b61c5c60fff028fa31e3413917ce"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/layouts/partials/head.html",
+   "sha": "a368d1650036fb02985787d97f2816d27e729a77",
+   "size": 5723,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/a368d1650036fb02985787d97f2816d27e729a77"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/layouts/partials/map.html",
+   "sha": "540546c00b381e73566b509afbf9aed9293ebf2e",
+   "size": 712,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/540546c00b381e73566b509afbf9aed9293ebf2e"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/layouts/partials/nav.html",
+   "sha": "05e9ce395b5bdc0e942504b41d8796d2424dc040",
+   "size": 2873,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/05e9ce395b5bdc0e942504b41d8796d2424dc040"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/layouts/partials/page.html",
+   "sha": "e0eb4df44cab5604eae2f36fc86dd138fb6449ae",
+   "size": 328,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/e0eb4df44cab5604eae2f36fc86dd138fb6449ae"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/layouts/partials/recent_posts.html",
+   "sha": "b48296699de6360f2647ba7f44ae00470ae800a1",
+   "size": 2803,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/b48296699de6360f2647ba7f44ae00470ae800a1"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/layouts/partials/scripts.html",
+   "sha": "2b8ca63647798c28664a6d4d19476aa16b132c41",
+   "size": 1322,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/2b8ca63647798c28664a6d4d19476aa16b132c41"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/layouts/partials/see_more.html",
+   "sha": "437d9d859ea68389f33b77343d630f883b1051c0",
+   "size": 1157,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/437d9d859ea68389f33b77343d630f883b1051c0"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/layouts/partials/sidebar.html",
+   "sha": "899ee631b6ef264220606b301b9d303e1e335ec2",
+   "size": 118,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/899ee631b6ef264220606b301b9d303e1e335ec2"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/layouts/partials/speakers.html",
+   "sha": "eb02027d7155934066d17a7fd0a45fe43e83c197",
+   "size": 2870,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/eb02027d7155934066d17a7fd0a45fe43e83c197"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/layouts/partials/testimonials.html",
+   "sha": "bdcae340fd6cbd46e3b5e1c967a7c4e950e083f9",
+   "size": 1792,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/bdcae340fd6cbd46e3b5e1c967a7c4e950e083f9"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/layouts/partials/top.html",
+   "sha": "fd4b7a938932d71addcd069626417227402a2895",
+   "size": 517,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/fd4b7a938932d71addcd069626417227402a2895"
+  },
+  {
+   "mode": "040000",
+   "path": "themes/hugo-universal-theme/layouts/partials/widgets",
+   "sha": "5fe1bc4df8fd14812361378c79af1141e3017140",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/5fe1bc4df8fd14812361378c79af1141e3017140"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/layouts/partials/widgets/categories.html",
+   "sha": "52fed98cd7b97fe25ef235f960a34b762ab33d62",
+   "size": 822,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/52fed98cd7b97fe25ef235f960a34b762ab33d62"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/layouts/partials/widgets/search.html",
+   "sha": "9a4fde1d0356270f8732db1834dcea0878b7ebdc",
+   "size": 840,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/9a4fde1d0356270f8732db1834dcea0878b7ebdc"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/layouts/partials/widgets/tags.html",
+   "sha": "d6aa383b8e34ddebae591efc1de454b27d38eb2d",
+   "size": 759,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/d6aa383b8e34ddebae591efc1de454b27d38eb2d"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/package-lock.json",
+   "sha": "4a39f6a659b1975e3ccd21332b4f1b0d5d33ebf7",
+   "size": 34575,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/4a39f6a659b1975e3ccd21332b4f1b0d5d33ebf7"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/package.json",
+   "sha": "3a662b5d985a95f8d6b97659015327ba3406fd19",
+   "size": 306,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/3a662b5d985a95f8d6b97659015327ba3406fd19"
+  },
+  {
+   "mode": "040000",
+   "path": "themes/hugo-universal-theme/static",
+   "sha": "60fb2ef54b2343403fc85b65cb6ce3e93ad13b63",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/60fb2ef54b2343403fc85b65cb6ce3e93ad13b63"
+  },
+  {
+   "mode": "040000",
+   "path": "themes/hugo-universal-theme/static/css",
+   "sha": "78073aa87f2daf08e3ca0a1157f5c2f7c5ef9ba2",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/78073aa87f2daf08e3ca0a1157f5c2f7c5ef9ba2"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/static/css/animate.css",
+   "sha": "f784ce8f691bec8f353de3075907e91cf9b2c9e8",
+   "size": 72922,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/f784ce8f691bec8f353de3075907e91cf9b2c9e8"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/static/css/custom.css",
+   "sha": "95c30970a05e5915f566c1567bded56bbd023e4c",
+   "size": 134,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/95c30970a05e5915f566c1567bded56bbd023e4c"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/static/css/owl.carousel.css",
+   "sha": "4ef435a926ea0fea2f50394b9380b43b16c6f290",
+   "size": 1477,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/4ef435a926ea0fea2f50394b9380b43b16c6f290"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/static/css/owl.theme.css",
+   "sha": "e0805408bab29017a9ad7cb22dfc690956921f9e",
+   "size": 1444,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/e0805408bab29017a9ad7cb22dfc690956921f9e"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/static/css/style.blue.css",
+   "sha": "8bdd67f969a0ab2c89afd7c7c7445d4d7f3e5f8e",
+   "size": 75822,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/8bdd67f969a0ab2c89afd7c7c7445d4d7f3e5f8e"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/static/css/style.default.css",
+   "sha": "c38bf63706074d50c0657ad7bad17a7b35231db5",
+   "size": 75743,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/c38bf63706074d50c0657ad7bad17a7b35231db5"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/static/css/style.green.css",
+   "sha": "2ba32447d2d33c1fc56a070e125c5d35a45de259",
+   "size": 75751,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/2ba32447d2d33c1fc56a070e125c5d35a45de259"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/static/css/style.marsala.css",
+   "sha": "7d491f06b3f7055e495331d7f7596288a1895a98",
+   "size": 76064,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/7d491f06b3f7055e495331d7f7596288a1895a98"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/static/css/style.pink.css",
+   "sha": "6166b6a09afa1c3aa3cf45f2fcfbe6939df9f9d2",
+   "size": 75745,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/6166b6a09afa1c3aa3cf45f2fcfbe6939df9f9d2"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/static/css/style.red.css",
+   "sha": "a6f9305546a3de37877cf58ed8d0d4371dfd00ec",
+   "size": 75741,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/a6f9305546a3de37877cf58ed8d0d4371dfd00ec"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/static/css/style.turquoise.css",
+   "sha": "73faa8c33713e763f67f6744c34714fd2a8b88b4",
+   "size": 75757,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/73faa8c33713e763f67f6744c34714fd2a8b88b4"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/static/css/style.violet.css",
+   "sha": "1303e239c0eb044153e09321f513c0352d42b1fd",
+   "size": 75753,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/1303e239c0eb044153e09321f513c0352d42b1fd"
+  },
+  {
+   "mode": "040000",
+   "path": "themes/hugo-universal-theme/static/js",
+   "sha": "86ddb8bd4380e6767e1636642f2742fed0aacf67",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/86ddb8bd4380e6767e1636642f2742fed0aacf67"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/static/js/front.js",
+   "sha": "601da71f870ac9e17319d3d37145c8eafad5e7a2",
+   "size": 9529,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/601da71f870ac9e17319d3d37145c8eafad5e7a2"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/static/js/gmaps.init.js",
+   "sha": "2227dda92993bb5b721295d8520d527f14f5e6c6",
+   "size": 2231,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/2227dda92993bb5b721295d8520d527f14f5e6c6"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/static/js/hpneo.gmaps.js",
+   "sha": "66b4959de879c1d8612eb57a0fb6e020d2949d73",
+   "size": 57115,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/66b4959de879c1d8612eb57a0fb6e020d2949d73"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/static/js/owl.carousel.min.js",
+   "sha": "98ae16ecff6b671371aee1e12bc564c96185be9b",
+   "size": 14916,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/98ae16ecff6b671371aee1e12bc564c96185be9b"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/static/js/respond.min.js",
+   "sha": "e8d6207f760a842cc7a4f2be3e856e54c6eed207",
+   "size": 4591,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/e8d6207f760a842cc7a4f2be3e856e54c6eed207"
+  },
+  {
+   "mode": "100644",
+   "path": "themes/hugo-universal-theme/theme.toml",
+   "sha": "ae31389be2fd064f72d73bbf5f7460e7a4a6b158",
+   "size": 605,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/blobs/ae31389be2fd064f72d73bbf5f7460e7a4a6b158"
+  }
+ ],
+ "truncated": false,
+ "url": "https://api.github.com/repos/Bioconductor/BiocAsia2025/git/trees/50c9692074f54b37c32a80ec69171428f564c1ea"
+}

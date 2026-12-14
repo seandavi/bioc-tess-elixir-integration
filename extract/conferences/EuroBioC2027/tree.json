@@ -1,0 +1,985 @@
+{
+ "sha": "b92b95fe4df6d930ffac835e1132730bf2681bd7",
+ "tree": [
+  {
+   "mode": "040000",
+   "path": ".github",
+   "sha": "dbecbede701003e870b406cad6cf7fe3efc5a2db",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/trees/dbecbede701003e870b406cad6cf7fe3efc5a2db"
+  },
+  {
+   "mode": "040000",
+   "path": ".github/workflows",
+   "sha": "63550a87786ee5b9b4b867e362869e05eea37ba7",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/trees/63550a87786ee5b9b4b867e362869e05eea37ba7"
+  },
+  {
+   "mode": "100644",
+   "path": ".github/workflows/build_and_publish.yml",
+   "sha": "1cda2ce33b6b82eacceac36d12e5ee53b322190f",
+   "size": 2769,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/1cda2ce33b6b82eacceac36d12e5ee53b322190f"
+  },
+  {
+   "mode": "100644",
+   "path": ".github/workflows/r_style.yaml",
+   "sha": "667e644690c6c0221293cb8a98571b741489367c",
+   "size": 2333,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/667e644690c6c0221293cb8a98571b741489367c"
+  },
+  {
+   "mode": "100644",
+   "path": ".nojekyll",
+   "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "size": 0,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+  },
+  {
+   "mode": "100644",
+   "path": "CNAME",
+   "sha": "318e21e77a0a34715f296b2a87767a23e002a4f3",
+   "size": 30,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/318e21e77a0a34715f296b2a87767a23e002a4f3"
+  },
+  {
+   "mode": "100644",
+   "path": "DESCRIPTION",
+   "sha": "7e5c4e37c9d320825a2ac93f4f9628a293a53994",
+   "size": 297,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/7e5c4e37c9d320825a2ac93f4f9628a293a53994"
+  },
+  {
+   "mode": "040000",
+   "path": "R",
+   "sha": "45d719f4326e7121afa75d1ae4cc9708a7f4fd7c",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/trees/45d719f4326e7121afa75d1ae4cc9708a7f4fd7c"
+  },
+  {
+   "mode": "100644",
+   "path": "R/add_image_background.R",
+   "sha": "45ec9e706c23ae2b375022ca215dbfd0bc3fe12e",
+   "size": 4406,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/45ec9e706c23ae2b375022ca215dbfd0bc3fe12e"
+  },
+  {
+   "mode": "100644",
+   "path": "R/carousel.R",
+   "sha": "38f484545f27bb702c08a21816ac1fefe2cedc35",
+   "size": 2423,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/38f484545f27bb702c08a21816ac1fefe2cedc35"
+  },
+  {
+   "mode": "100644",
+   "path": "R/create_a_map.R",
+   "sha": "4537c8f003e378ca611d1c34d2d795b04dd5e5e9",
+   "size": 16631,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/4537c8f003e378ca611d1c34d2d795b04dd5e5e9"
+  },
+  {
+   "mode": "100644",
+   "path": "R/organizers.R",
+   "sha": "b1ea8b51f202464225ef76efb0dcf8a4472e6840",
+   "size": 3588,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/b1ea8b51f202464225ef76efb0dcf8a4472e6840"
+  },
+  {
+   "mode": "100644",
+   "path": "R/render_instructors.R",
+   "sha": "3bb93dadf809089eabf4afca011e7833ac53ef9f",
+   "size": 685,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/3bb93dadf809089eabf4afca011e7833ac53ef9f"
+  },
+  {
+   "mode": "100644",
+   "path": "R/schedule.R",
+   "sha": "a12e55e4b8a23bc5de09118071cc5a76d308554b",
+   "size": 16029,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/a12e55e4b8a23bc5de09118071cc5a76d308554b"
+  },
+  {
+   "mode": "100644",
+   "path": "R/sponsors.R",
+   "sha": "9cedccb88490ff1e1307720e1bbfc84d06c69c58",
+   "size": 7173,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/9cedccb88490ff1e1307720e1bbfc84d06c69c58"
+  },
+  {
+   "mode": "100644",
+   "path": "R/timer.R",
+   "sha": "2bf5122e583f2b3c800893a9054d823cc6758de7",
+   "size": 2668,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/2bf5122e583f2b3c800893a9054d823cc6758de7"
+  },
+  {
+   "mode": "100644",
+   "path": "README.md",
+   "sha": "7ad482095c10e2400bd133059c4b4a7216c25d89",
+   "size": 1493,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/7ad482095c10e2400bd133059c4b4a7216c25d89"
+  },
+  {
+   "mode": "100644",
+   "path": "_quarto.yml",
+   "sha": "38ffa79be8c7f4200c838e0582db58cc446982ab",
+   "size": 2973,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/38ffa79be8c7f4200c838e0582db58cc446982ab"
+  },
+  {
+   "mode": "040000",
+   "path": "data",
+   "sha": "10a3e4302966516545c603ddc12c00ed9c032689",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/trees/10a3e4302966516545c603ddc12c00ed9c032689"
+  },
+  {
+   "mode": "100644",
+   "path": "data/carousel.yml",
+   "sha": "04ac969cb701e734ae6d84e36f4e2c336ff0dd1e",
+   "size": 609,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/04ac969cb701e734ae6d84e36f4e2c336ff0dd1e"
+  },
+  {
+   "mode": "100644",
+   "path": "data/coorganizers.csv",
+   "sha": "1befa8a110ac6471490408956e16b7f1342c5197",
+   "size": 492,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/1befa8a110ac6471490408956e16b7f1342c5197"
+  },
+  {
+   "mode": "100644",
+   "path": "data/keynote_speakers.csv",
+   "sha": "ddf3e96758fd4c26ce8512c808ffb32d86c4221d",
+   "size": 3141,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/ddf3e96758fd4c26ce8512c808ffb32d86c4221d"
+  },
+  {
+   "mode": "100644",
+   "path": "data/map_data.csv",
+   "sha": "aadfd462633070841c13874e16f5d6fca9065cd3",
+   "size": 3759,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/aadfd462633070841c13874e16f5d6fca9065cd3"
+  },
+  {
+   "mode": "100644",
+   "path": "data/organizers.csv",
+   "sha": "ee038c25ce9ac7dc70580134addc00bcad180484",
+   "size": 1098,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/ee038c25ce9ac7dc70580134addc00bcad180484"
+  },
+  {
+   "mode": "100644",
+   "path": "data/partners.csv",
+   "sha": "77e977f4a46b540e058deab046619aec7a2f5a9d",
+   "size": 541,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/77e977f4a46b540e058deab046619aec7a2f5a9d"
+  },
+  {
+   "mode": "100644",
+   "path": "data/program.csv",
+   "sha": "0ce753ae55a128f3b04ded527d26ecf3dc8d8ad5",
+   "size": 1289,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/0ce753ae55a128f3b04ded527d26ecf3dc8d8ad5"
+  },
+  {
+   "mode": "100644",
+   "path": "data/sponsors.csv",
+   "sha": "c432fd8b97e8c816c5cc80c2f4edb59c57fd3094",
+   "size": 25,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/c432fd8b97e8c816c5cc80c2f4edb59c57fd3094"
+  },
+  {
+   "mode": "040000",
+   "path": "images",
+   "sha": "8f08d1f7be811ae25767c5dea676d32db4c041a8",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/trees/8f08d1f7be811ae25767c5dea676d32db4c041a8"
+  },
+  {
+   "mode": "040000",
+   "path": "images/carousel",
+   "sha": "dfeef9efb91d4751a5f2f049153ee51918cb690e",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/trees/dfeef9efb91d4751a5f2f049153ee51918cb690e"
+  },
+  {
+   "mode": "100644",
+   "path": "images/carousel/EuroBioC2022.png",
+   "sha": "536652ceac5a00f8cf1c0cee777636ea8670aed7",
+   "size": 560144,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/536652ceac5a00f8cf1c0cee777636ea8670aed7"
+  },
+  {
+   "mode": "100644",
+   "path": "images/carousel/EuroBioC2023.png",
+   "sha": "8dcbe8fe262b9b0d1b6a17a64103720db6b84911",
+   "size": 674242,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/8dcbe8fe262b9b0d1b6a17a64103720db6b84911"
+  },
+  {
+   "mode": "100644",
+   "path": "images/carousel/EuroBioC2024.png",
+   "sha": "6eae5dd4abcc8077c477282d33f0191027c34e03",
+   "size": 601215,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/6eae5dd4abcc8077c477282d33f0191027c34e03"
+  },
+  {
+   "mode": "100644",
+   "path": "images/carousel/EuroBioC2025.png",
+   "sha": "ff86cc8efd205ce6bca861b07241da63c987d86d",
+   "size": 539825,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/ff86cc8efd205ce6bca861b07241da63c987d86d"
+  },
+  {
+   "mode": "100644",
+   "path": "images/carousel/EuroBioC2026.png",
+   "sha": "0192a405bd2a28ae2c183f933c9a17b2ed3b48e3",
+   "size": 645814,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/0192a405bd2a28ae2c183f933c9a17b2ed3b48e3"
+  },
+  {
+   "mode": "100644",
+   "path": "images/carousel/eurobioc2025_1.jpg",
+   "sha": "0b01610b670e1bb7be86dd4595dfe6d94e03a5b2",
+   "size": 1392304,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/0b01610b670e1bb7be86dd4595dfe6d94e03a5b2"
+  },
+  {
+   "mode": "100644",
+   "path": "images/carousel/eurobioc2025_2.jpg",
+   "sha": "baf831e348d2f851004ce5e013c686a80dacd8b8",
+   "size": 1444253,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/baf831e348d2f851004ce5e013c686a80dacd8b8"
+  },
+  {
+   "mode": "100644",
+   "path": "images/carousel/eurobioc2025_group.jpg",
+   "sha": "2e4f53628327f971deb7d9a82aa3d682d4217b5e",
+   "size": 1274580,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/2e4f53628327f971deb7d9a82aa3d682d4217b5e"
+  },
+  {
+   "mode": "040000",
+   "path": "images/carousel/original",
+   "sha": "ede78895dbde6c206d4b94ab471d721c1e434db1",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/trees/ede78895dbde6c206d4b94ab471d721c1e434db1"
+  },
+  {
+   "mode": "100644",
+   "path": "images/carousel/original/EuroBioC2022.png",
+   "sha": "e2f27dcc552c0e2b6c280319cc8e2d78c581913e",
+   "size": 244875,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/e2f27dcc552c0e2b6c280319cc8e2d78c581913e"
+  },
+  {
+   "mode": "100644",
+   "path": "images/carousel/original/EuroBioC2023.png",
+   "sha": "f6867ac2cf8e73eece26a558a211de64f2391c68",
+   "size": 322734,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/f6867ac2cf8e73eece26a558a211de64f2391c68"
+  },
+  {
+   "mode": "100644",
+   "path": "images/carousel/original/EuroBioC2024.png",
+   "sha": "ae198875d2ae88986881a4f5c7e37d3b9287066a",
+   "size": 875153,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/ae198875d2ae88986881a4f5c7e37d3b9287066a"
+  },
+  {
+   "mode": "100644",
+   "path": "images/carousel/original/EuroBioC2025.png",
+   "sha": "44c098bc4a940a6d9092bffbb1a73621943aa274",
+   "size": 161236,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/44c098bc4a940a6d9092bffbb1a73621943aa274"
+  },
+  {
+   "mode": "100644",
+   "path": "images/carousel/original/EuroBioC2026.png",
+   "sha": "10096cf5657784a5aec00eab245a79531ea97ad5",
+   "size": 504375,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/10096cf5657784a5aec00eab245a79531ea97ad5"
+  },
+  {
+   "mode": "100644",
+   "path": "images/carousel/original/eurobioc2025_1.jpg",
+   "sha": "4413c32588d0b4ea3b3a25fc72d92465a1f12d9a",
+   "size": 1483154,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/4413c32588d0b4ea3b3a25fc72d92465a1f12d9a"
+  },
+  {
+   "mode": "100644",
+   "path": "images/carousel/original/eurobioc2025_2.jpg",
+   "sha": "519f97046803a647addb003b3338ebcdbf9d05f4",
+   "size": 2049439,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/519f97046803a647addb003b3338ebcdbf9d05f4"
+  },
+  {
+   "mode": "100644",
+   "path": "images/carousel/original/eurobioc2025_group.jpg",
+   "sha": "f2700b29490ad7deb7dc81b2befe5694c501aa6f",
+   "size": 4548763,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/f2700b29490ad7deb7dc81b2befe5694c501aa6f"
+  },
+  {
+   "mode": "040000",
+   "path": "images/hexwall",
+   "sha": "888e2be6d2128b81517c0c3df99a7a59f2c3f8da",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/trees/888e2be6d2128b81517c0c3df99a7a59f2c3f8da"
+  },
+  {
+   "mode": "100644",
+   "path": "images/hexwall/biochexwall-270-stickers-273-hex.png",
+   "sha": "b95e0722dabbc3b08679d25187f356da0bf05de9",
+   "size": 224300,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/b95e0722dabbc3b08679d25187f356da0bf05de9"
+  },
+  {
+   "mode": "100644",
+   "path": "images/hexwall/hexwall-270-stickers-341-hex.png",
+   "sha": "f5ea6eae8aceda0a07919b73ddbb23be2e289b6d",
+   "size": 1066321,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/f5ea6eae8aceda0a07919b73ddbb23be2e289b6d"
+  },
+  {
+   "mode": "040000",
+   "path": "images/keynote_speakers",
+   "sha": "14f9c31cbe6fdc8cebf38417b0180e32bec2d56b",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/trees/14f9c31cbe6fdc8cebf38417b0180e32bec2d56b"
+  },
+  {
+   "mode": "100644",
+   "path": "images/keynote_speakers/Caroline-Uhler.jpg",
+   "sha": "970e72f4dc5154ed6b133aa726bfb00833fc580f",
+   "size": 844934,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/970e72f4dc5154ed6b133aa726bfb00833fc580f"
+  },
+  {
+   "mode": "100644",
+   "path": "images/keynote_speakers/avatar.png",
+   "sha": "d87c7acc8eab0b5b0492bc47285a6c8aaf9c6046",
+   "size": 15626,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/d87c7acc8eab0b5b0492bc47285a6c8aaf9c6046"
+  },
+  {
+   "mode": "100644",
+   "path": "images/keynote_speakers/daria-lazic.jpg",
+   "sha": "f4e87799bf97c7711aa1bf77d853070fea2d0682",
+   "size": 465892,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/f4e87799bf97c7711aa1bf77d853070fea2d0682"
+  },
+  {
+   "mode": "100644",
+   "path": "images/keynote_speakers/davide-risso.jpeg",
+   "sha": "026f871c7ed68211d19287ae889b9b5a7292128b",
+   "size": 8819276,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/026f871c7ed68211d19287ae889b9b5a7292128b"
+  },
+  {
+   "mode": "100644",
+   "path": "images/keynote_speakers/luca-giorgetti.webp",
+   "sha": "5ceb9944202042e274d8a92c9d9fc88aa6169264",
+   "size": 56916,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/5ceb9944202042e274d8a92c9d9fc88aa6169264"
+  },
+  {
+   "mode": "100644",
+   "path": "images/keynote_speakers/mireia-ramos-cropped.jpg",
+   "sha": "0892a95de7b35537f3c3e57573a462cc2d2ac117",
+   "size": 816082,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/0892a95de7b35537f3c3e57573a462cc2d2ac117"
+  },
+  {
+   "mode": "100644",
+   "path": "images/keynote_speakers/mireia-ramos.jpg",
+   "sha": "9618d4fab12ae44c3378fca4072e7f1b742302c8",
+   "size": 704819,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/9618d4fab12ae44c3378fca4072e7f1b742302c8"
+  },
+  {
+   "mode": "040000",
+   "path": "images/logos",
+   "sha": "28ec835c1adb04ff4e19f443429239005e6e3d85",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/trees/28ec835c1adb04ff4e19f443429239005e6e3d85"
+  },
+  {
+   "mode": "100644",
+   "path": "images/logos/EuroBioC2022.png",
+   "sha": "e2f27dcc552c0e2b6c280319cc8e2d78c581913e",
+   "size": 244875,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/e2f27dcc552c0e2b6c280319cc8e2d78c581913e"
+  },
+  {
+   "mode": "100644",
+   "path": "images/logos/EuroBioC2023.png",
+   "sha": "f6867ac2cf8e73eece26a558a211de64f2391c68",
+   "size": 322734,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/f6867ac2cf8e73eece26a558a211de64f2391c68"
+  },
+  {
+   "mode": "100644",
+   "path": "images/logos/EuroBioC2024.png",
+   "sha": "ae198875d2ae88986881a4f5c7e37d3b9287066a",
+   "size": 875153,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/ae198875d2ae88986881a4f5c7e37d3b9287066a"
+  },
+  {
+   "mode": "100644",
+   "path": "images/logos/EuroBioC2025.png",
+   "sha": "44c098bc4a940a6d9092bffbb1a73621943aa274",
+   "size": 161236,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/44c098bc4a940a6d9092bffbb1a73621943aa274"
+  },
+  {
+   "mode": "100644",
+   "path": "images/logos/EuroBioC2026_sticker.png",
+   "sha": "10096cf5657784a5aec00eab245a79531ea97ad5",
+   "size": 504375,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/10096cf5657784a5aec00eab245a79531ea97ad5"
+  },
+  {
+   "mode": "100644",
+   "path": "images/logos/bioconductor.svg",
+   "sha": "5d9ea802620bbb3fec8eedd9106e6b02605d942d",
+   "size": 60358,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/5d9ea802620bbb3fec8eedd9106e6b02605d942d"
+  },
+  {
+   "mode": "100644",
+   "path": "images/logos/bioconductor_note.png",
+   "sha": "866162ca1b7a4f20681b837389a5699670f67ecf",
+   "size": 2010,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/866162ca1b7a4f20681b837389a5699670f67ecf"
+  },
+  {
+   "mode": "100644",
+   "path": "images/logos/bioconductor_sticker.gif",
+   "sha": "a65d7d6c0525a0c3fea7fb9743734d4c3a83fd02",
+   "size": 272592,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/a65d7d6c0525a0c3fea7fb9743734d4c3a83fd02"
+  },
+  {
+   "mode": "100644",
+   "path": "images/logos/bluesky.png",
+   "sha": "32727f80bf00caa08d33f103fc1a9bd3ae9325c8",
+   "size": 2420,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/32727f80bf00caa08d33f103fc1a9bd3ae9325c8"
+  },
+  {
+   "mode": "040000",
+   "path": "images/organizers",
+   "sha": "e701c231f0f54c64bbb7f4a3887227679e3257fb",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/trees/e701c231f0f54c64bbb7f4a3887227679e3257fb"
+  },
+  {
+   "mode": "100644",
+   "path": "images/organizers/Akewak Jeba.jpeg",
+   "sha": "7af398e008c134c387204da45982b3f6b49b0d8b",
+   "size": 104972,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/7af398e008c134c387204da45982b3f6b49b0d8b"
+  },
+  {
+   "mode": "100644",
+   "path": "images/organizers/Annekathrin Nedwed.png",
+   "sha": "8cd8757df8efe814bee9d7018fc93c7d98d42e4f",
+   "size": 257879,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/8cd8757df8efe814bee9d7018fc93c7d98d42e4f"
+  },
+  {
+   "mode": "100644",
+   "path": "images/organizers/Charlotte Soneson.jpg",
+   "sha": "ac9a764aa5bdb4de967ff9c8911120039870074e",
+   "size": 7307,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/ac9a764aa5bdb4de967ff9c8911120039870074e"
+  },
+  {
+   "mode": "100644",
+   "path": "images/organizers/Dania Machlab.jpg",
+   "sha": "ad2ee8b70625a2111a9ba2ac9269791489b26c7c",
+   "size": 144966,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/ad2ee8b70625a2111a9ba2ac9269791489b26c7c"
+  },
+  {
+   "mode": "100644",
+   "path": "images/organizers/Dario Righelli.jpg",
+   "sha": "733a9654c616afd0b6101dbeb25e225c998bebde",
+   "size": 16574,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/733a9654c616afd0b6101dbeb25e225c998bebde"
+  },
+  {
+   "mode": "100644",
+   "path": "images/organizers/Eliana Ibrahimi.png",
+   "sha": "fcd3bf68dabdad54be5b0cab9a8c6479ef5d2bbf",
+   "size": 172078,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/fcd3bf68dabdad54be5b0cab9a8c6479ef5d2bbf"
+  },
+  {
+   "mode": "100644",
+   "path": "images/organizers/Federico Marini.png",
+   "sha": "5cd3de9a6568345cede7149fff05ed4f47a526c1",
+   "size": 44672,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/5cd3de9a6568345cede7149fff05ed4f47a526c1"
+  },
+  {
+   "mode": "100644",
+   "path": "images/organizers/James Dalgleish.png",
+   "sha": "a68530a5b1319e825f6be26a024ec09e994dbde1",
+   "size": 52981,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/a68530a5b1319e825f6be26a024ec09e994dbde1"
+  },
+  {
+   "mode": "100644",
+   "path": "images/organizers/Kevin Rue-Albrecht.jpg",
+   "sha": "00a4acfd6ea6da7362938c811956ca343ca85b83",
+   "size": 5553,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/00a4acfd6ea6da7362938c811956ca343ca85b83"
+  },
+  {
+   "mode": "100644",
+   "path": "images/organizers/Laurent Gatto.jpg",
+   "sha": "ef6bb7531d906bcdd535929ea122b6d44fe24fc6",
+   "size": 32546,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/ef6bb7531d906bcdd535929ea122b6d44fe24fc6"
+  },
+  {
+   "mode": "100644",
+   "path": "images/organizers/Leo Lahti.jpg",
+   "sha": "908e536410884d29525765ff408531152156c622",
+   "size": 9814,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/908e536410884d29525765ff408531152156c622"
+  },
+  {
+   "mode": "100644",
+   "path": "images/organizers/Lieven Clement.jpeg",
+   "sha": "2f219b9edb521ad41dc796c10dcd37f0c7efeec5",
+   "size": 5013,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/2f219b9edb521ad41dc796c10dcd37f0c7efeec5"
+  },
+  {
+   "mode": "100644",
+   "path": "images/organizers/Maria Doyle.jpeg",
+   "sha": "3464f2f049041a53e8276311a28628f7bb971c10",
+   "size": 8430,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/3464f2f049041a53e8276311a28628f7bb971c10"
+  },
+  {
+   "mode": "100644",
+   "path": "images/organizers/Mark_Robinson.jpg",
+   "sha": "ba45e90148c9a78f25eb6c98bd17d0974c3e218b",
+   "size": 432894,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/ba45e90148c9a78f25eb6c98bd17d0974c3e218b"
+  },
+  {
+   "mode": "100644",
+   "path": "images/organizers/Michael Stadler.jpg",
+   "sha": "91b0ceda9141be67cffb65044ba8a9250d7d8637",
+   "size": 5768,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/91b0ceda9141be67cffb65044ba8a9250d7d8637"
+  },
+  {
+   "mode": "100644",
+   "path": "images/organizers/Michael_Love.jpeg",
+   "sha": "53a50c61afce42e5ba7708acb8c27a80d94e5346",
+   "size": 14065,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/53a50c61afce42e5ba7708acb8c27a80d94e5346"
+  },
+  {
+   "mode": "100644",
+   "path": "images/organizers/Najla Abassi.jpg",
+   "sha": "144c557368990922a3ad73bdec36d566dadb6f21",
+   "size": 149376,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/144c557368990922a3ad73bdec36d566dadb6f21"
+  },
+  {
+   "mode": "100644",
+   "path": "images/organizers/Nicholas_Cooley.jpeg",
+   "sha": "7aeafd435c7b247c3c118d10ed3ff4b90428a3a8",
+   "size": 103908,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/7aeafd435c7b247c3c118d10ed3ff4b90428a3a8"
+  },
+  {
+   "mode": "100644",
+   "path": "images/organizers/Robert Castelo.jpeg",
+   "sha": "098403bcc4a9d530294c5743e2afe3afa9ccc558",
+   "size": 3734,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/098403bcc4a9d530294c5743e2afe3afa9ccc558"
+  },
+  {
+   "mode": "100644",
+   "path": "images/organizers/Robert Ivanek.jpg",
+   "sha": "1404a9aa224408ad767e989a2fc27a9926aa4282",
+   "size": 5432,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/1404a9aa224408ad767e989a2fc27a9926aa4282"
+  },
+  {
+   "mode": "100644",
+   "path": "images/organizers/Simone Bell.jpg",
+   "sha": "8861fa0f27735bddd418470b7b8e6f84adf44728",
+   "size": 13299,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/8861fa0f27735bddd418470b7b8e6f84adf44728"
+  },
+  {
+   "mode": "100644",
+   "path": "images/organizers/TDLaajala.jpg",
+   "sha": "ac7daed7b9cd3797b209d1b67daf2126443f7e9f",
+   "size": 169903,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/ac7daed7b9cd3797b209d1b67daf2126443f7e9f"
+  },
+  {
+   "mode": "100644",
+   "path": "images/organizers/Tuomas Borman.jpeg",
+   "sha": "0e481e144bbb61b0e91c5aff2adb72aba15d3d0f",
+   "size": 26737,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/0e481e144bbb61b0e91c5aff2adb72aba15d3d0f"
+  },
+  {
+   "mode": "100644",
+   "path": "images/organizers/anna_kaisanlahti.jpg",
+   "sha": "9bba912828cc4d89b8d191ae223d87a2f14370dc",
+   "size": 62561,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/9bba912828cc4d89b8d191ae223d87a2f14370dc"
+  },
+  {
+   "mode": "100644",
+   "path": "images/organizers/avatar.png",
+   "sha": "d87c7acc8eab0b5b0492bc47285a6c8aaf9c6046",
+   "size": 15626,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/d87c7acc8eab0b5b0492bc47285a6c8aaf9c6046"
+  },
+  {
+   "mode": "100644",
+   "path": "images/organizers/ilaria_billato.jpeg",
+   "sha": "a82a2365652370ba90d0a40d87d00eae3a43dbc8",
+   "size": 177708,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/a82a2365652370ba90d0a40d87d00eae3a43dbc8"
+  },
+  {
+   "mode": "100644",
+   "path": "images/organizers/julia_mathlin.jpeg",
+   "sha": "91bb65e2b54d9a024a7e4d4a7f05a23f26f8976f",
+   "size": 81861,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/91bb65e2b54d9a024a7e4d4a7f05a23f26f8976f"
+  },
+  {
+   "mode": "100644",
+   "path": "images/organizers/laurah.png",
+   "sha": "2447688d5b1ede63d79622722f06924cd1a79211",
+   "size": 743368,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/2447688d5b1ede63d79622722f06924cd1a79211"
+  },
+  {
+   "mode": "100644",
+   "path": "images/organizers/miina_vulli.jpg",
+   "sha": "d60c6d08765580460c2613f7b032840a7661ff20",
+   "size": 215348,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/d60c6d08765580460c2613f7b032840a7661ff20"
+  },
+  {
+   "mode": "040000",
+   "path": "images/partners",
+   "sha": "c4e402d02410f9dfdee1a023d0ff7bbcdd8d4d7b",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/trees/c4e402d02410f9dfdee1a023d0ff7bbcdd8d4d7b"
+  },
+  {
+   "mode": "100644",
+   "path": "images/partners/DSS.png",
+   "sha": "ff330485c18289abfcd81e2096a38da2cc02073f",
+   "size": 62270,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/ff330485c18289abfcd81e2096a38da2cc02073f"
+  },
+  {
+   "mode": "100644",
+   "path": "images/partners/FMI-RGB-1.png",
+   "sha": "7c2c589dd62b3efc86d5d89fcc033cfe5b1086d0",
+   "size": 142010,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/7c2c589dd62b3efc86d5d89fcc033cfe5b1086d0"
+  },
+  {
+   "mode": "100644",
+   "path": "images/partners/Physalia.png",
+   "sha": "4564d565e9f6b9dd5dedaab9e4e37e9a53253bdb",
+   "size": 62750,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/4564d565e9f6b9dd5dedaab9e4e37e9a53253bdb"
+  },
+  {
+   "mode": "100644",
+   "path": "images/partners/RConsortium.png",
+   "sha": "4f97987200cb72d340b1456e8bb992fb26e2ca9c",
+   "size": 17818,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/4f97987200cb72d340b1456e8bb992fb26e2ca9c"
+  },
+  {
+   "mode": "100644",
+   "path": "images/partners/bigomics_analytics.png",
+   "sha": "6029b712d0a9b0e14beb99ed6bb8328aac2cf8ac",
+   "size": 121356,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/6029b712d0a9b0e14beb99ed6bb8328aac2cf8ac"
+  },
+  {
+   "mode": "100644",
+   "path": "images/partners/dbm.png",
+   "sha": "bb328b06308282da713dd024c812c92bd4c87df0",
+   "size": 167385,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/bb328b06308282da713dd024c812c92bd4c87df0"
+  },
+  {
+   "mode": "040000",
+   "path": "images/partners/raw",
+   "sha": "3f8dba2299974d52af566c7a5e806139ae2c12bc",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/trees/3f8dba2299974d52af566c7a5e806139ae2c12bc"
+  },
+  {
+   "mode": "100644",
+   "path": "images/partners/raw/DSS.png",
+   "sha": "6a0ddbf0c958168ba9e689c8de273e9072572338",
+   "size": 113496,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/6a0ddbf0c958168ba9e689c8de273e9072572338"
+  },
+  {
+   "mode": "100644",
+   "path": "images/partners/raw/FMI-RGB-1.png",
+   "sha": "2c7e327b043c0a5e9d413ee524c414345b0da3a6",
+   "size": 53551,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/2c7e327b043c0a5e9d413ee524c414345b0da3a6"
+  },
+  {
+   "mode": "100644",
+   "path": "images/partners/raw/Physalia.png",
+   "sha": "372918d45f1ea30ffc29f445fc3399b7093e0a8b",
+   "size": 47510,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/372918d45f1ea30ffc29f445fc3399b7093e0a8b"
+  },
+  {
+   "mode": "100644",
+   "path": "images/partners/raw/RConsortium.png",
+   "sha": "1a5dff40a7e2bc8dd00865591a832bdd7df12a86",
+   "size": 14819,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/1a5dff40a7e2bc8dd00865591a832bdd7df12a86"
+  },
+  {
+   "mode": "100644",
+   "path": "images/partners/raw/bigomics_analytics.png",
+   "sha": "abd03cfe027492eaa8d98f35faf8f7b0cc7ceaaa",
+   "size": 10721,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/abd03cfe027492eaa8d98f35faf8f7b0cc7ceaaa"
+  },
+  {
+   "mode": "100644",
+   "path": "images/partners/raw/dbm.png",
+   "sha": "d4c24e212b62bdd4c238618a6410a0447610a3a5",
+   "size": 257670,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/d4c24e212b62bdd4c238618a6410a0447610a3a5"
+  },
+  {
+   "mode": "100644",
+   "path": "images/partners/raw/unibasel.png",
+   "sha": "73ff8d05010f6eed67de4b65fb4458460c6b883b",
+   "size": 161572,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/73ff8d05010f6eed67de4b65fb4458460c6b883b"
+  },
+  {
+   "mode": "100644",
+   "path": "images/partners/raw/uzh-logo-black.png",
+   "sha": "cba56055b1a6916cdc5d86a8d910adc46a0a368a",
+   "size": 71629,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/cba56055b1a6916cdc5d86a8d910adc46a0a368a"
+  },
+  {
+   "mode": "100644",
+   "path": "images/partners/unibasel.png",
+   "sha": "f618770e53561be3e8e1c2574e175be17eefdf00",
+   "size": 66844,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/f618770e53561be3e8e1c2574e175be17eefdf00"
+  },
+  {
+   "mode": "100644",
+   "path": "images/partners/uzh-logo-black.png",
+   "sha": "d719b9a94dc1b7093d0087a111c441022c7862a3",
+   "size": 52065,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/d719b9a94dc1b7093d0087a111c441022c7862a3"
+  },
+  {
+   "mode": "100644",
+   "path": "index.qmd",
+   "sha": "a6ec6ebcc32d9489aae06f7170f72ea87da2ffb9",
+   "size": 2767,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/a6ec6ebcc32d9489aae06f7170f72ea87da2ffb9"
+  },
+  {
+   "mode": "040000",
+   "path": "pages",
+   "sha": "c7d0a077bb6e4a4a9d5d46d23c0741fe415cbe53",
+   "type": "tree",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/trees/c7d0a077bb6e4a4a9d5d46d23c0741fe415cbe53"
+  },
+  {
+   "mode": "100644",
+   "path": "pages/code-of-conduct.qmd",
+   "sha": "3bc3f68d91e7db180e39d0c4fed9e028821bb123",
+   "size": 8739,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/3bc3f68d91e7db180e39d0c4fed9e028821bb123"
+  },
+  {
+   "mode": "100644",
+   "path": "pages/organizers.qmd",
+   "sha": "9ae1ba06fd96d427b95f09206470df4981235459",
+   "size": 170,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/9ae1ba06fd96d427b95f09206470df4981235459"
+  },
+  {
+   "mode": "100644",
+   "path": "pages/partners.qmd",
+   "sha": "fd6068c25901e64c5dc455ed510db2d1f2850b8c",
+   "size": 3049,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/fd6068c25901e64c5dc455ed510db2d1f2850b8c"
+  },
+  {
+   "mode": "100644",
+   "path": "pages/past-events.qmd",
+   "sha": "4850a91d430453549b5189b7b2d0ecbe6dfbab5c",
+   "size": 2422,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/4850a91d430453549b5189b7b2d0ecbe6dfbab5c"
+  },
+  {
+   "mode": "100644",
+   "path": "pages/schedule.qmd",
+   "sha": "23fa33b2fda8c054e289a157f3b84afa61937228",
+   "size": 436,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/23fa33b2fda8c054e289a157f3b84afa61937228"
+  },
+  {
+   "mode": "100644",
+   "path": "pages/speakers.qmd",
+   "sha": "f8255b82ce892b14587a8c169b7f2ac7ebe3f325",
+   "size": 5959,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/f8255b82ce892b14587a8c169b7f2ac7ebe3f325"
+  },
+  {
+   "mode": "100644",
+   "path": "styles.css",
+   "sha": "f87ad4a7407d229cffd3702a145d1a4cc7fa1975",
+   "size": 4115,
+   "type": "blob",
+   "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/blobs/f87ad4a7407d229cffd3702a145d1a4cc7fa1975"
+  }
+ ],
+ "truncated": false,
+ "url": "https://api.github.com/repos/Bioconductor/EuroBioC2027/git/trees/b92b95fe4df6d930ffac835e1132730bf2681bd7"
+}

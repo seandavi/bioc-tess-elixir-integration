@@ -1,0 +1,69 @@
+{
+ "sha": "c3d9d006eb569650ba5e626b9f25a32078f74feb",
+ "tree": [
+  {
+   "mode": "040000",
+   "path": ".github",
+   "sha": "e81e8e050cd4f3a4d008caa5005f17e401071c82",
+   "type": "tree",
+   "url": "https://api.github.com/repos/orchestraplatform/workshop-templates/git/trees/e81e8e050cd4f3a4d008caa5005f17e401071c82"
+  },
+  {
+   "mode": "040000",
+   "path": ".github/workflows",
+   "sha": "28a2447a42344201f4256dc78f776c3c573e0f87",
+   "type": "tree",
+   "url": "https://api.github.com/repos/orchestraplatform/workshop-templates/git/trees/28a2447a42344201f4256dc78f776c3c573e0f87"
+  },
+  {
+   "mode": "100644",
+   "path": ".github/workflows/validate.yml",
+   "sha": "6f26d067948db3a56a6a12e90ae4a793024b883e",
+   "size": 1540,
+   "type": "blob",
+   "url": "https://api.github.com/repos/orchestraplatform/workshop-templates/git/blobs/6f26d067948db3a56a6a12e90ae4a793024b883e"
+  },
+  {
+   "mode": "100644",
+   "path": "CODEOWNERS",
+   "sha": "4ff50cd6bab7f97a86062f2e826de418ee9b5bc3",
+   "size": 355,
+   "type": "blob",
+   "url": "https://api.github.com/repos/orchestraplatform/workshop-templates/git/blobs/4ff50cd6bab7f97a86062f2e826de418ee9b5bc3"
+  },
+  {
+   "mode": "100644",
+   "path": "README.md",
+   "sha": "2086cb8e0e9597ee4726275f81e3c34c6bce673e",
+   "size": 2520,
+   "type": "blob",
+   "url": "https://api.github.com/repos/orchestraplatform/workshop-templates/git/blobs/2086cb8e0e9597ee4726275f81e3c34c6bce673e"
+  },
+  {
+   "mode": "100644",
+   "path": "jupyter.yaml",
+   "sha": "2eed1e1a83bafb01ee1a2fc043716bb924290605",
+   "size": 622,
+   "type": "blob",
+   "url": "https://api.github.com/repos/orchestraplatform/workshop-templates/git/blobs/2eed1e1a83bafb01ee1a2fc043716bb924290605"
+  },
+  {
+   "mode": "100644",
+   "path": "rstudio.yaml",
+   "sha": "7e04adef2bdca50ad9d095e288cb0deb0181af89",
+   "size": 546,
+   "type": "blob",
+   "url": "https://api.github.com/repos/orchestraplatform/workshop-templates/git/blobs/7e04adef2bdca50ad9d095e288cb0deb0181af89"
+  },
+  {
+   "mode": "100644",
+   "path": "template.schema.json",
+   "sha": "5de0543558db57070a1f761f479ec9bf034db4d5",
+   "size": 5235,
+   "type": "blob",
+   "url": "https://api.github.com/repos/orchestraplatform/workshop-templates/git/blobs/5de0543558db57070a1f761f479ec9bf034db4d5"
+  }
+ ],
+ "truncated": false,
+ "url": "https://api.github.com/repos/orchestraplatform/workshop-templates/git/trees/c3d9d006eb569650ba5e626b9f25a32078f74feb"
+}
