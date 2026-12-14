@@ -1,0 +1,47 @@
+title: "Day 1 – June 23 (Mon.)"
+date: "2025-06-23" 
+
+rooms:
+  - id: grace
+    name: "Grace Auditorium"
+  - id: bush-auditorium
+    name: "Bush Auditorium"
+  - id: bush-fireplace
+    name: "Bush Fireplace"
+  - id: nicholls-biondi
+    name: "Nicholls Biondi"
+  - id: hawkins
+    name: "Hawkins"
+
+slots:
+  # 3:00 – 5:00  → Check-in in Grace only
+  - time: "3:00 – 5:00"
+    events:
+      grace:
+        type: session-checkin
+        title: "Check-in & Registration"
+        loc: ""
+
+  # 5:00 – 7:00  → Dinner across all rooms
+  - time: "5:00 – 7:00"
+    span: true
+    event:
+      type: session-dinner
+      title: "Dinner"
+      loc: ""
+
+  # 7:00 – 8:00  → Opening Ceremony in Grace
+  - time: "7:00 – 8:00"
+    events:
+      grace:
+        type: session-opening
+        title: "Opening Ceremony"
+        loc: ""
+
+  # 8:00 – 9:00  → GBCC2025 LIVE! in Grace
+  - time: "8:00 – 9:00"
+    events:
+      grace:
+        type: session-panel
+        title: "GBCC2025 LIVE!"
+        loc: ""

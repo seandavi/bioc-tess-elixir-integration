@@ -1,0 +1,1196 @@
+[
+ {
+  "name": "ARTNet2023.container",
+  "path": "generated/ARTNet2023.container",
+  "sha": "c90a76181f43f18ee1ae2683a3a74212e6331b4e",
+  "size": 35
+ },
+ {
+  "name": "Bioc2024scDiagnostics.container",
+  "path": "generated/Bioc2024scDiagnostics.container",
+  "sha": "22ea28c490850d4340078eca7435591fe61cebfd",
+  "size": 59
+ },
+ {
+  "name": "bamslicerbioc2024.Dockerfile",
+  "path": "generated/bamslicerbioc2024.Dockerfile",
+  "sha": "1c00381f47397e767494e92b4c86583ce3636cb4",
+  "size": 534
+ },
+ {
+  "name": "bamslicerbioc2024.container",
+  "path": "generated/bamslicerbioc2024.container",
+  "sha": "5b59d0d0c02de598dea2e71ac1c769d3f2766219",
+  "size": 61
+ },
+ {
+  "name": "banksy07252024.Dockerfile",
+  "path": "generated/banksy07252024.Dockerfile",
+  "sha": "fb4209e3d190c39545ea005ecb996ef4e5dd7487",
+  "size": 534
+ },
+ {
+  "name": "banksy07252024.container",
+  "path": "generated/banksy07252024.container",
+  "sha": "b1b0fafa5b3530e4119e7ea5c98292b38fb1a944",
+  "size": 61
+ },
+ {
+  "name": "bbcc2023.container",
+  "path": "generated/bbcc2023.container",
+  "sha": "9b1e92d13e71974d5281340832028124283fb9af",
+  "size": 36
+ },
+ {
+  "name": "bioc2023cytoverse.container",
+  "path": "generated/bioc2023cytoverse.container",
+  "sha": "7b7aeec2b763e297b1735773702221d14e700e6e",
+  "size": 46
+ },
+ {
+  "name": "bioc2023demuxsnp.container",
+  "path": "generated/bioc2023demuxsnp.container",
+  "sha": "8a3128c4d06f7bed2eb6c18721bb2bd3675a4de5",
+  "size": 51
+ },
+ {
+  "name": "bioc2023isoformic.Dockerfile",
+  "path": "generated/bioc2023isoformic.Dockerfile",
+  "sha": "5be645a28606e2077c3a4522691ff6981d078412",
+  "size": 1542
+ },
+ {
+  "name": "bioc2023isoformic.container",
+  "path": "generated/bioc2023isoformic.container",
+  "sha": "d6f2db6fd495a63bd35a0c148cec0d84085c7ccd",
+  "size": 58
+ },
+ {
+  "name": "bioc2023mariner.container",
+  "path": "generated/bioc2023mariner.container",
+  "sha": "c2659a30a0977ccc88cc60cd352a864f6cc5a096",
+  "size": 42
+ },
+ {
+  "name": "bioc2023multiassay.container",
+  "path": "generated/bioc2023multiassay.container",
+  "sha": "4dbb6b0b76ae0c4a34a2d8a664331b8b895da40d",
+  "size": 42
+ },
+ {
+  "name": "bioc2023parallelcompyting.container",
+  "path": "generated/bioc2023parallelcompyting.container",
+  "sha": "37ebdb889b884a80ba6c5e4f8c7690dbf215f7cd",
+  "size": 55
+ },
+ {
+  "name": "bioc2023pdscmerge.Dockerfile",
+  "path": "generated/bioc2023pdscmerge.Dockerfile",
+  "sha": "cdce1f4e3a778e750bb273e83ff4264ad86db63b",
+  "size": 1015
+ },
+ {
+  "name": "bioc2023pdscmerge.container",
+  "path": "generated/bioc2023pdscmerge.container",
+  "sha": "0750b36ae1e0b871c8c430554a4ec2c7de50070e",
+  "size": 58
+ },
+ {
+  "name": "bioc2023pdscrnaseqapp.Dockerfile",
+  "path": "generated/bioc2023pdscrnaseqapp.Dockerfile",
+  "sha": "678385ae72f7dd2ae8f9d2ec05a49e384c6733b6",
+  "size": 538
+ },
+ {
+  "name": "bioc2023pdscrnaseqapp.container",
+  "path": "generated/bioc2023pdscrnaseqapp.container",
+  "sha": "e32ae39d49425ff60ccda9fb3bfcd0fa156e5cf0",
+  "size": 58
+ },
+ {
+  "name": "bioc2023pyinterop.container",
+  "path": "generated/bioc2023pyinterop.container",
+  "sha": "ac9a12258b5bd2cbf035045863c34fcfe994d196",
+  "size": 36
+ },
+ {
+  "name": "bioc2023qsvar.container",
+  "path": "generated/bioc2023qsvar.container",
+  "sha": "9bf971332424204a423995518f97bf1e896f44a1",
+  "size": 31
+ },
+ {
+  "name": "bioc2023rcwl.container",
+  "path": "generated/bioc2023rcwl.container",
+  "sha": "2f5ca1236f1c48ec5ea9d92f42823f457421b616",
+  "size": 38
+ },
+ {
+  "name": "bioc2023speaqeasy.Dockerfile",
+  "path": "generated/bioc2023speaqeasy.Dockerfile",
+  "sha": "f76ac3d6036e31175220ad6250d2c3dd7f884b2a",
+  "size": 1031
+ },
+ {
+  "name": "bioc2023speaqeasy.container",
+  "path": "generated/bioc2023speaqeasy.container",
+  "sha": "001c1f19373a2919ccca6e2cb9fbf8fa389b25c4",
+  "size": 58
+ },
+ {
+  "name": "bioc2023statial.container",
+  "path": "generated/bioc2023statial.container",
+  "sha": "07c7efcbeb71b6fef5bbf37164325a5dc37e02bc",
+  "size": 42
+ },
+ {
+  "name": "bioc2023tidysce.Dockerfile",
+  "path": "generated/bioc2023tidysce.Dockerfile",
+  "sha": "b560100328d27389e6a6f43148083fd618083e0c",
+  "size": 538
+ },
+ {
+  "name": "bioc2023tidysce.container",
+  "path": "generated/bioc2023tidysce.container",
+  "sha": "11b365fc68754e1c7655f5ab0981fd013b5cbe07",
+  "size": 58
+ },
+ {
+  "name": "bioc2023voyager.container",
+  "path": "generated/bioc2023voyager.container",
+  "sha": "29edf0eab293a1837cd48bcef81f2da8fdb34e73",
+  "size": 43
+ },
+ {
+  "name": "bioc2024bamSliceR.Dockerfile",
+  "path": "generated/bioc2024bamSliceR.Dockerfile",
+  "sha": "1c00381f47397e767494e92b4c86583ce3636cb4",
+  "size": 534
+ },
+ {
+  "name": "bioc2024bamSliceR.container",
+  "path": "generated/bioc2024bamSliceR.container",
+  "sha": "5b59d0d0c02de598dea2e71ac1c769d3f2766219",
+  "size": 61
+ },
+ {
+  "name": "bioc2024diffmeth.container",
+  "path": "generated/bioc2024diffmeth.container",
+  "sha": "3741790fe7ef6dd0f621fc088204a9ce4aeebf95",
+  "size": 56
+ },
+ {
+  "name": "bioc2024tidyworkshop.container",
+  "path": "generated/bioc2024tidyworkshop.container",
+  "sha": "c20914dd63c2dd208fd338a6aaa8bc10bc07c614",
+  "size": 43
+ },
+ {
+  "name": "biocasia2023rnaseqcarpentries.Dockerfile",
+  "path": "generated/biocasia2023rnaseqcarpentries.Dockerfile",
+  "sha": "262da6d25a2adda90b85e4681fdbfb76a64b1ac6",
+  "size": 592
+ },
+ {
+  "name": "biocasia2023rnaseqcarpentries.container",
+  "path": "generated/biocasia2023rnaseqcarpentries.container",
+  "sha": "103ad77661a131e67741c95ebed0653421641f23",
+  "size": 59
+ },
+ {
+  "name": "biocasia2024diffmeth.container",
+  "path": "generated/biocasia2024diffmeth.container",
+  "sha": "3741790fe7ef6dd0f621fc088204a9ce4aeebf95",
+  "size": 56
+ },
+ {
+  "name": "biocasia2024flames.container",
+  "path": "generated/biocasia2024flames.container",
+  "sha": "8a00d92c660c84b1d19e0a424850231472deb2a2",
+  "size": 38
+ },
+ {
+  "name": "biocasia2024scdney.container",
+  "path": "generated/biocasia2024scdney.container",
+  "sha": "865277b22a2668c53adfa60b70474b471b9c02e2",
+  "size": 52
+ },
+ {
+  "name": "biocasia2024spatial.container",
+  "path": "generated/biocasia2024spatial.container",
+  "sha": "1e37ca90026bf9cec1125dbfa300ea42d9ea357c",
+  "size": 47
+ },
+ {
+  "name": "biocasia2024wsir.container",
+  "path": "generated/biocasia2024wsir.container",
+  "sha": "3b1896b53b41b6a6f78f2e21e280aa9caa0ec169",
+  "size": 45
+ },
+ {
+  "name": "biocintro317.Dockerfile",
+  "path": "generated/biocintro317.Dockerfile",
+  "sha": "a712133644f478c6661781e5cb8b0c9548273994",
+  "size": 542
+ },
+ {
+  "name": "biocintro317.container",
+  "path": "generated/biocintro317.container",
+  "sha": "4d1d80551c814ea35b88ee91fb618797f32cd6e3",
+  "size": 58
+ },
+ {
+  "name": "biocproject317.Dockerfile",
+  "path": "generated/biocproject317.Dockerfile",
+  "sha": "cb87f630f1b1b86ee374d5df9686ac2f58ed2f5a",
+  "size": 548
+ },
+ {
+  "name": "biocproject317.container",
+  "path": "generated/biocproject317.container",
+  "sha": "9f7dac0b7284329309be7b42ee96e18c6456f669",
+  "size": 58
+ },
+ {
+  "name": "biocrstudio318.Dockerfile",
+  "path": "generated/biocrstudio318.Dockerfile",
+  "sha": "bbc1fbbc21b2251539a6f90dc5bfc623efe2b4c4",
+  "size": 547
+ },
+ {
+  "name": "biocrstudio318.container",
+  "path": "generated/biocrstudio318.container",
+  "sha": "c3f1c9f6fff0a4848363badeb2753b1af578fc9a",
+  "size": 59
+ },
+ {
+  "name": "biocrstudio319.container",
+  "path": "generated/biocrstudio319.container",
+  "sha": "89a18e95df4e49718e0599807068f804a6eb4e52",
+  "size": 39
+ },
+ {
+  "name": "biocrstudio320.container",
+  "path": "generated/biocrstudio320.container",
+  "sha": "0eb20657d38a53ce5f4ca99cc51344a7d9a03a85",
+  "size": 39
+ },
+ {
+  "name": "biocrstudio321.container",
+  "path": "generated/biocrstudio321.container",
+  "sha": "625199addefe9e055ff43dacc4a63308275a9789",
+  "size": 47
+ },
+ {
+  "name": "biocrstudio322.container",
+  "path": "generated/biocrstudio322.container",
+  "sha": "77cd2d4ac568336e0b87e04e8ef7f141358831a1",
+  "size": 47
+ },
+ {
+  "name": "biocrstudio323.container",
+  "path": "generated/biocrstudio323.container",
+  "sha": "5f15fe4bec6983be95dc362130064545c962f76b",
+  "size": 47
+ },
+ {
+  "name": "cbrcvoyagermar2024.container",
+  "path": "generated/cbrcvoyagermar2024.container",
+  "sha": "317f4828308ed5deee0509916236922ac743bc29",
+  "size": 44
+ },
+ {
+  "name": "cdnmws1.container",
+  "path": "generated/cdnmws1.container",
+  "sha": "ad706997f5da7673f28d13cf8d829a7a609db680",
+  "size": 32
+ },
+ {
+  "name": "compgenomicsbioc2022.Dockerfile",
+  "path": "generated/compgenomicsbioc2022.Dockerfile",
+  "sha": "3930b0604420a4b788b77edab317cc2a52ed1ed3",
+  "size": 1565
+ },
+ {
+  "name": "compgenomicsbioc2022.container",
+  "path": "generated/compgenomicsbioc2022.container",
+  "sha": "b897f08292c7e2b064520c34ef70f99bbd0bff68",
+  "size": 59
+ },
+ {
+  "name": "curatedmetabonaut.container",
+  "path": "generated/curatedmetabonaut.container",
+  "sha": "48bb163d340e127cd43fee45431f626899003b9d",
+  "size": 39
+ },
+ {
+  "name": "epidimforbioinf22.Dockerfile",
+  "path": "generated/epidimforbioinf22.Dockerfile",
+  "sha": "18521a39cacb9cc7424ce21c6b511ce8ee8df83b",
+  "size": 484
+ },
+ {
+  "name": "epidimforbioinf22.container",
+  "path": "generated/epidimforbioinf22.container",
+  "sha": "7aa53afe23c2fdef66ad9fcf21bc00aaf2da4206",
+  "size": 59
+ },
+ {
+  "name": "eurobioc2023cytopipeline.container",
+  "path": "generated/eurobioc2023cytopipeline.container",
+  "sha": "343bc4b7ad6d9c2ea9515772e536c200a0cf8d75",
+  "size": 46
+ },
+ {
+  "name": "eurobioc2023iseeing.container",
+  "path": "generated/eurobioc2023iseeing.container",
+  "sha": "92374b4a297e82ee0c7004fa75a42a5b5077f4ab",
+  "size": 41
+ },
+ {
+  "name": "eurobioc2023mia.Dockerfile",
+  "path": "generated/eurobioc2023mia.Dockerfile",
+  "sha": "025fc974a3f4bb451d55d83826f03c49d2caed2a",
+  "size": 1660
+ },
+ {
+  "name": "eurobioc2023mia.container",
+  "path": "generated/eurobioc2023mia.container",
+  "sha": "b835ef1f1dd1bffc0b49d7fe8205b4dd3dcef610",
+  "size": 59
+ },
+ {
+  "name": "eurobioc2023multiassay.container",
+  "path": "generated/eurobioc2023multiassay.container",
+  "sha": "5c399fd34369adc459988a6a5e5eca621dc707db",
+  "size": 35
+ },
+ {
+  "name": "eurobioc2023rworkflows.Dockerfile",
+  "path": "generated/eurobioc2023rworkflows.Dockerfile",
+  "sha": "0992f7286b97455c6ac0c74a237fafd4deeb147d",
+  "size": 1059
+ },
+ {
+  "name": "eurobioc2023rworkflows.container",
+  "path": "generated/eurobioc2023rworkflows.container",
+  "sha": "8e3b507e0eafdd202d323ab9d6ad2d7e84b5e75e",
+  "size": 59
+ },
+ {
+  "name": "eurobioc2023sager.Dockerfile",
+  "path": "generated/eurobioc2023sager.Dockerfile",
+  "sha": "723b61374f763015d9fe46d67134fdf752469e31",
+  "size": 1198
+ },
+ {
+  "name": "eurobioc2023sager.container",
+  "path": "generated/eurobioc2023sager.container",
+  "sha": "b94fa4c24e44d4ab08c77993a7b8e4e84344aa7e",
+  "size": 59
+ },
+ {
+  "name": "eurobioc2023spectra.container",
+  "path": "generated/eurobioc2023spectra.container",
+  "sha": "6b1fa597335217c27369601ec0bee367331eeca1",
+  "size": 34
+ },
+ {
+  "name": "eurobioc2024isee.Dockerfile",
+  "path": "generated/eurobioc2024isee.Dockerfile",
+  "sha": "ac51b3e39901eafa548c9f87cffddd4c73415173",
+  "size": 606
+ },
+ {
+  "name": "eurobioc2024isee.container",
+  "path": "generated/eurobioc2024isee.container",
+  "sha": "4f69f31e9ec32702249c6d7242219530c619ae05",
+  "size": 41
+ },
+ {
+  "name": "eurobioc2024miademo.container",
+  "path": "generated/eurobioc2024miademo.container",
+  "sha": "68758662bb2a4687b9e11b01b230c0126cdb2a6d",
+  "size": 46
+ },
+ {
+  "name": "eurobioc2025isee.container",
+  "path": "generated/eurobioc2025isee.container",
+  "sha": "e839dbc4d74353fe17f66b425ebbfda20e19a78e",
+  "size": 45
+ },
+ {
+  "name": "eurobioc2025msqrob2.container",
+  "path": "generated/eurobioc2025msqrob2.container",
+  "sha": "41c5bd75c0a7295d1f43498a26781ab22f9a3800",
+  "size": 59
+ },
+ {
+  "name": "eurobioc2025omatutorial.container",
+  "path": "generated/eurobioc2025omatutorial.container",
+  "sha": "fae7a30a06cdb2b01f04bcae1e020a8137618e90",
+  "size": 39
+ },
+ {
+  "name": "eurobioc2025osta.container",
+  "path": "generated/eurobioc2025osta.container",
+  "sha": "b99071e83dba679a6a4ee058d5d33a291c58436b",
+  "size": 51
+ },
+ {
+  "name": "eurobioc2025ostanew.container",
+  "path": "generated/eurobioc2025ostanew.container",
+  "sha": "b036213e458b0e070b09d06e866b51077ed4de18",
+  "size": 49
+ },
+ {
+  "name": "eurobioc2025workshopdemo.container",
+  "path": "generated/eurobioc2025workshopdemo.container",
+  "sha": "fae7a30a06cdb2b01f04bcae1e020a8137618e90",
+  "size": 39
+ },
+ {
+  "name": "flamesbioc2024.container",
+  "path": "generated/flamesbioc2024.container",
+  "sha": "cc697d11353b41d4552f4130c8663b948cd2b841",
+  "size": 39
+ },
+ {
+  "name": "fluentgenomics317.Dockerfile",
+  "path": "generated/fluentgenomics317.Dockerfile",
+  "sha": "5ee11edfc3d589a2add66ba9c2fe3c994172fa74",
+  "size": 902
+ },
+ {
+  "name": "fluentgenomics317.container",
+  "path": "generated/fluentgenomics317.container",
+  "sha": "aa487e5cc939c16814fce526f489152ea2985b38",
+  "size": 59
+ },
+ {
+  "name": "gbcc2025inference.container",
+  "path": "generated/gbcc2025inference.container",
+  "sha": "cc3926ec833504801f221b7e85c61a87576da4b4",
+  "size": 36
+ },
+ {
+  "name": "gbcc2025omatutorial.container",
+  "path": "generated/gbcc2025omatutorial.container",
+  "sha": "fae7a30a06cdb2b01f04bcae1e020a8137618e90",
+  "size": 39
+ },
+ {
+  "name": "gbcc2025spatialworkshop.container",
+  "path": "generated/gbcc2025spatialworkshop.container",
+  "sha": "c4c005951efd4fceaa7d89481253304a61d2d394",
+  "size": 52
+ },
+ {
+  "name": "geomxan318.container",
+  "path": "generated/geomxan318.container",
+  "sha": "50fd60222cde8adf849567e48020f633d086d72d",
+  "size": 48
+ },
+ {
+  "name": "iscb2023angen.container",
+  "path": "generated/iscb2023angen.container",
+  "sha": "c81d23aafdacc974445bb4d0148c242f21d43dd9",
+  "size": 34
+ },
+ {
+  "name": "iseeworkshop2020.Dockerfile",
+  "path": "generated/iseeworkshop2020.Dockerfile",
+  "sha": "fd50304270757b5d9f6ebc865dbc0ec687093de7",
+  "size": 991
+ },
+ {
+  "name": "iseeworkshop2020.container",
+  "path": "generated/iseeworkshop2020.container",
+  "sha": "21cb8665d2644a63d744fadaa5901f74070e5abf",
+  "size": 58
+ },
+ {
+  "name": "mig2025spatial.Dockerfile",
+  "path": "generated/mig2025spatial.Dockerfile",
+  "sha": "a8f802c2084fd0fae6cc8e18576d76689c9b2d16",
+  "size": 1120
+ },
+ {
+  "name": "mig2025spatial.container",
+  "path": "generated/mig2025spatial.container",
+  "sha": "d9e45349608ed089239f2e8ce38a49b9ee5e42cf",
+  "size": 59
+ },
+ {
+  "name": "mungesumstats2023.Dockerfile",
+  "path": "generated/mungesumstats2023.Dockerfile",
+  "sha": "b3358d800794bd45bbdb661f543b112df9ea2d2b",
+  "size": 1551
+ },
+ {
+  "name": "mungesumstats2023.container",
+  "path": "generated/mungesumstats2023.container",
+  "sha": "37954c7e9be8c018f5370a478ca9a1b21551a3e2",
+  "size": 58
+ },
+ {
+  "name": "nanostringsoo2023.container",
+  "path": "generated/nanostringsoo2023.container",
+  "sha": "c34383d6fb2768a91688c504895302fd7f96c963",
+  "size": 42
+ },
+ {
+  "name": "oscaismb2023.container",
+  "path": "generated/oscaismb2023.container",
+  "sha": "2a555953f6642dc7cd6f54cdcacdaecb60162b29",
+  "size": 38
+ },
+ {
+  "name": "phantasusbioc2024.container",
+  "path": "generated/phantasusbioc2024.container",
+  "sha": "39d0b628013020d8c098e102f326f21957815d51",
+  "size": 40
+ },
+ {
+  "name": "ranseq123317.Dockerfile",
+  "path": "generated/ranseq123317.Dockerfile",
+  "sha": "61282ba73ec7a00f1b4953f1ee4a4decc9011671",
+  "size": 887
+ },
+ {
+  "name": "ranseq123317.container",
+  "path": "generated/ranseq123317.container",
+  "sha": "165e535660b894c62f20a735557304abad5a2000",
+  "size": 59
+ },
+ {
+  "name": "rformassspectrometry317.Dockerfile",
+  "path": "generated/rformassspectrometry317.Dockerfile",
+  "sha": "da4e8e2d4e937da13b5eabd63e16adb0b93ea91b",
+  "size": 792
+ },
+ {
+  "name": "rformassspectrometry317.container",
+  "path": "generated/rformassspectrometry317.container",
+  "sha": "11203f659081984047bc75f5ca2cf439e24ec320",
+  "size": 59
+ },
+ {
+  "name": "rnaseqcarpentries317.Dockerfile",
+  "path": "generated/rnaseqcarpentries317.Dockerfile",
+  "sha": "b95d43dcaa6c52780b27754ec37414de23c4d9a1",
+  "size": 452
+ },
+ {
+  "name": "rnaseqcarpentries317.container",
+  "path": "generated/rnaseqcarpentries317.container",
+  "sha": "103ad77661a131e67741c95ebed0653421641f23",
+  "size": 59
+ },
+ {
+  "name": "rnaseqgenedgerql317.Dockerfile",
+  "path": "generated/rnaseqgenedgerql317.Dockerfile",
+  "sha": "8eac3ab0487609570feccc402e9fff760895bebc",
+  "size": 903
+ },
+ {
+  "name": "rnaseqgenedgerql317.container",
+  "path": "generated/rnaseqgenedgerql317.container",
+  "sha": "465ff8fd3080a84f13442c8eb71e07f6ac31c7e2",
+  "size": 59
+ },
+ {
+  "name": "rstudio317.container",
+  "path": "generated/rstudio317.container",
+  "sha": "55dd556a8d40d750ffefee150bbaba4c95c537a7",
+  "size": 39
+ },
+ {
+  "name": "scdiagnosticsbioc2024.container",
+  "path": "generated/scdiagnosticsbioc2024.container",
+  "sha": "22ea28c490850d4340078eca7435591fe61cebfd",
+  "size": 59
+ },
+ {
+  "name": "scdneyspatialabacbs2023.container",
+  "path": "generated/scdneyspatialabacbs2023.container",
+  "sha": "c733928ec8214fb50bf84793455741e48f21ac14",
+  "size": 40
+ },
+ {
+  "name": "scigdbioc2024.container",
+  "path": "generated/scigdbioc2024.container",
+  "sha": "c1329d5b3a416575927773e3260ffe85baaf23a7",
+  "size": 54
+ },
+ {
+  "name": "sfebioc2024.container",
+  "path": "generated/sfebioc2024.container",
+  "sha": "ed392ed52f4a499d8ca65d144c04769bdff8d0ec",
+  "size": 43
+ },
+ {
+  "name": "singscoreamlmutations317.Dockerfile",
+  "path": "generated/singscoreamlmutations317.Dockerfile",
+  "sha": "e8676d589a61b8758fb5fcaa56935d676aa931a6",
+  "size": 732
+ },
+ {
+  "name": "singscoreamlmutations317.container",
+  "path": "generated/singscoreamlmutations317.container",
+  "sha": "01ff2a38670039609eb8ba4f8dc791c65ec9483f",
+  "size": 59
+ },
+ {
+  "name": "standmonash2023.Dockerfile",
+  "path": "generated/standmonash2023.Dockerfile",
+  "sha": "00d03d2b70f0a6d7652bf50c81726604d669bbb9",
+  "size": 1216
+ },
+ {
+  "name": "standmonash2023.container",
+  "path": "generated/standmonash2023.container",
+  "sha": "5b2bff11ca7df365f70ea5421f5664737b039842",
+  "size": 59
+ },
+ {
+  "name": "tidybioc2022.Dockerfile",
+  "path": "generated/tidybioc2022.Dockerfile",
+  "sha": "ed98a2c3a1ce23dc8d75ca264088bf879e8b4533",
+  "size": 507
+ },
+ {
+  "name": "tidybioc2022.container",
+  "path": "generated/tidybioc2022.container",
+  "sha": "107c81809eb53a9133395414cca4a0ea81d14846",
+  "size": 59
+ },
+ {
+  "name": "vjcontobioc2024.container",
+  "path": "generated/vjcontobioc2024.container",
+  "sha": "ef5bfc82e9d58b4c49e588a39ba58788bea97f41",
+  "size": 33
+ },
+ {
+  "name": "workshop-toolconf-values.yaml",
+  "path": "generated/workshop-toolconf-values.yaml",
+  "sha": "dea0c435d17a2619447f506dce95b768865549cf",
+  "size": 16682
+ },
+ {
+  "name": "workshop-values-ARTNet2023.yaml",
+  "path": "generated/workshop-values-ARTNet2023.yaml",
+  "sha": "38ecf7de3a15b67f78c96d41adde5a10bb440b75",
+  "size": 2259
+ },
+ {
+  "name": "workshop-values-Bioc2024scDiagnostics.yaml",
+  "path": "generated/workshop-values-Bioc2024scDiagnostics.yaml",
+  "sha": "8a62a9f0fe849f6da7bbb20542844ddcfcfa39f6",
+  "size": 2580
+ },
+ {
+  "name": "workshop-values-bamslicerbioc2024.yaml",
+  "path": "generated/workshop-values-bamslicerbioc2024.yaml",
+  "sha": "8ca6cbe70b880309cae042f04bc87ef60d552de6",
+  "size": 2484
+ },
+ {
+  "name": "workshop-values-banksy07252024.yaml",
+  "path": "generated/workshop-values-banksy07252024.yaml",
+  "sha": "4ef5dc9a28470cb2683cffbb371e36b3b7823e10",
+  "size": 2435
+ },
+ {
+  "name": "workshop-values-bbcc2023.yaml",
+  "path": "generated/workshop-values-bbcc2023.yaml",
+  "sha": "3ee811e47cf4e25d9937bae08b28d395c776b5d6",
+  "size": 2410
+ },
+ {
+  "name": "workshop-values-bioc2023cytoverse.yaml",
+  "path": "generated/workshop-values-bioc2023cytoverse.yaml",
+  "sha": "f7774bdb45c155e7c67d545421b8aa629e842288",
+  "size": 2348
+ },
+ {
+  "name": "workshop-values-bioc2023demuxsnp.yaml",
+  "path": "generated/workshop-values-bioc2023demuxsnp.yaml",
+  "sha": "b5e7005782c5c774b01890b1a6999978cf820652",
+  "size": 2593
+ },
+ {
+  "name": "workshop-values-bioc2023isoformic.yaml",
+  "path": "generated/workshop-values-bioc2023isoformic.yaml",
+  "sha": "bcbef47b2028793b53a575c2b24e906d746fd952",
+  "size": 2386
+ },
+ {
+  "name": "workshop-values-bioc2023mariner.yaml",
+  "path": "generated/workshop-values-bioc2023mariner.yaml",
+  "sha": "6ec9158df367b6ebf10dfb7316136c03319252ef",
+  "size": 2358
+ },
+ {
+  "name": "workshop-values-bioc2023multiassay.yaml",
+  "path": "generated/workshop-values-bioc2023multiassay.yaml",
+  "sha": "0e7c4c1f2675cbb98996832652eb504efb9e7dde",
+  "size": 2511
+ },
+ {
+  "name": "workshop-values-bioc2023parallelcompyting.yaml",
+  "path": "generated/workshop-values-bioc2023parallelcompyting.yaml",
+  "sha": "73e3ac91fd14ec8b7224ee7ec40b8b1613914e32",
+  "size": 2390
+ },
+ {
+  "name": "workshop-values-bioc2023pdscmerge.yaml",
+  "path": "generated/workshop-values-bioc2023pdscmerge.yaml",
+  "sha": "9447ffd1a89b267a84e5bcd629881ec5cc6d53dc",
+  "size": 2375
+ },
+ {
+  "name": "workshop-values-bioc2023pdscrnaseqapp.yaml",
+  "path": "generated/workshop-values-bioc2023pdscrnaseqapp.yaml",
+  "sha": "f83609404d1e58ca057dd60022a81d4132b18104",
+  "size": 2435
+ },
+ {
+  "name": "workshop-values-bioc2023pyinterop.yaml",
+  "path": "generated/workshop-values-bioc2023pyinterop.yaml",
+  "sha": "6548ebcd7ab0af25328b0a98f822ab840012f629",
+  "size": 2405
+ },
+ {
+  "name": "workshop-values-bioc2023qsvar.yaml",
+  "path": "generated/workshop-values-bioc2023qsvar.yaml",
+  "sha": "aae4c8d31d9e5595ae6dc4ae285732693fe890ef",
+  "size": 2380
+ },
+ {
+  "name": "workshop-values-bioc2023rcwl.yaml",
+  "path": "generated/workshop-values-bioc2023rcwl.yaml",
+  "sha": "3cf92be535febd5ab820fa19fed4f8adec61da9c",
+  "size": 2440
+ },
+ {
+  "name": "workshop-values-bioc2023speaqeasy.yaml",
+  "path": "generated/workshop-values-bioc2023speaqeasy.yaml",
+  "sha": "5c3e654ecbd8f3c8d5429fbd2434a133add7dc76",
+  "size": 2536
+ },
+ {
+  "name": "workshop-values-bioc2023statial.yaml",
+  "path": "generated/workshop-values-bioc2023statial.yaml",
+  "sha": "568d988cd614def6ab2c81a4f7effca515ba55fb",
+  "size": 2469
+ },
+ {
+  "name": "workshop-values-bioc2023tidysce.yaml",
+  "path": "generated/workshop-values-bioc2023tidysce.yaml",
+  "sha": "c29fcd6249c20a3b414398f4979ff344b907945c",
+  "size": 2493
+ },
+ {
+  "name": "workshop-values-bioc2023voyager.yaml",
+  "path": "generated/workshop-values-bioc2023voyager.yaml",
+  "sha": "c9f82847c731a1174f048bff97b99522be985896",
+  "size": 2354
+ },
+ {
+  "name": "workshop-values-bioc2024bamSliceR.yaml",
+  "path": "generated/workshop-values-bioc2024bamSliceR.yaml",
+  "sha": "2d073319f560e52eaad12fbef5f993a84e9c94b6",
+  "size": 2484
+ },
+ {
+  "name": "workshop-values-bioc2024diffmeth.yaml",
+  "path": "generated/workshop-values-bioc2024diffmeth.yaml",
+  "sha": "bee74e77818095c02797c75f69c5a571d51683a1",
+  "size": 2460
+ },
+ {
+  "name": "workshop-values-bioc2024tidyworkshop.yaml",
+  "path": "generated/workshop-values-bioc2024tidyworkshop.yaml",
+  "sha": "86f35a32de7565df52bb2e46f5543971148d47e5",
+  "size": 2631
+ },
+ {
+  "name": "workshop-values-biocasia2023rnaseqcarpentries.yaml",
+  "path": "generated/workshop-values-biocasia2023rnaseqcarpentries.yaml",
+  "sha": "fa5e3899012948b81b3f451fbfe165d478454f46",
+  "size": 2065
+ },
+ {
+  "name": "workshop-values-biocasia2024diffmeth.yaml",
+  "path": "generated/workshop-values-biocasia2024diffmeth.yaml",
+  "sha": "fe02205feac0c4639e564441eb7f12b627ff1e24",
+  "size": 2541
+ },
+ {
+  "name": "workshop-values-biocasia2024flames.yaml",
+  "path": "generated/workshop-values-biocasia2024flames.yaml",
+  "sha": "5d043de39add1d38be233dcf8b96a13207521851",
+  "size": 2492
+ },
+ {
+  "name": "workshop-values-biocasia2024scdney.yaml",
+  "path": "generated/workshop-values-biocasia2024scdney.yaml",
+  "sha": "5bb713971456690f6b1669e05ad1ddfeca5c5054",
+  "size": 2498
+ },
+ {
+  "name": "workshop-values-biocasia2024spatial.yaml",
+  "path": "generated/workshop-values-biocasia2024spatial.yaml",
+  "sha": "c1b84153cece1e3904d900f101d966a316a65bf9",
+  "size": 2516
+ },
+ {
+  "name": "workshop-values-biocasia2024wsir.yaml",
+  "path": "generated/workshop-values-biocasia2024wsir.yaml",
+  "sha": "4f67c534127a8351874d0e8b0e38fdbd0a5aeaa2",
+  "size": 2159
+ },
+ {
+  "name": "workshop-values-biocintro317.yaml",
+  "path": "generated/workshop-values-biocintro317.yaml",
+  "sha": "e055c7b54941ba19527a4261a995e168b9409e5d",
+  "size": 2436
+ },
+ {
+  "name": "workshop-values-biocproject317.yaml",
+  "path": "generated/workshop-values-biocproject317.yaml",
+  "sha": "3895a09de7c9e78d670e5bc0e9e8a54e9813637e",
+  "size": 2474
+ },
+ {
+  "name": "workshop-values-biocrstudio318.yaml",
+  "path": "generated/workshop-values-biocrstudio318.yaml",
+  "sha": "c535eedf6f02f07cc6e5b5cf278d63bb4f89b260",
+  "size": 2092
+ },
+ {
+  "name": "workshop-values-biocrstudio319.yaml",
+  "path": "generated/workshop-values-biocrstudio319.yaml",
+  "sha": "7b9a250ec2d8b9aae99f8d0a2ec610754351a55f",
+  "size": 2072
+ },
+ {
+  "name": "workshop-values-biocrstudio320.yaml",
+  "path": "generated/workshop-values-biocrstudio320.yaml",
+  "sha": "56a97a9278b71086210421e6cfc3e4043421ed4b",
+  "size": 2072
+ },
+ {
+  "name": "workshop-values-biocrstudio321.yaml",
+  "path": "generated/workshop-values-biocrstudio321.yaml",
+  "sha": "1a29bc6000bbc72e06493b887288dd318034f47c",
+  "size": 2081
+ },
+ {
+  "name": "workshop-values-biocrstudio322.yaml",
+  "path": "generated/workshop-values-biocrstudio322.yaml",
+  "sha": "da1386ab4008b372925c79d5ade7022121d3a197",
+  "size": 2079
+ },
+ {
+  "name": "workshop-values-biocrstudio323.yaml",
+  "path": "generated/workshop-values-biocrstudio323.yaml",
+  "sha": "8148f94bd5b4647c5d93221b04db9f79502c3590",
+  "size": 2079
+ },
+ {
+  "name": "workshop-values-cbrcvoyagermar2024.yaml",
+  "path": "generated/workshop-values-cbrcvoyagermar2024.yaml",
+  "sha": "a4a98d4f1d2155b8739f929e662afc440fff1302",
+  "size": 2503
+ },
+ {
+  "name": "workshop-values-cdnmws1.yaml",
+  "path": "generated/workshop-values-cdnmws1.yaml",
+  "sha": "b18cf18c2ee0ad6a73aae7f4cdc7f22725a97b34",
+  "size": 2503
+ },
+ {
+  "name": "workshop-values-compgenomicsbioc2022.yaml",
+  "path": "generated/workshop-values-compgenomicsbioc2022.yaml",
+  "sha": "521ccf2ddd39baa46666b1178c249121e1c75de5",
+  "size": 2817
+ },
+ {
+  "name": "workshop-values-curatedmetabonaut.yaml",
+  "path": "generated/workshop-values-curatedmetabonaut.yaml",
+  "sha": "29478e13d094937424afbf815b58470805c918a6",
+  "size": 2524
+ },
+ {
+  "name": "workshop-values-epidimforbioinf22.yaml",
+  "path": "generated/workshop-values-epidimforbioinf22.yaml",
+  "sha": "6e1596993341004c26441b8f72062e3cc41c2066",
+  "size": 2837
+ },
+ {
+  "name": "workshop-values-eurobioc2023cytopipeline.yaml",
+  "path": "generated/workshop-values-eurobioc2023cytopipeline.yaml",
+  "sha": "62c795302717a5e4f53919c3f39c5a3d7bf5e410",
+  "size": 2514
+ },
+ {
+  "name": "workshop-values-eurobioc2023iseeing.yaml",
+  "path": "generated/workshop-values-eurobioc2023iseeing.yaml",
+  "sha": "5bdd29854e709bbf63f61d6a2c55fab1dc194643",
+  "size": 2462
+ },
+ {
+  "name": "workshop-values-eurobioc2023mia.yaml",
+  "path": "generated/workshop-values-eurobioc2023mia.yaml",
+  "sha": "36c29e3253bfad6249acbd47cae0c2b7de8b8b6f",
+  "size": 2375
+ },
+ {
+  "name": "workshop-values-eurobioc2023multiassay.yaml",
+  "path": "generated/workshop-values-eurobioc2023multiassay.yaml",
+  "sha": "2200db8a033a8bcc64f8d6a32bba4f88b00700b3",
+  "size": 2482
+ },
+ {
+  "name": "workshop-values-eurobioc2023rworkflows.yaml",
+  "path": "generated/workshop-values-eurobioc2023rworkflows.yaml",
+  "sha": "df94b17e83b090ad06fda0f5cf698b49f2cbeb05",
+  "size": 2393
+ },
+ {
+  "name": "workshop-values-eurobioc2023sager.yaml",
+  "path": "generated/workshop-values-eurobioc2023sager.yaml",
+  "sha": "4dba819acd15e0cf181a84151b84f00e777adabd",
+  "size": 2339
+ },
+ {
+  "name": "workshop-values-eurobioc2023spectra.yaml",
+  "path": "generated/workshop-values-eurobioc2023spectra.yaml",
+  "sha": "0048d2d00dbc8c02544fb316112da9d69ba3707a",
+  "size": 2414
+ },
+ {
+  "name": "workshop-values-eurobioc2024isee.yaml",
+  "path": "generated/workshop-values-eurobioc2024isee.yaml",
+  "sha": "57df1d6b8b1d73463863f17a6b7f2dc0a10f248b",
+  "size": 2483
+ },
+ {
+  "name": "workshop-values-eurobioc2024miademo.yaml",
+  "path": "generated/workshop-values-eurobioc2024miademo.yaml",
+  "sha": "60b1dcc2197199645ae178f24273de0bd0fd8ab9",
+  "size": 2497
+ },
+ {
+  "name": "workshop-values-eurobioc2025isee.yaml",
+  "path": "generated/workshop-values-eurobioc2025isee.yaml",
+  "sha": "0f22e8468aa3bf0435520855e35e05fc052d3814",
+  "size": 2569
+ },
+ {
+  "name": "workshop-values-eurobioc2025msqrob2.yaml",
+  "path": "generated/workshop-values-eurobioc2025msqrob2.yaml",
+  "sha": "5ffb5ca165ea0c8de1003e217c0e6d7ff7d08f30",
+  "size": 2554
+ },
+ {
+  "name": "workshop-values-eurobioc2025omatutorial.yaml",
+  "path": "generated/workshop-values-eurobioc2025omatutorial.yaml",
+  "sha": "ec93f085949fb16c28a46616bc40db0851f52fc6",
+  "size": 2532
+ },
+ {
+  "name": "workshop-values-eurobioc2025osta.yaml",
+  "path": "generated/workshop-values-eurobioc2025osta.yaml",
+  "sha": "907f4bf3e3f0d504fc9600ce1c599de606460cb0",
+  "size": 2582
+ },
+ {
+  "name": "workshop-values-eurobioc2025ostanew.yaml",
+  "path": "generated/workshop-values-eurobioc2025ostanew.yaml",
+  "sha": "9c78eef9284bfd3f21793ef51c6b378c35eba5fc",
+  "size": 2578
+ },
+ {
+  "name": "workshop-values-eurobioc2025workshopdemo.yaml",
+  "path": "generated/workshop-values-eurobioc2025workshopdemo.yaml",
+  "sha": "c0b79e78332a4ab2551fa5ed9a59f737ede0ad88",
+  "size": 2457
+ },
+ {
+  "name": "workshop-values-flamesbioc2024.yaml",
+  "path": "generated/workshop-values-flamesbioc2024.yaml",
+  "sha": "932cdd1a8c164931694b54cac0a222c897946bbf",
+  "size": 2481
+ },
+ {
+  "name": "workshop-values-fluentgenomics317.yaml",
+  "path": "generated/workshop-values-fluentgenomics317.yaml",
+  "sha": "b0ab9f1a6ed36ee9c8da0831242277c01a80a42c",
+  "size": 2833
+ },
+ {
+  "name": "workshop-values-gbcc2025inference.yaml",
+  "path": "generated/workshop-values-gbcc2025inference.yaml",
+  "sha": "51eb26eb5f0b152b0badfeca5eebafc3d0a7729e",
+  "size": 2526
+ },
+ {
+  "name": "workshop-values-gbcc2025omatutorial.yaml",
+  "path": "generated/workshop-values-gbcc2025omatutorial.yaml",
+  "sha": "b3df0bccac49c8f9bab96e8c6a05cfd2fb65ab76",
+  "size": 2508
+ },
+ {
+  "name": "workshop-values-gbcc2025spatialworkshop.yaml",
+  "path": "generated/workshop-values-gbcc2025spatialworkshop.yaml",
+  "sha": "0f181bcab01309edd2bbfa2bcc4d0f60f7063805",
+  "size": 2712
+ },
+ {
+  "name": "workshop-values-geomxan318.yaml",
+  "path": "generated/workshop-values-geomxan318.yaml",
+  "sha": "d66666821b5c6aff67b83c4dd44b205b1318d9d9",
+  "size": 2525
+ },
+ {
+  "name": "workshop-values-iscb2023angen.yaml",
+  "path": "generated/workshop-values-iscb2023angen.yaml",
+  "sha": "e80e1ad1a915aaddc8cf0ae919af62af83354c21",
+  "size": 2330
+ },
+ {
+  "name": "workshop-values-iseeworkshop2020.yaml",
+  "path": "generated/workshop-values-iseeworkshop2020.yaml",
+  "sha": "9997b82c6d18b7c4962e2ac000baffca525f968a",
+  "size": 2762
+ },
+ {
+  "name": "workshop-values-mig2025spatial.yaml",
+  "path": "generated/workshop-values-mig2025spatial.yaml",
+  "sha": "1f083f6558e33c7d091889cc9da16d24b8af107c",
+  "size": 2646
+ },
+ {
+  "name": "workshop-values-mungesumstats2023.yaml",
+  "path": "generated/workshop-values-mungesumstats2023.yaml",
+  "sha": "0a05f379f25cc0274614fda916c5d6a54ed9e941",
+  "size": 2755
+ },
+ {
+  "name": "workshop-values-nanostringsoo2023.yaml",
+  "path": "generated/workshop-values-nanostringsoo2023.yaml",
+  "sha": "ac7d099aa672f0ac654a78e08c18367ccc402b52",
+  "size": 2968
+ },
+ {
+  "name": "workshop-values-oscaismb2023.yaml",
+  "path": "generated/workshop-values-oscaismb2023.yaml",
+  "sha": "d150733e8b99004e6c915ea49e9ec25185510155",
+  "size": 2309
+ },
+ {
+  "name": "workshop-values-phantasusbioc2024.yaml",
+  "path": "generated/workshop-values-phantasusbioc2024.yaml",
+  "sha": "57197e8a805f77f4a9cc2bb500f887e64cce3e00",
+  "size": 2107
+ },
+ {
+  "name": "workshop-values-ranseq123317.yaml",
+  "path": "generated/workshop-values-ranseq123317.yaml",
+  "sha": "3456a1bcac03021e17134eedb38f83b95356bee8",
+  "size": 2776
+ },
+ {
+  "name": "workshop-values-rformassspectrometry317.yaml",
+  "path": "generated/workshop-values-rformassspectrometry317.yaml",
+  "sha": "29d6bfb8aefe32f52c73bb06f92dfb016022cb34",
+  "size": 2687
+ },
+ {
+  "name": "workshop-values-rnaseqcarpentries317.yaml",
+  "path": "generated/workshop-values-rnaseqcarpentries317.yaml",
+  "sha": "ffddb8a1bf557e1f47e3df262596631d1d596d4b",
+  "size": 2038
+ },
+ {
+  "name": "workshop-values-rnaseqgenedgerql317.yaml",
+  "path": "generated/workshop-values-rnaseqgenedgerql317.yaml",
+  "sha": "dfb598bb77ce274a3e1146b8e616a90eaad43673",
+  "size": 2862
+ },
+ {
+  "name": "workshop-values-rstudio317.yaml",
+  "path": "generated/workshop-values-rstudio317.yaml",
+  "sha": "4c2d0e1cad069de760b5cdc84939b81306267832",
+  "size": 2047
+ },
+ {
+  "name": "workshop-values-scdiagnosticsbioc2024.yaml",
+  "path": "generated/workshop-values-scdiagnosticsbioc2024.yaml",
+  "sha": "d5fee4f0c713fda1e4235885d931622d2d3bcad6",
+  "size": 2554
+ },
+ {
+  "name": "workshop-values-scdneyspatialabacbs2023.yaml",
+  "path": "generated/workshop-values-scdneyspatialabacbs2023.yaml",
+  "sha": "f6eedc6da666bed49e4d4f1d2fbb784427814b75",
+  "size": 2519
+ },
+ {
+  "name": "workshop-values-scigdbioc2024.yaml",
+  "path": "generated/workshop-values-scigdbioc2024.yaml",
+  "sha": "a64c3ac7c9e9d25456c36df7d1a899ef28c7bcb0",
+  "size": 2520
+ },
+ {
+  "name": "workshop-values-sfebioc2024.yaml",
+  "path": "generated/workshop-values-sfebioc2024.yaml",
+  "sha": "29a24833fd93c4d3cffc67475802064958afdf02",
+  "size": 2793
+ },
+ {
+  "name": "workshop-values-singscoreamlmutations317.yaml",
+  "path": "generated/workshop-values-singscoreamlmutations317.yaml",
+  "sha": "974a8cb4d833dcd91e058342ac6292027d02901c",
+  "size": 2966
+ },
+ {
+  "name": "workshop-values-standmonash2023.yaml",
+  "path": "generated/workshop-values-standmonash2023.yaml",
+  "sha": "6537e40ce455b9de2d4b2c2e6d17da5e21e9199e",
+  "size": 2092
+ },
+ {
+  "name": "workshop-values-tidybioc2022.yaml",
+  "path": "generated/workshop-values-tidybioc2022.yaml",
+  "sha": "2e026c39ef92e4533f01cc7fa6f1a969a41fb5c8",
+  "size": 2936
+ },
+ {
+  "name": "workshop-values-vjcontobioc2024.yaml",
+  "path": "generated/workshop-values-vjcontobioc2024.yaml",
+  "sha": "5a73e524c5c9bf3f2b57e223cab3688f68afbb4f",
+  "size": 2473
+ },
+ {
+  "name": "workshop-values-xm2023.yaml",
+  "path": "generated/workshop-values-xm2023.yaml",
+  "sha": "09ea2814a56829a94cf5a4bd913d36337fdfaa62",
+  "size": 2238
+ },
+ {
+  "name": "workshop-values.yaml",
+  "path": "generated/workshop-values.yaml",
+  "sha": "c0af4e7d482c390538d241b97826b2f3439e9c01",
+  "size": 2543
+ },
+ {
+  "name": "xm2023.container",
+  "path": "generated/xm2023.container",
+  "sha": "ac4eaaa3fcf174c9b93b6fd0460e71ad31c696fb",
+  "size": 31
+ }
+]

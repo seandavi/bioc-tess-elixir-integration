@@ -1,0 +1,125 @@
+title: "Day 3 – June 25 (Wed.)"
+date: "2025-06-25" 
+rooms:
+  - id: grace
+    name: "Grace Auditorium"
+  - id: bush-auditorium
+    name: "Bush Auditorium"
+  - id: bush-fireplace
+    name: "Bush Fireplace"
+  - id: nicholls-biondi
+    name: "Nicholls Biondi"
+  - id: hawkins
+    name: "Hawkins"
+
+slots:
+  - time: "7:30 - 9:00"
+    span: true
+    event:
+      type: session-breakfast
+      title: "Breakfast"
+      loc: ""
+
+  - time: "9:00 – 10:00"
+    events:
+      grace:
+        type: session-keynote
+        title: "From classes to community - How Bioconductor has advanced my research"
+        speaker: "Charlotte Soneson"
+        loc: ""
+
+  - time: "10:00 – 10:30"
+    break: true
+
+  - time: "10:30 – 11:15"
+    events:
+      grace:
+        type: session-lightning-talks
+        title: "Lightning Talks"
+        loc: ""
+
+
+  - time: "11:15 – 12:00"
+    span: true
+    event:
+      type: session-bofs
+      title: "Birds of a Feather Sessions"
+      loc: ""
+
+  - time: "12:00 – 1:00"
+    span: true
+    event:
+      type: session-lunch
+      title: "Lunch"
+      loc: ""
+
+  - time: "1:00 – 2:00"
+    events:
+      grace:
+        type: session-oral
+        title: "Oral Session 3"
+        loc: ""
+
+  - time: "2:00 – 3:30"
+    events:
+      grace:
+        type: session-training
+        title: "Streamlining Bioinformatics: Adding Bioconductor Tools in Galaxy"
+        speaker: "Daniel Blankenberg"
+        description: "This beginner-friendly session introduces participants to integrating software tools—especially Bioconductor packages—into the Galaxy platform. Attendees will learn the fundamentals of tool integration, enabling them to make complex R-based analyses more accessible, reproducible, and user-friendly. The session includes hands-on examples and guidance on building simple Galaxy workflows that incorporate Bioconductor functionality. No prior experience with Galaxy or Bioconductor is needed, making this an ideal entry point for researchers new to tool development or workflow design. By the end of the session, participants will be ready to start creating and sharing their own Galaxy-wrapped Bioconductor tools."
+        loc: ""
+      bush-auditorium:
+        type: session-training
+        title: "Orchestrating Microbiome Analysis with Bioconductor"
+        speaker: "Tuomas Borman"
+        description: "This session introduces participants to microbiome data analysis using the TreeSummarizedExperiment framework, an extension of SummarizedExperiment tailored for microbiome workflows. Compared to traditional tools like phyloseq, this approach offers improved interoperability with the Bioconductor ecosystem and greater scalability for large and complex datasets. Attendees will learn how to apply a suite of methods developed specifically for TreeSummarizedExperiment objects to perform robust microbiome analysis. The session is supported by the Orchestrating Microbiome Analysis with Bioconductor online book, which serves as a practical guide and reference for reproducible, standards-based workflows. By the end of the session, participants will be equipped with modern tools and best practices for microbiome data science in R."
+        loc: ""
+      bush-fireplace:
+        type: session-training
+        title: "Immunopeptidogenomics Pipeline in Galaxy for MHC-Bound Neoantigens"
+        speaker: "Pratik Jagtap"
+        description: "This session introduces iPepGen, a Galaxy-based pipeline designed to integrate multi-omic data for identifying MHC-bound tumor-specific neoantigens. By combining next-generation sequencing and mass spectrometry, participants will learn how to connect genomic mutations and transcript variants to peptides presented on the cell surface. The training will walk through the five core modules of iPepGen, highlighting how each contributes to the identification and validation of immunogenic peptides. Emphasis will be placed on the power of Galaxy to provide scalable, user-friendly infrastructure for complex immunopeptidogenomics workflows. Participants will leave with the skills and resources needed to apply this pipeline to cancer immunology research using accessible tools and community-supported training materials."
+        loc: ""
+      nicholls-biondi:
+        type: session-training
+        title: "AnVIL: Secure, scalable computing for controlled access data"
+        speaker: "Frederick Tan"
+        description: "This session provides an introduction to the NHGRI AnVIL (Analysis, Visualization, and Informatics Lab-space) platform, a cloud-based environment for secure and scalable analysis of controlled-access biomedical data. Attendees will learn how AnVIL enables collaborative research by integrating data access, analysis tools, and reproducible workflows within a compliant, cloud-native infrastructure. "
+        loc: ""
+      hawkins:
+        type: session-training
+        title: "Galaxy History Based Alignment Comparison in IGB"
+        speaker: "Ann Loraine"
+        description: "In this hands-on workshop, participants will learn how to use Integrated Genome Browser (IGB) to visualize and explore RNA-Seq data directly from Galaxy history files. Using a pre-configured public Galaxy history, the session will guide users through examining alignment data from both single-cell and bulk RNA-Seq experiments. Attendees will use IGB to compare patterns of read alignment, identify discrepancies between the two data types, and assess the biological or technical significance of observed differences. The workshop emphasizes practical skills in integrating visualization tools with Galaxy-based workflows for enhanced data interpretation. By the end, participants will be confident in using IGB to explore and validate high-throughput sequencing results in a genome-aware context."
+        loc: ""
+
+  - time: "3:30 – 4:00"
+    break: true
+
+  - time: "4:00 – 5:00"
+    events:
+      grace:
+        type: session-oral
+        title: "Oral Session 4"
+        loc: ""
+
+  - time: "5:00 – 6:00"
+    span: true
+    event:
+      type: session-bofs
+      title: "Birds of a Feather Sessions"
+      loc: ""
+
+  - time: "6:00 – 8:00"
+    span: true
+    event:
+      type: session-dinner
+      title: "Banquet"
+      loc: ""
+
+  - time: "8:00 – 11:00"
+    events:
+      bush-auditorium:
+        type: session-party
+        title: "DJ Party & Galaxy 20th Anniversary Celebration" 
+        loc: ""
