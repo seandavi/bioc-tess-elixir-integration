@@ -1,0 +1,2248 @@
+{
+ "names": [
+  "ccb-hms/scConform",
+  "ccb-hms/scDiagnostics",
+  "ChangqingW/IgniteRNAseq",
+  "christinehou11/HuBMAPR",
+  "claricehong/plotlandscaper",
+  "cmatKhan/BSA",
+  "cmirzayi/EpiForBioWorkshop2020",
+  "cmirzayi/epiforbioworkshop2021",
+  "cmirzayi/epiforbioworkshop2022",
+  "cmirzayi/epiforbioworkshop2023",
+  "CompEpigen/BasicR",
+  "computational-metabolomics/metabolomicsWorkbenchR",
+  "computational-metabolomics/MetMashR",
+  "computational-metabolomics/struct",
+  "computational-metabolomics/structToolbox",
+  "ComputationalProteomics/NormalyzerDE",
+  "CooperstoneLab/MS2extract",
+  "CooperstoneLab/PhenolicsDB",
+  "csoneson/BiocWorkshopExample",
+  "currocam/HMMERutils",
+  "databio/cocoa_workshop_bioc2020",
+  "DavisLaboratory/GenesetAnalysisWorkflow",
+  "DavisLaboratory/GeoMXAnalysisWorkflow",
+  "DavisLaboratory/mastR",
+  "DavisLaboratory/smartid",
+  "dozmorovlab/excluderanges",
+  "drighelli/BBCC_OSTA",
+  "drighelli/scrobinv2",
+  "drighelli/SpaceTrooper",
+  "drighelli/SpatialExperiment",
+  "drighelli/SpatialExperiment_Bioc2021",
+  "DrQuestion/carmon",
+  "emaigne/HiCParser",
+  "Eric-ZLiu/POD-TPI",
+  "EricSDavis/Bioc2023mariner",
+  "EricSDavis/mariner",
+  "EricSDavis/marinerData",
+  "estellad/EuroBioC2025OSTAWorkshop",
+  "federicomarini/GeneTonicWorkshop",
+  "FertigLab/dominoSignal",
+  "fhdsl/bioc2026Intro",
+  "fmicompbio/TabulaMurisSenisData",
+  "functionalgenomics/GSVAEuroBioC2024",
+  "GabrielHoffman/zenith",
+  "gagneurlab/FRASER",
+  "gagneurlab/OUTRIDER",
+  "gartician/CITEVizWorkshop",
+  "giotto-suite/GiottoVisuals",
+  "gladkia/BrowserViz",
+  "gladkia/igvShiny"
+ ],
+ "response": {
+  "data": {
+   "r0": {
+    "createdAt": "2024-04-22T14:44:55Z",
+    "description": "Uncertainty quantification for cell type annotation using conformal inference",
+    "description_file": {
+     "text": "Package: scConform\nType: Package\nTitle: Conformal Inference for Cell Type Annotation\nVersion: 1.1.1\nAuthors@R: c(\n                  person(\"Daniela\", \"Corbetta\", \n                  email = \"daniela.corbetta@unipd.it\", \n                  role = c(\"aut\", \"cre\"), \n                  comment=c(ORCID=\"0009-0008-5026-8271\")),\n                  person(\"Tram\", \"Nguyen\", role = \"ctb\"),\n                  person(\"Nitesh\", \"Turaga\", role = \"ctb\"),\n                  person(\"Matteo\", \"Calgaro\", role = \"ctb\"),\n                  person(\"Ludwig\", \"Geistlinger\", role = \"ctb\")\n           )\nDescription: Builds prediction interval for cell type annotation using conformal \n    inference and conformal risk control.\n    It provides two main methods. The first one gives prediction intervals with \n    coverage guarantees based on standard conformal inference. The second one \n    instead gives hierarchical prediction intervals that are consistent\n    with the cell ontology.\nLicense: Artistic-2.0\nDepends:\n    R (>= 4.6.0)\nSuggests:\n    knitr,\n    Matrix,\n    rmarkdown,\n    BiocStyle,\n    VGAM,\n    ontoProc,\n    MerfishData,\n    doParallel,\n    scuttle,\n    SingleCellExperiment,\n    scran,\n    testthat (>= 3.0.0)\nImports:\n    igraph,\n    stats,\n    SummarizedExperiment,\n    BiocParallel,\n    Rgraphviz\nVignetteBuilder: knitr\nRoxygen: list(markdown = TRUE)\nEncoding: UTF-8\nbiocViews: \n    Software,\n    Classification,\n    SingleCell,\n    Annotation\nURL: https://github.com/ccb-hms/scConform\nBugReports: https://github.com/ccb-hms/scConform/issues\nConfig/testthat/edition: 3\nConfig/roxygen2/version: 8.0.0\n"
+    },
+    "forkCount": 1,
+    "homepageUrl": "https://ccb-hms.github.io/scConform",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "ccb-hms/scConform",
+    "pkgdown": null,
+    "pushedAt": "2026-07-02T09:16:38Z",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "u24ca289073"
+       }
+      }
+     ]
+    },
+    "stargazerCount": 8,
+    "url": "https://github.com/ccb-hms/scConform",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "REFERENCES.bib"
+      },
+      {
+       "name": "scConform.Rmd"
+      }
+     ]
+    }
+   },
+   "r1": {
+    "createdAt": "2023-07-13T03:00:49Z",
+    "description": "Diagnostic functions to assess the quality of cell type annotations in single-cell RNA sequencing data",
+    "description_file": {
+     "text": "Type: Package\nPackage: scDiagnostics\nTitle: Cell type annotation diagnostics\nVersion: 1.7.15\nAuthors@R: c(\n    person(\"Anthony\", \"Christidis\", role = c(\"aut\", \"cre\"), \n            email = \"anthony-alexander_christidis@hms.harvard.edu\", \n            comment = c(ORCID = \"0000-0002-4565-6279\")),\n    person(\"Andrew\", \"Ghazi\", role = \"aut\"),\n    person(\"Smriti\", \"Chawla\", role = \"aut\"),\n    person(\"Nitesh\", \"Turaga\", role = \"ctb\"),\n    person(\"Ludwig\", \"Geistlinger\", role = \"aut\"),\n    person(\"Robert\", \"Gentleman\", role = \"aut\")\n  )\nDescription: The scDiagnostics package provides diagnostic plots to\n    assess the quality of cell type assignments from single cell gene\n    expression profiles. The implemented functionality allows to\n    assess the reliability of cell type annotations, investigate gene\n    expression patterns, and explore relationships between different\n    cell types in query and reference datasets allowing users to\n    detect potential misalignments between reference and query\n    datasets. The package also provides visualization capabilities for\n    diagnostics purposes.    \nLicense: Artistic-2.0\nURL: https://github.com/ccb-hms/scDiagnostics, https://ccb-hms.github.io/scDiagnostics\nBugReports: https://github.com/ccb-hms/scDiagnostics/issues\nDepends:\n    R (>= 4.4.0)\nImports:\n    SingleCellExperiment,\n    methods,\n    isotree,\n    FNN,\n    igraph,\n    ggplot2,\n    GGally,\n    ggridges,\n    SummarizedExperiment,\n    ranger,\n    transport,\n    cramer,\n    rlang,\n    bluster,\n    scales,\n    MASS,\n    stringr,\n    Matrix,\n    grDevices\nSuggests:\n    AUCell,\n    BiocStyle,\n    knitr,\n    rmarkdown,\n    scran,\n    scRNAseq,\n    SingleR,\n    celldex,\n    scuttle,\n    scater,\n    BiocSingular,\n    dplyr,\n    ComplexHeatmap,\n    circlize,\n    grid,\n    ragg,\n    splatter,\n    SpatialExperiment,\n    BiocFileCache,\n    pROC,\n    PRROC,\n    testthat (>= 3.0.0)\nVignetteBuilder: \n    knitr\nbiocViews:\n    Annotation,\n    Classification,\n    Clustering,\n    GeneExpression,\n    RNASeq,\n    SingleCell,\n    Software,\n    Transcriptomics\nEncoding: UTF-8\nLazyDataCompression: xz\nRoxygenNote: 7.3.3\nConfig/testthat/edition: 3\nLazyData: true\n"
+    },
+    "forkCount": 3,
+    "homepageUrl": "https://ccb-hms.github.io/scDiagnostics/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "ccb-hms/scDiagnostics",
+    "pkgdown": {
+     "id": "B_kwDOJ68-VtoAKDRjNTVlYjhhYWE1MjMzNzA5YmQ4NGZlODc0OTUxZTYyMDRjZWViNTk"
+    },
+    "pushedAt": "2026-09-23T01:56:00Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 19,
+    "url": "https://github.com/ccb-hms/scDiagnostics",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "COVIDCaseStudy.Rmd"
+      },
+      {
+       "name": "Introduction.Rmd"
+      },
+      {
+       "name": "MERFISHCaseStudy.Rmd"
+      },
+      {
+       "name": "ZeiselBenchmarking.Rmd"
+      },
+      {
+       "name": "figures"
+      }
+     ]
+    }
+   },
+   "r10": {
+    "createdAt": "2021-02-09T09:09:10Z",
+    "description": null,
+    "description_file": {
+     "text": "Package: BasicR\nTitle: Introductory course for R\nVersion: 0.0.0.9000\nAuthors@R: \n    c(person(given = \"Reka\",\n           family = \"Toth\",\n           role = c(\"aut\", \"cre\"),\n           email = \"reka.n.toth@gmail.com\",\n           comment = c(ORCID = \"https://orcid.org/0000-0002-6096-1052\")),\n    person(given = \"Rajbir Nath\",\n           family = \"Batra\",\n           role = c(\"aut\"),\n           email = \"rajbir.batra@dkfz.de\",\n           comment = c(ORCID = \"https://orcid.org/0000-0001-7010-8189\"))\n           )\nDescription: The package provides a very basic introduction into R, mostly designed for non bioinformatician researchers.\nLicense: MIT + file LICENSE\nEncoding: UTF-8\nLazyData: true\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.1.1\nDepends:\n    pkgdown,\n    R (>= 3.5.0)\nSuggests: \n    knitr,\n    Hmisc,\n    rmarkdown,\n    tidyverse,\n    workflowr,\n    ggplot2,\n    devtools,\n    DESeq2, \n    pasilla,\n    GenomicRanges,\n    dslabs,\n    ggthemes,\n    ggrepel,\n    ggpubr,\n    broom,\n    openintro,\n    TCGAbiolinks, \n    Glimma, \n    DOSE, \n    org.Hs.eg.db, \n    RnBeads,\n    RnBeads.hg19, \n    data.table,\n    rtracklayer,\n    ChIPseeker, \n    TxDb.Hsapiens.UCSC.hg19.knownGene,\n    clusterProfiler,\n    methrix,\n    annotatr\nVignetteBuilder: knitr\nURL: https://github.com/CompEpigen/BasicR\nBugReports: https://github.com/CompEpigen/BasicR/issues\nDockerImage: tothreka/basicr:latest\n"
+    },
+    "forkCount": 2,
+    "homepageUrl": "https://compepigen.github.io/BasicR/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "CompEpigen/BasicR",
+    "pkgdown": {
+     "id": "MDQ6QmxvYjMzNzM0ODI0ODphMzkxMTZhZmMwY2FkOTAyZTM1MzBjYTlmMjRkZTg5NDY0ZDYwN2U1"
+    },
+    "pushedAt": "2022-03-28T07:40:43Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 3,
+    "url": "https://github.com/CompEpigen/BasicR",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "R_data_types.Rmd"
+      },
+      {
+       "name": "S4_classes.Rmd"
+      },
+      {
+       "name": "S4_classes_exercises.Rmd"
+      },
+      {
+       "name": "assignment.Rmd"
+      },
+      {
+       "name": "basic_functions.Rmd"
+      },
+      {
+       "name": "control_structures.Rmd"
+      },
+      {
+       "name": "data_types_exercises.Rmd"
+      },
+      {
+       "name": "data_types_exercises_solutions.Rmd"
+      },
+      {
+       "name": "enrichment.Rmd"
+      },
+      {
+       "name": "exercises_control_exercises.Rmd"
+      },
+      {
+       "name": "exercises_control_solutions.Rmd"
+      },
+      {
+       "name": "functions_exercises.Rmd"
+      },
+      {
+       "name": "functions_exercises_solutions.Rmd"
+      },
+      {
+       "name": "intro.Rmd"
+      },
+      {
+       "name": "methylation_analysisRmd.Rmd"
+      },
+      {
+       "name": "r_functions.Rmd"
+      },
+      {
+       "name": "references.Rmd"
+      },
+      {
+       "name": "reproducible.Rmd"
+      },
+      {
+       "name": "reproducible_solutions.Rmd"
+      },
+      {
+       "name": "set_up_git.Rmd"
+      }
+     ]
+    }
+   },
+   "r11": {
+    "createdAt": "2020-03-02T13:24:32Z",
+    "description": "R/Bioconductor Package - Interface to the Metabolomics Workbench RESTful API",
+    "description_file": {
+     "text": "Package: metabolomicsWorkbenchR\nType: Package\nTitle: Metabolomics Workbench in R\nVersion: 1.15.2\nAuthors@R: c(\n    person(\n        c(\"Gavin\",\"Rhys\"),\n          \"Lloyd\",\n           role=c(\"aut\",\"cre\"),\n           email=\"g.r.lloyd@bham.ac.uk\"),\n    person(\n        c(\"Ralf\",\"Johannes\", \"Maria\"),\n          \"Weber\",\n           role=c(\"aut\"),\n           email=\"r.j.weber@bham.ac.uk\")\n           )\nDescription: This package provides functions for interfacing with the \n    Metabolomics Workbench RESTful API. Study, compound, protein and gene\n    information can be searched for using the API. Methods to obtain study \n    data in common Bioconductor formats such as SummarizedExperiment and \n    MultiAssayExperiment are also included.\nLicense: GPL-3\nEncoding: UTF-8\nRoxygenNote: 7.3.1\nCollate: \n    'parse_fcns.R'\n    'generics.R'\n    'class_def.R'\n    'constants.R'\n    'helper_fcns.R'\n    'metabolomicsWorkbenchR.R'\nImports: \n    data.table,\n    httr,\n    jsonlite,\n    methods,\n    MultiAssayExperiment,\n    struct,\n    SummarizedExperiment,\n    utils\nSuggests: \n    BiocStyle,\n    covr,\n    knitr,\n    HDF5Array,\n    httptest,\n    rmarkdown,\n    structToolbox,\n    testthat,\n    pmp,\n    grid,\n    png\nVignetteBuilder: \n    knitr\nbiocViews: Software, Metabolomics\nDepends: \n    R (>= 4.0)\n"
+    },
+    "forkCount": 1,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "computational-metabolomics/metabolomicsWorkbenchR",
+    "pkgdown": null,
+    "pushedAt": "2024-07-03T09:07:08Z",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "r-package"
+       }
+      },
+      {
+       "topic": {
+        "name": "bioconductor-package"
+       }
+      },
+      {
+       "topic": {
+        "name": "metabolomics"
+       }
+      },
+      {
+       "topic": {
+        "name": "metabolomics-data"
+       }
+      },
+      {
+       "topic": {
+        "name": "lc-ms"
+       }
+      },
+      {
+       "topic": {
+        "name": "nmr-spectroscopy"
+       }
+      }
+     ]
+    },
+    "stargazerCount": 9,
+    "url": "https://github.com/computational-metabolomics/metabolomicsWorkbenchR",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "Introduction_to_metabolomicsWorkbenchR.Rmd"
+      },
+      {
+       "name": "example_using_structToolbox.Rmd"
+      },
+      {
+       "name": "introduction"
+      },
+      {
+       "name": "structToolbox_example"
+      }
+     ]
+    }
+   },
+   "r12": {
+    "createdAt": "2023-01-20T12:30:54Z",
+    "description": "A Bioconductor R package that can be used to import, clean, filter, prioritise, combine and otherwise \"mash\" together metabolite annotations from multiple sources.",
+    "description_file": {
+     "text": "Package: MetMashR\nType: Package\nTitle: Metabolite Mashing with R\nVersion: 1.7.3\nAuthors@R: c(\n    person(\n        c(\"Gavin\",\"Rhys\"),\n          \"Lloyd\",\n           role=c(\"aut\",\"cre\"),\n           email=\"g.r.lloyd@bham.ac.uk\",\n\t\t   comment = c(ORCID = \"0000-0001-7989-6695\")\n\t\t),\n    person(\n        c(\"Ralf\",\"Johannes\", \"Maria\"),\n          \"Weber\",\n           role=c(\"aut\"),\n           email=\"r.j.weber@bham.ac.uk\")\n        )\nDescription: A package to merge, filter sort, organise and otherwise mash \n    together metabolite annotation tables. Metabolite annotations can be \n    imported from multiple sources (software) and combined using workflow \n    steps based on S4\n    class templates derived from the `struct` package. Other modular workflow\n    steps such as filtering, merging, splitting, normalisation and rest-api \n    queries are included.\nLicense: GPL-3\nEncoding: UTF-8\nLazyData: false\nDepends: \n    R (>= 4.6.0),\n    struct\nImports:\n    dplyr,\n    methods,\n    httr,\n    httr2,\n    xml2,\n    plyr,\n    scales,\n    ggthemes,\n    utils,\n    rlang,\n    stats,\n    ggplot2,\n    jsonlite\nCollate: \n    'generics.R'\n    'zzz.R'\n    'annotation_source_class.R'\n    'annotation_database_class.R'\n    'AnnotationDb_database.R'\n    'AnnotationDb_select_class.R'\n    'BiocFileCache_database_helpers.R'\n    'BiocFileCache_database_class.R'\n    'CompoundDb_source_class.R'\n    'MTox700plus_database_class.R'\n    'MetMashR-package.R'\n    'PathBank_metabolite_database_class.R'\n    'add_columns_class.R'\n    'add_labels_class.R'\n    'annotation_bar_chart.R'\n    'annotation_histogram_class.R'\n    'annotation_histogram2d_class.R'\n    'annotation_pie_chart.R'\n    'annotation_table_class.R'\n    'annotation_venn_chart.R'\n    'annotation_upset_chart_class.R'\n    'calc_ppm_diff_class.R'\n    'calc_rt_diff_class.R'\n    'lcms_table_class.R'\n    'cd_source_class.R'\n    'chart_plot_doc.R'\n    'chebi_lookup_parsers.R'\n    'rest_api_parsers.R'\n    'rest_api_class.R'\n    'chebi_lookup_class.R'\n    'classyfire_batch_lookup_class.R'\n    'classyfire_lookup_class.R'\n    'combine_columns_class.R'\n    'combine_records_class.R'\n    'combine_sources.R'\n    'compute_column_class.R'\n    'compute_record_class.R'\n    'cts_lite_lookup_class.R'\n    'database_lookup_class.R'\n    'dictionaries.R'\n    'eutils_lookup_class.R'\n    'excel_database_class.R'\n    'expand_records_class.R'\n    'filter_labels_class.R'\n    'filter_na_class.R'\n    'filter_range_class.R'\n    'filter_records_class.R'\n    'filter_venn_class.R'\n    'github_file_class.R'\n    'go_database_class.R'\n    'hmdb_lookup_class.R'\n    'id_count_class.R'\n    'import_source_class.R'\n    'kegg_lookup_class.R'\n    'lipidmaps_database_class.R'\n    'lipidmaps_lookup_class.R'\n    'ls_source_class.R'\n    'model_apply_doc.R'\n    'mspurity_source_class.R'\n    'mwb_compound_lookup_class.R'\n    'mwb_refmet_database_class.R'\n    'mwb_refmet_lookup_class.R'\n    'mwb_structure_chart_class.R'\n    'mwb_study_source_class.R'\n    'mz_match_class.R'\n    'mzrt_match_class.R'\n    'normalise_lipids_class.R'\n    'normalise_strings_class.R'\n    'opsin_lookup_class.R'\n    'pivot_columns_class.R'\n    'prioritise_columns_class.R'\n    'pubchem_compound_lookup_class.R'\n    'pubchem_id_exchange_class.R'\n    'pubchem_property_lookup_class.R'\n    'pubchem_structure_chart_class.R'\n    'pubchem_structure_lookup_class.R'\n    'pubchem_widget.R'\n    'rdata_database_class.R'\n    'rds_database_class.R'\n    'rds_cache_class.R'\n    'remove_columns_class.R'\n    'rename_columns_class.R'\n    'rt_match_class.R'\n    'select_columns_class.R'\n    'split_column_class.R'\n    'sqlite_database_class.R'\n    'trim_whitespace_class.R'\n    'unique_records_class.R'\n    'zenodo_file_class.R'\nSuggests: \n    covr,\n    httptest,\n    knitr,\n    rmarkdown,\n    testthat (>= 3.0.0),\n    rgoslin,\n    DT,\n    RSQLite,\n    CompoundDb,\n    BiocStyle,\n    BiocFileCache,\n    msPurity,\n    rsvg,\n    metabolomicsWorkbenchR,\n    KEGGREST,\n    magick,\n    structToolbox,\n    ggVennDiagram,\n    patchwork,\n    XML,\n    GO.db,\n    tidytext,\n    tidyr,\n    tidyselect,\n    ComplexUpset,\n    openxlsx,\n    ggplotify,\n    cowplot\nConfig/testthat/edition: 3\nVignetteBuilder: knitr\nURL: https://computational-metabolomics.github.io/MetMashR/\nRoxygen: list(markdown = TRUE)\nbiocViews: WorkflowStep, Metabolomics, KEGG\nBugReports: https://github.com/computational-metabolomics/MetMashR/issues\nConfig/roxygen2/version: 8.1.0\n"
+    },
+    "forkCount": 0,
+    "homepageUrl": "https://computational-metabolomics.github.io/MetMashR/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "computational-metabolomics/MetMashR",
+    "pkgdown": {
+     "id": "B_kwDOIz6N6doAKDcwYmM2MzU2NDhkMTZlYzI2ZTY1YzY0ZmUwMTUwNGEzNTgzMTcxNTE"
+    },
+    "pushedAt": "2026-11-11T09:04:31Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 3,
+    "url": "https://github.com/computational-metabolomics/MetMashR",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "Extending_MetMashR.Rmd"
+      },
+      {
+       "name": "annotate_mixtures.Rmd"
+      },
+      {
+       "name": "exploring_mtox.Rmd"
+      },
+      {
+       "name": "mms_case_study.Rmd"
+      },
+      {
+       "name": "mms_case_study.bib"
+      },
+      {
+       "name": "mms_figures"
+      },
+      {
+       "name": "ms1_ms2_match.png"
+      },
+      {
+       "name": "reference_match.png"
+      },
+      {
+       "name": "using_MetMashR.Rmd"
+      }
+     ]
+    }
+   },
+   "r13": {
+    "createdAt": "2018-07-17T08:42:37Z",
+    "description": "R/Bioconductor package - STRUCT: STatistics in R Using Class Templates",
+    "description_file": {
+     "text": "Package: struct\nType: Package\nTitle: Statistics in R Using Class-based Templates\nVersion: 1.23.2\nAuthors@R: c(\n    person(\n        c(\"Gavin\",\"Rhys\"),\n          \"Lloyd\",\n           role=c(\"aut\",\"cre\"),\n           email=\"g.r.lloyd@bham.ac.uk\"),\n    person(\n        c(\"Ralf\",\"Johannes\", \"Maria\"),\n          \"Weber\",\n           role=c(\"aut\"),\n           email=\"r.j.weber@bham.ac.uk\")\n           )\nDescription: Defines and includes a set of class-based templates for developing \n    and implementing data processing and analysis workflows, with a strong \n    emphasis on statistics and machine learning. The templates can be used and \n    where needed extended to 'wrap' tools and methods from other packages into a \n    common standardised structure to allow for effective and fast integration. \n    Model objects can be combined into sequences, and sequences nested in \n    iterators using overloaded operators to simplify and improve readability of \n    the code. Ontology lookup has been integrated and implemented \n    to provide standardised definitions for methods, inputs and outputs wrapped \n    using the class-based templates.\nLicense: GPL-3\nEncoding: UTF-8\nCollate:\n    'generics.R'\n    'ontology_term_class.R'\n    'struct_class.R'\n    'parameter_class.R'\n    'chart_class.R'\n    'DatasetExperiment_class.R'\n    'entity_class.R'\n    'enum_class.R'\n    'output_class.R'\n    'model_class.R'\n    'example_objects.R'\n    'model_list_class.R'\n    'metric_class.R'\n    'iterator_class.R'\n    'optimiser_class.R'\n    'preprocess_class.R'\n    'resampler_class.R'\n    'struct-package.R'\n    'struct_templates.R'\n    'zzz.R'\nRoxygenNote: 7.3.3\nDepends: R (>= 4.0)\nSuggests: \n testthat,\n rstudioapi,\n rmarkdown,\n covr,\n BiocStyle,\n openxlsx,\n ggplot2,\n magick\nVignetteBuilder: knitr\nImports: methods,\n    datasets, graphics, stats, utils, knitr, \n    SummarizedExperiment, S4Vectors, httr2, jsonlite\nbiocViews: WorkflowStep\n"
+    },
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "GPL-3.0"
+    },
+    "nameWithOwner": "computational-metabolomics/struct",
+    "pkgdown": null,
+    "pushedAt": "2026-04-13T16:24:06Z",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "metabolomics"
+       }
+      },
+      {
+       "topic": {
+        "name": "statistics"
+       }
+      },
+      {
+       "topic": {
+        "name": "multivariate-analysis"
+       }
+      },
+      {
+       "topic": {
+        "name": "univariate"
+       }
+      },
+      {
+       "topic": {
+        "name": "lc-ms"
+       }
+      },
+      {
+       "topic": {
+        "name": "dims"
+       }
+      },
+      {
+       "topic": {
+        "name": "bioconductor-package"
+       }
+      },
+      {
+       "topic": {
+        "name": "r-package"
+       }
+      },
+      {
+       "topic": {
+        "name": "machine-learning"
+       }
+      }
+     ]
+    },
+    "stargazerCount": 6,
+    "url": "https://github.com/computational-metabolomics/struct",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "struct_templates_and_helper_functions.Rmd"
+      }
+     ]
+    }
+   },
+   "r14": {
+    "createdAt": "2019-03-20T15:23:44Z",
+    "description": "R/Bioconductor package - STRUCT (STatistics in R Using Class Templates) Toolbox: An extensive set of data (pre-)processing and analysis methods and tools for metabolomics and other omics,",
+    "description_file": {
+     "text": "Package: structToolbox\nType: Package\nTitle: Data processing & analysis tools for Metabolomics and other omics\nVersion: 1.25.2\nAuthors@R: c(\n    person(\n        c(\"Gavin\",\"Rhys\"),\n          \"Lloyd\",\n           role=c(\"aut\",\"cre\"),\n           email=\"g.r.lloyd@bham.ac.uk\",\n\t\t   comment = c(ORCID = \"0000-0001-7989-6695\")\n\t\t),\n    person(\n        c(\"Ralf\",\"Johannes\", \"Maria\"),\n          \"Weber\",\n           role=c(\"aut\"),\n           email=\"r.j.weber@bham.ac.uk\")\n        )\nDescription: An extensive set of data (pre-)processing and analysis methods and \n    tools for metabolomics and other omics, with a strong emphasis on statistics and \n    machine learning. This toolbox allows the user to build extensive and \n    standardised workflows for data analysis. The methods and tools have been \n    implemented using class-based templates provided by the struct (Statistics \n    in R Using Class-based Templates) package. The toolbox includes pre-processing \n    methods (e.g. signal drift and batch correction, normalisation, missing value \n    imputation and scaling), univariate (e.g. ttest, various forms of ANOVA, \n    Kruskal–Wallis test and more) and multivariate statistical methods (e.g. PCA and\n    PLS, including cross-validation and permutation testing) as well as machine \n    learning methods (e.g. Support Vector Machines). Ontology terms have been \n    integrated to provide standardised definitions for the different methods, \n    inputs and outputs.\nLicense: GPL-3\nEncoding: UTF-8\nCollate:\n    'AUC_metric_class.R'\n    'entity_objects.R'\n    'DFA_class.R'\n    'zzz.R'\n    'anova_class.R'\n    'HSD_class.R'\n    'mixed_effect_class.R'\n    'HSDEM_class.R'\n    'MTBLS79_dataset_class.R'\n    'PCA_class.R'\n    'scatter_chart_class.R'\n    'PCA_plotfcns.R'\n    'PLSR_class.R'\n    'PLSDA_class.R'\n    'PLSDA_charts.R'\n    'as_data_frame_doc.R'\n    'autoscale_class.R'\n    'balanced_accuracy_class.R'\n    'blank_filter_class.R'\n    'bootstrap_class.R'\n    'calculate_doc.R'\n    'chart_plot_doc.R'\n    'classical_lsq_class.R'\n    'confounders_clsq_class.R'\n    'constant_sum_norm_class.R'\n    'corr_coef_class.R'\n    'd_ratio_filter_class.R'\n    'dataset_chart_classes.R'\n    'split_data_class.R'\n    'equal_split_class.R'\n    'factor_barchart_class.R'\n    'feature_plot_array_class.R'\n    'feature_profile_class.R'\n    'filter_by_name_class.R'\n    'filter_na_count.R'\n    'filter_smeta_class.R'\n    'fisher_exact_class.R'\n    'fold_change_class.R'\n    'fold_change_int_class.R'\n    'forward_selection_by_rank_class.R'\n    'ggplot_theme_pub.R'\n    'glog_class.R'\n    'grid_search_1d_class.R'\n    'hca_class.R'\n    'kfold_xval_class.R'\n    'kfold_xval_charts.R'\n    'knn_impute_class.R'\n    'kw_rank_sum_class.R'\n    'linear_model_class.R'\n    'log_transform.R'\n    'mean_centre_class.R'\n    'mean_of_medians.R'\n    'model_apply_doc.R'\n    'model_predict_doc.R'\n    'model_reverse_doc.R'\n    'model_train_doc.R'\n    'mv_feature_filter_class.R'\n    'mv_sample_filter_class.R'\n    'nroot_transform_class.R'\n    'oplsr_class.R'\n    'oplsda_class.R'\n    'pairs_filter_class.R'\n    'paretoscale_class.R'\n    'permutation_test_class.R'\n    'permute_sample_order_class.R'\n    'plsda_feature_significance_chart.R'\n    'pqn_norm_method_class.R'\n    'prop_na_class.R'\n    'r_squared_class.R'\n    'resample_class.R'\n    'rsd_filter.R'\n    'run_doc.R'\n    'sb_corr.R'\n    'stratified_split_class.R'\n    'structToolbox.R'\n    'svm_classifier_class.R'\n    'tSNE_class.R'\n    'tic_chart_class.R'\n    'ttest_class.R'\n    'vec_norm_class.R'\n    'wilcox_test_class.R'\nDepends: R (>= 4.0), struct (>= 1.5.1)\nImports: ggplot2,\n    ggthemes,\n    grid,\n    gridExtra,\n    httr,\n    jsonlite,\n    methods,\n    scales,\n    sp,\n    stats,\n    limma\nRoxygenNote: 7.3.3\nSuggests: agricolae,\n BiocFileCache,\n BiocStyle,\n car,\n covr,\n cowplot,\n e1071,\n emmeans,\n ggdendro,\n knitr,\n magick,\n nlme,\n openxlsx,\n pls,\n pmp,\n reshape2,\n ropls,\n rmarkdown,\n Rtsne,\n testthat,\n rappdirs\nVignetteBuilder: knitr\nbiocViews: WorkflowStep, Metabolomics\nURL: https://github.com/computational-metabolomics/structToolbox, https://computational-metabolomics.github.io/structToolbox/\nRoxygen: list(markdown = TRUE)\nConfig/Needs/website: rmarkdown\n"
+    },
+    "forkCount": 4,
+    "homepageUrl": "https://computational-metabolomics.github.io/structToolbox/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "GPL-3.0"
+    },
+    "nameWithOwner": "computational-metabolomics/structToolbox",
+    "pkgdown": {
+     "id": "MDQ6QmxvYjE3Njc2MjUwMzo0OTVlN2MzNGJiNGZhZTQ1ZGE4MzIxNmFjNjBiZjkyZjg0ZWNlN2I3"
+    },
+    "pushedAt": "2026-11-15T15:36:14Z",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "metabolomics"
+       }
+      },
+      {
+       "topic": {
+        "name": "statistics"
+       }
+      },
+      {
+       "topic": {
+        "name": "multivariate-analysis"
+       }
+      },
+      {
+       "topic": {
+        "name": "univariate"
+       }
+      },
+      {
+       "topic": {
+        "name": "lc-ms"
+       }
+      },
+      {
+       "topic": {
+        "name": "dims"
+       }
+      },
+      {
+       "topic": {
+        "name": "bioconductor-package"
+       }
+      },
+      {
+       "topic": {
+        "name": "r-package"
+       }
+      },
+      {
+       "topic": {
+        "name": "machine-learning"
+       }
+      }
+     ]
+    },
+    "stargazerCount": 11,
+    "url": "https://github.com/computational-metabolomics/structToolbox",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "articles"
+      },
+      {
+       "name": "data_analysis_omics_using_the_structtoolbox.Rmd"
+      }
+     ]
+    }
+   },
+   "r15": {
+    "createdAt": "2018-03-28T09:38:27Z",
+    "description": "Tools for normalization, evaluation of outliers, technical biases and batch effects and differential expression analysis.",
+    "description_file": {
+     "text": "Package: NormalyzerDE\nTitle: Evaluation of normalization methods and calculation of differential expression analysis statistics\nVersion: 1.29.3\nAuthor: Jakob Willforss\nAuthors@R: c(\n    person(\"Jakob\", \"Willforss\", email=\"jakob.willforss@hotmail.com\", role=c(\"aut\", \"cre\")),\n    person(\"Aakash\", \"Chawade\", role=\"aut\"),\n    person(\"Fredrik\", \"Levander\", email=\"fredrik.levander@immun.lth.se\", role=c(\"aut\", \"ths\")),\n    person(\"Måns\", \"Zamore\", email=\"mans.bioc@zamore.se\", role=c(\"aut\")))\nDescription: NormalyzerDE provides screening of normalization methods for \n    LC-MS based expression data. It calculates a range of normalized matrices \n    using both existing approaches and a novel time-segmented approach, \n    calculates performance measures and generates an evaluation report. \n    Furthermore, it provides an easy utility for Limma- or ANOVA- based \n    differential expression analysis.\nImports:\n    vsn,\n    preprocessCore,\n    limma,\n    MASS,\n    ape,\n    car,\n    ggplot2,\n    methods,\n    utils,\n    stats,\n    SummarizedExperiment,\n    matrixStats,\n    ggforce\nSuggests:\n    knitr,\n    testthat,\n    rmarkdown,\n    roxygen2,\n    hexbin,\n    BiocStyle\nVignetteBuilder: knitr\nbiocViews:\n    Normalization, MultipleComparison, Visualization, Bayesian, Proteomics, Metabolomics, DifferentialExpression\nLicense: Artistic-2.0\nEncoding: UTF-8\nRoxygenNote: 7.3.3\nURL: https://computationalproteomics.github.io/NormalyzerDE/, https://github.com/ComputationalProteomics/NormalyzerDE\nDepends: R (>= 4.1.0)\n"
+    },
+    "forkCount": 8,
+    "homepageUrl": "https://quantitativeproteomics.org/normalyzerde",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "ComputationalProteomics/NormalyzerDE",
+    "pkgdown": {
+     "id": "MDQ6QmxvYjEyNzExODA5OTo2ODUxNTFiOTUyMjRhNDRiNzRkMDBkNWRiODZkMDU1ZGJlZjlhYzg2"
+    },
+    "pushedAt": "2026-04-22T15:00:40Z",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "bioconductor"
+       }
+      },
+      {
+       "topic": {
+        "name": "proteomics"
+       }
+      },
+      {
+       "topic": {
+        "name": "limma"
+       }
+      },
+      {
+       "topic": {
+        "name": "bioinformatics"
+       }
+      },
+      {
+       "topic": {
+        "name": "normalization"
+       }
+      }
+     ]
+    },
+    "stargazerCount": 26,
+    "url": "https://github.com/ComputationalProteomics/NormalyzerDE",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "180813_normalyzerde_schematics.png"
+      },
+      {
+       "name": "vignette.Rmd"
+      }
+     ]
+    }
+   },
+   "r16": {
+    "createdAt": "2022-12-20T19:51:33Z",
+    "description": "R package to create in-house MS/MS compound libraries",
+    "description_file": {
+     "text": "Package: MS2extract\nType: Package\nTitle: Targeted MS/MS Spectra Extraction for In-house Compound Library Creation\nVersion: 0.99.0\nDate: 2024-04-23\nAuthors@R: c(\n    person(\"Cristian\", \"Quiroz-Moreno\",\n           email = \"cristianquirozd1997@gmail.com\",\n           role = c(\"aut\", \"cre\"),\n           comment = c(ORCID = \"0000-0002-9069-9147\") ),\n    person(\"Jessica\", \"Cooperstone\",\n           email = \"cooperstone.1@osu.edu\",\n           role = c(\"aut\"),\n           comment = c(ORCID = \"0000-0001-7920-0088\") )\n           )\nMaintainer: Cristian Quiroz-Moreno <cristianquirozd1997@gmail.com>\nDescription: A mass spectrometry toolbox with the objective of importing mass\n   spectrometry data, and extracts the desired MS/MS spectra for in-house MS/MS\n   compound library creation. Subsequently, users can export the spectra \n   in a .msp file format, as a resulting compound database for further use\n   in compound identification tasks. It is worth to note that this package\n   do not annotate mass spectrometry data.\nLicense: MIT + file LICENSE\nLazyData: true\nRdMacros: Rdpack\nbiocViews: MassSpectrometry, Metabolomics\nDepends:\n     R (>= 4.2.0)\nRoxygenNote: 7.3.2\nRoxygen: list(markdown = TRUE)\nEncoding: UTF-8\nImports: \n    cli,\n    Rdpack,\n    crayon,\n    dplyr,\n    ggplot2,\n    ggpubr,\n    ggrepel,\n    magrittr,\n    MSnbase,\n    OrgMassSpecR,\n    ProtGenerics,\n    purrr,\n    Rdisop,\n    rlang,\n    readxl,\n    readr,\n    ggsci\nSuggests:\n    knitr,\n    rmarkdown,\n    prettydoc,\n    testthat (>= 3.0.0),\n    Rcpp (>= 1.0.9),\n    BiocStyle,\n    RefManageR,\n    sessioninfo\nVignetteBuilder: knitr\nConfig/testthat/edition: 3\nBugReports: https://github.com/CooperstoneLab/MS2extract/issues\nURL: https://cooperstonelab.github.io/MS2extract/\n"
+    },
+    "forkCount": 0,
+    "homepageUrl": "https://cooperstonelab.github.io/MS2extract/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "CooperstoneLab/MS2extract",
+    "pkgdown": {
+     "id": "B_kwDOIpo2RdoAKGIxMzBkZmNhNDllNDcxYmFmMDkwM2FiZDU3YzY4ODUxNTU1MzMzNDk"
+    },
+    "pushedAt": "2024-10-23T15:18:08Z",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "mass-spectrometry"
+       }
+      },
+      {
+       "topic": {
+        "name": "metabolomics"
+       }
+      },
+      {
+       "topic": {
+        "name": "r-package"
+       }
+      }
+     ]
+    },
+    "stargazerCount": 7,
+    "url": "https://github.com/CooperstoneLab/MS2extract",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "Aintroduction.Rmd"
+      },
+      {
+       "name": "Busing_batch_extract.Rmd"
+      },
+      {
+       "name": "Cimport_mzml_explanation.Rmd"
+      },
+      {
+       "name": "Dmsconvert_4_MS2extract.Rmd"
+      },
+      {
+       "name": "img"
+      }
+     ]
+    }
+   },
+   "r17": {
+    "createdAt": "2023-08-08T18:43:24Z",
+    "description": "PhenolicsDB: phenolics MS/MS (LC-ESI-QTOF) database repository",
+    "description_file": {
+     "text": "Package: PhenolicsDB\nTitle: PhenolicsDB: phenolics MS/MS (LC-ESI-QTOF) database repository\nVersion: 0.04.3\nDate: 2024-10-23\nAuthors@R: c(\n    person(\"Cristian\", \"Quiroz-Moreno\",\n           email = \"cristianquirozd1997@gmail.com\",\n           role = c(\"aut\", \"cre\"),\n           comment = c(ORCID = \"0000-0002-9069-9147\") ),\n    person(\"Jessica\", \"Cooperstone\",\n           email = \"cooperstone.1@osu.edu\",\n           role = c(\"aut\"),\n           comment = c(ORCID = \"0000-0001-7920-0088\") )\n           )\nMantainer: Cristian Quiroz-Moreno <cristianquirozd1997@gmail.com>\nDescription: Raw MS/MS data of a set of authentic phenolics standards, \n  including phenolic acids, flavonoids, dihydrochalcones, and carbohydrates. \n  MS/MS data was collected using an Agilent QTOF 6545 and a 6546, in negative\n  and positive polarities, and 20 and 40 eV (CE).  \n  The raw MS/MS files will be used jointly with the MS2extract package\n  to create in-house MS/MS libraries.\nLicense: CC BY 4.0\nURL: https://cooperstonelab.github.io/PhenolicsDB/\nBugReports: https://github.com/CooperstoneLab/PhenolicsDB/issues\nbiocViews: ExperimentData, ExperimentHub, MassSpectrometryData\nEncoding: UTF-8\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.3.2\nSuggests: \n    BiocStyle,\n    knitr,\n    RefManageR,\n    rmarkdown,\n    sessioninfo,\n    testthat (>= 3.0.0)\nVignetteBuilder: knitr\nConfig/testthat/edition: 3\nDepends: \n    R (>= 4.3)\nLazyData: true\nImports: \n    dplyr,\n    ggplot2,\n    ggsci,\n    purrr,\n    Rdisop,\n    tidyr\n"
+    },
+    "forkCount": 0,
+    "homepageUrl": "https://cooperstonelab.github.io/PhenolicsDB/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "CC-BY-4.0"
+    },
+    "nameWithOwner": "CooperstoneLab/PhenolicsDB",
+    "pkgdown": {
+     "id": "B_kwDOKE6ZX9oAKDJiMjA0NWMzNzE4ZmM4ZTgxNWZjZGY5NTM0NTUxYTUzMTcxNjIzMjg"
+    },
+    "pushedAt": "2025-08-25T19:52:10Z",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "mass-spectrometry"
+       }
+      },
+      {
+       "topic": {
+        "name": "metabolomics"
+       }
+      },
+      {
+       "topic": {
+        "name": "r-package"
+       }
+      },
+      {
+       "topic": {
+        "name": "r-programming"
+       }
+      }
+     ]
+    },
+    "stargazerCount": 2,
+    "url": "https://github.com/CooperstoneLab/PhenolicsDB",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "APhenolicsDB_intro.Rmd"
+      },
+      {
+       "name": "Content.Rmd"
+      }
+     ]
+    }
+   },
+   "r18": {
+    "createdAt": "2022-09-07T17:23:49Z",
+    "description": null,
+    "description_file": {
+     "text": "Package: BuildABiocWorkshop\nTitle: Bioconductor or R Workshop Template and Github Actions\nVersion: 2.0.0\nAuthors@R: \n    person(given = \"Sean\",\n           family = \"Davis\",\n           role = c(\"aut\", \"cre\"),\n           email = \"seandavi@gmail.com\",\n           comment = c(ORCID = \"0000-0002-8991-6458\"))\nDescription: This package serves as a template for using github actions to \n    prepare a Bioconductor Workshop package for use. In particular,\n    a pkgdown website and docker image are generated based on workflow \n    settings. \nLicense: MIT + file LICENSE\nEncoding: UTF-8\nLazyData: true\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.1.0\nDepends: \n    Biobase\nSuggests: \n    knitr,\n    rmarkdown,\n    pkgdown\nURL: https://seandavi.github.io/BuildABiocWorkshop/\nBugReports: https://github.com/seandavi/BuildABiocWorkshop/issues/new/choose\nVignetteBuilder: knitr\nDockerImage: ghcr.io/seandavi/buildabiocworkshop:latest\n"
+    },
+    "forkCount": 0,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "csoneson/BiocWorkshopExample",
+    "pkgdown": {
+     "id": "B_kwDOH9IutdoAKDYwMjNkOGE3ZjczYmNmNTljODExOGE2OGQ5MWQxODhiZjg1ZjlhYWU"
+    },
+    "pushedAt": "2022-09-07T19:48:27Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 1,
+    "url": "https://github.com/csoneson/BiocWorkshopExample",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "HOWTO_BUILD_WORKSHOP.Rmd"
+      },
+      {
+       "name": "workshop_example.Rmd"
+      }
+     ]
+    }
+   },
+   "r19": {
+    "createdAt": "2022-10-22T09:13:04Z",
+    "description": "A bunch of convenient functions to search for homologous sequences using the HMMER API, annotate them taxonomically, calculate physicochemical properties and facilitate exploratory analysis of homologous sequence data.",
+    "description_file": {
+     "text": "Package: HMMERutils\nTitle: HMMERutils\nVersion: 0.99.0\nDate: 2022-10-22\nAuthors@R: \n    person(\"Francisco de Borja\", \"Campuzano Jiménez\", , \n    \"campuzanocurro@gmail.com\", role = c(\"aut\", \"cre\"),\n    comment = c(ORCID = \"0000-0001-8285-9318\"))\nDescription:\n    Convenient functions search for homologous sequences \n    using the HMMER API, annotate them taxonomically, \n    calculate physicochemical properties and facilitate \n    exploratory analysis of homologous sequence data.\nLicense: Artistic-2.0\nURL: https://github.com/currocam/HMMERutils\nBugReports: https://support.bioconductor.org/t/HMMERutils\nbiocViews: Software, ThirdPartyClient\nEncoding: UTF-8\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.2.2\nSuggests: \n    BiocStyle,\n    covr,\n    knitr,\n    RefManageR,\n    rmarkdown,\n    sessioninfo,\n    testthat (>= 3.0.0),\n    httptest (>= 4.1.0),\n    taxizedb,\n    tidyselect,\n    devtools,\n    BiocCheck,\n    vdiffr,\n    pheatmap\nConfig/testthat/edition: 3\nVignetteBuilder: knitr\nImports: \n    Biostrings,\n    dplyr,\n    ggplot2,\n    httr,\n    jsonlite,\n    magrittr,\n    Peptides,\n    purrr,\n    rlang,\n    stringr,\n    taxize,\n    tibble,\n    tidyr,\n    methods\nDepends: \n    R (>= 2.10)\nLazyData: false\n"
+    },
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "currocam/HMMERutils",
+    "pkgdown": {
+     "id": "B_kwDOISBGgtoAKGMyOTAwMzNmMTFlMTFhZmNmNDczYWZmMjE1MGE5YTU0NzE4OWE5Zjc"
+    },
+    "pushedAt": "2023-07-19T10:38:16Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 3,
+    "url": "https://github.com/currocam/HMMERutils",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "HMMERutils.Rmd"
+      }
+     ]
+    }
+   },
+   "r2": {
+    "createdAt": "2024-07-16T16:01:15Z",
+    "description": null,
+    "description_file": {
+     "text": "Package: IgniteRNAseq\nTitle: Igniting full-length isoform and mutation analysis of single-cell RNA-seq data with FLAMES\nVersion: 0.1.1\nAuthors@R: \n    person(\"Changqing\", \"Wang\", role=c(\"aut\", \"cre\"),\n           email=\"wang.ch@wehi.edu.au\",\n           comment = c(ORCID = \"0000-0001-7868-3882\"))\nDescription: R package that supports FLAMES workflow demo.\nLicense: AGPL (>= 3)\nEncoding: UTF-8\nLazyData: true\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.1.0\nImports: \n    edgeR,\n    FLAMES,\n    ggplot2,\n    igraph,\n    limma,\n    scater,\n    scran,\n    SingleCellExperiment,\n    tidyverse,\n    qs,\n    R.utils,\n    scuttle\nDepends: \n    Biobase\nSuggests: \n    knitr,\n    rmarkdown,\n    pkgdown\nURL: https://ChangqingW.github.io/IgniteRNAseq\nVignetteBuilder: knitr\nDockerImage: ghcr.io/ChangqingW/IgniteRNAseq:latest\n"
+    },
+    "forkCount": 2,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "AGPL-3.0"
+    },
+    "nameWithOwner": "ChangqingW/IgniteRNAseq",
+    "pkgdown": {
+     "id": "B_kwDOMXGbZ9oAKDI0MmQ0NjYwY2Y4ODM1ZWY1MWQ2ZGJkYmVhYjZhYjMxNTNjNDhkZGE"
+    },
+    "pushedAt": "2024-11-03T12:12:10Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 2,
+    "url": "https://github.com/ChangqingW/IgniteRNAseq",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "10x_3.png"
+      },
+      {
+       "name": "DTU_DTE.png"
+      },
+      {
+       "name": "FLAMESWorkflow.Rmd"
+      },
+      {
+       "name": "FLAMES_pipeline.png"
+      },
+      {
+       "name": "FLT-seq.png"
+      },
+      {
+       "name": "bioinformatics.csl"
+      },
+      {
+       "name": "document.bib"
+      },
+      {
+       "name": "viewer_mode.png"
+      }
+     ]
+    }
+   },
+   "r20": {
+    "createdAt": "2020-03-03T15:33:12Z",
+    "description": null,
+    "description_file": {
+     "text": "Package: COCOA.workshop.BIOC2020\nVersion: 1.0.0\nDate: 2020-07-20\nTitle: Annotating inter-sample DNA methylation and ATAC-seq variation with COCOA\nDescription: COCOA is a method for understanding epigenetic variation among samples.\n    COCOA can be used with epigenetic data that includes\n    genomic coordinates and an epigenetic signal,\n    such as DNA methylation and chromatin accessibility data.\n    To describe the method on a high level, COCOA quantifies\n    inter-sample variation with either a supervised or unsupervised\n    technique then uses a database of \"region sets\" to\n    annotate the variation among samples. A region set is a set of\n    genomic regions that share a biological annotation,\n    for instance transcription factor (TF) binding regions,\n    histone modification regions, or open chromatin regions.\n    COCOA can identify region sets that are associated with \n    epigenetic variation between samples and\n    increase understanding of variation in your data.\nAuthors@R: c(person(\"John\", \"Lawson\", email=\"jtl2hk@virginia.edu\", role=c(\"aut\", \"cre\")), person(\"Nathan\", \"Sheffield\", role=c(\"aut\"), comment=\"http://www.databio.org\"), person(\"Jason\", \"Smith\", role=c(\"ctb\")))\nDepends: R (>= 3.5), GenomicRanges, COCOA\nImports:\n    BiocGenerics,\n    S4Vectors,  \n    IRanges,\n    data.table,\n    ggplot2,\n    Biobase,\n    stats,\n    methods,\n    ComplexHeatmap,\n    MIRA,\n    tidyr,\n    grid,\n    grDevices,\n    simpleCache,\n    fitdistrplus\nSuggests:\n    knitr,\n    parallel,\n    testthat,\n    BiocStyle,\n    rmarkdown,\n    AnnotationHub,\n    LOLA,\n    pkgdown\nVignetteBuilder: knitr\nLicense: GPL-3\nbiocViews: Epigenetics, DNAMethylation, ATACSeq, DNaseSeq, MethylSeq, MethylationArray,\n            PrincipalComponent, GenomicVariation, GeneRegulation, GenomeAnnotation, \n            SystemsBiology, FunctionalGenomics, ChIPSeq, \n            Sequencing, ImmunoOncology\nURL: http://databio.org/cocoa_workshop_bioc2020/\nBugReports: https://github.com/databio/COCOA_workshop_BIOC2020\nRoxygenNote: 7.1.0\nDockerImage: databio/cocoa_workshop_bioc2020:latest\n"
+    },
+    "forkCount": 4,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "databio/cocoa_workshop_bioc2020",
+    "pkgdown": {
+     "id": "MDQ6QmxvYjI0NDY3MzMyMDpkOGViOTIwNzEzM2FhZDViNWY3NDlkMWVmMjQ3ZTYwYzBiM2RhOTdj"
+    },
+    "pushedAt": "2020-07-20T14:46:00Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 7,
+    "url": "https://github.com/databio/cocoa_workshop_bioc2020",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "IntroToCOCOA.Rmd"
+      }
+     ]
+    }
+   },
+   "r21": {
+    "createdAt": "2021-08-04T01:59:44Z",
+    "description": null,
+    "description_file": {
+     "text": "Package: GenesetAnalysisWorkflow\nTitle: Molecular phenotyping and visualisation from individual samples using singscore, vissE and msigdb\nVersion: 0.9.2\nAuthors@R: \n    c(\n      person(\n        \"Dharmesh\",\n        \"Bhuva\",\n        \"D.\",\n        email = \"bhuva.d@wehi.edu.au\",\n        role = c(\"aut\", \"cre\"),\n        comment = c(ORCID = '0000-0002-6398-9157')\n      ),\n      person(\n        \"Chin Wee\",\n        \"Tan\",\n        email = \"cwtan@wehi.edu.au\",\n        role = c(\"aut\"),\n        comment = c(ORCID = '0000-0001-9695-7218')\n      ),\n      person(\n        \"Melissa\",\n        \"Davis\",\n        \"J.\",\n        email = \"davis.m@wehi.edu.au\",\n        role = c(\"aut\"),\n        comment = c(ORCID = '0000-0003-4864-7033')\n      )\n    )\nDescription: This workflow package shows how transcriptomic signatures can be used\n  to infer phenotypes. \nLicense: GPL (>= 3)\nEncoding: UTF-8\nLazyData: false\nWorkflow: True\nbiocViews: GeneExpressionWorkflow, Workflow\nVignetteBuilder: knitr\nDepends: \n    R (>= 4.1.1)\nImports: \n    Biobase,\n    emtdata,\n    edgeR,\n    ggplot2,\n    GSEABase,\n    msigdb,\n    singscore,\n    SummarizedExperiment,\n    vissE,\n    ExperimentHub,\n    hexbin,\n    igraph,\n    graphics,\n    KernSmooth,\n    patchwork,\n    statmod\nSuggests: \n    pkgdown,\n    BiocStyle,\n    BiocWorkflowTools,\n    knitr,\n    prettydoc,\n    rmarkdown,\n    spelling\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.1.1\nLanguage: en-US\nURL: https://davislaboratory.github.io/GenesetAnalysisWorkflow/\nBugReports: https://github.com/DavisLaboratory/GenesetAnalysisWorkflow/issues\nDockerImage: bhuvad/genesetanalysisworkflow:latest\n"
+    },
+    "forkCount": 1,
+    "homepageUrl": "https://davislaboratory.github.io/GenesetAnalysisWorkflow/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "GPL-3.0"
+    },
+    "nameWithOwner": "DavisLaboratory/GenesetAnalysisWorkflow",
+    "pkgdown": {
+     "id": "MDQ6QmxvYjM5MjUxNDU2OTpjNTVmYmM5OTcwM2RmNjI4MDNlZGFhYmJjYzdiMTcxZDFiYjk0ZTll"
+    },
+    "pushedAt": "2021-10-29T02:20:36Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 4,
+    "url": "https://github.com/DavisLaboratory/GenesetAnalysisWorkflow",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "bibliography.bib"
+      },
+      {
+       "name": "packages.bib"
+      },
+      {
+       "name": "workflow_singscore_vissE.Rmd"
+      },
+      {
+       "name": "workflow_singscore_vissE_Chinese_ver.Rmd"
+      }
+     ]
+    }
+   },
+   "r22": {
+    "createdAt": "2022-06-27T02:53:00Z",
+    "description": "GeoMX analysis workflow",
+    "description_file": {
+     "text": "Package: GeoMXAnalysisWorkflow\nTitle: GeoMXAnalysisWorkflow\nVersion: 0.1.3\nAuthors@R:\n    c(\n      person(\n        \"Ning\",\n        \"Liu\",\n        email = \"liu.n@wehi.edu.au\",\n        role = c(\"aut\", \"cre\"),\n        comment = c(ORCID = '0000-0002-9487-9305')\n      ),\n      person(\n        \"Chin Wee\",\n        \"Tan\",\n        email = \"cwtan@wehi.edu.au\",\n        role = c(\"aut\"),\n        comment = c(ORCID = '0000-0001-9695-7218')\n      ),\n      person(\n        \"Melissa J.\",\n        \"Davis\",\n        email = \"davis.m@wehi.edu.au\",\n        role = c(\"aut\"),\n        comment = c(ORCID = '0000-0003-4864-7033')\n      )\n    )\nDescription: A workshop demostrating the analysis workflow of GeoMx transcriptmoics data.\nMaintainer: Ning Liu <liu.n@wehi.edu.au>\nLicense: GPL (>= 3) + file LICENSE\nEncoding: UTF-8\nLazyData: false\nWorkflow: True\nbiocViews: GeneExpressionWorkflow, Workflow\nVignetteBuilder: knitr\nDepends: \n    R (>= 4.2)\nImports:\n    Biobase,\n    edgeR,\n    ggplot2,\n    GSEABase,\n    msigdb,\n    SummarizedExperiment,\n    SpatialExperiment,\n    vissE,\n    igraph,\n    patchwork,\n    ggalluvial,\n    ggrepel,\n    limma,\n    standR (>= 1.17.6),\n    tidyverse,\n    scico,\n    DT,\n    scater,\n    ggpubr,\n    uwot,\n    statmod,\n    prettydoc,\n    speckle,\n    SpatialDecon\nSuggests: \n    knitr,\n    rmarkdown,\n    RColorBrewer,\n    pkgdown\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.1.2\nLanguage: en-US\nURL: https://davislaboratory.github.io/GeoMXAnalysisWorkflow/\nBugReports: https://github.com/DavisLaboratory/GeoMXAnalysisWorkflow/issues\nDockerImage: ghcr.io/ningbioinfo/geomxanalysisworkflow:latest\n"
+    },
+    "forkCount": 5,
+    "homepageUrl": "https://davislaboratory.github.io/GeoMXAnalysisWorkflow/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "DavisLaboratory/GeoMXAnalysisWorkflow",
+    "pkgdown": {
+     "id": "B_kwDOHkOK7NoAKGYzODU5ZDdiMmZmMTc1ZDNhMDM3NWUyYjc5OWRhYzgzOTk4MDdmOGI"
+    },
+    "pushedAt": "2026-11-03T02:48:43Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 9,
+    "url": "https://github.com/DavisLaboratory/GeoMXAnalysisWorkflow",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "GeoMXAnalysisWorkflow.Rmd"
+      },
+      {
+       "name": "packages.bib"
+      },
+      {
+       "name": "workflow.jpg"
+      }
+     ]
+    }
+   },
+   "r23": {
+    "createdAt": "2022-10-03T03:29:49Z",
+    "description": "An R package for automatically screening cell type signature in specific tissue/organ/cancer.",
+    "description_file": {
+     "text": "Package: mastR\nTitle: Markers Automated Screening Tool in R\nVersion: 1.13.1\nAuthors@R: \n    c(\n     person(\"Jinjin\", \"Chen\", email = \"chen.j@wehi.edu.au\", role = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0001-7923-5723\")),\n     person(\"Ahmed\", \"Mohamed\", email = \"mohamed.a@wehi.edu.au\", role = c(\"aut\", \"ctb\"), comment = c(ORCID = \"0000-0001-6507-5300\")),\n     person(\"Chin Wee\", \"Tan\", email = \"cwtan@wehi.edu.au\", role = c(\"ctb\"), comment = c(ORCID = \"0000-0001-9695-7218\"))\n    )\nDescription: mastR is an R package designed for automated screening of\n    signatures of interest for specific research questions. The package is\n    developed for generating refined lists of signature genes from multiple\n    group comparisons based on the results from edgeR and limma differential\n    expression (DE) analysis workflow. It also takes into account the background\n    noise of tissue-specificity, which is often ignored by other marker\n    generation tools. This package is particularly useful for the identification\n    of group markers in various biological and medical applications, including\n    cancer research and developmental biology.\nbiocViews: Software, GeneExpression, Transcriptomics, \n    DifferentialExpression, Visualization\nLicense: MIT + file LICENSE\nEncoding: UTF-8\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.3.2\nDepends: \n    R (>= 4.3.0)\nSuggests: \n    BiocManager,\n    BiocStyle,\n    clusterProfiler,\n    ComplexHeatmap,\n    depmap,\n    enrichplot,\n    ggrepel,\n    ggvenn,\n    Glimma,\n    gridExtra,\n    jsonlite,\n    knitr,\n    rmarkdown,\n    RobustRankAggreg,\n    rvest,\n    scuttle,\n    singscore,\n    splatter,\n    testthat (>= 3.0.0),\n    UpSetR\nConfig/testthat/edition: 3\nImports: \n    AnnotationDbi,\n    Biobase,\n    dplyr,\n    edgeR,\n    ggplot2,\n    ggpubr,\n    graphics,\n    grDevices,\n    GSEABase,\n    limma,\n    Matrix,\n    methods,\n    msigdb,\n    org.Hs.eg.db,\n    patchwork,\n    SeuratObject (> 5.0.0),\n    SingleCellExperiment,\n    stats,\n    SummarizedExperiment,\n    tidyr,\n    utils\nCollate: \n    'plot.R'\n    'DE_functions.R'\n    'AllGenerics.R'\n    'filter_subset_sig-methods.R'\n    'get_de_table-methods.R'\n    'get_degs-methods.R'\n    'get_gsc_sig-methods.R'\n    'get_lm_sig.R'\n    'get_panglao_sig.R'\n    'gls2gsc-methods.R'\n    'gsc_plot.R'\n    'list_panglao_organs.R'\n    'list_panglao_types.R'\n    'mastR-package.R'\n    'merge_markers.R'\n    'pca_matrix_plot-methods.R'\n    'pseudo_samples-methods.R'\n    'remove_bg_exp-methods.R'\n    'sig_boxplot-methods.R'\n    'sig_gseaplot-methods.R'\n    'sig_heatmap-methods.R'\n    'sig_rankdensity_plot-methods.R'\n    'sig_scatter_plot-methods.R'\n    'subset_sig_by_step.R'\nURL: https://davislaboratory.github.io/mastR\nBugReports: https://github.com/DavisLaboratory/mastR/issues\nVignetteBuilder: knitr\nLanguage: en-US\n"
+    },
+    "forkCount": 1,
+    "homepageUrl": "https://davislaboratory.github.io/mastR/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "DavisLaboratory/mastR",
+    "pkgdown": null,
+    "pushedAt": "2026-05-20T02:19:26Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 7,
+    "url": "https://github.com/DavisLaboratory/mastR",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "mastR_Demo.Rmd"
+      },
+      {
+       "name": "mastR_customized_design.Rmd"
+      }
+     ]
+    }
+   },
+   "r24": {
+    "createdAt": "2024-01-08T14:52:59Z",
+    "description": "An R package for Scoring and Marker Selection Based on Modified TF-IDF",
+    "description_file": {
+     "text": "Package: smartid\nTitle: Scoring and Marker Selection Method Based on Modified TF-IDF\nVersion: 1.9.2\nAuthors@R: \n    person(\"Jinjin\", \"Chen\", email = \"chen.j@wehi.edu.au\", role = c(\"aut\", \"cre\"),\n           comment = c(ORCID = \"0000-0001-7923-5723\"))\nDescription: This package enables automated selection of group specific\n    signature, especially for rare population. The package is developed for\n    generating specifc lists of signature genes based on Term Frequency-Inverse\n    Document Frequency (TF-IDF) modified methods. It can also be used as a new\n    gene-set scoring method or data transformation method. Multiple visualization\n    functions are implemented in this package.\nbiocViews: Software, GeneExpression, Transcriptomics\nLicense: MIT + file LICENSE\nEncoding: UTF-8\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.3.3\nCollate: \n    'AllClasses.R'\n    'tf_idf_iae_wrappers.R'\n    'score.R'\n    'AllGenerics.R'\n    'gs_score-methods.R'\n    'plot.R'\n    'scale_mgm.R'\n    'smartid-package.R'\n    'score-methods.R'\n    'select_markers.R'\n    'top_markers.R'\n    'top_markers-methods.R'\nDepends: \n    R (>= 4.4)\nImports: \n    dplyr,\n    ggplot2,\n    graphics,\n    Matrix,\n    mclust,\n    methods,\n    mixtools,\n    sparseMatrixStats,\n    stats,\n    SummarizedExperiment,\n    tidyr,\n    utils\nSuggests: \n    BiocStyle,\n    dbscan,\n    ggpubr,\n    knitr,\n    rmarkdown,\n    scater,\n    splatter,\n    testthat (>= 3.0.0),\n    tibble,\n    tidytext,\n    UpSetR\nURL: https://davislaboratory.github.io/smartid\nBugReports: https://github.com/DavisLaboratory/smartid/issues\nVignetteBuilder: knitr\nLanguage: en-US\nConfig/testthat/edition: 3\nLazyData: false\n"
+    },
+    "forkCount": 1,
+    "homepageUrl": "https://davislaboratory.github.io/smartid/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "DavisLaboratory/smartid",
+    "pkgdown": null,
+    "pushedAt": "2026-08-21T09:04:00Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 1,
+    "url": "https://github.com/DavisLaboratory/smartid",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "smartid_Demo.Rmd"
+      }
+     ]
+    }
+   },
+   "r25": {
+    "createdAt": "2021-08-23T14:14:51Z",
+    "description": "Genomic coordinates of problematic genomic regions as GRanges",
+    "description_file": {
+     "text": "Package: excluderanges\nTitle: Genomic coordinates of problematic genomic regions\nVersion: 0.99.13\nAuthors@R: c(\n    person(given = \"Mikhail\",\n           family = \"Dozmorov\",\n           role = c(\"aut\", \"cre\"),\n           email = \"mikhail.dozmorov@gmail.com\",\n           comment = c(ORCID = \"0000-0002-0086-8358\")),\n    person(given = \"Eric\",\n           family = \"Davis\",\n           role = c(\"aut\")),\n    person(given = \"Wancen\",\n           family = \"Mu\",\n           role = c(\"aut\")),\n    person(given = \"Stuart\",\n           family = \"Lee\",\n           role = c(\"aut\")),\n    person(given = \"Tim\",\n           family = \"Triche\",\n           role = c(\"aut\")),\n    person(given = \"Douglas\",\n           family = \"Phanstiel\",\n           role = c(\"aut\")),\n    person(given = \"Michael\",\n           family = \"Love\",\n           role = c(\"aut\"))\n           )\nDescription: Genomic coordinates of problematic genomic regions that should be\n    avoided when working with genomic data. GRanges of exclusion \n    regions (formerly known as blacklisted), centromeres, telomeres, known \n    heterochromatin regions, etc. (UCSC 'gap' table data). Primarily for human \n    and mouse genomes, hg19/hg38 and mm9/mm10 genome assemblies. \nLicense: MIT + file LICENSE\nEncoding: UTF-8\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.2.0\nURL: https://github.com/dozmorovlab/excluderanges\nBugReports: https://github.com/dozmorovlab/excluderanges/issues\nDepends:\n    GenomicRanges\nSuggests: \n    BiocStyle,\n    knitr,\n    RefManageR,\n    rmarkdown,\n    ggridges,\n    httr,\n    readr,\n    pheatmap,\n    GenomeInfoDb,\n    rtracklayer,\n    AnnotationHub\nVignetteBuilder: knitr\nbiocViews: AnnotationData, AnnotationHub, FunctionalAnnotation, GenomicSequence\n"
+    },
+    "forkCount": 8,
+    "homepageUrl": "https://dozmorovlab.github.io/excluderanges/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "dozmorovlab/excluderanges",
+    "pkgdown": null,
+    "pushedAt": "2026-08-07T00:46:44Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 59,
+    "url": "https://github.com/dozmorovlab/excluderanges",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "excluderanges.Rmd"
+      },
+      {
+       "name": "references.bib"
+      }
+     ]
+    }
+   },
+   "r26": {
+    "createdAt": "2025-11-18T10:31:19Z",
+    "description": "The BBCC conference spatial transcriptomics tutorial ",
+    "description_file": {
+     "text": "Package: BBCC.OSTA\nTitle: Bioconductor OSTA Tutorial\nVersion: 2.0.1\nAuthors@R: \n    c(person(given = \"Dario\",\n           family = \"Righelli\",\n           role = c(\"aut\", \"cre\"),\n           email = \"dario.righelli@gmail.com\",\n           comment = c(ORCID = \"0000-0003-1504-3583\")),\n    person(given = \"Francesca\",\n           family = \"Calanca\",\n           role = \"aut\",\n           email = \"francescacalanca@cnr.it\",\n           comment = c(ORCID = \"\")),\n    person(given = \"Emanuela\",\n           family = \"Scafuri\",\n           role = \"aut\",\n           email = \"emanuelascafuri@cnr.it\",\n           comment = c(ORCID = \"\")))\nDescription: This package serves as tutorial on Spatial Transcriptomics data analysis\n    in Bioconductor for the BBCC2025 conference. \nLicense: MIT + file LICENSE\nEncoding: UTF-8\nLazyData: true\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.1.0\nDepends: \n    Biobase,\n    DESpace,\n    ggplot2,\n    OSTA.data,\n    patchwork,\n    pheatmap,\n    scater,\n    scrapper,\n    scRNAseq,\n    sf,\n    SingleR,\n    SpaceTrooper,\n    SpatialExperiment,\n    SpatialExperimentIO,\n    spatialFDA,\n    SpatialFeatureExperiment,\n    spdep,\n    Voyager,\n    quarto,\n    BiocStyle\nSuggests: \n    knitr,\n    rmarkdown,\n    pkgdown\nURL: https://drighelli.github.io/BBCC_OSTA/\nBugReports: https://github.com/drighelli/BBCC_OSTA/issues/new/choose\nVignetteBuilder: knitr\nDockerImage: ghcr.io/drighelli/bbcc_osta:latest\n"
+    },
+    "forkCount": 0,
+    "homepageUrl": "https://drighelli.github.io/BBCC_OSTA/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "drighelli/BBCC_OSTA",
+    "pkgdown": {
+     "id": "B_kwDOQYBd29oAKDQzMzg5ZTNlYWYwMWE3NDhhZWJlNTBlMjQ3ZjEzNDFiYzVkM2Q1NDI"
+    },
+    "pushedAt": "2025-12-02T20:17:40Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 0,
+    "url": "https://github.com/drighelli/BBCC_OSTA",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "bibs.bib"
+      },
+      {
+       "name": "img-workflow-cosmx.Rmd"
+      }
+     ]
+    }
+   },
+   "r27": {
+    "createdAt": "2024-10-29T15:47:49Z",
+    "description": null,
+    "description_file": {
+     "text": "Package: scrobinv2\nTitle: sc robin V2\nVersion: 2.0.1\nAuthors@R: \n    person(given = \"Dario\",\n           family = \"Righelli\",\n           role = c(\"aut\", \"cre\"),\n           email = \"dario.righelli@gmail.com\")\nDescription: This package serves as a template for using github actions to \n    prepare additional resources for sc robin v2. \nLicense: MIT + file LICENSE\nEncoding: UTF-8\nLazyData: true\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.1.0\nDepends: \n    Biobase,\n    dplyr,\n    Seurat,\n    robin,\n    igraph,\n    patchwork,\n    mclust,\n    scater,\n    M3Drop,\n    scran,\n    SC3,\n    SingleCellExperiment,\n    BiocParallel,\n    HDF5Array,\n    sparseMatrixStats,\n    DelayedMatrixStats,\n    reshape2,\n    SingleR,\n    ggplot2,\n    celldex,\n    bluster,\n    reshape2\nSuggests: \n    knitr,\n    rmarkdown,\n    pkgdown\nURL: https://drighelli.github.io/scrobinv2/\nBugReports: https://github.com/drighelli/scrobinv2/issues/new/choose\nVignetteBuilder: knitr\nDockerImage: ghcr.io/drighelli/scrobinv2:latest\n"
+    },
+    "forkCount": 0,
+    "homepageUrl": "https://drighelli.github.io/scrobinv2/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "drighelli/scrobinv2",
+    "pkgdown": {
+     "id": "B_kwDONHlgB9oAKDJlMjcxNTVhNTYyZDMzZGFhZjIwNjM4M2Q1OWE4Mjc3ZTdmN2RkZWE"
+    },
+    "pushedAt": "2025-12-10T11:04:10Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 3,
+    "url": "https://github.com/drighelli/scrobinv2",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "OSCATabulaMuris.Rmd"
+      },
+      {
+       "name": "OSCA_SCMM.Rmd"
+      },
+      {
+       "name": "RobinSingleCellVignetteNew.Rmd"
+      }
+     ]
+    }
+   },
+   "r28": {
+    "createdAt": "2023-05-11T16:50:49Z",
+    "description": null,
+    "description_file": {
+     "text": "Package: SpaceTrooper\nType: Package\nTitle: SpaceTrooper performs Quality Control analysis of Image-Based spatial\nVersion: 1.3.3\nAuthors@R:\n        c(person(\"Dario\", \"Righelli\",\n            email=\"dario.righelli@gmail.com\",\n            role=c(\"aut\", \"cre\"),\n            comment=c(ORCID=\"0000-0003-1504-3583\")),\n        person(given=\"Benedetta\", family=\"Banzi\", role=\"aut\"),\n        person(given=\"Matteo\", family=\"Marchionni\", role=\"aut\"),\n        person(given=\"Oriana\", family=\"Romano\", role=\"ctb\"),\n        person(given=\"Mattia\", family=\"Forcato\", role=\"ctb\"),\n        person(given=\"Silvio\", family=\"Bicciato\", role=\"aut\"),\n        person(given=\"Davide\", family=\"Risso\", role=\"ctb\"))\nDescription: SpaceTrooper performs Quality Control analysis using data driven \n    GLM models of Image-Based spatial data, providing exploration plots, \n    QC metrics computation, outlier detection.\n    It implements a GLM strategy for the detection of low quality cells in \n    imaging-based spatial data (Transcriptomics and Proteomics). \n    It additionally implements several plots for the visualization of \n    imaging based polygons through the ggplot2 package.\nLicense: MIT + file LICENSE\nEncoding: UTF-8\nDepends: \n    R (>= 4.6.0),\n    SpatialExperiment\nImports:\n    DropletUtils,\n    S4Vectors,\n    SummarizedExperiment,\n    arrow,\n    data.table,\n    dplyr,\n    e1071,\n    ggplot2,\n    ggpubr,\n    robustbase,\n    scater,\n    scuttle,\n    sf,\n    sfheaders,\n    cowplot,\n    glmnet,\n    rhdf5,\n    methods,\n    rlang,\n    SpatialExperimentIO\nSuggests:\n    knitr,\n    rmarkdown,\n    BiocStyle,\n    testthat (>= 3.0.0),\n    withr,\n    viridis\nbiocViews: \n    Software, \n    Transcriptomics, \n    GeneExpression, \n    QualityControl, \n    Spatial, \n    SingleCell,\n    DataImport,\n    ImmunoOncology\nRoxygenNote: 7.3.3\nVignetteBuilder: knitr\nBugReports: https://github.com/drighelli/SpaceTrooper/issues\nURL: https://github.com/drighelli/SpaceTrooper\nConfig/testthat/edition: 3\n"
+    },
+    "forkCount": 4,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "drighelli/SpaceTrooper",
+    "pkgdown": null,
+    "pushedAt": "2026-10-09T14:25:21Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 13,
+    "url": "https://github.com/drighelli/SpaceTrooper",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "Protein_tutorial_vignette.Rmd"
+      },
+      {
+       "name": "RNA_tutorial_vignette.rmd"
+      },
+      {
+       "name": "SpaceTrooper_utilities.Rmd"
+      },
+      {
+       "name": "interoperability.Rmd"
+      }
+     ]
+    }
+   },
+   "r29": {
+    "createdAt": "2020-02-17T12:32:36Z",
+    "description": null,
+    "description_file": {
+     "text": "Package: SpatialExperiment\nVersion: 1.19.1\nTitle: S4 Class for Spatially Resolved -omics Data\nDescription: Defines an S4 class for storing data from spatial -omics experiments. \n    The class extends SingleCellExperiment to \n    support storage and retrieval of additional information from spot-based and \n    molecule-based platforms, including spatial coordinates, images, and \n    image metadata. A specialized constructor function is included for data \n    from the 10x Genomics Visium platform.\nAuthors@R: c(\n    person(\"Dario\", \"Righelli\", role=c(\"aut\", \"cre\"), \n        email=\"dario.righelli@gmail.com\",\n        comment=c(ORCID=\"0000-0003-1504-3583\")),\n    person(\"Davide\", \"Risso\", role=c(\"aut\"), \n        email=\"risso.davide@gmail.com\",\n        comment=c(ORCID=\"0000-0001-8508-5012\")),\n    person(\"Helena L.\", \"Crowell\", role=c(\"aut\"), \n        email=\"helena.crowell@cnag.eu\",\n        comment=c(ORCID=\"0000-0002-4801-1767\")), \n    person(\"Lukas M.\", \"Weber\", role=c(\"aut\"), \n        email=\"lmweb012@gmail.com\",\n        comment=c(ORCID=\"0000-0002-3282-1730\")), \n    person(\"Nicholas J.\", \"Eagles\", role=c(\"ctb\"),\n        email=\"nickeagles77@gmail.com\"))\nURL: https://github.com/drighelli/SpatialExperiment\nBugReports: https://github.com/drighelli/SpatialExperiment/issues\nLicense: GPL-3\nEncoding: UTF-8\nbiocViews: \n    DataRepresentation, \n    DataImport, \n    Infrastructure, \n    ImmunoOncology, \n    GeneExpression, \n    Transcriptomics, \n    SingleCell, \n    Spatial\nDepends: \n    methods, \n    SingleCellExperiment\nImports: \n    rjson, \n    grDevices, \n    magick, \n    utils, \n    S4Vectors, \n    SummarizedExperiment, \n    BiocGenerics, \n    BiocFileCache\nSuggests: \n    knitr, \n    rmarkdown, \n    testthat, \n    BiocStyle, \n    BumpyMatrix, \n    DropletUtils,\n    VisiumIO\nVignetteBuilder: knitr\nRoxygenNote: 7.3.1\n"
+    },
+    "forkCount": 22,
+    "homepageUrl": "https://drighelli.github.io/SpatialExperiment/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "drighelli/SpatialExperiment",
+    "pkgdown": null,
+    "pushedAt": "2025-05-28T20:58:18Z",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "u24ca289073"
+       }
+      }
+     ]
+    },
+    "stargazerCount": 78,
+    "url": "https://github.com/drighelli/SpatialExperiment",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "SPE.png"
+      },
+      {
+       "name": "SpatialExperiment.Rmd"
+      }
+     ]
+    }
+   },
+   "r3": {
+    "createdAt": "2024-08-02T15:38:20Z",
+    "description": "R client to discover and retrieve data on HuBMAP Data Portal",
+    "description_file": {
+     "text": "Package: HuBMAPR\nTitle: Interface to 'HuBMAP'\nVersion: 1.7.2\nAuthors@R:\n    c(person(\n        given = \"Christine\",\n        family = \"Hou\",\n        role = c(\"aut\", \"cre\"),\n        email = \"chris2018hou@gmail.com\",\n        comment = c(ORCID = \"0009-0001-5350-0629\")\n    ),\n    person(\n        given = \"Martin\",\n        family = \"Morgan\",\n        role = \"aut\",\n        email = \"mtmorgan.bioc@gmail.com\",\n        comment = c(ORCID = \"0000-0002-5874-8148\")\n    ),\n    person(\n        given = \"Federico\",\n        family = \"Marini\",\n        role = \"aut\",\n        comment = c(ORCID = \"0000-0003-3252-7758\")\n    )\n    )\nDescription: 'HuBMAP' provides an open, global bio-molecular atlas of the\n    human body at the cellular level. The `datasets()`, `samples()`, `donors()`,\n    `publications()`, and `collections()` functions retrieves the information\n    for each of these entity types. `*_details()` are available for individual\n    entries of each entity type. `*_derived()` are available for retrieving\n    derived datasets or samples for individual entries of each entity type.\n    Data files can be accessed using `bulk_data_transfer()`.\nLicense: Artistic-2.0\nDepends: \n    R (>= 4.4.0)\nImports:\n    httr2,\n    dplyr,\n    tidyr,\n    tibble,\n    rjsoncons,\n    utils,\n    stringr,\n    whisker,\n    purrr,\n    rlang\nCollate: query.R datasets.R samples.R donors.R utilities.R\n    publications.R publication_information.R collections.R\n    collection_information.R provenance.R files.R organ.R template.R\n    utils-globals.R\nEncoding: UTF-8\nRoxygen: list(markdown = TRUE)\nSuggests:\n    testthat (>= 3.0.0),\n    knitr,\n    ggplot2,\n    rmarkdown,\n    BiocStyle,\n    lobstr\nVignetteBuilder: knitr\nbiocViews: Software, SingleCell, DataImport, ThirdPartyClient, Spatial, \n    Infrastructure\nURL: https://christinehou11.github.io/HuBMAPR/, https://github.com/christinehou11/HuBMAPR\nBugReports: https://github.com/christinehou11/HuBMAPR/issues\nConfig/testthat/edition: 3\nConfig/roxygen2/version: 8.0.0\n"
+    },
+    "forkCount": 1,
+    "homepageUrl": "https://christinehou11.github.io/HuBMAPR/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "christinehou11/HuBMAPR",
+    "pkgdown": {
+     "id": "B_kwDOMefXOtoAKGI3MjQzZDZjZDM5Njc3NmZmMTMyNDY4OGJkYmMwMGJlNzNjZWZkYTA"
+    },
+    "pushedAt": "2026-07-01T22:37:57Z",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "bioconductor-package"
+       }
+      },
+      {
+       "topic": {
+        "name": "client"
+       }
+      },
+      {
+       "topic": {
+        "name": "hubmap"
+       }
+      },
+      {
+       "topic": {
+        "name": "rstudio"
+       }
+      }
+     ]
+    },
+    "stargazerCount": 3,
+    "url": "https://github.com/christinehou11/HuBMAPR",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "hubmapr_vignettes.R"
+      },
+      {
+       "name": "hubmapr_vignettes.Rmd"
+      },
+      {
+       "name": "hubmapr_vignettes.html"
+      }
+     ]
+    }
+   },
+   "r30": {
+    "createdAt": "2021-03-09T13:28:02Z",
+    "description": null,
+    "description_file": {
+     "text": "Package: SpatialExperimentBioc2021\nTitle: SpatialExperiment: infrastructure for spatially resolved transcriptomics \n    data in R using Bioconductor\nVersion: 1.0.0\nAuthors@R: \n    c(person(given = \"Dario\",\n           family = \"Righelli\",\n           role = c(\"aut\", \"cre\"),\n           email = \"dario.righelli@gmail.com\",\n           comment = c(ORCID = \"0000-0003-1504-3583\")),\n    person(given = \"Helena L\",\n           family = \"Crowell\",\n           role = c(\"aut\"),\n           email = \"helena.crowell@uzh.ch\",\n           comment = c(ORCID = \"0000-0002-4801-1767\")),\n    person(given = \"Lukas M\",\n           family = \"Weber\",\n           role = c(\"aut\"),\n           email = \"lukas.weber@jhu.edu\",\n           comment = c(ORCID = \"0000-0002-3282-1730\")))\nDescription: Spatially resolved transcriptomics is a new set of technologies to \n    measure gene expression for up to thousands of genes at near-single-cell, \n    single-cell, or sub-cellular resolution, together with the spatial positions \n    of the measurements. Analyzing combined molecular and spatial information \n    has generated new insights about biological processes that manifest in a \n    spatial manner within tissues. However, to efficiently analyze these data, \n    specialized data infrastructure is required, which facilitates storage, \n    retrieval, subsetting, and interfacing with downstream tools. \n    SpatialExperiment is a new data infrastructure for storing and accessing \n    spatially resolved transcriptomics data, implemented within the Bioconductor \n    framework in R. SpatialExperiment extends the existing SingleCellExperiment \n    for single-cell data, which brings with it advantages of modularity, \n    interoperability, standardized operations, and comprehensive documentation. \n    SpatialExperiment is extendable to alternative technological platforms \n    measuring expression and to new types of data modalities, such as spatial \n    immunofluorescence or proteomics, in the future.\n    In this workshop, we provide an overview of spot-based and molecule-based \n    spatially resolved transcriptomics technologies, an introduction to \n    SpatialExperiment, an explanation of the structure of the SpatialExperiment \n    class, and interactive examples showing how to load and visualize datasets \n    that have been formatted as SpatialExperiment objects.\nLicense: MIT + file LICENSE\nEncoding: UTF-8\nLazyData: true\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.1.0\nDepends: \n    Biobase,\n    grid,\n    ggplot2\nImports:\n    SpatialExperiment,\n    STexampleData,\n    ggspavis,\n    DelayedMatrixStats\nSuggests: \n    knitr,\n    rmarkdown,\n    pkgdown\nRemotes:\n    drighelli/SpatialExperiment@master,\n    lmweber/STexampleData@no_accessors,\n    lmweber/ggspavis@main,\n    PeteHaitch/DelayedMatrixStats@RELEASE_3_13\nURL: https://drighelli.github.io/SpatialExperiment_Bioc2021/\nBugReports: https://github.com/drighelli/SpatialExperiment_Bioc2021/issues/new/\nVignetteBuilder: knitr\nDockerImage: drighelli/spatialexperiment_bioc2021:latest\n"
+    },
+    "forkCount": 3,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "drighelli/SpatialExperiment_Bioc2021",
+    "pkgdown": {
+     "id": "MDQ6QmxvYjM0NjAxNTQ2Mjo1MTBiM2E4OWEzOTA4OTRjYmM0YzdlZWQ4MGU2MzY4NDk5MjBhZjRi"
+    },
+    "pushedAt": "2021-08-17T18:52:39Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 3,
+    "url": "https://github.com/drighelli/SpatialExperiment_Bioc2021",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "Vig01_Introduction.Rmd"
+      },
+      {
+       "name": "Vig02_SpatialExperiment.Rmd"
+      },
+      {
+       "name": "Vig03_STexampleData.Rmd"
+      }
+     ]
+    }
+   },
+   "r31": {
+    "createdAt": "2025-06-30T11:45:17Z",
+    "description": "Copula Aided Reconstruction of Multi-Omics Networks",
+    "description_file": {
+     "text": "Package: carmon\nTitle: Copula-Aided Reconstruction of Multi-Omics Networks\nVersion: 0.99.0\nAuthors@R: c(\n    person(\"Alessio\", \"Albanese\", , \"alessio.albanese.bioinf@gmail.com\", \n           role = c(\"aut\", \"cre\", \"cph\"),\n           comment = c(ORCID = \"0000-0003-1783-5613\")),\n    person(\"Pariya\", \"Behrouzi\", , \"pariya.behrouzi@wur.nl\", role = \"aut\",\n           comment = c(ORCID = \"0000-0001-6762-5433\"))\n  )\nDescription: Reconstructs networks from multi-omics data sets, harnessing\n    the original probability distribution of the omics layers, through the\n    use of copulas. Use the main function carmon() to perform all the \n    functional steps of the package. These encompass copula-based data \n    transformation, network reconstrution, network analysis, and plot of the\n    results.\nLicense: GPL (>= 2)\nURL: https://github.com/DrQuestion/carmon, https://drquestion.github.io/carmon/\nBugReports: https://github.com/DrQuestion/carmon/issues\nImports: \n    BiocGenerics,\n    coglasso (>= 1.1.0),\n    DESeq2,\n    graphics,\n    huge,\n    igraph,\n    Matrix,\n    MultiAssayExperiment,\n    rlang,\n    stats,\n    utils\nSuggests:\n    BiocStyle,\n    knitr,\n    rmarkdown,\n    testthat (>= 3.0.0)\nConfig/testthat/edition: 3\nEncoding: UTF-8\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.3.2\nbiocViews: NetworkInference, GraphAndNetwork, Transcriptomics, Metabolomics, Epigenetics, Proteomics, Network\nVignetteBuilder: knitr\n"
+    },
+    "forkCount": 0,
+    "homepageUrl": "https://drquestion.github.io/carmon/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "GPL-2.0"
+    },
+    "nameWithOwner": "DrQuestion/carmon",
+    "pkgdown": {
+     "id": "B_kwDOPEUKedoAKGI4MDBjYmJhY2ZlNjdjOTM4NmRkMmMyM2QyZDEzN2ZkYjA0NTU1OWI"
+    },
+    "pushedAt": "2025-11-06T10:46:00Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 0,
+    "url": "https://github.com/DrQuestion/carmon",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "carmon.Rmd"
+      }
+     ]
+    }
+   },
+   "r32": {
+    "createdAt": "2024-07-10T14:40:11Z",
+    "description": "R package to parse HiC data into R",
+    "description_file": {
+     "text": "Package: HiCParser\nType: Package\nTitle: Parser for HiC data in R\nDate: 2025-07-22\nVersion: 1.5.2\nURL: https://github.com/emaigne/HiCParser\nBugReports: https://github.com/emaigne/HiCParser/issues\nAuthors@R: c(\n    person(\"Zytnicki\", \"Matthias\", email = \"matthias.zytnicki@inrae.fr\", \n      role = c(\"aut\")),\n    person(\"Maigné\", \"Élise\", email = \"elise.maigne@inrae.fr\", \n      role = c(\"aut\", \"cre\")))\nDescription: \n    This package is a parser to import HiC data into R.\n    It accepts several type of data: tabular files, Cooler `.cool` or \n    `.mcool` files, Juicer `.hic` files or HiC-Pro `.matrix` and `.bed` files.\n    The HiC data can be several files, for several replicates and conditions.\n    The data is formated in an InteractionSet object.\nLicense: LGPL\nEncoding: UTF-8\nRoxygen: list(markdown = TRUE)\nbiocViews: \n    Software, HiC, DataImport\nImports: \n    data.table,\n    InteractionSet,\n    GenomicRanges,\n    SummarizedExperiment,\n    Rcpp (>= 1.0.12),\n    S4Vectors,\n    gtools,\n    pbapply,\n    BiocGenerics,\n    Seqinfo\nLinkingTo: Rcpp\nSuggests: \n    rhdf5,\n    BiocStyle,\n    knitr,\n    sessioninfo,\n    testthat (>= 3.0.0)\nConfig/testthat/edition: 3\nVignetteBuilder: knitr\nConfig/roxygen2/version: 8.1.0\n"
+    },
+    "forkCount": 0,
+    "homepageUrl": "https://emaigne.github.io/HiCParser/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "emaigne/HiCParser",
+    "pkgdown": null,
+    "pushedAt": "2026-11-16T16:46:38Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 1,
+    "url": "https://github.com/emaigne/HiCParser",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "HiCParser.Rmd"
+      }
+     ]
+    }
+   },
+   "r33": {
+    "createdAt": "2024-07-26T01:24:43Z",
+    "description": null,
+    "description_file": null,
+    "forkCount": 0,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Eric-ZLiu/POD-TPI",
+    "pkgdown": null,
+    "pushedAt": "2025-01-20T17:02:03Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 0,
+    "url": "https://github.com/Eric-ZLiu/POD-TPI",
+    "vignettes": null
+   },
+   "r34": {
+    "createdAt": "2023-06-05T17:31:40Z",
+    "description": "BioC2023 workshop using mariner and plotgardener for analyzing and visualizing Hi-C genomic data.",
+    "description_file": {
+     "text": "Package: Bioc2023mariner\nTitle: Mariner: Explore the Hi-C\nVersion: 1.0.0\nAuthors@R: \n    person(given = \"Eric\",\n           family = \"Davis\",\n           role = c(\"aut\", \"cre\"),\n           email = \"ericscottdavis@outlook.com\",\n           comment = c(ORCID = \"0000-0003-4051-3217\"))\nDescription: BioC2023 workshop using mariner and\n  plotgardener for analyzing and visualizing Hi-C genomic data. \nLicense: MIT + file LICENSE\nEncoding: UTF-8\nLazyData: true\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.1.0\nDepends: \n    Biobase\nSuggests: \n    knitr,\n    rmarkdown,\n    pkgdown,\n    aws.s3,\n    InteractionSet,\n    DESeq2,\n    apeglm,\n    ggplot2,\n    mariner,\n    fields,\n    plotgardener,\n    UpSetR\nURL: https://ericsdavis.github.io/Bioc2023mariner/\nBugReports: https://github.com/ericsdavis/Bioc2023mariner/issues/new/choose\nVignetteBuilder: knitr\nDockerImage: ghcr.io/ericsdavis/bioc2023mariner:latest\n"
+    },
+    "forkCount": 0,
+    "homepageUrl": "http://ericscottdavis.com/Bioc2023mariner/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "EricSDavis/Bioc2023mariner",
+    "pkgdown": {
+     "id": "B_kwDOJrtWDtoAKGI4MDRhMTU2YjNlZTM2Y2NlMGM4NmIyZWJlNTVlYzU2ODIxMjJkNzM"
+    },
+    "pushedAt": "2023-07-18T05:41:06Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 0,
+    "url": "https://github.com/EricSDavis/Bioc2023mariner",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "Bioc2023mariner.Rmd"
+      },
+      {
+       "name": "img"
+      },
+      {
+       "name": "references.bib"
+      }
+     ]
+    }
+   },
+   "r35": {
+    "createdAt": "2022-03-30T16:04:10Z",
+    "description": "Explore the Hi-Cs",
+    "description_file": {
+     "text": "Package: mariner\nType: Package\nTitle: Mariner: Explore the Hi-Cs\nVersion: 1.13.1\nAuthors@R: c(\n    person(\"Eric\", \"Davis\", role = c(\"aut\", \"cre\"),\n      email = \"ericscottdavis@outlook.com\",\n      comment = c(ORCID = \"0000-0003-4051-3217\")),\n    person(\"Sarah\", \"Parker\", role = c(\"aut\"),\n      email = \"smp3800@gmail.com\",\n      comment = c(ORCID = \"0000-0002-2700-3979\"))\n  )\nDescription: Tools for manipulating paired ranges and\n    working with Hi-C data in R. Functionality includes\n    manipulating/merging paired regions, generating\n    paired ranges, extracting/aggregating interactions\n    from `.hic` files, and visualizing the results. \n    Designed for compatibility with plotgardener for\n    visualization.\nRoxygenNote: 7.3.3\nDepends: R (>= 4.2.0)\nSuggests:\n    knitr,\n    testthat (>= 3.0.0),\n    rmarkdown,\n    ExperimentHub,\n    marinerData,\n    TxDb.Hsapiens.UCSC.hg38.knownGene,\n    fields\nImports:\n    methods,\n    S4Vectors,\n    BiocGenerics,\n    BiocManager,\n    GenomicRanges,\n    InteractionSet,\n    data.table,\n    stats,\n    rlang,\n    glue,\n    assertthat,\n    dplyr,\n    magrittr,\n    dbscan,\n    purrr,\n    progress,\n    GenomeInfoDb,\n    strawr (>= 0.0.91),\n    DelayedArray,\n    HDF5Array,\n    abind,\n    BiocParallel,\n    IRanges,\n    SummarizedExperiment,\n    rhdf5,\n    plotgardener,\n    RColorBrewer,\n    colourvalues,\n    utils,\n    grDevices,\n    graphics,\n    grid\nbiocViews:\n    FunctionalGenomics,\n    Visualization,\n    HiC\nVignetteBuilder: knitr\nLicense: MIT + file LICENSE\nEncoding: UTF-8\nConfig/testthat/edition: 3\nCollate: \n    'AllClasses.R'\n    'AllGenerics.R'\n    'mariner.R'\n    'methods-CountMatrix.R'\n    'methods-GInteractions.R'\n    'utils.R'\n    'methods-InteractionArray.R'\n    'methods-InteractionJaggedArray.R'\n    'methods-InteractionMatrix.R'\n    'methods-JaggedArray.R'\n    'methods-MatrixSelection.R'\n    'methods-MergedGInteractions.R'\n    'methods-adjustEnrichment.R'\n    'methods-aggHicMatrices.R'\n    'methods-as_ginteractions.R'\n    'methods-assignToBins.R'\n    'methods-binRanges.R'\n    'methods-calcLoopEnrichment.R'\n    'methods-changePixelRes.R'\n    'methods-hdf5BlockApply.R'\n    'methods-makeRandomGInteractions.R'\n    'methods-mergePairs.R'\n    'methods-pileupBoundaries.R'\n    'methods-pileupDomains.R'\n    'methods-pileupPixels.R'\n    'methods-pixelsToMatrices.R'\n    'methods-plotBullseye.R'\n    'methods-plotMatrix.R'\n    'methods-pullHic.R'\n    'methods-regularize.R'\n    'methods-removeShortPairs.R'\n    'methods-shiftRanges.R'\n    'methods-snapToBins.R'\n    'methods-useCool.R'\n    'zzz.R'\nURL: \n    https://ericscottdavis.com/mariner/,\n    https://github.com/EricSDavis/mariner\n"
+    },
+    "forkCount": 3,
+    "homepageUrl": "http://ericscottdavis.com/mariner/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "EricSDavis/mariner",
+    "pkgdown": {
+     "id": "B_kwDOHF564toAKDc2MGZiMTdiOWRjOTE0N2ZiNTJkMmZmYTQ1N2M5Y2Q4ZTRlYzcwNTI"
+    },
+    "pushedAt": "2026-07-25T22:14:39Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 12,
+    "url": "https://github.com/EricSDavis/mariner",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "articles"
+      },
+      {
+       "name": "figures"
+      },
+      {
+       "name": "mariner.Rmd"
+      }
+     ]
+    }
+   },
+   "r36": {
+    "createdAt": "2023-03-30T21:22:53Z",
+    "description": "ExperimentHub data for the mariner package",
+    "description_file": {
+     "text": "Package: marinerData\nTitle: ExperimentHub data for the mariner package\nVersion: 1.13.1\nDate: 2023-03-30\nAuthors@R: c(\n    person(\"Eric\", \"Davis\", role = c(\"aut\", \"cre\"),\n      email = \"ericscottdavis@outlook.com\",\n      comment = c(ORCID = \"0000-0003-4051-3217\"))\n  )\nDescription: Subsampled Hi-C in HEK cells expressing \n    the NHA9 fusion with an F to S mutated IDR (\"FS\") or\n    without any mutations to the IDR (\"Wildtype\" or \"WT\").\n    These files are used for testing mariner functions and\n    some examples.\nLicense: GPL-3\nBugReports: https://support.bioconductor.org/t/marinerData\nImports: \n    utils,\n    ExperimentHub\nSuggests: \n    knitr,\n    rmarkdown,\n    ExperimentHubData,\n    testthat (>= 3.0.0)\nbiocViews: ExperimentHub, ExperimentData, SequencingData\nEncoding: UTF-8\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.2.3\nConfig/testthat/edition: 3\nVignetteBuilder: knitr\n"
+    },
+    "forkCount": 1,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "EricSDavis/marinerData",
+    "pkgdown": null,
+    "pushedAt": "2026-07-25T21:43:55Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 1,
+    "url": "https://github.com/EricSDavis/marinerData",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "marinerData.Rmd"
+      }
+     ]
+    }
+   },
+   "r37": {
+    "createdAt": "2025-07-23T10:01:02Z",
+    "description": "Visium HD segmented cell-level workflow demonstration ",
+    "description_file": {
+     "text": "Package: EuroBioC2025OSTAWorkshop\nTitle: EuroBioC2025 OSTA workshop on Visium HD cell-level analysis workflow\nVersion: 2.0.1\nAuthors@R: \n    c(person(given = \"Yixing E.\",\n           family = \"Dong\",\n           role = c(\"aut\", \"cre\"),\n           email = \"estelladong729@gmail.com\",\n           comment = c(ORCID = \"0009-0003-5115-5686\")),\n      person(given = \"Ellis\", \n            family = \"Patrick\", \n            role = c(\"aut\"), \n            email = \"ellis.patrick@sydney.edu.au\"))\nDescription: EuroBioC2025 OSTA workshop on Visium HD cell-level analysis workflow which includes data processing, cell annotation and spatial analysis.\nLicense: MIT + file LICENSE\nEncoding: UTF-8\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.3.3\nDepends: \n    AUCell,\n    Biobase,\n    BiocStyle,\n    Banksy,\n    CARDspa,\n    dplyr,\n    DropletUtils,\n    GenomeInfoDb, \n    ggfortify,\n    ggplot2,\n    ggpubr,\n    ggrepel,\n    grDevices,\n    grid,\n    here,\n    igraph,\n    magick,\n    msigdbr,\n    OSTA.data,\n    pals,\n    patchwork,\n    pheatmap,\n    plotly,\n    rlang,\n    S4Vectors,\n    scater,\n    scran,\n    scuttle,\n    sf,\n    SingleCellExperiment,\n    sosta,\n    spacexr,\n    SpatialExperiment,\n    spatialFDA,\n    SpatialFeatureExperiment,\n    spatstat, \n    spicyR,\n    SpotSweeper,\n    Statial,\n    stats,\n    tidyr,\n    tidySpatialExperiment,\n    tidyverse,\n    Voyager\nSuggests: \n    knitr,\n    rmarkdown,\n    pkgdown\nURL: https://estellad.github.io/EuroBioC2025_OSTA_Workshop/\nBugReports: https://github.com/estellad/EuroBioC2025_OSTA_Workshop/issues/new/choose\nVignetteBuilder: knitr\nDockerImage: ghcr.io/estellad/eurobioc2025ostaworkshop:latest\nRemotes: SydneyBioX/Statial\nbiocViews: Spatial, SingleCell, Transcriptomics, Software, Visualization\nLazyData: true\nLazyDataCompression: xz\n"
+    },
+    "forkCount": 2,
+    "homepageUrl": "https://estellad.github.io/EuroBioC2025OSTAWorkshop/articles/seq-workflow-visium-hd-cell.html",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "estellad/EuroBioC2025OSTAWorkshop",
+    "pkgdown": {
+     "id": "B_kwDOPRWkT9oAKDE3ZjQ2MDU5MGQxMzk5ZmI0YjMzOTFlMDM2ZDkyZWEzZTRkMDcxOWI"
+    },
+    "pushedAt": "2026-01-22T13:13:29Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 10,
+    "url": "https://github.com/estellad/EuroBioC2025OSTAWorkshop",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "references.bib"
+      },
+      {
+       "name": "seq-workflow-visium-hd-cell.Rmd"
+      },
+      {
+       "name": "utils.R"
+      }
+     ]
+    }
+   },
+   "r38": {
+    "createdAt": "2021-03-08T22:53:27Z",
+    "description": "https://federicomarini.github.io/GeneTonicWorkshop",
+    "description_file": {
+     "text": "Package: GeneTonicWorkshop\nTitle: GeneTonic workshop\nVersion: 0.9.0\nAuthors@R: \n    c(\n        person(\n            given = \"Federico\", family = \"Marini\", role = c(\"aut\", \"cre\"), \n            email = \"marinif@uni-mainz.de\", comment = c(ORCID = \"0000-0003-3252-7758\")\n        ),\n\t\tperson(\n            given = \"Annekathrin\", family = \"Ludt\", role = c(\"aut\"), \n            email = \"anneludt@uni-mainz.de\", comment = c(ORCID = \"0000-0002-2475-4945\")\n        )\n    )\nDescription: This workshop covers basic usage of GeneTonic for combining and\n    interpreting the results from RNA-seq experiments.\nLicense: file LICENSE\nEncoding: UTF-8\nLazyData: true\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.1.1\nDepends:\n    R (>= 4.0.0)\nSuggests: \n    GeneTonic,\n    DESeq2,\n    topGO,\n    pheatmap,\n    pcaExplorer,\n    ideal,\n    DT,\n    clusterProfiler,\n    macrophage,\n    org.Hs.eg.db,\n    DEFormats,\n    apeglm,\n    edgeR, \n    magrittr,\n    org.Mm.eg.db, \n    visNetwork,\n    knitr,\n    bookdown,\n    rmarkdown,\n    pkgdown\nURL: https://federicomarini.github.io/GeneTonicWorkshop/\nBugReports: https://github.com/federicomarini/GeneTonicWorkshop/issues/new/choose\nVignetteBuilder: knitr\nDockerImage: federicomarini/genetonicworkshop:latest\nbiocViews:\n    GUI, GeneExpression, Software, Transcription, Transcriptomics, Visualization,\n    DifferentialExpression, Pathways, ReportWriting, GeneSetEnrichment, \n    Annotation, Pathways, GO\n"
+    },
+    "forkCount": 3,
+    "homepageUrl": "https://federicomarini.github.io/GeneTonicWorkshop",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "CC-BY-SA-4.0"
+    },
+    "nameWithOwner": "federicomarini/GeneTonicWorkshop",
+    "pkgdown": {
+     "id": "MDQ6QmxvYjM0NTgxNzczOTo2MmE4MjYzNjIyYTY0NDcwNTY0OWIwZjU0MzhhZjcwZjFhMzg1YjY5"
+    },
+    "pushedAt": "2025-03-07T15:22:42Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 9,
+    "url": "https://github.com/federicomarini/GeneTonicWorkshop",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "GeneTonicWorkshop.Rmd"
+      },
+      {
+       "name": "HOWTO_BUILD_WORKSHOP.Rmd"
+      },
+      {
+       "name": "genetonic_workshop.bib"
+      },
+      {
+       "name": "images"
+      }
+     ]
+    }
+   },
+   "r39": {
+    "createdAt": "2023-03-13T11:14:07Z",
+    "description": "A software package for connecting cell level features in single cell RNA sequencing data with receptor ligand activity.",
+    "description_file": {
+     "text": "Package: dominoSignal\nTitle: Cell Communication Analysis for Single Cell RNA Sequencing\nVersion: 2.1.0\nAuthors@R: c(\n    person(\"Christopher\", \"Cherry\", role = c(\"aut\"), email = \"ccherry.6574@gmail.com\", comment = c(ORCID = \"0000-0002-5481-0055\")),\n    person(\"Jacob T\", \"Mitchell\", role = c(\"aut\"), email = \"jmitch81@jhmi.edu\", comment = c(ORCID = \"0000-0002-5370-9692\")),\n    person(\"Sushma\", \"Nagaraj\", role = c(\"aut\"), email = \"snagaraj@som.umaryland.edu\", comment = c(ORCID = \"0000-0001-5166-1309\")),\n    person(\"Kavita\", \"Krishnan\", role = c(\"aut\", \"cre\"), email = \"kkrishnan@som.umaryland.edu\", comment = c(ORCID = \"0000-0003-1345-0249\")),\n    person(\"Dmitrijs\", \"Lvovs\", role = c(\"aut\"), email = \"dlvovs@som.umaryland.edu\"),\n    person(\"Elana\", \"Fertig\", role = \"ctb\", email = \"ejfertig@som.umaryland.edu\", comment = c(ORCID = \"0000-0003-3204-342X\")),\n    person(\"Jennifer\", \"Elisseeff\", role = \"ctb\", email = \"jhe@jhu.edu\", comment = c(ORCID = \"0000-0002-5066-1996\"))\n    )\nDescription: \n    dominoSignal is a package developed to analyze cell signaling through ligand-receptor-transcription factor networks in scRNAseq data. It takes as input information transcriptomic data, requiring counts, z-scored counts, and cluster labels, as well as information on transcription factor activity (such as from SCENIC) and a database of ligand and receptor pairings (such as from CellPhoneDB). This package creates an object storing ligand-receptor-transcription factor linkages by cluster and provides several methods for exploring, summarizing, and visualizing the analysis.\nBugReports: https://github.com/FertigLab/dominoSignal/issues\nDepends:\n    R(>= 4.2.0),\nImports:\n    biomaRt,\n    ComplexHeatmap,\n    circlize,\n    ggpubr,\n    grDevices,\n    grid,\n    igraph,\n    Matrix,\n    methods,\n    plyr,\n    reshape2,\n    stats,\n    utils,\n    purrr,\n    dplyr\nLicense: GPL-3 | file LICENSE\nEncoding: UTF-8\nLazyData: false\nbiocViews:\n    SystemsBiology,\n    SingleCell,\n    Transcriptomics,\n    Network,\n    Sequencing\nSuggests:\n    knitr,\n    patchwork,\n    rmarkdown,\n    Seurat,\n    testthat,\n    formatR,\n    BiocFileCache,\n    SingleCellExperiment,\n    withr,\n    kableExtra\nVignetteBuilder: knitr\nLanguage: en-US\nURL: https://FertigLab.github.io/dominoSignal/\nConfig/roxygen2/version: 8.1.1\nConfig/testthat/edition: 3\n"
+    },
+    "forkCount": 4,
+    "homepageUrl": "https://fertiglab.github.io/dominoSignal/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "GPL-3.0"
+    },
+    "nameWithOwner": "FertigLab/dominoSignal",
+    "pkgdown": {
+     "id": "B_kwDOJI6widoAKDQ4ZjE1OGRiOGFhOTI1OTE3ZWU1ZGM3OWQ2ZmQ1ZjY5NjQ1NmY0NDY"
+    },
+    "pushedAt": "2026-11-30T22:05:13Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 8,
+    "url": "https://github.com/FertigLab/dominoSignal",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "articles"
+      },
+      {
+       "name": "differential_signaling.Rmd"
+      },
+      {
+       "name": "dominoSignal.Rmd"
+      },
+      {
+       "name": "domino_object_vignette.Rmd"
+      },
+      {
+       "name": "plotting_vignette.Rmd"
+      }
+     ]
+    }
+   },
+   "r4": {
+    "createdAt": "2024-10-16T15:02:40Z",
+    "description": "Modified version of plotgardener to better customise the aesthetics",
+    "description_file": {
+     "text": "Package: plotlandscaper\nTitle: Coordinate-Based Genomic Visualization Package for R\nVersion: 1.11.3\nDate: 2024-06-28\nAuthor: Nicole Kramer [aut, cre], Eric S. Davis [aut], Craig Wenger [aut],\n    Sarah Parker [ctb], Erika Deoudes [art], Michael Love [ctb],\n    Douglas H. Phanstiel [aut, cre, cph]\nMaintainer: Nicole Kramer <nekramer27@gmail.com>,\n            Douglas Phanstiel <douglas_phanstiel@med.unc.edu>\nDescription: \n    Coordinate-based genomic visualization package for R. It grants users\n    the ability to programmatically produce complex, multi-paneled figures. Tailored for\n    genomics, plotlandscaper allows users to visualize large complex genomic datasets and\n    provides exquisite control over how plots are placed and arranged on a page. \nDepends: R (>= 4.1.0)\nLicense: MIT + file LICENSE\nURL: https://phanstiellab.github.io/plotlandscaper, https://github.com/PhanstielLab/plotlandscaper\nEncoding: UTF-8\nRoxygenNote: 7.3.3\nImports:\n    curl,\n    data.table,\n    dplyr,\n    GenomeInfoDb,\n    GenomicRanges,\n    glue,\n    grDevices,\n    grid,\n    ggplotify,\n    IRanges,\n    methods,\n    plyranges,\n    purrr,\n    Rcpp,\n    RColorBrewer,\n    rhdf5,\n    rlang,\n    stats,\n    strawr,\n    tools,\n    utils,\n    withr,\n    gridtext,\n    rasterize\nbiocViews: \n    Visualization, \n    GenomeAnnotation, \n    FunctionalGenomics, \n    GenomeAssembly,\n    HiC\nLinkingTo: \n    Rcpp\nSuggests:\n    AnnotationDbi,\n    AnnotationHub,\n    BSgenome,\n    BSgenome.Hsapiens.UCSC.hg19,\n    ComplexHeatmap,\n    GenomicFeatures,\n    ggplot2,\n    InteractionSet,\n    knitr,\n    org.Hs.eg.db,\n    rtracklayer,\n    plotgardenerData,\n    pdftools,\n    png,\n    rmarkdown,\n    scales,\n    showtext,\n    testthat (>= 3.0.0),\n    TxDb.Hsapiens.UCSC.hg19.knownGene\nVignetteBuilder: knitr\nConfig/testthat/edition: 3\nBugReports: https://github.com/PhanstielLab/plotlandscaper/issues\n"
+    },
+    "forkCount": 0,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "claricehong/plotlandscaper",
+    "pkgdown": null,
+    "pushedAt": "2026-08-31T23:40:26Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 0,
+    "url": "https://github.com/claricehong/plotlandscaper",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "guides"
+      }
+     ]
+    }
+   },
+   "r40": {
+    "createdAt": "2026-07-27T16:25:58Z",
+    "description": "Workshop Materials for Introductory Bioconductor 2026 workshop",
+    "description_file": {
+     "text": "Package: bioc2026Intro\nTitle: Introductory Workshop for Bioconductor 2026\nVersion: 1.0.0\nAuthors@R: c(\n    person(given =\"Jenny\",\n           family = \"Drnevich\",\n           role = c(\"aut\"),\n           email = \"drnevich@illinois.edu\",\n           comment = c(ORCID = \"0000-0002-1401-8311\")),\n    person(given = \"Ted\",\n           family = \"Laderas\",\n           role = c(\"aut\", \"cre\"),\n           email = \"tladera2@fredhutch.org\",\n           comment = c(ORCID = \"0000-0002-6207-7068\")))\nDescription: This is the introductory workshop for Bioconductor 2026. It covers how Bioconductor objects works, how to install bioconductor, and where to go next.\nLicense: MIT + file LICENSE\nEncoding: UTF-8\nLazyData: true\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.1.0\nDepends: \n    Biobase\nSuggests: \n    knitr,\n    rmarkdown,\n    pkgdown,\n    tidyverse,\n    DESeq2,\n    broom,    \n    SummarizedExperiment,\n    tidySummarizedExperiment,\n    EnhancedVolcano,\n    BiocManager,\n    GenomeInfoDb,\n    tidyprint\nURL: https://hutchdatascience.org/bioc2026-intro\nBugReports: https://github.com/fhdsl/bioc2026-intro/issues/new/choose\nVignetteBuilder: knitr\nDockerImage: ghcr.io/fhdsl/bioc20206-intro:latest\n"
+    },
+    "forkCount": 1,
+    "homepageUrl": "http://hutchdatascience.org/bioc2026Intro/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "fhdsl/bioc2026Intro",
+    "pkgdown": {
+     "id": "B_kwDOTlLU5toAKDk3ZTIyYzUzYjRhNjI0MzBlNzM3N2M1MjZhOWFjOTBhMWE5ZmY1ZjQ"
+    },
+    "pushedAt": "2026-08-11T17:54:50Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 2,
+    "url": "https://github.com/fhdsl/bioc2026Intro",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "OrchestraPlatform.Rmd"
+      },
+      {
+       "name": "full-workflow.Rmd"
+      },
+      {
+       "name": "images"
+      },
+      {
+       "name": "installing.Rmd"
+      },
+      {
+       "name": "intro.Rmd"
+      },
+      {
+       "name": "loading-data.Rmd"
+      }
+     ]
+    }
+   },
+   "r41": {
+    "createdAt": "2020-09-24T07:11:58Z",
+    "description": "data from the TabulaMuris Senis project",
+    "description_file": {
+     "text": "Package: TabulaMurisSenisData\nType: Package\nTitle: Bulk and single-cell RNA-seq data from the Tabula Muris Senis project\nVersion: 1.21.0\nAuthors@R: c(person(\"Charlotte\", \"Soneson\", role = c(\"aut\", \"cre\"), \n                    email = \"charlottesoneson@gmail.com\", \n                    comment = c(ORCID = \"0000-0003-3833-2169\")),\n             person(\"Dania\", \"Machlab\", role = c(\"aut\"),\n                    email = \"dania.machlab@gmail.com\",\n                    comment = c(ORCID = \"0000-0002-2578-6930\")),\n             person(\"Federico\", \"Marini\", role = c(\"aut\"), \n                    email = \"marinif@uni-mainz.de\", \n                    comment = c(ORCID = \"0000-0003-3252-7758\")),\n             person(\"Stefania\", \"Astrologo\", role = c(\"aut\"), \n                    email = \"stefania.astrologo@gmail.com\", \n                    comment = c(ORCID = \"0000-0002-4845-2802\"))\n           )\nDescription: This package provides access to RNA-seq data generated by the \n    Tabula Muris Senis project via the Bioconductor project. The data is made \n    available without restrictions by the Chan Zuckerberg Biohub. It is \n    provided here without further processing, collected in the form of \n    SingleCellExperiment objects. \nLicense: MIT + file LICENSE\nEncoding: UTF-8\nRoxygenNote: 7.3.3\nImports: \n    ExperimentHub,\n    SingleCellExperiment,\n    HDF5Array,\n    SummarizedExperiment,\n    gdata,\n    AnnotationHub\nURL: https://github.com/fmicompbio/TabulaMurisSenisData\nBugReports: https://github.com/fmicompbio/TabulaMurisSenisData/issues\nVignetteBuilder: knitr\nbiocViews: SingleCellData, ExperimentData, RNASeqData, ExperimentHub\nSuggests: \n    ggplot2,\n    testthat,\n    knitr,\n    rmarkdown,\n    iSEE,\n    BiocStyle\n"
+    },
+    "forkCount": 3,
+    "homepageUrl": "https://fmicompbio.github.io/TabulaMurisSenisData/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "fmicompbio/TabulaMurisSenisData",
+    "pkgdown": null,
+    "pushedAt": "2026-11-24T19:49:28Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 4,
+    "url": "https://github.com/fmicompbio/TabulaMurisSenisData",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "TabulaMurisSenisData.Rmd"
+      },
+      {
+       "name": "TabulaMurisSenisData.bib"
+      },
+      {
+       "name": "ss_iSEE_facsdataset.jpg"
+      }
+     ]
+    }
+   },
+   "r42": {
+    "createdAt": "2024-08-02T10:07:26Z",
+    "description": "GSVA Workshop at the EuroBioC 2024",
+    "description_file": {
+     "text": "Package: GSVAEuroBioC2024\nTitle: Pathway-centric analyses of omics data with GSVA\nVersion: 3.20.2\nAuthors@R: c(person(given = \"Robert\",\n                    family = \"Castelo\",\n                    role = c(\"aut\", \"cre\"),\n                    email = \"robert.castelo@upf.edu\",\n                    comment = c(ORCID = \"0000-0003-2229-4508\")),\n             person(given = \"Axel\",\n                    family = \"Klenk\",\n                    role = \"aut\",\n                    email = \"axelvolker.klenk@upf.edu\"))\nDescription: GSVA workshop at the EuroBioC 2024.\nLicense: Artistic-2.0\nEncoding: UTF-8\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.1.0\nDepends: R (>= 4.4.0)\nImports:\n    RColorBrewer,\n    org.Hs.eg.db,\n    GSEABase,\n    SummarizedExperiment,\n    SingleCellExperiment,\n    GSVA,\n    sva,\n    limma,\n    TENxPBMCData,\n    scuttle,\n    scran,\n    scater,\n    igraph\nSuggests: \n    knitr,\n    rmarkdown,\n    bookdown,\n    pkgdown\nURL: https://functionalgenomics.github.io/GSVAEuroBioC2024\nBugReports: https://github.com/functionalgenomics/GSVAEuroBioC2024/issues/new/choose\nVignetteBuilder: knitr\nDockerImage: ghcr.io/functionalgenomics/gsvaeurobioc2024:latest\n"
+    },
+    "forkCount": 0,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "functionalgenomics/GSVAEuroBioC2024",
+    "pkgdown": {
+     "id": "B_kwDOMeXaVtoAKDI3ZTkzN2NlZjRkM2VmMzhmNDM3NjE5MDdjYzdjN2U3MGQ3MjM1NTQ"
+    },
+    "pushedAt": "2024-09-08T18:48:10Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 0,
+    "url": "https://github.com/functionalgenomics/GSVAEuroBioC2024",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "GSVAEuroBioC2024.bib"
+      },
+      {
+       "name": "bulkRNAseq.Rmd"
+      },
+      {
+       "name": "importGMTfiles.Rmd"
+      },
+      {
+       "name": "scRNAseq.Rmd"
+      }
+     ]
+    }
+   },
+   "r43": {
+    "createdAt": "2020-09-07T19:35:29Z",
+    "description": "Gene set analysis following differential expression using linear (mixed) modeling with dream",
+    "description_file": {
+     "text": "Package: zenith\nType: Package\nTitle: Gene set analysis following differential expression using linear (mixed) modeling with dream\nVersion: 1.5.3\nDate: 2024-03-08\nAuthors@R: person(\"Gabriel\", \"Hoffman\", role=c(\"aut\", \"cre\"), email=\"gabriel.hoffman@mssm.edu\")\nDescription: Zenith performs gene set analysis on the result of differential expression using linear (mixed) modeling with dream by considering the correlation between gene expression traits.  This package implements the camera method from the limma package proposed by Wu and Smyth (2012).  Zenith is a simple extension of camera to be compatible with linear mixed models implemented in variancePartition::dream().\nVignetteBuilder: knitr\nLicense: Artistic-2.0\nEncoding: UTF-8\nURL: https://DiseaseNeuroGenomics.github.io/zenith\nBugReports: https://github.com/DiseaseNeuroGenomics/zenith/issues\nSuggests:\n    BiocStyle,\n    BiocGenerics,\n    knitr,\n    pander,\n    rmarkdown,\n    tweeDEseqCountData,\n    edgeR,\n    kableExtra,\n    RUnit\nbiocViews: \n\tRNASeq,\n    GeneExpression,\n    GeneSetEnrichment,\n    DifferentialExpression,\n    BatchEffect,\n    QualityControl,\n    Regression,\n    Epigenetics,\n    FunctionalGenomics,\n    Transcriptomics,\n    Normalization,\n    Preprocessing,\n    Microarray,\n    ImmunoOncology,\n    Software\nDepends:\n    R (>= 4.2.0),\n    limma,\n    methods\nImports:\n    variancePartition (>= 1.26.0),\n    EnrichmentBrowser (>= 2.22.0),\n    GSEABase (>= 1.54.0), \n    msigdbr (>= 7.5.1),\n    Rfast,\n    ggplot2,\n    tidyr,\n    reshape2,\n    progress,\n    utils,\n    Rdpack,\n    stats\nRdMacros: Rdpack\nRoxygenNote: 7.2.3\n"
+    },
+    "forkCount": 2,
+    "homepageUrl": "http://gabrielhoffman.github.io/zenith",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "GabrielHoffman/zenith",
+    "pkgdown": {
+     "id": "MDQ6QmxvYjI5MzYxNjIxMjpmZTE4NWUxMzUzMWE4MmU0MzczNDY3Mjk1N2FiYzI5Nzg1NWRlMjRl"
+    },
+    "pushedAt": "2025-03-25T17:29:04Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 3,
+    "url": "https://github.com/GabrielHoffman/zenith",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "loading_genesets.Rmd"
+      },
+      {
+       "name": "zenith.Rmd"
+      }
+     ]
+    }
+   },
+   "r44": {
+    "createdAt": "2019-06-26T11:14:10Z",
+    "description": "FRASER - Find RAre Splicing Events in RNA-seq",
+    "description_file": {
+     "text": "Package: FRASER\nType: Package\nTitle: Find RAre Splicing Events in RNA-Seq Data\nVersion: 2.6.1\nDate: 2026-02-10\nAuthors@R: c(\n    person(\"Christian\", \"Mertes\", role=c(\"aut\", \"cre\"), \n            email=\"mertes@in.tum.de\", comment=c(ORCID=\"0000-0002-1091-205X\")),\n    person(\"Ines\", \"Scheller\", role=c(\"aut\"), email=\"scheller@in.tum.de\",\n            comment=c(ORCID=\"0000-0003-4533-7857\")),\n    person(\"Karoline\", \"Lutz\", role=c(\"ctb\"), email=\"lutzk@in.tum.de\"),\n    person(\"Ata\", \"Jadid Ahari\", role=c(\"ctb\"), \n            comment=c(ORCID=\"0009-0004-1577-7733\")),\n    person(\"Vicente\", \"Yepez\", role=c(\"aut\"), email=\"yepez@in.tum.de\",\n            comment=c(ORCID=\"0000-0001-7916-3643\")),\n    person(\"Julien\", \"Gagneur\", role=c(\"aut\"), email=\"gagneur@in.tum.de\",\n            comment=c(ORCID=\"0000-0002-8924-8365\")))\nDescription: Detection of rare aberrant splicing events in transcriptome \n    profiles. Read count ratio expectations are modeled by an autoencoder to\n    control for confounding factors in the data. Given these expectations, \n    the ratios are assumed to follow a beta-binomial distribution with a \n    junction specific dispersion. Outlier events are then identified as \n    read-count ratios that deviate significantly from this distribution. \n    FRASER is able to detect alternative splicing, but also intron retention.\n    The package aims to support diagnostics in the field of rare diseases where\n    RNA-seq is performed to identify aberrant splicing defects.\nbiocViews: \n    RNASeq,\n    AlternativeSplicing,\n    Sequencing,\n    Software,\n    Genetics,\n    Coverage\nLicense: file LICENSE\nURL: https://github.com/gagneurlab/FRASER\nBugReports: https://github.com/gagneurlab/FRASER/issues\nRoxygenNote: 7.3.3\nEncoding: UTF-8\nVignetteBuilder: knitr\nDepends:\n    BiocParallel,\n    Rsamtools,\n    SummarizedExperiment\nImports:\n    AnnotationDbi,\n    BBmisc,\n    Biobase,\n    BiocGenerics,\n    biomaRt,\n    BSgenome,\n    cowplot,\n    data.table,\n    DelayedArray (>= 0.5.11),\n    DelayedMatrixStats,\n    extraDistr,\n    generics,\n    GenomeInfoDb,\n    GenomicAlignments,\n    GenomicFeatures,\n    GenomicRanges,\n    IRanges,\n    grDevices,\n    ggplot2,\n    ggrepel,\n    HDF5Array,\n    matrixStats,\n    methods,\n    OUTRIDER,\n    pcaMethods,\n    pheatmap,\n    plotly,\n    PRROC,\n    RColorBrewer,\n    rhdf5,\n    Rsubread,\n    R.utils,\n    S4Vectors,\n    stats,\n    tibble,\n    tools,\n    txdbmaker,\n    utils,\n    VGAM,\n    RMTstat,\n    pracma\nSuggests:\n    magick,\n    BiocStyle,\n    knitr,\n    rmarkdown,\n    testthat,\n    covr,\n    TxDb.Hsapiens.UCSC.hg19.knownGene,\n    org.Hs.eg.db,\n    rtracklayer,\n    SGSeq,\n    ggbio,\n    biovizBase,\n    BSgenome.Hsapiens.UCSC.hg38,\n    BSgenome.Hsapiens.NCBI.GRCh38,\n    BSgenome.Hsapiens.1000genomes.hs37d5,\n    BSgenome.Hsapiens.UCSC.hg19\nLinkingTo:\n    RcppArmadillo,\n    Rcpp\nCollate:\n    variables.R\n    getNSetterFuns.R\n    FRASER-package.R\n    FraserDataSet-class.R\n    AllGenerics-definitions.R\n    AllGenerics.R\n    Fraser-pipeline.R\n    annotationOfRanges.R\n    beta-binomial-testing.R\n    calculatePSIValue.R\n    countRNAseqData.R\n    example_functions.R\n    filterExpression.R\n    find_encoding_dimensions.R\n    getURLs.R\n    helper-functions.R\n    mergeExternalData.R\n    saveHDF5Objects.R\n    RcppExports.R\n    autoencoder.R\n    updateD.R\n    updateE.R\n    updateRho.R\n    pvalsNzscore.R\n    makeSimulatedDataset.R\n    fitCorrectionMethods.R\n    plotMethods.R\n    resultAnnotations.R\n    zzz.R\n"
+    },
+    "forkCount": 26,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "gagneurlab/FRASER",
+    "pkgdown": null,
+    "pushedAt": "2026-11-20T10:03:26Z",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "rna-seq"
+       }
+      },
+      {
+       "topic": {
+        "name": "outlier-detection"
+       }
+      },
+      {
+       "topic": {
+        "name": "aberrant-splicing"
+       }
+      },
+      {
+       "topic": {
+        "name": "splicing"
+       }
+      },
+      {
+       "topic": {
+        "name": "rare-disease"
+       }
+      },
+      {
+       "topic": {
+        "name": "diagnostics"
+       }
+      },
+      {
+       "topic": {
+        "name": "r"
+       }
+      }
+     ]
+    },
+    "stargazerCount": 59,
+    "url": "https://github.com/gagneurlab/FRASER",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "FRASER.Rnw"
+      },
+      {
+       "name": "FRASER_sketch.png"
+      },
+      {
+       "name": "IntronJaccardIndex_sketch.png"
+      },
+      {
+       "name": "bibliography.bib"
+      }
+     ]
+    }
+   },
+   "r45": {
+    "createdAt": "2018-03-23T17:42:32Z",
+    "description": "OUTRIDER: OUTlier in RNA-seq fInDER is an R-based framework to find aberrantly expressed genes in RNA-seq data",
+    "description_file": {
+     "text": "Package: OUTRIDER\nTitle: OUTRIDER - OUTlier in RNA-Seq fInDER\nType: Package\nVersion: 1.28.1\nDate: 2026-02-10\nURL: https://github.com/gagneurlab/OUTRIDER\nBugReports: https://github.com/gagneurlab/OUTRIDER/issues\nAuthors@R: c(\n    person(\"Felix\", \"Brechtmann\", role=c(\"aut\"), \n            email=\"brechtma@in.tum.de\", comment=c(ORCID=\"0000-0002-0110-152X\")),\n    person(\"Christian\", \"Mertes\", role=c(\"aut\", \"cre\"), \n            email=\"mertes@in.tum.de\", comment=c(ORCID=\"0000-0002-1091-205X\")),\n    person(\"Agne\", \"Matuseviciute\", role=c(\"aut\")),\n    person(c(\"Michaela\", \"Fee\"), \"Müller\", role=c(\"ctb\")),\n    person(\"Andrea\", \"Raithel\", role=c(\"ctb\")),\n    person(\"Vicente\", \"Yepez\", role=c(\"aut\"), email=\"yepez@in.tum.de\",\n            comment=c(ORCID=\"0000-0001-7916-3643\")),\n    person(\"Julien\", \"Gagneur\", role=c(\"aut\"), email=\"gagneur@in.tum.de\",\n            comment=c(ORCID=\"0000-0002-8924-8365\")))\nDescription: Identification of aberrant gene expression in RNA-seq data.\n    Read count expectations are modeled by an autoencoder to control for\n    confounders in the data. Given these expectations, the RNA-seq read counts\n    are assumed to follow a negative binomial distribution with a gene-specific\n    dispersion. Outliers are then identified as read counts that significantly \n    deviate from this distribution. Furthermore, OUTRIDER provides useful \n    plotting functions to analyze and visualize the results.\nVignetteBuilder: knitr\nbiocViews: ImmunoOncology, RNASeq, Transcriptomics, Alignment, Sequencing, \n    GeneExpression, Genetics\nLicense: file LICENSE\nNeedsCompilation: yes\nEncoding: UTF-8\nRoxygenNote: 7.3.2\nDepends:\n    R (>= 3.6),\n    BiocParallel,\n    GenomicFeatures,\n    SummarizedExperiment,\n    methods\nImports:\n    BBmisc,\n    BiocGenerics,\n    data.table,\n    DESeq2 (>= 1.16.1),\n    generics,\n    GenomicRanges,\n    ggplot2,\n    ggrepel,\n    graphics,\n    grDevices,\n    heatmaply,\n    IRanges,\n    matrixStats,\n    pcaMethods,\n    pheatmap,\n    plotly,\n    plyr,\n    pracma,\n    PRROC,\n    RColorBrewer,\n    reshape2,\n    RMTstat,\n    S4Vectors,\n    scales,\n    splines,\n    stats,\n    txdbmaker,\n    utils\nSuggests: \n    testthat,\n    knitr,\n    rmarkdown,\n    BiocStyle,\n    TxDb.Hsapiens.UCSC.hg19.knownGene,\n    org.Hs.eg.db,\n    RMariaDB,\n    AnnotationDbi,\n    beeswarm,\n    covr,\n    GenomeInfoDb,\n    ggbio,\n    biovizBase\nLinkingTo:\n    Rcpp,\n    RcppArmadillo\nCollate:\n    package-OUTRIDER.R\n    class-OutriderDataSet.R\n    AllGenerics.R\n    inputCheckerFunctions.R\n    helperFunctions.R\n    getNSetterFuns.R\n    getNSetterFunsInternal.R\n    autoencoder.R\n    fitNB.R\n    ZscoreMatrix.R\n    method-evaluation.R\n    method-counts.R\n    method-estimateBestQ.R\n    method-plot.R\n    method-results.R\n    pValMatrix.R\n    filterExpression.R\n    OUTRIDER.R\n    sizeFactor.R\n    RcppExports.R\n    updateE.R\n    updateD.R\n    updateTheta.R\n    PCAcorrections.R\n    thetaMethodOfMoments.R\n    controlForConfounders.R\n    lossNGradientRVersion.R\n"
+    },
+    "forkCount": 14,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "gagneurlab/OUTRIDER",
+    "pkgdown": null,
+    "pushedAt": "2026-11-20T10:08:45Z",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "outlier-detection"
+       }
+      },
+      {
+       "topic": {
+        "name": "rna-seq"
+       }
+      },
+      {
+       "topic": {
+        "name": "r"
+       }
+      },
+      {
+       "topic": {
+        "name": "expression-analysis"
+       }
+      },
+      {
+       "topic": {
+        "name": "diagnostics"
+       }
+      },
+      {
+       "topic": {
+        "name": "mendelian-genetics"
+       }
+      },
+      {
+       "topic": {
+        "name": "count-data"
+       }
+      }
+     ]
+    },
+    "stargazerCount": 58,
+    "url": "https://github.com/gagneurlab/OUTRIDER",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "OUTRIDER.Rnw"
+      },
+      {
+       "name": "autoencoder_sketch.png"
+      },
+      {
+       "name": "bibliography.bib"
+      },
+      {
+       "name": "gradient.pdf"
+      },
+      {
+       "name": "gradient.tex"
+      }
+     ]
+    }
+   },
+   "r46": {
+    "createdAt": "2022-07-05T22:50:14Z",
+    "description": "Workshop to present CITEViz for BioC 2022",
+    "description_file": {
+     "text": "Package: CITEViz\r\nTitle: CITEViz: Replicating the Interactive Flow Cytometry Workflow in CITE-Seq\r\nVersion: 1.0.0\r\nAuthors@R: c(\r\n    person('Garth', 'Kong', email = 'kongga2017@gmail.com', role = c('cre', 'aut'), comment = c(ORCID = '0000-0001-5262-5406')),\r\n    person('Thai', 'Nguyen', email = 'tnguye14@uoregon.edu', role = 'aut', comment = c(ORCID = '0000-0002-8988-4003')),\r\n    person('Wesley', 'Rosales', email = 'wesleykrosales@gmail.com', role = 'aut', comment = c(ORCID = '0000-0002-6381-9844')),\r\n    person('Anjali', 'Panikar', email = 'anjali.panikar@gmail.com ', role = 'aut', comment = c(ORCID = '0000-0002-5740-807X')),\r\n    person('John', 'Cheney', email = 'John.h.cheney@gmail.com', role = 'aut', comment = c(ORCID = '0000-0001-6194-2745')),\r\n    person('Sarah', 'Carratt', email = 'carratt@ohsu.edu', role = 'rev', comment = c(ORCID = '0000-0003-2493-6789')),\r\n    person('Brittany', 'Curtiss', email = 'curtisbr@ohsu.edu', role = 'rev', comment = c(ORCID = '0000-0002-5274-8323')),\r\n    person('Theodore', 'Braun', email = 'braunt@ohsu.edu', role = 'rev', comment = c(ORCID = '0000-0002-6248-2143')),\r\n    person('Julia', 'Maxson', email = 'maxsonj@ohsu.edu', role = 'rev', comment = c(ORCID = '0000-0002-3871-7221'))\r\n    )\r\nDescription: CITEViz is a single-cell visualization platform with a custom module that replicates the interactive flow cytometry workflow in CITE-Seq. Users can can isolate cell populations of interest using the protein assay in CITE-Seq with minimal computational training. Additional features of CITEViz includes assessment of quality control metrics, feature visualization (feature expression and co-expression), and evaluation of clusters.\r\nLicense: MIT + file LICENSE\r\nEncoding: UTF-8\r\nRoxygen: list(markdown = TRUE)\r\nRoxygenNote: 7.2.0\r\nImports: \r\n    bslib,\r\n    config (>= 0.3.1),\r\n    dplyr,\r\n    DT,\r\n    ggplot2,\r\n    golem (>= 0.3.1),\r\n    grDevices,\r\n    magrittr,\r\n    methods,\r\n    plotly,\r\n    rlang,\r\n    SeuratObject,\r\n    shiny (>= 1.6.0),\r\n    stats, \r\n    tibble,\r\n    vembedr\r\nSuggests:\r\n    knitr,\r\n    BiocStyle,\r\n    rmarkdown,\r\n    spelling,\r\n    Seurat,\r\n    testthat (>= 3.0.0),\r\n    pkgdown\r\nURL: https://gartician.github.io/CITEVizWorkshop/\r\nBugReports: https://github.com/gartician/CITEVizWorkshop/issues\r\nVignetteBuilder: knitr\r\nDockerImage: ghcr.io/gartician/citevizworkshop:latest\r\n"
+    },
+    "forkCount": 0,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "gartician/CITEVizWorkshop",
+    "pkgdown": {
+     "id": "B_kwDOHnP3kNoAKGJjMTI3N2IzZTYxZTc3MWYwYWY0MWE2ZGY5MTExN2Q1YTY4MTI0MzQ"
+    },
+    "pushedAt": "2022-07-27T15:18:30Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 0,
+    "url": "https://github.com/gartician/CITEVizWorkshop",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "CITEVizWorkshop.Rmd"
+      }
+     ]
+    }
+   },
+   "r47": {
+    "createdAt": "2023-08-08T00:45:05Z",
+    "description": null,
+    "description_file": {
+     "text": "Package: GiottoVisuals\nTitle: Visuals for the Giotto spatial biology analysis ecosystem\nVersion: 0.2.15.1\nAuthors@R: c(\n\tperson(\"Ruben\", \"Dries\", email = \"rubendries@gmail.com\",\n\t\t role = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0001-7650-7754\")),\n\tperson(\"Jiaji\", \"George Chen\", email = \"jiajic@bu.edu\",\n\t\t role = c(\"aut\")),\n\tperson(\"Guo-Cheng\", \"Yuan\", email = \"guo-cheng.yuan@mssm.edu\",\n\t\t role = c(\"aut\")),\n    person(\"Matthew\", \"O'Brien\", email = \"mobrien2@bu.edu\",\n\t     role = c(\"aut\")),\n\tperson(\"Joselyn C.\", \"Chávez-Fuentes\", email = \"joselynchavezf@gmail.com\",\n\t     role = c(\"aut\"), comment = c(ORCID = \"0000-0002-4974-4591\")),\n\tperson(\"Edward\", \"Ruiz\", email = \"ecruiz@bu.edu\",\n\t     role = c(\"aut\"))\n\t)\nDescription: Expanded visualization and plotting functionality for Giotto Suite.\nLicense: MIT + file LICENSE\nEncoding: UTF-8\nURL: https://giotto-suite.github.io/Giotto/, https://github.com/giotto-suite/Giotto, https://giotto-suite.github.io/GiottoVisuals/\nBugReports: https://github.com/giotto-suite/Giotto/issues\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.3.3\nDepends:\n    R (>= 4.4.1)\nImports:\n    checkmate,\n    colorRamp2,\n    cowplot (>= 0.9.4),\n    data.table,\n    ggplot2 (>= 3.1.1),\n    GiottoUtils (>= 0.1.12),\n    GiottoClass (>= 0.5.1),\n    ggrepel,\n    igraph (>= 1.2.4.1),\n    methods,\n    plotly,\n    scales (>= 1.0.0),\n    scattermore,\n    stats,\n    terra\nSuggests:\n    ComplexHeatmap (>= 1.20.0),\n    ggalluvial,\n    ggdendro,\n    ggforce,\n    ggraph,\n    ggridges,\n    ggsci,\n    GiottoData,\n    htmlwidgets,\n    networkD3,\n    NineteenEightyR,\n    nord,\n    palr,\n    palettetown,\n    png,\n    rcartocolor,\n    RColorBrewer (>= 1.1-2),\n    remotes,\n    scatterpie,\n    tiff,\n    viridis,\n    viridisLite,\n    wesanderson,\n    testthat (>= 3.0.0),\n    knitr,\n    rmarkdown\nRemotes:\n    giotto-suite/GiottoUtils,\n    giotto-suite/GiottoClass\nConfig/testthat/edition: 3\nCollate: \n    'aux_defaults.R'\n    'aux_output.R'\n    'aux_save.R'\n    'aux_visuals.R'\n    'package_imports.R'\n    'colorRamp2.R'\n    'color_palettes.R'\n    'dd.R'\n    'generics.R'\n    'gg_annotation_raster.R'\n    'gg_info_layers.R'\n    'gg_param.R'\n    'gg_settings.R'\n    'globals.R'\n    'gstop.R'\n    'mixcolor.R'\n    'plot_dendrogram.R'\n    'plot_dotplot.R'\n    'plot_heatmap.R'\n    'plot_ridge.R'\n    'plot_sankey.R'\n    'plot_scatter.R'\n    'plot_violin.R'\n    'spatialDE_visuals.R'\n    'suite_reexports.R'\n    'vis_spatial_gg.R'\n    'vis_spatial_in_situ.R'\n    'vis_spatial_plotly.R'\n    'viz_spatial_network.R'\n    'zzz.R'\nbiocViews: Software, Technology, Spatial\nVignetteBuilder: knitr\n"
+    },
+    "forkCount": 14,
+    "homepageUrl": "https://giotto-suite.github.io/GiottoVisuals/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "giotto-suite/GiottoVisuals",
+    "pkgdown": null,
+    "pushedAt": "2026-12-01T21:33:54Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 1,
+    "url": "https://github.com/giotto-suite/GiottoVisuals",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "intro_to_GiottoVisuals.Rmd"
+      }
+     ]
+    }
+   },
+   "r48": {
+    "createdAt": "2019-02-15T01:46:11Z",
+    "description": "A Bioconductor package, a base class for R/web browser websocket interactivity",
+    "description_file": {
+     "text": "Package: BrowserViz\nType: Package\nTitle: BrowserViz: interactive R/browser graphics using websockets and JSON\nAuthors@R: c(\n    person(\"Paul\",\"Shannon\", role = c(\"aut\"), email = \"paul.thurmond.shannon@gmail.com\"),\n    person(\"Arkadiusz\", \"Gladki\", role=c(\"aut\", \"cre\"), email=\"gladki.arkadiusz@gmail.com\")\n    )\nVersion: 2.37.2\nDate: 2026-12-04\nAuthor: Paul Shannon\nMaintainer: Arkadiusz Gladki <gladki.arkadiusz@gmail.com>\nDepends: R (>= 3.5.0), jsonlite (>= 1.5), httpuv(>= 1.5.0)\nImports: methods, BiocGenerics\nSuggests: RUnit, BiocStyle, knitr, rmarkdown\nDescription: Interactvive graphics in a web browser from R, using websockets and JSON.\nLicense: GPL-2\nURL: https://gladkia.github.io/BrowserViz/\nBugReports: https://github.com/gladkia/BrowserViz/issues\nLazyLoad: yes\nbiocViews: Visualization, ThirdPartyClient\nNeedsCompilation: no\nVignetteBuilder:\n  knitr\nEncoding: UTF-8\nRoxygenNote: 7.3.3\n"
+    },
+    "forkCount": 0,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "gladkia/BrowserViz",
+    "pkgdown": null,
+    "pushedAt": "2026-12-04T21:54:36Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 2,
+    "url": "https://github.com/gladkia/BrowserViz",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "BrowserViz.Rmd"
+      }
+     ]
+    }
+   },
+   "r49": {
+    "createdAt": "2018-03-09T23:57:13Z",
+    "description": "An htmlwidget version of igv, for RStudio and Shiny apps",
+    "description_file": {
+     "text": "Package: igvShiny\nTitle: igvShiny: a wrapper of Integrative Genomics Viewer (IGV - an interactive\n    tool for visualization and exploration integrated genomic data)\nVersion: 1.11.19\nDate: 2026-12-12\nAuthors@R: c(\n    person(\"Paul\",\"Shannon\", role = c(\"aut\"), \n    email = \"paul.thurmond.shannon@gmail.com\"),\n    person(\"Arkadiusz\", \"Gladki\", role=c(\"aut\", \"cre\"), \n    email=\"gladki.arkadiusz@gmail.com\", comment = c(ORCID = \"0000-0002-7059-6378\")),\n    person(\"Karolina\",\"Scigocka\", role = c(\"aut\"),\n    email = \"scigocka.karolina@gmail.com\"),\n    person(\"Carolina\", \"Heimann\", role = c(\"ctb\"),\n    email = \"carolina.heimann@gmail.com\"),\n    person(\"Steffen\", \"Klasberg\", role = c(\"ctb\"),\n    email = \"klasberg@dkms-lab.de\"),\n    person(\"Vincent\", \"Carey\", role = c(\"ctb\"),\n    email = \"stvjc@channing.harvard.edu\"),\n    person(\"Parv\", \"Sachdeva\", role = c(\"ctb\"),\n    email = \"parv.sachdeva@sonomabio.com\"),\n    person(\"Mateusz\", \"Gladki\", role = c(\"ctb\"),\n    email = \"gladkiimateusz@gmail.com\"),\n    person(\"R Consortium\", role = \"fnd\")\n    )\nDescription: This package is a wrapper of Integrative Genomics Viewer (IGV).\n    It comprises an htmlwidget version of IGV. It can be used as a module \n    in Shiny apps. \nURL: https://github.com/gladkia/igvShiny, https://gladkia.github.io/igvShiny/\nBugReports: https://github.com/gladkia/igvShiny/issues\nDepends: \n    GenomicRanges,\n    methods,\n    shiny (>= 1.6.0)\nImports: \n    BiocGenerics,\n    checkmate,\n    futile.logger,\n    GenomeInfoDb,\n    GenomeInfoDbData,\n    htmlwidgets,\n    httr,\n    jsonlite,\n    stats,\n    utils\nSuggests:\n    BiocStyle,\n    bslib,\n    covr,\n    GenomicAlignments,\n    knitr,\n    Rhtslib,\n    Rsamtools,\n    rtracklayer,\n    shinytest2,\n    testthat (>= 3.2.0),\n    VariantAnnotation\nbiocViews: Software, ShinyApps, Sequencing, Coverage\nLicense: MIT + file LICENSE\nEncoding: UTF-8\nCollate:\n    'constants.R'\n    'genomeSpec.R'\n    'referenceCheck.R'\n    'GWASTrack.R'\n    'rangeServer.R'\n    'tracks.R'\n    'igvShiny.R'\n    'packages.R'\n    'utils.R'\n    'zzz.R'\nRoxygenNote: 7.3.3\nVignetteBuilder: \n    knitr\n"
+    },
+    "forkCount": 28,
+    "homepageUrl": "https://gladkia.github.io/igvShiny/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "gladkia/igvShiny",
+    "pkgdown": {
+     "id": "MDQ6QmxvYjEyNDYwNTc3NTphOWE3NDhmM2ZhYzdkNjljMWUzZjYwYjY4ODYzOGMzZjFjM2UwOWY0"
+    },
+    "pushedAt": "2026-12-14T19:04:05Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 45,
+    "url": "https://github.com/gladkia/igvShiny",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "getting-started.Rmd"
+      },
+      {
+       "name": "track-options.Rmd"
+      }
+     ]
+    }
+   },
+   "r5": {
+    "createdAt": "2022-08-01T21:29:01Z",
+    "description": "A collection of functions intended to facilitate bulk segregant analysis of cryptococcus neoformans strains associated with capsule formation",
+    "description_file": {
+     "text": "Package: BSA\nTitle: Conduct c.neoformans BSA analysis\nVersion: 1.1.0\nAuthors@R: \n    c(person(\"Daniel\", \"Agustihno\", , \"daniel.paivaagustinho@bcm.edu\", role = c(\"aut\", \"cre\"),\n           comment = c(ORCID = \"0000-0003-2242-4798\")),\n    person(\"Chase\", \"Mateusiak\", , \"chasem@wustl.edu\", role = c(\"aut\"),\n           comment = c(ORCID = \"0000-0002-2890-4242\")))\nDescription: This is a refactored version of the routines used to analyze \n  the c.neoformans BSA study data\nLicense: MIT + file LICENSE\nEncoding: UTF-8\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.2.3\nURL: https://github.com/cmatKhan/BSA,\n    https://cmatkhan.github.io/BSA/\nBugReports: https://github.com/cmatKhan/BSA/issues\nImports: \n    dplyr (>= 1.0.9),\n    futile.logger (>= 1.4.3),\n    locfit (>= 1.5.9.6),\n    magrittr,\n    modeest (>= 2.4.0),\n    purrr (>= 0.3.4),\n    QTLseqr (>= 0.7.5.2),\n    rlang (>= 1.0.6),\n    SeqArray (>= 1.36.2),\n    SeqVarTools (>= 1.34.0),\n    stringr (>= 1.4.0),\n    tidyr (>= 1.2.0),\n    VariantExperiment (>= 1.10.0)\nRemotes: \n    bmansfeld/QTLseqr\nSuggests: \n    BSgenome.CneoformansVarGrubiiKN99.NCBI.ASM221672v1 (>= 1.0.0),\n    foreach (>= 1.5.2),\n    GenomicRanges (>= 1.48.0),\n    ggrepel (>= 0.9.1),\n    iterators (>= 1.0.14),\n    knitr (>= 1.41),\n    rmarkdown (>= 2.18),\n    testthat (>= 3.1.5),\n    tibble (>= 3.1.8),\n    tidyverse (>= 1.3.2)\nVignetteBuilder: knitr\nDepends: \n    R (>= 2.10)\nLazyData: true\n"
+    },
+    "forkCount": 1,
+    "homepageUrl": "https://cmatkhan.github.io/BSA/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "cmatKhan/BSA",
+    "pkgdown": {
+     "id": "B_kwDOHwKk6toAKGI1NWZmNjkzYjg4OTgxNzNmYjhhZjIxNjVjMjc1ZjljMGExMzNiYmU"
+    },
+    "pushedAt": "2024-03-24T02:08:36Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 0,
+    "url": "https://github.com/cmatKhan/BSA",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "BSA3.Rmd"
+      },
+      {
+       "name": "BSA6.Rmd"
+      },
+      {
+       "name": "BSA_run_21.Rmd"
+      },
+      {
+       "name": "CreatePipelineSamplesheet.Rmd"
+      },
+      {
+       "name": "bsa_strain_genotype_check.Rmd"
+      },
+      {
+       "name": "c8_incuding_conditions_rnaseq.Rmd"
+      },
+      {
+       "name": "c8_variants.Rmd"
+      }
+     ]
+    }
+   },
+   "r6": {
+    "createdAt": "2020-06-15T19:20:45Z",
+    "description": null,
+    "description_file": {
+     "text": "Package: EpiForBioWorkshop2020\nTitle: Epidemiology for Bioinformaticians Workshop\nVersion: 0.1.5\nAuthors@R: \n    person(given = \"Chloe\",\n           family = \"Mirzayi\",\n           role = c(\"aut\", \"cre\"),\n           email = \"cmirzayi@gmail.com\",\n           comment = c(ORCID = \"0000-0002-9817-2868\"))\n    person(given = \"Levi\",\n           family = \"Waldron\",\n           role = c(\"aut\", \"cre\"),\n           email = \"Levi.Waldron@sph.cuny.edu\",\n           comment = c(ORCID = \"0000-0003-2725-0694\"))\nDescription: In this workship, we introduce basic concepts of epidemiology, study design, and causal inference for bioinformaticians. \nLicense: MIT + file LICENSE\nEncoding: UTF-8\nLazyData: true\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.1.0\nDepends: \n    Biobase,\n    Rcpp\nSuggests: \n    pkgdown,\n    BiocStyle,\n    knitr,\n    rmarkdown\nImports:\n    dagitty,\n    DESeq2,\n    edgeR,\n    limma,\n    curatedMetagenomicData,\n    phyloseq,\n    ggdag\nURL: https://cmirzayi.github.io/EpiForBioWorkshop2020/\nBugReports: https://github.com/cmirzayi/EpiForBioWorkshop2020/issues/new\nVignetteBuilder: knitr\nDockerImage: cmirzayi/epiforbioworkshop2020:latest\n"
+    },
+    "forkCount": 6,
+    "homepageUrl": "https://cmirzayi.github.io/EpiForBioWorkshop2020/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "cmirzayi/EpiForBioWorkshop2020",
+    "pkgdown": {
+     "id": "MDQ6QmxvYjI3MjUyNDU3NDowZmVkOWExZWYxMDdjYjU0ZjNmMDNkZTU0MDc3NGIwNzU3MGYzYWRj"
+    },
+    "pushedAt": "2020-07-30T16:58:06Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 7,
+    "url": "https://github.com/cmirzayi/EpiForBioWorkshop2020",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "EpiForBioWorkshop.Rmd"
+      },
+      {
+       "name": "questionResponses.Rmd"
+      }
+     ]
+    }
+   },
+   "r7": {
+    "createdAt": "2021-03-16T20:54:09Z",
+    "description": null,
+    "description_file": {
+     "text": "Package: epiforbioworkshop2021\nTitle: Epidemiology for Bioinformaticians Workshop\nVersion: 0.1.6\nAuthors@R: \n    person(given = \"Chloe\",\n           family = \"Mirzayi\",\n           role = c(\"aut\", \"cre\"),\n           email = \"cmirzayi@gmail.com\",\n           comment = c(ORCID = \"0000-0002-9817-2868\"))\n    person(given = \"Levi\",\n           family = \"Waldron\",\n           role = c(\"aut\", \"cre\"),\n           email = \"Levi.Waldron@sph.cuny.edu\",\n           comment = c(ORCID = \"0000-0003-2725-0694\"))\nDescription: In this workship, we introduce basic concepts of epidemiology, study design, and causal inference for bioinformaticians. \nLicense: MIT + file LICENSE\nEncoding: UTF-8\nLazyData: true\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.1.0\nDepends: \n    Biobase,\n    Rcpp\nSuggests: \n    pkgdown,\n    BiocStyle,\n    knitr,\n    rmarkdown\nImports:\n    dagitty,\n    ggdag,\n    Rcpp,\n    DESeq2,\n    edgeR,\n    curatedMetagenomicData,\n    phyloseq,\n    Biobase,\n    mia\nRemotes:\n    bioc::release/DESeq2,\n    bioc::release/edgeR,\n    bioc::release/curatedMetagenomicData,\n    bioc::release/phyloseq,\n    bioc::release/Biobase,\n    bioc::release/mia\nURL: https://chloemirzayi.com/epiforbioworkshop2021, https://cmirzayi.github.io/epiforbioworkshop2021/\nBugReports: https://github.com/cmirzayi/epiforbioworkshop2021/issues/new\nVignetteBuilder: knitr\nDockerImage: cmirzayi/epiforbioworkshop2021:latest\n"
+    },
+    "forkCount": 5,
+    "homepageUrl": "https://chloemirzayi.com/epiforbioworkshop2021/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "cmirzayi/epiforbioworkshop2021",
+    "pkgdown": {
+     "id": "MDQ6QmxvYjM0ODQ4ODg0NDphMzY1ZjM2NWNkNzdiNjg2YzgwZjg4MTVjY2NlYjIzMGMxYWNhNWQ1"
+    },
+    "pushedAt": "2021-08-04T01:25:36Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 4,
+    "url": "https://github.com/cmirzayi/epiforbioworkshop2021",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "EpiForBioWorkshop.Rmd"
+      },
+      {
+       "name": "images"
+      },
+      {
+       "name": "questionResponses.Rmd"
+      }
+     ]
+    }
+   },
+   "r8": {
+    "createdAt": "2022-03-07T18:56:36Z",
+    "description": "Epidemiology for Bioinformaticians Workshop 2022",
+    "description_file": {
+     "text": "Package: epiforbioworkshop2022\nTitle: Epidemiology for Bioinformaticians Workshop\nVersion: 0.1.6\nAuthors@R: \n    person(given = \"Chloe\",\n           family = \"Mirzayi\",\n           role = c(\"aut\", \"cre\"),\n           email = \"cmirzayi@gmail.com\",\n           comment = c(ORCID = \"0000-0002-9817-2868\"))\n    person(given = \"Levi\",\n           family = \"Waldron\",\n           role = c(\"aut\", \"cre\"),\n           email = \"Levi.Waldron@sph.cuny.edu\",\n           comment = c(ORCID = \"0000-0003-2725-0694\"))\nDescription: In this workship, we introduce basic concepts of epidemiology, study design, and causal inference for bioinformaticians. \nLicense: MIT + file LICENSE\nEncoding: UTF-8\nLazyData: true\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.1.0\nDepends: \n    Biobase,\n    Rcpp\nSuggests: \n    pkgdown,\n    BiocStyle,\n    knitr,\n    rmarkdown\nImports:\n    dagitty,\n    ggdag,\n    Rcpp,\n    DESeq2,\n    edgeR,\n    curatedMetagenomicData,\n    phyloseq,\n    Biobase,\n    mia\nRemotes:\n    bioc::release/DESeq2,\n    bioc::release/edgeR,\n    bioc::release/curatedMetagenomicData,\n    bioc::release/phyloseq,\n    bioc::release/Biobase,\n    bioc::release/mia\nURL: https://chloemirzayi.com/epiforbioworkshop2022, https://cmirzayi.github.io/epiforbioworkshop2022/\nBugReports: https://github.com/cmirzayi/epiforbioworkshop2022/issues/new\nVignetteBuilder: knitr\nDockerImage: cmirzayi/epiforbioworkshop2022:latest\n"
+    },
+    "forkCount": 0,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "cmirzayi/epiforbioworkshop2022",
+    "pkgdown": {
+     "id": "B_kwDOG9k9JtoAKDY1M2FhYWY5NDg4NWVkOGNjYzkzZDMzZGQwMDJhZTMxYjNiOWZjNjM"
+    },
+    "pushedAt": "2022-05-16T19:58:55Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 3,
+    "url": "https://github.com/cmirzayi/epiforbioworkshop2022",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "EpiForBioWorkshop.Rmd"
+      },
+      {
+       "name": "questionResponses.Rmd"
+      }
+     ]
+    }
+   },
+   "r9": {
+    "createdAt": "2023-03-19T23:49:33Z",
+    "description": "Epidemiology for Bioinformaticians Workshop 2022",
+    "description_file": {
+     "text": "Package: epiforbioworkshop2023\nTitle: Epidemiology for Bioinformaticians Workshop\nVersion: 0.1.6\nAuthors@R: \n    person(given = \"Chloe\",\n           family = \"Mirzayi\",\n           role = c(\"aut\", \"cre\"),\n           email = \"cmirzayi@gmail.com\",\n           comment = c(ORCID = \"0000-0002-9817-2868\"))\n    person(given = \"Levi\",\n           family = \"Waldron\",\n           role = c(\"aut\", \"cre\"),\n           email = \"Levi.Waldron@sph.cuny.edu\",\n           comment = c(ORCID = \"0000-0003-2725-0694\"))\nDescription: In this workship, we introduce basic concepts of epidemiology, study design, and causal inference for bioinformaticians. \nLicense: MIT + file LICENSE\nEncoding: UTF-8\nLazyData: true\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.1.0\nDepends: \n    Biobase,\n    Rcpp\nSuggests: \n    pkgdown,\n    BiocStyle,\n    knitr,\n    rmarkdown\nImports:\n    dagitty,\n    ggdag,\n    Rcpp,\n    DESeq2,\n    edgeR,\n    curatedMetagenomicData,\n    phyloseq,\n    Biobase,\n    mia\nRemotes:\n    bioc::release/DESeq2,\n    bioc::release/edgeR,\n    bioc::release/curatedMetagenomicData,\n    bioc::release/phyloseq,\n    bioc::release/Biobase,\n    bioc::release/mia\nURL: https://chloemirzayi.com/epiforbioworkshop2023, https://cmirzayi.github.io/epiforbioworkshop2023/\nBugReports: https://github.com/cmirzayi/epiforbioworkshop2023/issues/new\nVignetteBuilder: knitr\nDockerImage: cmirzayi/epiforbioworkshop2023:latest\n"
+    },
+    "forkCount": 0,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "cmirzayi/epiforbioworkshop2023",
+    "pkgdown": {
+     "id": "B_kwDOJLrCPdoAKDIyMDFkZjA1ZGI2Y2NkOWRhYWRiZGIzMDdiYWMxY2Y2ZTRlNTkyNzE"
+    },
+    "pushedAt": "2023-08-03T02:49:36Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 0,
+    "url": "https://github.com/cmirzayi/epiforbioworkshop2023",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "HOWTO_BUILD_WORKSHOP.Rmd"
+      },
+      {
+       "name": "workshop_example.Rmd"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,170 @@
+---
+source: Rmd
+title: Introduction to Bioconductor
+teaching: XX
+exercises: XX
+---
+
+```{r, include=FALSE}
+```
+
+::::::::::::::::::::::::::::::::::::::: objectives
+
+- Describe the Bioconductor project globally.
+- Gain a global view of the Bioconductor project in the R ecosystem.
+- Identify sources of information to watch for future updates about the Bioconductor project.
+
+::::::::::::::::::::::::::::::::::::::::::::::::::
+
+:::::::::::::::::::::::::::::::::::::::: questions
+
+- What does the Bioconductor project comprise?
+- How does the Bioconductor project relate to the CRAN repository?
+- How can I learn to use Bioconductor packages effectively?
+- How do I join and communicate with the Bioconductor community?
+
+::::::::::::::::::::::::::::::::::::::::::::::::::
+
+```{r, include=FALSE}
+options(htmltools.dir.version = FALSE)
+library(RefManageR)
+library(bibtex)
+bib <- ReadBib("files/bibliography.bib")
+```
+
+## What is Bioconductor?
+
+### A brief history of Bioconductor
+
+The Bioconductor project was started in the Fall of 2001, as an initiative for the collaborative creation of extensible software for computational biology and bioinformatics `r Citep(bib, "Gentleman2004")`.
+From the very start, the stated mission of the project was to develop tools for the statistical analysis and comprehension of large datasets and technological artifacts in rigorously and robustly designed experiments.
+Beyond statistical analyses, the interpretation of statistical results is supported by packages providing biological context, visualization, and reproducibility.
+
+Over the years, software packages contributed to the Bioconductor project have reflected the evolution and emergence of several high-throughput technologies, from microarrays to single-cell genomics, through many variations of sequencing experiments (e.g., RNA-seq, ChIP-seq, DNA-seq), analyses (e.g., sequence variation, copy number variation, single nucleotide polymorphisms), and data modalities (e.g., flow cytometry, proteomics, microscopy and image analysis).
+
+Crucially, the project has not only released software packages implementing novel statistical tests and methodologies, but also produced a diverse range of packages types granting access to databases of molecular annotations and experimental datasets.
+
+The Bioconductor project culminates at an annual conference in North America in the summer, while regional conferences offer great opportunities for networking in Europe, Asia, and North America.
+The project is committed to promote a diverse and inclusive community, including a [Code of Conduct][bioc-code-of-conduct] enforced by a Code of Conduct committee.
+
+![](fig/bioc-timeline.svg){alt='Timeline of major Bioconductor milestones alongside technological advancements.'}
+
+**Timeline of major Bioconductor milestones alongside technological advancements.**
+Above the timeline, the figure marks the first occurence of major events.
+Within the timeline, the name of packages providing core infrastructure indicate the release date.
+Below the timeline, major technological advancements contextualise the evolution of the Bioconductor project over time.
+
+### A scientific project
+
+The original publication describes the aims and methods of the project at its inception `r Citet(bib, "Gentleman2004")`.
+
+`r Citet(bib, "Huber2015")` illustrates the progression of the project, including descriptions of core infrastructure and case studies, from the perspective of both users and developers.
+
+`r Citet(bib, "Amezquita2020")` reviewed further developments of the project in the wake of single-cell genomics technologies.
+
+Many more publications and book chapters cite the Bioconductor project, with recent example listed on the [Bioconductor website][bioc-publications].
+
+### A package repository
+
+#### Overview and relationship to CRAN
+
+Undoubtedly, software packages are the best-known aspect of the Bioconductor project.
+Since its inception in 2001, the repository has grown over time to host thousands of packages.
+
+The Bioconductor project has extended the preexisting CRAN repository -- much larger and general-purpose in scope -- to comprise R packages primarily catering for bioinformatics and computational biology analyses.
+
+:::::::::::::::::::::::::::::::::::::::::  callout
+
+### Going further
+
+The [Discussion][discuss-cran] article of this lesson includes a section discussing the relationship of Bioconductor and CRAN in further details.
+
+::::::::::::::::::::::::::::::::::::::::::::::::::
+
+#### The Bioconductor release cycle
+
+The Bioconductor project also extended the packaging infrastructure of the CRAN repository to better support the deployment and management of packages at the user level `r Citep(bib, "Gentleman2004")`.
+In particular, the Bioconductor projects features a 6-month release cycle (typically around April and October), which sees a snapshot of the current version of all packages in the Bioconductor repository earmarked for a specific version of R.
+R itself is released on an annual basis (typically around April), meaning that for each release of R, two compatible releases of Bioconductor packages are available.
+
+As such, Bioconductor package developers are required to always use the version of R that will be associated with the next release of the Bioconductor project.
+This means using the development version of R between October and April, and the release version of R between April and October.
+
+Crucially, the strict Bioconductor release cycle prevents users from installing temporally distant versions of packages that were very likely never tested together.
+This practice reflects the development cycle of packages of both CRAN and Bioconductor, where contemporaneous packages are regularly tested by automated systems to ensure that the latest software updates in package dependencies do not break downstream packages, or prompts those package maintainers to update their own software as a consequence.
+
+Prior to each Bioconductor release, packages that do not pass the requires suites of automated tests are deprecated and subsequently removed from the repository.
+This ensures that each Bioconductor release provides a suite of packages that are mutually compatible, traceable, and guaranteed to function for the associated version of R.
+
+![](fig/bioc-release-cycle.svg){alt='Timeline of release dates for selected Bioconductor and R versions.'}
+
+**Timeline of release dates for selected Bioconductor and R versions.**
+The upper section of the timeline indicates versions and approximate release dates for the R project.
+The lower section of the timeline indicates versions and release dates for the Bioconductor project.
+Source: [Bioconductor][bioc-release-dates].
+
+#### Package types
+
+Packages are broadly divided in four major categories:
+
+- software
+- annotation data
+- experiment data
+- workflows
+
+[Software packages][glossary-software-package] themselves can be subdivided into packages that provide infrastructure (i.e., classes) to store and access data,
+and packages that provide methodological tools to process data stored in those data structures.
+This separation of structure and analysis is at the core of the Bioconductor project,
+encouraging developers of new methodological software packages to thoughtfully re-use existing data containers where possible,
+and reducing the cognitive burden imposed on users who can more easily experiment with alternative workflows without the need to learn and convert between different data structures.
+
+[Annotation data packages][glossary-annotation-package] provide self-contained databases of diverse genomic annotations (e.g., gene identifiers, biological pathways).
+Different collections of annotation packages can be found in the Bioconductor project.
+They are identifiable by their respective naming pattern, and the information that they contain.
+For instance, the so-called `OrgDb` packages (e.g., the `r BiocStyle::Biocpkg("org.Hs.eg.db")` package) provide information mapping different types of gene identifiers and pathway databases;
+the so-called `EnsDb` (e.g., `r BiocStyle::Biocpkg("EnsDb.Hsapiens.v86")`) packages encapsulate individual versions of the Ensembl annotations in Bioconductor packages;
+and the so-called `TxDb` packages (e.g., `r BiocStyle::Biocpkg("TxDb.Hsapiens.UCSC.hg38.knownGene")`) encapsulate individual versions UCSC gene annotation tables.
+
+[Experiment data packages][glossary-experiment-package] provide self-contained datasets that are often used by software package developers to demonstrate the use of their package on well-known standard datasets in their [package vignettes][glossary-vignette].
+
+Finally, [workflow packages][glossary-workflow-package] exclusively provide collections of vignettes that demonstrate the combined usage of several other packages as a coherent workflow, but do not provide any new source code or functionality themselves.
+
+:::::::::::::::::::::::::::::::::::::::  challenge
+
+### Challenge: The Bioconductor website
+
+The Bioconductor website is accessible at [https://bioconductor.org/](https://bioconductor.org/).
+
+Browse the website to find information answering the following questions:
+
+1. How many packages does the current release of the Bioconductor project include?
+2. How many packages of each type does this number include?
+
+:::::::::::::::  solution
+
+### Solution
+
+The following solution includes numbers that were valid at the time of writing (Bioconductor release 3.13);
+numbers will inevitably be different for future releases of the Bioconductor project.
+
+1. On the page [https://bioconductor.org/](https://bioconductor.org/), in the section "Install", we can read:
+
+> Discover 2042 software packages available in Bioconductor release 3.13.
+
+2. On the page [https://bioconductor.org/](https://bioconductor.org/), in the section "News", click on the link that reads "Bioconductor Bioc `X.Y` Released" (`X.Y` being the version of the current Bioconductor release when you go through this exercise yourself).
+  On the linked page, we can read:
+
+> We are pleased to announce Bioconductor 3.13, consisting of 2042 software packages, 406 experiment data packages, 965 annotation packages, and 29 workflows.
+> 
+> There are 133 new software packages, 22 new data experiment packages, 7 new annotation packages, 1 new workflow, no new books, and many updates and improvements to existing packages; Bioconductor 3.13 is compatible with R 4.1.0, and is supported on Linux, 32- and 64-bit Windows, and macOS 10.14.6 Mojave or higher. This release will include an updated Bioconductor Docker containers.
+
+:::::::::::::::::::::::::
+
+::::::::::::::::::::::::::::::::::::::::::::::::::
+
+#### Package classification using biocViews
+
+The Bioconductor project uses [biocViews][glossary-biocviews], a set of terms from a controlled vocabulary, to classify Bioconductor packages and facilitate their discovery by thematic search on the [Bioconductor website][biocviews-site].
+
+Each Bioconductor package is tagged with a small set of terms chosen from the available controlled vocabulary, to describe the type and functionality of the package.
+Terms are initia

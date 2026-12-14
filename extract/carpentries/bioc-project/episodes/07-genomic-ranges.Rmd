@@ -1,0 +1,279 @@
+---
+source: Rmd
+title: Working with genomics ranges
+teaching: XX
+exercises: XX
+---
+
+```{r, echo=FALSE, purl=FALSE, message=FALSE}
+source("download_data.R")
+```
+
+::::::::::::::::::::::::::::::::::::::: objectives
+
+- Explain how genomic coordinates and intervals are represented in the Bioconductor project.
+- Identify Bioconductor packages and methods available to process ranges of genomic coordinates.
+
+::::::::::::::::::::::::::::::::::::::::::::::::::
+
+:::::::::::::::::::::::::::::::::::::::: questions
+
+- What is the recommended way to represent coordinates on a genomic scale in Bioconductor?
+- What Bioconductor packages provides methods to efficiently process genomic ranges?
+- How can I import/export sets of genomic coordinates from/to various genomic file formats?
+
+::::::::::::::::::::::::::::::::::::::::::::::::::
+
+```{r, include=FALSE}
+```
+
+```{r, include=FALSE}
+options(htmltools.dir.version = FALSE)
+library(RefManageR)
+library(bibtex)
+bib <- ReadBib("files/bibliography.bib")
+```
+
+## Install packages
+
+Before we can proceed into the following sections, we install some Bioconductor packages that we will need.
+First, we check that the `r BiocStyle::Biocpkg("BiocManager")` package is installed before trying to use it; otherwise we install it.
+Then we use the `BiocManager::install()` function to install the necessary packages.
+
+```{r, message=FALSE, warning=FALSE, eval=FALSE}
+if (!requireNamespace("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+
+BiocManager::install("GenomicRanges")
+```
+
+## The GenomicRanges package and classes
+
+### Why do we need classes for genomic ranges?
+
+In the era of genomics, many observations are reported as ranges of
+coordinates - i.e., intervals - on a genomic scale.
+Depending on the nature of the assay, those genomic ranges may represent genes,
+transcripts, exons, single nucleotide polymorphisms (SNPs), transcription factor
+binding sites, or peaks from next-generation sequencing assays such as ChIP-seq
+or ATAC-seq.
+
+Genomic ranges tie those observations of assayed values (e.g., gene
+expression) to a physical location in the genome or an organism.
+For instance, those genomic ranges can be used to query physical proximity or
+overlap between assayed features and databases of known regulatory regions.
+
+Often, the final genomic ranges used for reporting measurements are the result
+of combinations and operations on sets of genomic ranges in databases of
+known genomic features.
+For instance, in RNA-sequencing, next-generation sequencing reads are often
+counted within individual exons, and those counts are subsequently aggregated
+across all the exons of each gene.
+Separately, promoters are frequently defined as region of arbitrary width,
+partly upstream and/or downstream of known transcription start sites (TSS).
+
+Importantly, genomic ranges do not necessarily need to span multiple
+coordinates.
+The notion of range is meant in the mathematical way, and single-nucleotide
+genomic ranges (e.g., SNPs) can be described as opening and closing at the same
+coordinate (or at the next coordinate, in the case of a right-open interval).
+
+For many organisms, the genetic material is split into a number of separate
+nucleic acid molecules (e.g., chromosomes, plasmids).
+As such, genomic ranges are described by the name of the sequence and
+the numeric interval of coordinates on that sequence.
+
+![](fig/bioc-genomicranges.svg){alt='Example uses of the GenomicRanges algebra.'}
+
+**Example uses of the GenomicRanges algebra.**
+Adapted from `r Citet(bib, "Huber2015")`.
+The figure illustrates the example of a gene model that comprises two
+transcripts, and the definition of various genomic ranges relative to that
+gene model.
+For instance - in this specific illustration - unspliced transcripts summarise
+the entire range of coordinates from the start of the first exon to the end of
+the last exon; while the gene region is defined as the set of coordinates
+included in at least one exon of one transcript.
+
+### A brief introduction to intervals
+
+Intervals are described in mathematical terms using a start and an end position
+on an axis of continuous coordinates.
+The interval then comprises all the real numbers between those two coordinates,
+and the width of each interval can be computed from the difference between the
+coordinates of the start and end positions.
+
+Generally speaking, the start and end position can be any rational number,
+including floating-point numbers.
+However, in genomics, integer coordinates are typically used to represent the
+location of monomers (e.g., nucleotide, amino acid) in the sequence of polymers
+(e.g., nucleic acid, protein).
+
+You may come across packages, databases, and programming languages that use
+different rules to define intervals.
+In R, indexing is 1-based (meaning that the first position in a sequence is
+1\), which contrasts with Python that is 0-based (the index of the first
+position in a sequence is 0).
+Similarly, references files in the UCSC Genome Browser are 0-based, while
+those of the Ensembl Genome Browser are 1-based.
+
+The definition of intervals in a shared coordinate system allows calculations
+such as the distance between two intervals - generally calculated as the
+distance between the two closest edges of those intervals -, and the
+identification of overlapping intervals.
+
+![](fig/intervals.svg){alt='Example of intervals.'}
+
+**Example of intervals.**
+Three intervals named A, B, and C, are represented.
+Interval A starts at position 5 and ends at position 9, for a width of 4 units;
+interval B starts at position 1 and ends at position 3, for a width of 2 units;
+interval C starts at position 3 and ends at position 6, for a width of 3 units.
+Intervals A and C overlap, from coordinates 5 to 6;
+while intervals B and C meet at coordinate 3, but do not strictly overlap each
+other.
+
+### A brief introduction to genomic ranges
+
+Genomic ranges essentially extend the notion of mathematical intervals on
+sets of biological sequences (e.g., chromosomes).
+In other words, genomic ranges combine the name of the biological sequence on
+which they are located with the integer range of coordinates that the
+genomic ranges span in that sequence.
+This is key to distinguish genomic features that span an overlapping range of
+coordinates on different biological sequences.
+
+Furthermore, the double-stranded nature of DNA sequences also adds the notion of
+strandedness to genomic ranges.
+If known, the strand information of genomic features is a key piece of
+information that should be tracked, so that it may be used for downstream
+analyses.
+For instance, genomic ranges spanning a common range of coordinates on opposite
+strands of the same DNA sequence may not be considered to overlap (e.g., for the
+purpose of strand-specific next-generation sequencing assays).
+
+Genomic ranges are *closed* intervals - the start and end positions are included
+in the interval; in the example of nucleic acids, the start position indicates
+the first nucleotide in the interval, and the end position indicates the last
+nucleotide in the interval.
+
+![](fig/genomic-intervals.svg){alt='Example of genomic intervals.'}
+
+**Example of genomic ranges.**
+Genomic ranges are defined by the name of the biological sequence in which they
+are located (here, "chr1"), and the positions of start and end in that sequence.
+Here, numeric positions are not explicitly shown, but implied by the sequence of
+nucleic acids and the arrow indicating coordinates increasing from the left to
+the right.
+In this example, genomic ranges can be used to describe individual exons,
+with metadata grouping those exons into transcripts and genes.
+Furthermore, the strandedness of exons, transcripts, and genes is an important
+piece of information to precisely describe the location of each genomic range
+in the double-stranded DNA polymer.
+
+## The GenomicRanges package
+
+### Overview
+
+The `r BiocStyle::Biocpkg("GenomicRanges")` package implements
+[S4 classes][glossary-s4-class] to represent genomic ranges as S4 objects.
+
+Specifically, the `GRanges` class is designed to store a set of intervals
+including the name of the sequence where features are located as well as the
+range of integer coordinates spanned by the feature in that sequence.
+
+More generally, the `IRanges` class is designed to store a set of intervals
+over a range of integer coordinates, without the notion of sequence names.
+As such, a `GRanges` object is merely the combination of an `IRanges` object and
+a vector of sequence names.
+
+Those S4 classes provide automatic validity-checking functionality,
+and a range of methods implementing common operations on integer intervals
+and genomic ranges,
+from the calculation of distance between pairs of intervals to the
+identification of overlapping genomic ranges.
+
+A short presentation of the basic classes defined in the
+`r BiocStyle::Biocpkg("GenomicRanges")` package is available in one of the
+package vignettes, accessible as `vignette("GenomicRangesIntroduction")`,
+while more detailed information is provided in the other package vignettes,
+accessible as `browseVignettes("GenomicRanges")`.
+
+### First steps
+
+To get started, we load the package.
+
+```{r, message=FALSE, warning=FALSE}
+library(GenomicRanges)
+```
+
+### The IRanges class
+
+While the genomic space of many organisms is subdivided into multiple sequences
+(e.g., chromosomes), many operations on genomic ranges take place within
+individual sequences, where only integer positions matter.
+The `IRanges` class provides a container for such "simple" ranges that are
+defined by two out of three pieces of information:
+
+- the start position of the range
+- the width of the range
+- the end position of the range
+
+The `IRanges()` constructor function accepts those three pieces of information
+in the arguments `start=`, `width=`, and `end=`.
+For instance, we create two integer ranges from their start position and width:
+
+- one range starts at position 10 and has width 10
+- one range starts at position 15 and has width 5
+
+```{r}
+demo_iranges <- IRanges(start = c(10, 15), width = c(10, 5))
+demo_iranges
+```
+
+We note how the object displays not only the *start* and *width* information
+that we requested for each range, but also the *end* position that is naturally
+computed from the other two pieces of information.
+
+:::::::::::::::::::::::::::::::::::::::  challenge
+
+### Challenge
+
+Create the same two ranges as above, using the arguments `start=` and `end=`
+of the `IRanges()` constructor function.
+
+:::::::::::::::  solution
+
+### Solution
+
+```{r}
+IRanges(start = c(10, 15), end = c(19, 19))
+```
+
+:::::::::::::::::::::::::
+
+::::::::::::::::::::::::::::::::::::::::::::::::::
+
+The start and end positions as well as the width of every interval can be
+extracted as numeric vector using the functions `start()`, `end()` and
+`width()`, respectively.
+
+```{r}
+start(demo_iranges)
+end(demo_iranges)
+width(demo_iranges)
+```
+
+Objects of the `IRanges` family extend the `Vector` class, and are handled as
+unidimensional vectors in terms of indexing.
+As such, individual ranges can be extracted by integer index like any
+regular vector.
+
+```{r}
+demo_iranges[1]
+```
+
+### Metadata on IRanges
+
+The `IRanges` class can accommodate metadata information on each range,
+including names - pas
