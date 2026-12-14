@@ -32,8 +32,12 @@ build:
 render:
     uv run bits render
 
+# record counts per stage -> docs/status.md
+report:
+    uv run bits report
+
 # whole pipeline from checked-in snapshots (no network)
-pipeline: normalize build render
+pipeline: normalize build render report
 
 # refresh vendored Bioschemas profile JSON Schemas (pin = latest master commit)
 vendor-bioschemas:
