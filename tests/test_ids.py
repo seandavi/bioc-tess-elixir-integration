@@ -56,3 +56,9 @@ def test_strong_keys_and_best():
     ks = strong_keys(o)
     assert ks == {"github:a/b", "youtube:uuhmcx9aiVM", "url:https://x.org/p", "doi:10.1/x"}
     assert best_key(ks) == "doi:10.1/x"
+
+
+def test_event_records_keyed_by_name():
+    o = {"kind": "event", "event": "BioC 2024", "url": "https://bioc2024.bioconductor.org/"}
+    assert best_key(strong_keys(o)) == "event:bioc2024"
+    assert "event:bioc2024" not in strong_keys({**o, "kind": "workshop"})

@@ -97,7 +97,9 @@ def event_key(name: str) -> str:
 def strong_keys(obs: dict) -> set[str]:
     """Identity keys of an observation: its ids plus its own URLs.
 
-    Only the record's own `url`/`urls` count, never relation targets.
+    Only the record's own `url`/`urls` count, never relation targets. Event
+    records (kind 'event') are also keyed by event_key(event), so relations can
+    target 'event:bioc2024' from any source.
     """
     keys = set()
     ids = obs.get("ids", {})
@@ -109,6 +111,8 @@ def strong_keys(obs: dict) -> set[str]:
         keys.add(f"youtube:{v}")
     if v := ids.get("package"):
         keys.add(f"package:{v}")
+    if obs.get("kind") == "event" and obs.get("event"):
+        keys.add(event_key(obs["event"]))  # an event record is identified by its name
     for u in [obs["url"], *obs.get("urls", [])]:
         if d := doi(u):
             keys.add(f"doi:{d}")
@@ -122,7 +126,7 @@ def strong_keys(obs: dict) -> set[str]:
 
 
 # Entity id = best key in a cluster, by kind priority, then lexical (deterministic).
-_PRIORITY = ["doi", "github", "package", "url", "youtube"]
+_PRIORITY = ["doi", "github", "package", "event", "url", "youtube"]
 
 
 def best_key(keys: set[str]) -> str:
