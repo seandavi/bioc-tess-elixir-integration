@@ -1,0 +1,438 @@
+
+<!DOCTYPE html>
+<html
+  xmlns="http://www.w3.org/1999/xhtml"
+  dir="ltr"
+  lang="en-US"
+  prefix="og: http://ogp.me/ns#">
+  <!-- htmllint preset="none" -->
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta http-equiv="Content-Language" content="en-us" />
+  <meta name="robots" content="all" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="The Bioconductor project aims to develop and share open source software for precise and repeatable analysis of biological data. We foster an inclusive and collaborative community of developers and data scientists." />
+
+  
+
+  
+    
+  
+    
+  <title>Bioconductor - Bioconductor Books</title>
+  <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/styles/default.min.css">
+  <link rel="stylesheet" href="https://bioconductor.org/style/existing.css" />
+   
+  <!-- General styling -->
+  <link rel="stylesheet" type="text/css" href="https://bioconductor.org/style/base/fonts.css" media="screen" />
+  <link rel="stylesheet" type="text/css" href="https://bioconductor.org/style/base/colors.css" media="screen" />
+  <link rel="stylesheet" type="text/css" href="https://bioconductor.org/style/base/typography.css" media="screen" />
+  <link rel="stylesheet" type="text/css" href="https://bioconductor.org/style/base/layout.css" media="screen" />
+    
+  <!-- Component styling -->
+
+  <link rel="stylesheet" type="text/css" href="https://bioconductor.org/style/components/code.css" media="screen" />
+  <link rel="stylesheet" type="text/css" href="https://bioconductor.org/style/components/gallery.css" media="screen" />
+  <link rel="stylesheet" type="text/css" href="https://bioconductor.org/style/components/blockquote.css" media="screen" />
+  <link rel="stylesheet" type="text/css" href="https://bioconductor.org/style/components/lists.css" media="screen" />
+  <link rel="stylesheet" type="text/css" href="https://bioconductor.org/style/components/breadcrumbs.css" media="screen" />
+  <link rel="stylesheet" type="text/css" href="https://bioconductor.org/style/components/buttons.css" media="screen" />
+  <link rel="stylesheet" type="text/css" href="https://bioconductor.org/style/components/tables.css" media="screen" />
+
+  <!-- Block styling -->
+  <link rel="stylesheet" type="text/css" href="https://bioconductor.org/style/sections/announcement.css" media="screen" />
+  <link rel="stylesheet" type="text/css" href="https://bioconductor.org/style/sections/hero.css" media="screen" />
+  <link rel="stylesheet" type="text/css" href="https://bioconductor.org/style/sections/header.css" media="screen" />
+  <link rel="stylesheet" type="text/css" href="https://bioconductor.org/style/sections/sidebar.css" media="screen" />
+  <link rel="stylesheet" type="text/css" href="https://bioconductor.org/style/sections/footer.css" media="screen"/>
+
+  <!-- Page styling -->
+  <link rel="stylesheet" type="text/css" href="https://bioconductor.org/style/pages/home.css" media="screen" />
+  <link rel="stylesheet" type="text/css" href="https://bioconductor.org/style/pages/get-started.css" media="screen" />
+  <link rel="stylesheet" type="text/css" href="https://bioconductor.org/style/pages/learn-and-dev.css" media="screen" />
+  <link rel="stylesheet" type="text/css" href="https://bioconductor.org/style/pages/about.css" media="screen" />
+  <link rel="stylesheet" type="text/css" href="https://bioconductor.org/style/pages/packages.css" media="screen"/>
+
+  <link rel="SHORTCUT ICON" type="image/x-icon" href="https://bioconductor.org/favicon.ico" />
+  <link rel="ICON" type="image/x-icon" href="https://bioconductor.org/favicon.ico" />
+
+
+</head>
+
+  <body>
+    <!-- Google tag (gtag.js) -->
+<script
+  async
+  src="https://www.googletagmanager.com/gtag/js?id=G-WJMEEH1J58"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() {
+    dataLayer.push(arguments);
+  }
+  gtag("js", new Date());
+
+  gtag("config", "G-WJMEEH1J58");
+</script>
+
+
+<script type="text/javascript" src="https://bioconductor.org/js/jquery.js"></script>
+ 
+<script src="https://bioconductor.org/js/jquery.tools.min.js"></script>
+<script type="text/javascript" src="https://bioconductor.org/js/bioconductor.js"></script>
+
+<script type="text/javascript" src="https://bioconductor.org/js/jquery.corner.js"></script>
+<script type="text/javascript" src="https://bioconductor.org/js/jquery.timeago.js"></script>
+<script type="text/javascript" src="https://bioconductor.org/js/bioc-style.js"></script>
+<script type="text/javascript" src="https://bioconductor.org/js/versions.js"></script>
+<script type="text/javascript" src="https://bioconductor.org/js/code_blocks.js"></script>
+<script type="text/javascript" src="https://bioconductor.org/js/sidebar.js"></script>
+
+<script src="//cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/highlight.min.js"></script>
+
+    <header id="site-masthead" class="site-masthead">
+  <div class="announcement announcement-brand">
+</div>
+
+  <!-- If there are no announcements, comment out the element  -->
+  <div class="header-size">
+    <div class="header-logo">
+      <a href="https://bioconductor.org">
+        <img
+          src="https://bioconductor.org/images/logo/svg/Logo.svg"
+          class="masthead-logo"
+          alt="Bioconductor home"
+        />
+      </a>
+    </div>
+
+    <nav class="header-nav">
+      <div class="nav-links">
+        <a class="format-bold mobile-link" href="https://bioconductor.org/about/">About</a>
+        <a class="format-bold mobile-link" href="https://bioconductor.org/help/">Learn</a>
+        <a class="format-bold mobile-link" href="https://bioconductor.org/packages/release/BiocViews.html#___Software">Packages</a>
+        <a class="format-bold mobile-link" href="https://bioconductor.org/developers/">Developers</a>
+      </div>
+      <div class="search-container">
+        <form
+          class="site-search"
+          id="search-form"
+          method="GET"
+          action="https://bioconductor.org/help/search/index.html"
+        >
+          <label for="search-bar" class="sr-only">Search</label>
+          <img
+            src="https://bioconductor.org/images/icons/search-icon.svg"
+            class="search-icon"
+            alt="Search icon"
+            aria-hidden="true"
+          />
+          <input
+            class="search-bar"
+            name="search-bar"
+            placeholder="Search"
+            id="search-bar"
+          />
+        </form>
+      </div>
+
+      <a class="header-button format-bold mobile-link" href="https://bioconductor.org/install/">
+        <span class="get-started format-bold">
+          Get Started
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="14"
+            height="15"
+            viewBox="0 0 14 15"
+            fill="none"
+          >
+            <path
+              d="M5.25 3.66665L9.33333 7.74998L5.25 11.8333"
+              stroke="#3792AD"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </span>
+      </a>
+    </nav>
+
+    <div class="nav-mobile">
+      <h6>Menu</h6>
+      <div class="hamburger">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+    
+
+    <main>
+      
+        <div class="container main-subnav">
+      
+
+        
+          <section class="left-col">
+            <div class="left-col-inner">
+                 <div class="sidebar-box">
+  <div class="sidebar-box-header">
+    <p class="format-bold">Release Packages: </p>
+    <p>Bioconductor's stable, semi-annual release:</p>
+  </div>
+  <nav>
+    <div><a class="symlink" href="https://bioconductor.org/packages/release/BiocViews.html#___Software"> Analysis software packages </a></div>
+    <div><a class="symlink" href="https://bioconductor.org/packages/release/BiocViews.html#___AnnotationData"> Annotation packages</a></div>
+    <div><a class="symlink" href="https://bioconductor.org/packages/release/BiocViews.html#___ExperimentData"> Illustrative experiment data packages</a></div>
+    <div><a class="symlink" href="https://bioconductor.org/packages/release/BiocViews.html#___Workflow">Workflow packages</a> </div>
+    <div><a class="symlink" href="https://bioconductor.org/help/bioconductor-books/">Online books</a></div>
+  </nav>
+
+</div>
+  
+
+            </div>
+          </section>
+        
+
+        <section class="content">
+          
+          <ul class="breadcrumbs">
+  
+  
+  
+    
+      
+      <li><a href="/">Home</a></li>
+    
+  
+  
+    
+      
+      <li><a href="/books/3.24">Books</a></li>
+    
+  
+  
+    
+      <li>Bioconductor 3.24 Books</li>
+    
+  
+</ul>
+
+          
+   
+          
+
+          
+
+<div class="gradient-border learn container">
+  <div class="section-block learn-block">
+    <h1>📖 Bioconductor 3.24 Books</h1>
+      <nav class="learn-nav">
+        <a href="SingleRBook" class="text-large">Assigning cell types with SingleR<svg
+            xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none">
+            <path
+              d="M13.5 9.29999L16.5 12.3M16.5 12.3L13.5 15.3M16.5 12.3L8.5 12.3M21.5 12.3C21.5 17.2706 17.4706 21.3 12.5 21.3C7.52944 21.3 3.5 17.2706 3.5 12.3C3.5 7.32942 7.52944 3.29999 12.5 3.29999C17.4706 3.29999 21.5 7.32942 21.5 12.3Z"
+              stroke="#ADD2DD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <p>
+          Comprehensive guide to using the SingleR Bioconductor package for automated cell annotation in single-cell RNA-seq datasets. Includes theoretical explanations, worked examples with code, and demonstrations of advanced functionality
+        </p>
+        <p>
+          <strong>Author:</strong> Aaron Lun<br>
+          <strong>Maintainer:</strong> Aaron Lun <infinite.monkeys.with.keyboards@gmail.com><br>
+          <strong>License:</strong> GPL-3
+        </p>
+        <a href="csawBook" class="text-large">The csaw Book<svg
+            xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none">
+            <path
+              d="M13.5 9.29999L16.5 12.3M16.5 12.3L13.5 15.3M16.5 12.3L8.5 12.3M21.5 12.3C21.5 17.2706 17.4706 21.3 12.5 21.3C7.52944 21.3 3.5 17.2706 3.5 12.3C3.5 7.32942 7.52944 3.29999 12.5 3.29999C17.4706 3.29999 21.5 7.32942 21.5 12.3Z"
+              stroke="#ADD2DD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <p>
+          Describes how to use the csaw package to detect differentially bound regions in ChIP-seq data. This provides instructions on how to read in BAM files to obtain a per-window count matrix, filtering to obtain high-abundance windows of interest, normalization of sample-specific biases, testing for differential binding, consolidation of per-window results to obtain per-region statistics, and annotation and visualization of the DB results.
+        </p>
+        <p>
+          <strong>Author:</strong> Aaron Lun<br>
+          <strong>Maintainer:</strong> Aaron Lun <infinite.monkeys.with.keyboards@gmail.com><br>
+          <strong>License:</strong> GPL-3
+        </p>
+        <a href="OHCA" class="text-large">Orchestrating Hi-C Analysis with Bioconductor<svg
+            xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none">
+            <path
+              d="M13.5 9.29999L16.5 12.3M16.5 12.3L13.5 15.3M16.5 12.3L8.5 12.3M21.5 12.3C21.5 17.2706 17.4706 21.3 12.5 21.3C7.52944 21.3 3.5 17.2706 3.5 12.3C3.5 7.32942 7.52944 3.29999 12.5 3.29999C17.4706 3.29999 21.5 7.32942 21.5 12.3Z"
+              stroke="#ADD2DD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <p>
+          The primary aim of this book is to introduce the R user to Hi-C analysis. This book starts with key concepts important for the analysis of chromatin conformation capture and then presents Bioconductor tools that can be leveraged to process, analyze, explore and visualize Hi-C data.
+        </p>
+        <p>
+          <strong>Author:</strong> Jacques Serizay<br>
+          <strong>Maintainer:</strong> Jacques Serizay <jacquesserizay@gmail.com><br>
+          <strong>License:</strong> MIT + file LICENSE<br>
+        </p>
+        <a href="OMA" class="text-large">Orchestrating Microbiome Analysis<svg
+            xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none">
+            <path
+              d="M13.5 9.29999L16.5 12.3M16.5 12.3L13.5 15.3M16.5 12.3L8.5 12.3M21.5 12.3C21.5 17.2706 17.4706 21.3 12.5 21.3C7.52944 21.3 3.5 17.2706 3.5 12.3C3.5 7.32942 7.52944 3.29999 12.5 3.29999C17.4706 3.29999 21.5 7.32942 21.5 12.3Z"
+              stroke="#ADD2DD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <p>
+	  This is a reference cookbook for **Microbiome Data Science** with R and Bioconductor.
+        </p>
+        <p>
+          <strong>Author:</strong> Tomas Borman<br>
+          <strong>Maintainer:</strong> Tomas Borman <tuomas.v.borman@utu.fi><br>
+          <strong>License:</strong> CC BY 4.0<br>
+        </p>
+        <a href="OSCA" class="text-large">Orchestrating Single-Cell Analysis with Bioconductor<svg
+            xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none">
+            <path
+              d="M13.5 9.29999L16.5 12.3M16.5 12.3L13.5 15.3M16.5 12.3L8.5 12.3M21.5 12.3C21.5 17.2706 17.4706 21.3 12.5 21.3C7.52944 21.3 3.5 17.2706 3.5 12.3C3.5 7.32942 7.52944 3.29999 12.5 3.29999C17.4706 3.29999 21.5 7.32942 21.5 12.3Z"
+              stroke="#ADD2DD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <p>
+          Online book for orchestrating single cell analysis with Bioconductor. Contains plenty of worked examples, theoretical background and some philosophical discussions on the nature of single-cell data analysis.
+        </p>
+        <p>
+          <strong>Authors:</strong> Robert Amezquita, Aaron Lun, Stephanie Hicks, Raphael Gottardo, Alan O'Callaghan<br>
+          <strong>Maintainer:</strong> Alan O'Callaghan <alan.ocallaghan@outlook.com><br>
+          <strong>License:</strong> CC BY 4.0
+        </p>
+        <a href="OSTA" class="text-large">Orchestrating Spatial Transcriptomics Analysis with Bioconductor<svg
+            xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none">
+            <path
+              d="M13.5 9.29999L16.5 12.3M16.5 12.3L13.5 15.3M16.5 12.3L8.5 12.3M21.5 12.3C21.5 17.2706 17.4706 21.3 12.5 21.3C7.52944 21.3 3.5 17.2706 3.5 12.3C3.5 7.32942 7.52944 3.29999 12.5 3.29999C17.4706 3.29999 21.5 7.32942 21.5 12.3Z"
+              stroke="#ADD2DD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <p>
+	  This package contains source files for the "Orchestrating Spatial Transcriptomics Analysis with Bioconductor" online book. This book provides interactive examples and discussion on key principles of computational analysis workflows for spatial transcriptomics data using Bioconductor in R. The book contains chapters describing individual analysis steps as well as extended workflows, each with examples including R code and datasets.
+        </p>
+        <p>
+	  <strong>Authors:</strong> Helena L. Crowell, Mark D. Robinson, Stephanie C. Hicks, Lukas M. Weber<br>
+          <strong>Maintainer:</strong> Lukas M. Weber <lmweb012@gmail.com><br>
+          <strong>License:</strong> CC BY 4.0
+        </p>
+        <a href="scrapbook" class="text-large">Single-cell RNA-seq analysis with scrapper<svg
+            xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none">
+            <path
+              d="M13.5 9.29999L16.5 12.3M16.5 12.3L13.5 15.3M16.5 12.3L8.5 12.3M21.5 12.3C21.5 17.2706 17.4706 21.3 12.5 21.3C7.52944 21.3 3.5 17.2706 3.5 12.3C3.5 7.32942 7.52944 3.29999 12.5 3.29999C17.4706 3.29999 21.5 7.32942 21.5 12.3Z"
+              stroke="#ADD2DD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <p>
+	  Demonstrates some basic analysis of single-cell RNA-seq data with scrapper. This includes quality control, normalization, feature selection, various forms of dimensionality reduction, clustering into subpopulations, and detection of marker genes. It is intended for users who already have some familiarity with R and want to get hands-on with some basic single-cell analyses.
+        </p>
+        <p>
+          <strong>Author:</strong> Aaron Lun<br>
+          <strong>Maintainer:</strong> Aaron Lun <infinite.monkeys.with.keyboards@gmail.com><br>
+          <strong>License:</strong> MIT + file LICENSE 
+        </p>
+        <a href="BiocBookDemo" class="text-large">Write Quarto books with Bioconductor<svg
+            xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none">
+            <path
+              d="M13.5 9.29999L16.5 12.3M16.5 12.3L13.5 15.3M16.5 12.3L8.5 12.3M21.5 12.3C21.5 17.2706 17.4706 21.3 12.5 21.3C7.52944 21.3 3.5 17.2706 3.5 12.3C3.5 7.32942 7.52944 3.29999 12.5 3.29999C17.4706 3.29999 21.5 7.32942 21.5 12.3Z"
+              stroke="#ADD2DD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <p>
+          A demo of a BiocBook online book.
+        </p>
+        <p>
+          <strong>Author:</strong> Jacques Serizay<br>
+          <strong>Maintainer:</strong> Jacques Serizay <jacquesserizay@gmail.com><br>
+          <strong>License:</strong> MIT + file LICENSE
+        </p>
+      </nav>
+  </div>
+</div>
+
+        </section>
+      
+    </main>
+
+    <footer>
+  <div class="footer-container">
+    <div class="link-container">
+      <div class="link-container-inner">
+        <nav>
+          <a href="https://bioconductor.org/about/index.html"><h3>About</h3></a>
+          <a href="https://bioconductor.org/about/annual-reports/">Annual Reports</a>
+          <a href="https://bioconductor.org/about/collaborations/">Collaborations</a>
+          <a href="https://bioconductor.org/about/core-team/">Core Team</a>
+          <a href="https://bioconductor.org/about/mirrors/">Mirrors</a>
+          <a href="https://bioconductor.org/dashboard/">Dashboard</a>
+          <a href="https://bioconductor.org/about/">Project Details</a>
+          <a href="https://bioconductor.org/about/code-of-conduct/">Code of Conduct</a>
+        </nav>
+        <nav>
+          <a href="https://bioconductor.org/developers/index.html"><h3>Developers</h3></a>
+          <a href="https://contributions.bioconductor.org/develop-overview.html">Package Guidelines</a>
+          <a href="https://contributions.bioconductor.org/submission-overview.html">Package Submission</a>
+          <a href="https://bioconductor.org/developers/release-schedule/">Release Schedule</a>
+          <a href="https://bioconductor.org/about/release-announcements/">Release Announcements</a>
+          <a href="https://contributions.bioconductor.org/git-version-control.html">Source Control</a>
+          <a href="https://code.bioconductor.org/">Browsable Code Base</a>
+          <a href="https://bioconductor.org/checkResults/">Build Reports</a>
+        </nav>
+      </div>
+      <div class="link-container-inner">
+        <nav>
+          <a href="https://bioconductor.org/help/index.html"><h3>Learn</h3></a>
+          <a href="https://training.bioconductor.org/">Education and Training</a>
+          <a href="https://bioconductor.org/help/bioconductor-books/">Bioconductor Books</a>
+          <a href="https://bioconductor.org/help/package-vignettes/">Package Vignettes</a>
+	  <a href="https://bioconductor.org/packages/release/workflows/">Workflows</a>
+          <a href="https://bioconductor.org/help/publications/">Publications</a>
+          <a href="https://bioconductor.org/help/community/">Community Resources</a>
+          <a href="https://bioconductor.org/help/support/">Get Help</a>
+        </nav>
+        <nav>
+          <a href="https://bioconductor.org/install/index.html"><h3>Get started</h3></a>
+          <a href="https://bioconductor.org/install/index.html#install-R">Install R</a>
+          <a href="https://bioconductor.org/install/index.html#find-bioconductor-packages">Find Bioconductor Packages</a>
+          <a href="https://bioconductor.org/install/index.html#install-bioconductor-packages">Install Bioconductor Packages</a>
+          <a href="https://bioconductor.org/install/index.html#update-bioconductor-packages">Update Bioconductor Packages</a>
+          <a href="https://bioconductor.org/help/docker/">Docker Images</a>
+          <a href="https://anvil.bioconductor.org/">Bioconductor in AnVIL</a>
+	  <a href="https://bioconductor.org/packages/release/BiocViews.html#___Software">Bioconductor Packages</a>
+        </nav>
+      </div>
+    </div>
+    <div class="logo-contact-container">
+      <div class="copyright">
+        <p> 
+          Contact us: <a class="text-underline" href="https://support.bioconductor.org/">support.bioconductor.org</a><br/>
+          Copyright &copy; 2003 - 2024 Bioconductor
+        </p>
+      </div>
+
+      <div class="socials-logo-container">
+        <div class="socials">
+          <a href="https://slack.bioconductor.org/" target="_blank"><img alt="Slack Logo" src="/images/icons/slack.png" /></a>
+          <a href="https://www.youtube.com/user/bioconductor" target="_blank"><img alt="YouTube Logo" src="/images/icons/svgs/youtube.svg" /></a>
+          <a href="https://www.linkedin.com/company/bioconductor/" target="_blank"><img alt="LinkedIn Logo" src="/images/icons/svgs/linkedin.svg" /></a>
+          <a href="https://bsky.app/profile/bioconductor.bsky.social" target="_blank"><img alt="Bluesky Logo" src="/images/icons/svgs/bluesky.svg" /></a>  
+          <a href="https://genomic.social/@bioconductor" target="_blank"><img alt="Mastodon Logo" src="/images/icons/svgs/mastodon.svg" /></a>  
+          <a href="https://blog.bioconductor.org/" target="_blank"><img alt="Blog Logo" src="/images/icons/svgs/arrow-circle-right-white.svg" /></a>  
+        </div>
+        <img class="footer-logo" src="https://bioconductor.org/images/logo/svg/BC-Logo-White.svg" alt="BioConductor Logo in White" />
+      </div>
+    </div>
+  </div>
+</footer>
+
+  </body>
+</html>
+

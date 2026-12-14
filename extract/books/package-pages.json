@@ -1,0 +1,15 @@
+{
+ "BiocBookDemo": true,
+ "OHCA": true,
+ "OMA": true,
+ "OSCA": true,
+ "OSCA.advanced": true,
+ "OSCA.basic": true,
+ "OSCA.intro": true,
+ "OSCA.multisample": true,
+ "OSCA.workflows": true,
+ "OSTA": true,
+ "SingleRBook": true,
+ "csawBook": true,
+ "scrapbook": true
+}

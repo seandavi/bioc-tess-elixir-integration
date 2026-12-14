@@ -1,0 +1,144 @@
+<!DOCTYPE html><html dir="ltr" lang="en-US"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="all"><meta name="description" content="The Bioconductor project aims to develop and share open source software for precise and repeatable analysis of biological data. We foster an inclusive and collaborative community of developers and data scientists."><title>Bioconductor - Bioconductor Books</title><link rel="canonical" href="https://bioconductor.org/help/bioconductor-books/"><link rel="stylesheet" type="text/css" href="/style/existing.css"><link rel="stylesheet" type="text/css" href="/style/base/fonts.css"><link rel="stylesheet" type="text/css" href="/style/base/colors.css"><link rel="stylesheet" type="text/css" href="/style/base/typography.css"><link rel="stylesheet" type="text/css" href="/style/base/layout.css"><link rel="stylesheet" type="text/css" href="/style/components/code.css"><link rel="stylesheet" type="text/css" href="/style/components/gallery.css"><link rel="stylesheet" type="text/css" href="/style/components/blockquote.css"><link rel="stylesheet" type="text/css" href="/style/components/lists.css"><link rel="stylesheet" type="text/css" href="/style/components/breadcrumbs.css"><link rel="stylesheet" type="text/css" href="/style/components/buttons.css"><link rel="stylesheet" type="text/css" href="/style/components/tables.css"><link rel="stylesheet" type="text/css" href="/style/sections/announcement.css"><link rel="stylesheet" type="text/css" href="/style/sections/hero.css"><link rel="stylesheet" type="text/css" href="/style/sections/header.css"><link rel="stylesheet" type="text/css" href="/style/sections/sidebar.css"><link rel="stylesheet" type="text/css" href="/style/sections/footer.css"><link rel="stylesheet" type="text/css" href="/style/pages/home.css"><link rel="stylesheet" type="text/css" href="/style/pages/get-started.css"><link rel="stylesheet" type="text/css" href="/style/pages/learn-and-dev.css"><link rel="stylesheet" type="text/css" href="/style/pages/about.css"><link rel="stylesheet" type="text/css" href="/style/pages/packages.css"><link rel="stylesheet" type="text/css" href="/style/pages/orcid.css"><link rel="icon" type="image/x-icon" href="/favicon.ico"><!-- Bioconductor's Google tag, as master's layouts/components/sitescripts.html (#69).
+         Production hosts only, so PR previews and local builds don't count. --><script>
+      if (/^(www\.)?bioconductor\.org$/.test(location.hostname)) {
+        const s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-WJMEEH1J58';
+        document.head.append(s);
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { dataLayer.push(arguments); };
+        gtag('js', new Date());
+        gtag('config', 'G-WJMEEH1J58');
+      }
+    </script><style>pre:has(.copy-button){position:relative}.copy-button{position:absolute;top:.6rem;right:.6rem;padding:.15rem .6rem;font-size:.85rem;border:1px solid #fff;border-radius:4px;background:#fff;color:#1a627c;cursor:pointer}pre:has(code.light) .copy-button{border-color:#1a627c}
+</style></head> <body> <div class="announcement announcement-brand">
+ <svg xmlns="http://www.w3.org/2000/svg" width="19" height="18" viewBox="0 0 19 18" fill="none">
+     <path
+       d="M9.50003 6.75V8.25M9.50003 11.25H9.50753M4.30387 14.25H14.6962C15.8509 14.25 16.5726 13 15.9952 12L10.7991 3C10.2217 2 8.77834 2 8.20099 3L3.00484 12C2.42749 13 3.14917 14.25 4.30387 14.25Z"
+       stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+ </svg>
+
+     <p style="font-size:125%">
+	 <a href="https://bioconductor.org/news/bioc_3_24_release/">Bioconductor 3.24 Release</a>
+     </p>
+</div><header id="site-masthead" class="site-masthead"> <div class="header-size"> <div class="header-logo"> <a href="/"> <img src="/images/logo/svg/Logo.svg" class="masthead-logo" alt="Bioconductor home"> </a> </div> <nav class="header-nav"> <div class="nav-links"> <a class="format-bold mobile-link" href="/about/">About</a> <a class="format-bold mobile-link" href="/help/">Learn</a> <a class="format-bold mobile-link" href="/packages/release/BiocViews.html#___Software">Packages</a> <a class="format-bold mobile-link" href="/developers/">Developers</a> <a class="format-bold mobile-link" href="/about/funding/">Funding</a> <a class="format-bold mobile-link" href="/about/funding/#donate">Donate</a> </div> <div class="search-container"> <form class="site-search" id="search-form" method="GET" action="/help/search/index.html"> <label for="search-bar" class="sr-only">Search</label> <img src="/images/icons/search-icon.svg" class="search-icon" alt="Search icon" aria-hidden="true"> <input class="search-bar" name="search-bar" placeholder="Search" id="search-bar"> </form> </div> <a class="header-button format-bold mobile-link" href="/install/"> <span class="get-started format-bold">
+Get Started
+<svg xmlns="http://www.w3.org/2000/svg" width="14" height="15" viewBox="0 0 14 15" fill="none"> <path d="M5.25 3.66665L9.33333 7.74998L5.25 11.8333" stroke="#3792AD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path> </svg> </span> </a> </nav> <div class="nav-mobile"> <h6>Menu</h6> <div class="hamburger"> <span class="bar"></span> <span class="bar"></span> <span class="bar"></span> </div> </div> </div> </header> <main> <div class="container"> <section class="content"> <div data-pagefind-body data-pagefind-filter="type:Pages" data-pagefind-meta="title:Bioconductor Books"> <!--
+<h1>📖 Bioconductor Books</h1>
+
+A selection of Bioconductor Online Books for learning Bioconductor,
+contributed by members of the Bioconductor community.
+
+  <nav>
+ 	<div><a class="symlink" href="https://www.huber.embl.de/msmb/">Modern Statistics for Modern Biology</a></div>
+	<div><a class="symlink" href="/books/release/OSCA">Orchestrating Single-Cell Analysis with Bioconductor</a></div>
+	<div><a class="symlink" href="https://jserizay.com/OHCA/">Orchestrating Hi-C Analysis with Bioconductor</a></div>
+	<div><a class="symlink" href="https://rformassspectrometry.github.io/book/">R for Mass Spectrometry</a></div>
+	<div><a class="symlink" href="/books/release/SingleRBook">SingleRBook</a></div>
+	<div><a class="symlink" href="/books/release/csawBook">csawBook</a></div>
+   </nav>
+-->
+
+
+<div class="gradient-border learn container">
+  <div class="section-block learn-block">
+    <h1>📖 Bioconductor Books</h1>
+        <p class="text-large">
+	   A selection of Bioconductor Online Books for learning Bioconductor,
+	   contributed by members of the Bioconductor community.
+	</p>
+
+
+      <nav class="learn-nav">
+        <a href="https://www.huber.embl.de/msmb/" class="text-large">Modern Statistics for Modern Biology<svg
+            xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none">
+            <path
+              d="M13.5 9.29999L16.5 12.3M16.5 12.3L13.5 15.3M16.5 12.3L8.5 12.3M21.5 12.3C21.5 17.2706 17.4706 21.3 12.5 21.3C7.52944 21.3 3.5 17.2706 3.5 12.3C3.5 7.32942 7.52944 3.29999 12.5 3.29999C17.4706 3.29999 21.5 7.32942 21.5 12.3Z"
+              stroke="#ADD2DD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <a href="/books/OSCA" class="text-large">Orchestrating Single-Cell Analysis with Bioconductor<svg
+            xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none">
+            <path
+              d="M13.5 9.29999L16.5 12.3M16.5 12.3L13.5 15.3M16.5 12.3L8.5 12.3M21.5 12.3C21.5 17.2706 17.4706 21.3 12.5 21.3C7.52944 21.3 3.5 17.2706 3.5 12.3C3.5 7.32942 7.52944 3.29999 12.5 3.29999C17.4706 3.29999 21.5 7.32942 21.5 12.3Z"
+              stroke="#ADD2DD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <a href="/books/OHCA" class="text-large">Orchestrating Hi-C Analysis with Bioconductor<svg
+            xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none">
+            <path
+              d="M13.5 9.29999L16.5 12.3M16.5 12.3L13.5 15.3M16.5 12.3L8.5 12.3M21.5 12.3C21.5 17.2706 17.4706 21.3 12.5 21.3C7.52944 21.3 3.5 17.2706 3.5 12.3C3.5 7.32942 7.52944 3.29999 12.5 3.29999C17.4706 3.29999 21.5 7.32942 21.5 12.3Z"
+              stroke="#ADD2DD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <a href="/books/OSTA" class="text-large">Orchestrating Spatial Transcriptomics Analysis with Bioconductor<svg
+            xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none">
+            <path
+              d="M13.5 9.29999L16.5 12.3M16.5 12.3L13.5 15.3M16.5 12.3L8.5 12.3M21.5 12.3C21.5 17.2706 17.4706 21.3 12.5 21.3C7.52944 21.3 3.5 17.2706 3.5 12.3C3.5 7.32942 7.52944 3.29999 12.5 3.29999C17.4706 3.29999 21.5 7.32942 21.5 12.3Z"
+              stroke="#ADD2DD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <a href="https://rformassspectrometry.github.io/book/" class="text-large">R for Mass Spectrometry<svg
+            xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none">
+            <path
+              d="M13.5 9.29999L16.5 12.3M16.5 12.3L13.5 15.3M16.5 12.3L8.5 12.3M21.5 12.3C21.5 17.2706 17.4706 21.3 12.5 21.3C7.52944 21.3 3.5 17.2706 3.5 12.3C3.5 7.32942 7.52944 3.29999 12.5 3.29999C17.4706 3.29999 21.5 7.32942 21.5 12.3Z"
+              stroke="#ADD2DD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <a href="/books/SingleRBook" class="text-large">SingleRBook<svg
+            xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none">
+            <path
+              d="M13.5 9.29999L16.5 12.3M16.5 12.3L13.5 15.3M16.5 12.3L8.5 12.3M21.5 12.3C21.5 17.2706 17.4706 21.3 12.5 21.3C7.52944 21.3 3.5 17.2706 3.5 12.3C3.5 7.32942 7.52944 3.29999 12.5 3.29999C17.4706 3.29999 21.5 7.32942 21.5 12.3Z"
+              stroke="#ADD2DD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <a href="/books/csawBook" class="text-large">csawBook<svg
+            xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none">
+            <path
+              d="M13.5 9.29999L16.5 12.3M16.5 12.3L13.5 15.3M16.5 12.3L8.5 12.3M21.5 12.3C21.5 17.2706 17.4706 21.3 12.5 21.3C7.52944 21.3 3.5 17.2706 3.5 12.3C3.5 7.32942 7.52944 3.29999 12.5 3.29999C17.4706 3.29999 21.5 7.32942 21.5 12.3Z"
+              stroke="#ADD2DD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <a href="/books/BiocBookDemo" class="text-large">BiocBookDemo<svg
+            xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none">
+            <path
+              d="M13.5 9.29999L16.5 12.3M16.5 12.3L13.5 15.3M16.5 12.3L8.5 12.3M21.5 12.3C21.5 17.2706 17.4706 21.3 12.5 21.3C7.52944 21.3 3.5 17.2706 3.5 12.3C3.5 7.32942 7.52944 3.29999 12.5 3.29999C17.4706 3.29999 21.5 7.32942 21.5 12.3Z"
+              stroke="#ADD2DD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <a href="https://biocpy.github.io/tutorial/" class="text-large">BiocPy<svg
+            xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none">
+            <path
+              d="M13.5 9.29999L16.5 12.3M16.5 12.3L13.5 15.3M16.5 12.3L8.5 12.3M21.5 12.3C21.5 17.2706 17.4706 21.3 12.5 21.3C7.52944 21.3 3.5 17.2706 3.5 12.3C3.5 7.32942 7.52944 3.29999 12.5 3.29999C17.4706 3.29999 21.5 7.32942 21.5 12.3Z"
+              stroke="#ADD2DD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <a href="/books/OMA" class="text-large">Orchestrating Microbiome Analysis with Bioconductor<svg
+            xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none">
+            <path
+              d="M13.5 9.29999L16.5 12.3M16.5 12.3L13.5 15.3M16.5 12.3L8.5 12.3M21.5 12.3C21.5 17.2706 17.4706 21.3 12.5 21.3C7.52944 21.3 3.5 17.2706 3.5 12.3C3.5 7.32942 7.52944 3.29999 12.5 3.29999C17.4706 3.29999 21.5 7.32942 21.5 12.3Z"
+              stroke="#ADD2DD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+         <a href="/books/scrapbook" class="text-large">scrapbook<svg
+            xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none">
+            <path
+              d="M13.5 9.29999L16.5 12.3M16.5 12.3L13.5 15.3M16.5 12.3L8.5 12.3M21.5 12.3C21.5 17.2706 17.4706 21.3 12.5 21.3C7.52944 21.3 3.5 17.2706 3.5 12.3C3.5 7.32942 7.52944 3.29999 12.5 3.29999C17.4706 3.29999 21.5 7.32942 21.5 12.3Z"
+              stroke="#ADD2DD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+         <a href="https://rformassspectrometry.github.io/Metabonaut/" class="text-large">Metabonaut: Let's
+            Explore and Learn to Analyze Metabolomics Data<svg
+            xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none">
+            <path
+              d="M13.5 9.29999L16.5 12.3M16.5 12.3L13.5 15.3M16.5 12.3L8.5 12.3M21.5 12.3C21.5 17.2706 17.4706 21.3 12.5 21.3C7.52944 21.3 3.5 17.2706 3.5 12.3C3.5 7.32942 7.52944 3.29999 12.5 3.29999C17.4706 3.29999 21.5 7.32942 21.5 12.3Z"
+              stroke="#ADD2DD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+     </nav>
+  </div>
+</div>
+ </div>  </section> </div> </main> <footer> <div class="footer-container"> <div class="link-container"> <div class="link-container-inner"> <nav> <a href="/about/index.html"><h3>About</h3></a> <a href="/about/annual-reports/">Annual Reports</a> <a href="/about/collaborations/">Collaborations</a> <a href="/about/core-team/">Core Team</a> <a href="/about/mirrors/">Mirrors</a> <a href="/about/">Project Details</a> <a href="/about/code-of-conduct/">Code of Conduct</a>  <a href="/about/get-involved/">Get Involved</a> <a href="/about/package-reviewers/">Package Reviewers</a> <a href="/about/awards/">Awards</a> <a href="/about/european-bioconductor-society/">European Bioconductor Society</a> <a href="/about/logo/">Logos</a> <a href="/about/privacy/">Privacy</a> </nav> <nav> <a href="/developers/index.html"><h3>Developers</h3></a> <a href="https://contributions.bioconductor.org/develop-overview.html">Package Guidelines</a> <a href="https://contributions.bioconductor.org/submission-overview.html">Package Submission</a> <a href="/developers/release-schedule/">Release Schedule</a> <a href="/about/release-announcements/">Release Announcements</a> <a href="https://contributions.bioconductor.org/git-version-control.html">Source Control</a> <a href="https://code.bioconductor.org/">Browsable Code Base</a> <a href="/checkResults/">Build Reports</a> </nav> </div> <div class="link-container-inner"> <nav> <a href="/help/index.html"><h3>Learn</h3></a> <a href="https://training.bioconductor.org/">Education and Training</a> <a href="/help/bioconductor-books/">Bioconductor Books</a> <a href="/help/package-vignettes/">Package Vignettes</a> <a href="/packages/release/workflows/">Workflows</a> <a href="https://impact.bioconductor.org/">Publications</a> <a href="/help/community/">Community Resources</a> <a href="/help/support/">Get Help</a> </nav> <nav> <a href="/install/index.html"><h3>Get started</h3></a> <a href="/install/index.html#install-R">Install R</a> <a href="/install/index.html#find-bioconductor-packages">Find Bioconductor Packages</a> <a href="/install/index.html#install-bioconductor-packages">Install Bioconductor Packages</a> <a href="/install/index.html#update-bioconductor-packages">Update Bioconductor Packages</a> <a href="/help/docker/">Docker Images</a> <a href="https://anvil.bioconductor.org/">Bioconductor in AnVIL</a> <a href="/packages/release/BiocViews.html#___Software">Bioconductor Packages</a> </nav> </div> </div> <div class="logo-contact-container"> <div class="copyright"> <p>
+Contact us: <a class="text-underline" href="https://support.bioconductor.org/">support.bioconductor.org</a><br>
+Copyright &copy; 2003 - 2026 Bioconductor
+</p> </div> <div class="socials-logo-container"> <div class="socials"> <a href="https://chat.bioconductor.org/" target="_blank"><img alt="Zulip Logo" src="/images/icons/svgs/zulip-white-icon.svg"></a> <a href="https://www.youtube.com/user/bioconductor" target="_blank"><img alt="YouTube Logo" src="/images/icons/svgs/youtube.svg"></a> <a href="https://www.linkedin.com/company/bioconductor/" target="_blank"><img alt="LinkedIn Logo" src="/images/icons/svgs/linkedin.svg"></a> <a href="https://bsky.app/profile/bioconductor.bsky.social" target="_blank"><img alt="Bluesky Logo" src="/images/icons/svgs/bluesky.svg"></a> <a href="https://genomic.social/@bioconductor" target="_blank"><img alt="Mastodon Logo" src="/images/icons/svgs/mastodon.svg"></a> <a href="https://blog.bioconductor.org/" target="_blank"><img alt="Blog Logo" src="/images/icons/svgs/arrow-circle-right-white.svg"></a> </div> <img class="footer-logo" src="/images/logo/svg/BC-Logo-White.svg" alt="BioConductor Logo in White"> </div> </div> </div> </footer> <script type="text/javascript" src="/js/jquery.js"></script><script type="text/javascript" src="/js/jquery.tools.min.js"></script><script type="text/javascript" src="/_astro/bioconductor.DW4Wt0lu.js"></script><script type="text/javascript" src="/js/jquery.corner.js"></script><script type="text/javascript" src="/js/jquery.timeago.js"></script><script type="text/javascript" src="/js/bioc-style.js"></script><script type="text/javascript" src="/js/versions.js"></script><script type="text/javascript" src="/js/sidebar.js"></script> </body> </html>

@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.32">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+<title>Orchestrating Microbiome Analysis with Bioconductor</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./pages/intro.html" rel="next">
+<link href="./assets/favicon.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-b6e6edf6cb1293d7f667c2f39c143ab5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-c50170995fef2b7c7086f48aaadaac5b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light"><script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+</head>
+<body class="nav-sidebar docked nav-fixed slimcontent quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top"><nav class="navbar navbar-expand-lg " data-bs-theme="dark"><div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./assets/mia_logo.png" alt="" class="navbar-logo"></a>
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title"><span class="navbar-full">Orchestrating Microbiome Analysis with Bioconductor</span> (OMA)</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+<li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-bi-github" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+      <i class="bi bi-github" role="img">
+</i> 
+ <span class="menu-text"></span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-bi-github">
+<li>
+    <a class="dropdown-item" href="https://github.com/microbiome/OMA/">
+ <span class="dropdown-text">Source Code</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="https://bioconductor.org/books/devel/OMA/">
+ <span class="dropdown-text">Browse version <code>devel</code></span></a>
+  </li>  
+    </ul>
+</li>
+</ul>
+</div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav><nav class="quarto-secondary-nav"><div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html">Welcome</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav></header><!-- content --><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto"><div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+<li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Welcome</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Introduction</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">
+<li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/intro.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Microbiome data science</span></span></a>
+  </div><ul class="sidebar-chapter-sections"><li><a href="./pages/intro.html#sec-bioconductor"><span class="section-number">1.1</span> Bioconductor</a></li><li><a href="./pages/intro.html#sec-microbiome-bioc"><span class="section-number">1.2</span> Microbiome research</a></li><li><a href="./pages/intro.html#sec-open-data"><span class="section-number">1.3</span> Open data science</a></li><li><a href="./pages/intro.html#sec-microbiome-in-bioconductor-exercises"><span class="section-number">1.4</span> Exercises</a></li></ul>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/oma.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Getting started</span></span></a>
+  </div><ul class="sidebar-chapter-sections"><li><a href="./pages/oma.html#sec-data-containers"><span class="section-number">2.1</span> Data containers</a></li><li><a href="./pages/oma.html#sec-packages"><span class="section-number">2.2</span> Package ecosystem</a></li><li><a href="./pages/oma.html#sec-installation"><span class="section-number">2.3</span> Installation</a></li><li><a href="./pages/oma.html#sec-figure-colours"><span class="section-number">2.4</span> Colors in figures</a></li><li><a href="./pages/oma.html#sec-webapp"><span class="section-number">2.5</span> Interactive analysis</a></li><li><a href="./pages/oma.html#sec-ecosystem-exercises"><span class="section-number">2.6</span> Exercises</a></li></ul>
+</li>
+      </ul>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Data containers</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">
+<li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/containers.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Data elements</span></span></a>
+  </div><ul class="sidebar-chapter-sections"><li><a href="./pages/containers.html#structure-of-treese"><span class="section-number">3.1</span> Structure of <code>TreeSE</code></a></li><li><a href="./pages/containers.html#sec-rows-and-cols"><span class="section-number">3.2</span> Rows and columns</a></li><li><a href="./pages/containers.html#sec-assay-slot"><span class="section-number">3.3</span> Assay data</a></li><li><a href="./pages/containers.html#sample-data-coldata"><span class="section-number">3.4</span> Sample data (colData)</a></li><li><a href="./pages/containers.html#sec-rowData"><span class="section-number">3.5</span> Feature data (rowData)</a></li><li><a href="./pages/containers.html#trees-rowcoltree"><span class="section-number">3.6</span> Trees (row/colTree)</a></li><li><a href="./pages/containers.html#sec-alt-exp"><span class="section-number">3.7</span> Alternative experiments</a></li><li><a href="./pages/containers.html#sec-mae"><span class="section-number">3.8</span> Multiple experiments</a></li><li><a href="./pages/containers.html#sec-containers-exercises"><span class="section-number">3.9</span> Exercises</a></li></ul>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/import.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Importing and exporting data</span></span></a>
+  </div><ul class="sidebar-chapter-sections"><li><a href="./pages/import.html#sec-loading-experimental-microbiome-data"><span class="section-number">4.1</span> Import from files</a></li><li><a href="./pages/import.html#sec-conversions-between-data-formats-in-r"><span class="section-number">4.2</span> Import from other R objects</a></li><li><a href="./pages/import.html#sec-example-data"><span class="section-number">4.3</span> Open data resources</a></li><li><a href="./pages/import.html#sec-convert"><span class="section-number">4.4</span> Exporting data</a></li><li><a href="./pages/import.html#sec-export-tools"><span class="section-number">4.5</span> Export to standard data formats</a></li><li><a href="./pages/import.html#sec-import-exercises"><span class="section-number">4.6</span> Exercises</a></li></ul>
+</li>
+      </ul>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Data wrangling</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">
+<li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/taxonomy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Taxonomic data</span></span></a>
+  </div><ul class="sidebar-chapter-sections"><li><a href="./pages/taxonomy.html#assigning-taxonomy"><span class="section-number">5.1</span> Assigning taxonomy</a></li><li><a href="./pages/taxonomy.html#accessing-taxonomy"><span class="section-number">5.2</span> Accessing taxonomy</a></li><li><a href="./pages/taxonomy.html#sec-update-tree"><span class="section-number">5.3</span> Prune the row tree</a></li><li><a href="./pages/taxonomy.html#sec-fly-tree"><span class="section-number">5.4</span> Build a hierarchy tree</a></li><li><a href="./pages/taxonomy.html#set-taxonomy-ranks"><span class="section-number">5.5</span> Set taxonomy ranks</a></li><li><a href="./pages/taxonomy.html#visualizing-phylogeny"><span class="section-number">5.6</span> Visualizing phylogeny</a></li><li><a href="./pages/taxonomy.html#sec-taxonomic-information-exercises"><span class="section-number">5.7</span> Exercises</a></li></ul>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/wrangling.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Data wrangling</span></span></a>
+  </div><ul class="sidebar-chapter-sections"><li><a href="./pages/wrangling.html#sec-splitting"><span class="section-number">6.1</span> Splitting</a></li><li><a href="./pages/wrangling.html#sec-add-or-modify-data"><span class="section-number">6.2</span> Adding variables</a></li><li><a href="./pages/wrangling.html#merging"><span class="section-number">6.3</span> Merging</a></li><li><a href="./pages/wrangling.html#melting"><span class="section-number">6.4</span> Melting</a></li><li><a href="./pages/wrangling.html#sec-tidy"><span class="section-number">6.5</span> Tidy programming</a></li><li><a href="./pages/wrangling.html#sec-datawrangling-exercises"><span class="section-number">6.6</span> Exercises</a></li></ul>
+</li>
+      </ul>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">QC &amp; preprocessing</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">
+<li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/preprocess.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preprocessing overview</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/quality_control.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Exploration &amp; quality control</span></span></a>
+  </div><ul class="sidebar-chapter-sections"><li><a href="./pages/quality_control.html#sec-qc-summarize"><span class="section-number">7.1</span> Summarize data</a></li><li><a href="./pages/quality_control.html#sec-qc-outliers"><span class="section-number">7.2</span> Problematic features</a></li><li><a href="./pages/quality_control.html#data-distribution"><span class="section-number">7.3</span> Data distribution</a></li><li><a href="./pages/quality_control.html#collinearity"><span class="section-number">7.4</span> Collinearity</a></li><li><a href="./pages/quality_control.html#sec-batch-effects"><span class="section-number">7.5</span> Batch effects</a></li><li><a href="./pages/quality_control.html#sec-quality-control-exercises"><span class="section-number">7.6</span> Exercises</a></li></ul>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/subsetting.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Subsetting</span></span></a>
+  </div><ul class="sidebar-chapter-sections"><li><a href="./pages/subsetting.html#by-sample"><span class="section-number">8.1</span> By sample</a></li><li><a href="./pages/subsetting.html#by-feature"><span class="section-number">8.2</span> By feature</a></li><li><a href="./pages/subsetting.html#by-sample-and-feature"><span class="section-number">8.3</span> By sample and feature</a></li><li><a href="./pages/subsetting.html#sec-subset-library-size"><span class="section-number">8.4</span> By library size</a></li><li><a href="./pages/subsetting.html#zero-variance-features"><span class="section-number">8.5</span> Zero-variance features</a></li><li><a href="./pages/subsetting.html#sec-subset_prev"><span class="section-number">8.6</span> By prevalence</a></li><li><a href="./pages/subsetting.html#sec-treese_subsetting-exercises"><span class="section-number">8.7</span> Exercises</a></li></ul>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/agglomeration.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Agglomeration</span></span></a>
+  </div><ul class="sidebar-chapter-sections"><li><a href="./pages/agglomeration.html#by-taxonomy-rank"><span class="section-number">9.1</span> By taxonomy rank</a></li><li><a href="./pages/agglomeration.html#by-variable"><span class="section-number">9.2</span> By variable</a></li><li><a href="./pages/agglomeration.html#sec-choose-rank"><span class="section-number">9.3</span> Choosing a taxonomic level</a></li><li><a href="./pages/agglomeration.html#sec-agglomeration-exercises"><span class="section-number">9.4</span> Exercises</a></li></ul>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/transformation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Transformation</span></span></a>
+  </div><ul class="sidebar-chapter-sections"><li><a href="./pages/transformation.html#sec-stat-challenges"><span class="section-number">10.1</span> Why transform the data</a></li><li><a href="./pages/transformation.html#common-methods"><span class="section-number">10.2</span> Common methods</a></li><li><a href="./pages/transformation.html#in-practice"><span class="section-number">10.3</span> In practice</a></li><li><a href="./pages/transformation.html#sec-choose-transformation"><span class="section-number">10.4</span> Choosing a transformation</a></li><li><a href="./pages/transformation.html#sec-rarefaction"><span class="section-number">10.5</span> Rarefaction</a></li><li><a href="./pages/transformation.html#sec-assay-transform-exercises"><span class="section-number">10.6</span> Exercises</a></li></ul>
+</li>
+      </ul>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Diversity &amp; similarity</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">
+<li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/composition.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Community composition</span></span></a>
+  </div><ul class="sidebar-chapter-sections"><li><a href="./pages/composition.html#sec-composition-barplot"><span class="section-number">11.1</span> Composition barplot</a></li><li><a href="./pages/composition.html#sec-composition-heatmap"><span class="section-number">11.2</span> Composition heatmap</a></li><li><a href="./pages/composition.html#sec-microbiome-community-exercises"><span class="section-number">11.3</span> Exercises</a></li></ul>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/alpha_diversity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Alpha diversity</span></span></a>
+  </div><ul class="sidebar-chapter-sections"><li><a href="./pages/alpha_diversity.html#background"><span class="section-number">12.1</span> Background</a></li><li><a href="./pages/alpha_diversity.html#examples"><span class="section-number">12.2</span> Examples</a></li><li><a href="./pages/alpha_diversity.html#further-reading"><span class="section-number">12.3</span> Further reading</a></li><li><a href="./pages/alpha_diversity.html#sec-alpha-diversity-exercises"><span class="section-number">12.4</span> Exercises</a></li></ul>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/community_similarity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Community similarity</span></span></a>
+  </div><ul class="sidebar-chapter-sections"><li><a href="./pages/community_similarity.html#dissimilarity"><span class="section-number">13.1</span> Dissimilarity</a></li><li><a href="./pages/community_similarity.html#sec-divergence"><span class="section-number">13.2</span> Divergence</a></li><li><a href="./pages/community_similarity.html#sec-permanova"><span class="section-number">13.3</span> Group comparison (PERMANOVA)</a></li><li><a href="./pages/community_similarity.html#sec-unsupervised-ordination"><span class="section-number">13.4</span> Unsupervised ordination</a></li><li><a href="./pages/community_similarity.html#constrained-ordination"><span class="section-number">13.5</span> Constrained ordination</a></li><li><a href="./pages/community_similarity.html#case-studies"><span class="section-number">13.6</span> Case studies</a></li><li><a href="./pages/community_similarity.html#sec-community-similarity-exercises"><span class="section-number">13.7</span> Exercises</a></li></ul>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/clustering.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Community typing</span></span></a>
+  </div><ul class="sidebar-chapter-sections"><li><a href="./pages/clustering.html#clustering-methods"><span class="section-number">14.1</span> Clustering methods</a></li><li><a href="./pages/clustering.html#dimensionality-reduction"><span class="section-number">14.2</span> Dimensionality reduction</a></li><li><a href="./pages/clustering.html#sec-clustered-heatmap"><span class="section-number">14.3</span> Heatmaps with clusters</a></li><li><a href="./pages/clustering.html#sec-clustering-exercises"><span class="section-number">14.4</span> Exercises</a></li></ul>
+</li>
+      </ul>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
+ <span class="menu-text">Association</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">
+<li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/differential_abundance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Differential abundance</span></span></a>
+  </div><ul class="sidebar-chapter-sections"><li><a href="./pages/differential_abundance.html#challenges"><span class="section-number">15.1</span> Challenges</a></li><li><a href="./pages/differential_abundance.html#sec-daa-recommendations"><span class="section-number">15.2</span> Recommendations</a></li><li><a href="./pages/differential_abundance.html#sec-daa"><span class="section-number">15.3</span> In practice</a></li><li><a href="./pages/differential_abundance.html#sec-differential-abundance-exercises"><span class="section-number">15.4</span> Exercises</a></li></ul>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/differential_prevalence.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Differential prevalence</span></span></a>
+  </div><ul class="sidebar-chapter-sections"><li><a href="./pages/differential_prevalence.html#sec-dpa-prepare"><span class="section-number">16.1</span> Preparing the data</a></li><li><a href="./pages/differential_prevalence.html#sec-DPA"><span class="section-number">16.2</span> Logistic regression</a></li><li><a href="./pages/differential_prevalence.html#sec-dpa-dipper"><span class="section-number">16.3</span> DiPPER</a></li><li><a href="./pages/differential_prevalence.html#sec-dpa-firth"><span class="section-number">16.4</span> Firth logistic regression</a></li><li><a href="./pages/differential_prevalence.html#sec-differential-prevalence-exercises"><span class="section-number">16.5</span> Exercises</a></li></ul>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/correlation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Correlation</span></span></a>
+  </div><ul class="sidebar-chapter-sections"><li><a href="./pages/correlation.html#features-vs.-features"><span class="section-number">17.1</span> Features vs.&nbsp;features</a></li><li><a href="./pages/correlation.html#features-vs.-metadata"><span class="section-number">17.2</span> Features vs.&nbsp;metadata</a></li><li><a href="./pages/correlation.html#sec-alpha-correlation"><span class="section-number">17.3</span> Metadata vs.&nbsp;metadata</a></li><li><a href="./pages/correlation.html#sec-correlation-exercises"><span class="section-number">17.4</span> Exercises</a></li></ul>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/mediation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Mediation</span></span></a>
+  </div><ul class="sidebar-chapter-sections"><li><a href="./pages/mediation.html#alpha-diversity"><span class="section-number">18.1</span> Alpha diversity</a></li><li><a href="./pages/mediation.html#features"><span class="section-number">18.2</span> Features</a></li><li><a href="./pages/mediation.html#ordination"><span class="section-number">18.3</span> Ordination</a></li><li><a href="./pages/mediation.html#final-remarks"><span class="section-number">18.4</span> Final remarks</a></li><li><a href="./pages/mediation.html#sec-mediation-exercises"><span class="section-number">18.5</span> Exercises</a></li></ul>
+</li>
+      </ul>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
+ <span class="menu-text">Multi-omics</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">
+<li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/multiomics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Multi-omics overview</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/global_association.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Global association</span></span></a>
+  </div><ul class="sidebar-chapter-sections"><li><a href="./pages/global_association.html#data"><span class="section-number">19.1</span> Data</a></li><li><a href="./pages/global_association.html#sec-mantel"><span class="section-number">19.2</span> Mantel test</a></li><li><a href="./pages/global_association.html#sec-procrustes"><span class="section-number">19.3</span> Procrustes analysis</a></li><li><a href="./pages/global_association.html#sec-mirkat"><span class="section-number">19.4</span> Kernel test (MiRKAT)</a></li></ul>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/cross_correlation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Cross-association</span></span></a>
+  </div><ul class="sidebar-chapter-sections"><li><a href="./pages/cross_correlation.html#sec-cross-correlation-exercises"><span class="section-number">20.1</span> Exercises</a></li></ul>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/unsupervised_multiomics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">Multi-omics ordination</span></span></a>
+  </div><ul class="sidebar-chapter-sections"><li><a href="./pages/unsupervised_multiomics.html#data"><span class="section-number">21.1</span> Data</a></li><li><a href="./pages/unsupervised_multiomics.html#sec-joint-rpca"><span class="section-number">21.2</span> Joint-RPCA</a></li><li><a href="./pages/unsupervised_multiomics.html#sec-mofa"><span class="section-number">21.3</span> MOFA</a></li><li><a href="./pages/unsupervised_multiomics.html#sec-unsupervised-multiomics-exercises"><span class="section-number">21.4</span> Exercises</a></li></ul>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/supervised_multiomics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">Supervised integration</span></span></a>
+  </div><ul class="sidebar-chapter-sections"><li><a href="./pages/supervised_multiomics.html#sec-integratedlearner"><span class="section-number">22.1</span> IntegratedLearner</a></li><li><a href="./pages/supervised_multiomics.html#sec-diablo"><span class="section-number">22.2</span> DIABLO</a></li><li><a href="./pages/supervised_multiomics.html#sec-supervised-multiomics-exercises"><span class="section-number">22.3</span> Exercises</a></li></ul>
+</li>
+      </ul>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true">
+ <span class="menu-text">Training &amp; resources</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 show">
+<li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/training.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">Training</span></span></a>
+  </div><ul class="sidebar-chapter-sections"><li><a href="./pages/training.html#sec-checklist"><span class="section-number">23.1</span> Checklist</a></li><li><a href="./pages/training.html#sec-software"><span class="section-number">23.2</span> Recommended software</a></li><li><a href="./pages/training.html#sec-material"><span class="section-number">23.3</span> Study material</a></li><li><a href="./pages/training.html#sec-exercise-tips"><span class="section-number">23.4</span> Exercises</a></li><li><a href="./pages/training.html#sec-vm"><span class="section-number">23.5</span> Learning environments</a></li></ul>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/support.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">Support</span></span></a>
+  </div><ul class="sidebar-chapter-sections"><li><a href="./pages/support.html#online-support"><span class="section-number">24.1</span> Online support</a></li><li><a href="./pages/support.html#sec-coc"><span class="section-number">24.2</span> Code of Conduct</a></li></ul>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/resources.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">Resources</span></span></a>
+  </div><ul class="sidebar-chapter-sections"><li><a href="./pages/resources.html#data-containers"><span class="section-number">25.1</span> Data containers</a></li><li><a href="./pages/resources.html#r-programming"><span class="section-number">25.2</span> R programming</a></li><li><a href="./pages/resources.html#sec-quarto"><span class="section-number">25.3</span> Reproducible reporting</a></li></ul>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/contributions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">Contributors</span></span></a>
+  </div>
+</li>
+      </ul>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true">
+ <span class="menu-text">Appendices</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-9" class="collapse list-unstyled sidebar-section depth1 show">
+<li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/phyloseq_cheatsheet.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number appendix-number">A</span>&nbsp; <span class="chapter-title">phyloseq vs TreeSE</span></span></a>
+  </div><ul class="sidebar-chapter-sections"><li><a href="./pages/phyloseq_cheatsheet.html#accessing-data"><span class="section-number">A.1</span> Accessing data</a></li><li><a href="./pages/phyloseq_cheatsheet.html#building-objects"><span class="section-number">A.2</span> Building objects</a></li><li><a href="./pages/phyloseq_cheatsheet.html#normalizations"><span class="section-number">A.3</span> Normalizations</a></li><li><a href="./pages/phyloseq_cheatsheet.html#subsetting"><span class="section-number">A.4</span> Subsetting</a></li><li><a href="./pages/phyloseq_cheatsheet.html#alpha-diversity"><span class="section-number">A.5</span> Alpha diversity</a></li><li><a href="./pages/phyloseq_cheatsheet.html#beta-diversity"><span class="section-number">A.6</span> Beta diversity</a></li><li><a href="./pages/phyloseq_cheatsheet.html#ordination-plots"><span class="section-number">A.7</span> Ordination plots</a></li><li><a href="./pages/phyloseq_cheatsheet.html#agglomeration"><span class="section-number">A.8</span> Agglomeration</a></li><li><a href="./pages/phyloseq_cheatsheet.html#cheatsheet"><span class="section-number">A.9</span> Cheatsheet</a></li></ul>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/tool_list.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number appendix-number">B</span>&nbsp; <span class="chapter-title">Tool list</span></span></a>
+  </div><ul class="sidebar-chapter-sections"><li><a href="./pages/tool_list.html#sec-tool-ecosystem"><span class="section-number">B.1</span> Packages for (Tree)SE/MAE</a></li><li><a href="./pages/tool_list.html#sec-tool-all"><span class="section-number">B.2</span> Other microbiome tools</a></li></ul>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/troubleshooting.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number appendix-number">C</span>&nbsp; <span class="chapter-title">Installation troubleshooting</span></span></a>
+  </div><ul class="sidebar-chapter-sections"><li><a href="./pages/troubleshooting.html#mac-m1-user"><span class="section-number">C.1</span> Mac M1 user</a></li><li><a href="./pages/troubleshooting.html#windows-user"><span class="section-number">C.2</span> Windows user</a></li><li><a href="./pages/troubleshooting.html#linux-user"><span class="section-number">C.3</span> Linux user</a></li></ul>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/data_sets.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number appendix-number">D</span>&nbsp; <span class="chapter-title">Datasets</span></span></a>
+  </div><ul class="sidebar-chapter-sections"><li><a href="./pages/data_sets.html#sec-data-globalpatterns"><span class="section-number">D.1</span> GlobalPatterns</a></li><li><a href="./pages/data_sets.html#sec-data-enterotype"><span class="section-number">D.2</span> enterotype</a></li><li><a href="./pages/data_sets.html#sec-data-peerj13075"><span class="section-number">D.3</span> peerj13075</a></li><li><a href="./pages/data_sets.html#sec-data-tengeler2020"><span class="section-number">D.4</span> Tengeler2020</a></li><li><a href="./pages/data_sets.html#sec-data-hintikka"><span class="section-number">D.5</span> HintikkaXOData</a></li><li><a href="./pages/data_sets.html#sec-data-hitchip1006"><span class="section-number">D.6</span> hitchip1006</a></li><li><a href="./pages/data_sets.html#sec-data-peerj32"><span class="section-number">D.7</span> peerj32</a></li><li><a href="./pages/data_sets.html#sec-data-baboongut"><span class="section-number">D.8</span> baboongut</a></li><li><a href="./pages/data_sets.html#sec-data-qin2012"><span class="section-number">D.9</span> QinJ_2012</a></li><li><a href="./pages/data_sets.html#sec-data-holofood"><span class="section-number">D.10</span> HoloFood</a></li></ul>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./pages/session_info.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number appendix-number">E</span>&nbsp; <span class="chapter-title">Technical info</span></span></a>
+  </div><ul class="sidebar-chapter-sections"><li><a href="./pages/session_info.html#sec-docker-image"><span class="section-number">E.1</span> Docker image</a></li><li><a href="./pages/session_info.html#rstudio-server"><span class="section-number">E.2</span> RStudio Server</a></li><li><a href="./pages/session_info.html#sec-session-info"><span class="section-number">E.3</span> Session info</a></li><li><a href="./pages/session_info.html#other-information"><span class="section-number">E.4</span> Other information</a></li></ul>
+</li>
+      </ul>
+</li>
+    </ul>
+</div>
+</nav><div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+    </div>
+<!-- main -->
+<main class="content page-columns page-full" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block default"><div class="quarto-title">
+<h1 class="title">Orchestrating Microbiome Analysis with Bioconductor</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header><section id="welcome" class="level1 unnumbered page-columns page-full"><h1 class="unnumbered">Welcome</h1>
+<p><em>OMA v1.2.0, compiled on 25 November 2026, using Bioconductor v3.24 with R v4.6.1.</em> See <a href="pages/session_info.html#sec-session-info" class="quarto-xref"><span>Session info</span></a> for details.</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Important!
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This is a development version of the <a href="https://bioconductor.org/books/devel/OMA/"><strong>Orchestrating Microbiome Analysis with Bioconductor</strong></a> <span class="citation" data-cites="OMA">(<a href="#ref-OMA" role="doc-biblioref">Borman et al. 2026</a>)</span> book from the <a href="https://microbiome.github.io">OMA microbiome data science framework</a>.</p>
+</div>
+</div>
+<div class="no-row-height column-margin column-container"><div id="ref-OMA" class="csl-entry" role="listitem">
+Orchestrating microbiome analysis with <span>Bioconductor</span> [beta version]. Borman et al. (2026). <a href="https://bioconductor.org/books/release/OMA/">https://bioconductor.org/books/release/OMA/</a>.
+</div></div><p>You are reading the online book, <a href="https://bioconductor.org/books/release/OMA/"><strong>Orchestrating Microbiome Analysis with Bioconductor</strong></a> <span class="citation" data-cites="OMA">(<a href="#ref-OMA" role="doc-biblioref">Borman et al. 2026</a>)</span>, where we walk through common strategies and workflows in microbiome data science.</p>
+<p><img src="assets/cover.png" alt="OMA book cover" class="oma-cover"> The book shows through concrete examples how you can take advantage of the latest developments in R/Bioconductor for the manipulation, analysis, and reproducible reporting of hierarchical and heterogeneous microbiome profiling datasets. The book was born out of necessity, while updating microbiome analysis tools to work with Bioconductor classes that provide support for multi-modal data collections. Many of these techniques are generic and widely applicable in other contexts as well.</p>
+<p>This work has been heavily influenced by other similar resources, in particular the Orchestrating Single-Cell Analysis with Bioconductor <span class="citation" data-cites="Amezquita2020">(<a href="#ref-Amezquita2020" role="doc-biblioref">Amezquita et al. 2020</a>)</span>, <a href="https://joey711.github.io/phyloseq/tutorials-index">phyloseq tutorials</a> <span class="citation" data-cites="Callahan2016">(<a href="#ref-Callahan2016" role="doc-biblioref">Callahan et al. 2016</a>)</span> and <a href="https://microbiome.github.io/tutorials/">microbiome tutorials</a> <span class="citation" data-cites="Shetty2019">(<a href="#ref-Shetty2019" role="doc-biblioref">Shetty and Lahti 2019</a>)</span>. This book extends these resources to teach the grammar of Bioconductor workflows in the context of microbiome data science. As such, it supports the adoption of general skills in the analysis of large, hierarchical, and multi-modal data collections. We focus on microbiome analysis tools, including entirely new, partially updated as well as previously established methods.</p>
+<div class="no-row-height column-margin column-container"><div id="ref-Amezquita2020" class="csl-entry" role="listitem">
+Orchestrating single-cell analysis with <span>Bioconductor</span>. Amezquita et al. (2020). Bioconductor. <a href="https://bioconductor.org/books/release/OSCA/">https://bioconductor.org/books/release/OSCA/</a>.
+</div><div id="ref-Callahan2016" class="csl-entry" role="listitem">
+<span>Bioconductor</span> workflow for microbiome data analysis: From raw reads to community analyses [version 2; peer review: 3 approved]. Callahan et al. (2016). <em>F1000Res</em> 5:1492. doi:<a href="https://doi.org/10.12688/f1000research.8986.2">10.12688/f1000research.8986.2</a>.
+</div><div id="ref-Shetty2019" class="csl-entry" role="listitem">
+Microbiome data science. Shetty et al. (2019). <em>J Biosci</em> 44:115. doi:<a href="https://doi.org/10.1007/s12038-019-9930-2">10.1007/s12038-019-9930-2</a>.
+</div><div id="ref-Allaire_Quarto_2022" class="csl-entry" role="listitem">
+<span>Quarto</span>. Allaire et al. (2022). doi:<a href="https://doi.org/10.5281/zenodo.5960048">10.5281/zenodo.5960048</a>.
+</div><div id="ref-serizay2023" class="csl-entry" role="listitem">
+BiocBook: Write, publish and maintain versioned <span>Quarto</span> books with <span>Bioconductor</span>. Serizay (2023). R package version 0.99.0. <a href="https://github.com/js2264/BiocBook">https://github.com/js2264/BiocBook</a>.
+</div></div><p>This online resource and its associated ecosystem of microbiome data science tools are a result of a community-driven development process that welcomes new contributors. Several individuals have <a href="https://github.com/microbiome/OMA/graphs/contributors">contributed</a> methods, workflows and improvements as acknowledged in <a href="pages/contributions.html" class="quarto-xref"><span>26&nbsp; Contributors</span></a>. You can find more information on how to find us online and join the developer community through the project homepage at <a href="https://microbiome.github.io">microbiome.github.io</a>. This online resource has been written in Quarto <span class="citation" data-cites="Allaire_Quarto_2022">(<a href="#ref-Allaire_Quarto_2022" role="doc-biblioref">Allaire et al. 2022</a>)</span> with the BiocBook package <span class="citation" data-cites="serizay2023">(<a href="#ref-serizay2023" role="doc-biblioref">Serizay 2023</a>)</span>. The material is <strong>free to use</strong> with the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</a> License.</p>
+<p>Basic familiarity with R programming is helpful. For references and tips on introductory material for R and Bioconductor, see <a href="pages/resources.html" class="quarto-xref"><span>25&nbsp; Resources</span></a>. The book starts with an <em>Introduction</em> to microbiome data science in Bioconductor. <em>Data containers</em> describes the key data infrastructure, the <code>TreeSummarizedExperiment</code> class <span class="citation" data-cites="Huang2021">(<a href="#ref-Huang2021" role="doc-biblioref">Huang et al. 2021</a>)</span> that provides a container for microbiome data, and how to import and convert microbiome datasets in the context of this framework. The following parts cover the common steps in microbiome data analysis, from <em>Data wrangling</em> and <em>QC &amp; preprocessing</em> to <em>Diversity &amp; similarity</em> and <em>Association</em> analyses, and then progress to more specialized methods in <em>Multi-omics</em>. <em>Training &amp; resources</em> provides training material, support channels, further resources and the list of contributors. Finally, the <em>Appendices</em> contain a phyloseq cheatsheet, a list of related tools, installation troubleshooting, descriptions of the example datasets and technical information.</p>
+<div class="no-row-height column-margin column-container"><div id="ref-Huang2021" class="csl-entry" role="listitem">
+TreeSummarizedExperiment: A <span>S4</span> class for data with hierarchical structure [version 2; peer review: 3 approved]. Huang et al. (2021). <em>F1000Res</em> 9:1246. doi:<a href="https://doi.org/10.12688/f1000research.26669.2">10.12688/f1000research.26669.2</a>.
+</div></div><div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Extra material
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>See the <a href="https://microbiome.github.io/OMA-extras/"><strong>OMA extras</strong></a> for additional tutorials and examples, such as <a href="https://microbiome.github.io/OMA-extras/docs/devel/pages/time_series.html">time series analysis</a> and <a href="https://microbiome.github.io/OMA-extras/docs/devel/pages/machine_learning.html">machine learning</a>.</p>
+</div>
+</div>
+<section id="who-this-book-is-for" class="level2 unnumbered"><h2 class="unnumbered anchored" data-anchor-id="who-this-book-is-for">Who this book is for</h2>
+<p>The book is for researchers and analysts who want to analyze microbiome data with R and Bioconductor. Basic knowledge of R is helpful; introductory material is listed in <a href="pages/training.html" class="quarto-xref"><span>23&nbsp; Training</span></a> and <a href="pages/resources.html" class="quarto-xref"><span>25&nbsp; Resources</span></a>.</p>
+</section><section id="what-you-will-learn" class="level2 unnumbered page-columns page-full"><h2 class="unnumbered anchored" data-anchor-id="what-you-will-learn">What you will learn</h2>
+<ul>
+<li>How to import, store and manipulate microbiome data with the <code>TreeSummarizedExperiment</code> and <code>MultiAssayExperiment</code> <span class="citation" data-cites="Ramos2017">(<a href="#ref-Ramos2017" role="doc-biblioref">Ramos et al. 2017</a>)</span> data containers (<a href="pages/containers.html" class="quarto-xref"><span>3&nbsp; Data elements</span></a>).</li>
+<li>Common analysis steps, from quality control and transformations to diversity, differential abundance and multi-omics.</li>
+<li>How to build reproducible analysis workflows in R/Bioconductor.</li>
+</ul><div class="no-row-height column-margin column-container"><div id="ref-Ramos2017" class="csl-entry" role="listitem">
+Software for the integration of multiomics experiments in <span>Bioconductor</span>. Ramos et al. (2017). <em>Cancer Res</em> 77:e39–e42. doi:<a href="https://doi.org/10.1158/0008-5472.CAN-17-0344">10.1158/0008-5472.CAN-17-0344</a>.
+</div></div></section><section id="what-you-will-not-learn" class="level2 unnumbered"><h2 class="unnumbered anchored" data-anchor-id="what-you-will-not-learn">What you will not learn</h2>
+<ul>
+<li>Processing of raw sequencing reads into abundance tables. The book starts from such tables; see <a href="pages/import.html" class="quarto-xref"><span>4&nbsp; Importing and exporting data</span></a> for importing them.</li>
+<li>General introductions to R or statistics; see <a href="pages/training.html" class="quarto-xref"><span>23&nbsp; Training</span></a> and <a href="pages/resources.html" class="quarto-xref"><span>25&nbsp; Resources</span></a> for related material.</li>
+</ul></section><section id="how-to-get-help" class="level2 unnumbered"><h2 class="unnumbered anchored" data-anchor-id="how-to-get-help">How to get help</h2>
+<p>See <a href="pages/support.html" class="quarto-xref"><span>24&nbsp; Support</span></a> for online support, and report problems with the book on <a href="https://github.com/microbiome/OMA/issues">GitHub</a>.</p>
+</section><section id="sec-building-oma" class="level2"><h2 class="anchored" data-anchor-id="sec-building-oma">Building the OMA book</h2>
+<p>This book is automatically built to ensure that all code examples are functional.</p>
+<p>In addition to accessing this book online, you can copy and paste the executable code examples to run on your local computer. For package installation instructions, refer to <a href="pages/oma.html#sec-packages" class="quarto-xref"><span>Package ecosystem</span></a>. You can also build and view the entire book locally by following the steps provided <a href="https://github.com/microbiome/OMA?tab=readme-ov-file#deployment">here</a>, or use the Docker image (see <a href="pages/session_info.html#sec-docker-image" class="quarto-xref"><span>Docker image</span></a>).</p>
+
+
+
+</section></section><a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main><!-- /main --><script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script><nav class="page-navigation"><div class="nav-page nav-page-previous">
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./pages/intro.html" class="pagination-link" aria-label="Microbiome data science">
+        <span class="nav-page-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Microbiome data science</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer"><div class="nav-footer">
+    <div class="nav-footer-left">
+<p><a href="./">Orchestrating Microbiome Analysis with Bioconductor</a></p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>This book was built with <a href="https://github.com/js2264/BiocBook/">BiocBook</a> with <span class="emoji" data-emoji="heart">❤️</span></p>
+</div>
+  </div>
+</footer><script>
+window.addEventListener("load", function () {
+  var sb = document.getElementById("quarto-sidebar");
+  var a = sb && sb.querySelector(".sidebar-link.active");
+  if (!a || sb.scrollHeight <= sb.clientHeight) return;
+  var offset = a.getBoundingClientRect().top - sb.getBoundingClientRect().top;
+  sb.scrollTop += offset - sb.clientHeight / 4;
+});
+// Make the whole "doi:10.xxx" of a reference clickable. The citation
+// style prints "doi:" as plain text right before the DOI link.
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll('.csl-entry a[href^="https://doi.org/"]').forEach(function (a) {
+    var t = a.previousSibling;
+    if (t && t.nodeType === 3 && /doi:$/.test(t.nodeValue)) {
+      t.nodeValue = t.nodeValue.slice(0, -4);
+      a.textContent = "doi:" + a.textContent;
+    }
+  });
+});
+</script>
+
+
+</body></html>

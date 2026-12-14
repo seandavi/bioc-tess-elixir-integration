@@ -1,0 +1,70 @@
+# EuroBioC2025 Carpentry Workshop: Single-cell RNA-seq {.workshop}
+
+## Workshop Description
+Analyse and interpret single-cell RNA-seq (scRNA-seq) data with Bioconductor: quality control, normalisation, dimensionality reduction, clustering, cell-type annotation, and working at scale. We’ll combine short talks with hands-on exercises using reproducible RStudio Projects and the SingleCellExperiment ecosystem.
+
+**Pre-requisites:** Familiarity with R and Bioconductor. Familiarity with bulk RNA-seq concepts is helpful but not required.  
+**Instructors:** Robert Ivánek, Mireia Ramos, Kevin Rue-Albrecht
+
+[Conference workshop page](https://eurobioc2025.bioconductor.org/pages/carpentryworkshops.html)
+
+## Dates and Venue
+**Dates:** Monday and Tuesday, 15–16 September 2025  
+**Venue:** School of Medicine and Life Sciences, Universitat Pompeu Fabra (UPF), Barcelona.  
+**Room:** 232
+
+**Coffee Break and Lunch:**  
+- Day 1 (Monday): Served on **floor -1**  
+- Day 2 (Tuesday): Served in the **lobby in front of the cafeteria**  
+
+## Code of Conduct
+All participants are expected to follow the [Bioconductor Code of Conduct.](https://bioconductor.org/about/code-of-conduct/)
+
+::: {.schedule}
+## Schedule {.schedule #schedule}
+*Subject to change.*
+
+::: {layout-ncol=2}
+
+#### Day 1 — Monday, 15 September
+| Time        | Session                                      | Instructor(s)    |
+|:-----------:|:---------------------------------------------|:-----------------|
+| 08:30–09:00 | Setup help                                   | All              |
+| 09:00–09:15 | Welcome                                      | Robert C & Maria |
+| 09:15–10:30 | Introduction to Bioconductor & SCE           | Kevin            |
+| 10:30–11:00 | Coffee break                                 |                  |
+| 11:00–13:00 | Exploratory data analysis & quality control  | Kevin            |
+| 13:00–14:00 | Lunch                                        |                  |
+| 14:00–15:30 | Exploratory data analysis (continued)        | Kevin            |
+| 15:30–15:45 | Comfort break                                |                  |
+| 15:45–16:45 | Cell-type annotation                         | Robert           |
+| 16:45–17:00 | Wrap-up and Q&A                              | All              |
+
+#### Day 2 — Tuesday, 16 September
+| Time        | Session                                      | Instructor(s) |
+|:-----------:|:---------------------------------------------|:--------------|
+| 08:30–09:00 | Helpdesk                                     | All           |
+| 09:00–09:15 | Recap and Q&A                                | Robert & Kevin|
+| 09:15–10:30 | Multi-sample analyses                        | Robert        |
+| 10:30–11:00 | Coffee break                                 |               |
+| 11:00–13:00 | Multi-sample analyses (continued)            | Robert        |
+| 13:00–14:00 | Lunch                                        |               |
+| 14:00–15:30 | Working with large data                      | Kevin         |
+| 15:30–15:45 | Comfort break                                |               |
+| 15:45–16:45 | Accessing Human Cell Atlas data              | Mireia        |
+| 16:45–17:00 | Wrap-up and feedback                         | All           |
+:::
+:::
+
+## Setup Instructions
+Please ensure you have the following installed:
+
+- R (version ≥ 4.5)  
+- RStudio  
+- Bioconductor packages: see [Summary and Setup](https://carpentries-incubator.github.io/bioc-scrnaseq/) in the lesson. 
+
+## Collaborative Notes
+[Etherpad](https://pad.carpentries.org/eurobioc2025-scrnaseq)
+
+## Lesson Materials
+[Single-cell RNA-seq Carpentries lesson](https://carpentries-incubator.github.io/bioc-scrnaseq/)
