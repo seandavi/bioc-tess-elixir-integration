@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 590" width="980" height="590" role="img" aria-label="BITS relationship model">
+<title>BITS relationship model</title>
+<defs><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5a6e"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6fb2"/></marker><marker id="ah-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3f7f16"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a86a00"/></marker><marker id="ah-coral" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c23b2a"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6a4fc7"/></marker></defs>
+<rect x="40" y="20" width="220" height="85" rx="10" fill="#a86a00" fill-opacity="0.13" stroke="#a86a00" stroke-width="2"/>
+<text x="150.0" y="46" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#14202e" font-weight="650" text-anchor="middle">conference</text>
+<text x="150.0" y="70" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">kind event</text>
+<text x="150.0" y="90" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">event:bioc2024</text>
+<rect x="40" y="200" width="220" height="70" rx="10" fill="#3f7f16" fill-opacity="0.13" stroke="#3f7f16" stroke-width="2"/>
+<text x="150.0" y="226" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#14202e" font-weight="650" text-anchor="middle">workshop</text>
+<text x="150.0" y="250" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">github:owner/repo</text>
+<rect x="40" y="370" width="220" height="70" rx="10" fill="#3f7f16" fill-opacity="0.13" stroke="#3f7f16" stroke-width="2"/>
+<text x="150.0" y="396" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#14202e" font-weight="650" text-anchor="middle">recording</text>
+<text x="150.0" y="420" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">youtube:&lt;id&gt;</text>
+<rect x="380" y="30" width="220" height="70" rx="10" fill="#6a4fc7" fill-opacity="0.13" stroke="#6a4fc7" stroke-width="2"/>
+<text x="490.0" y="56" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#14202e" font-weight="650" text-anchor="middle">playlist / collection</text>
+<text x="490.0" y="80" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">kind collection</text>
+<rect x="400" y="200" width="200" height="70" rx="10" fill="#3f7f16" fill-opacity="0.13" stroke="#3f7f16" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="500.0" y="226" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#14202e" font-weight="650" text-anchor="middle">other listing</text>
+<text x="500.0" y="250" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">orchestra:, conf:</text>
+<rect x="380" y="370" width="220" height="70" rx="10" fill="#3f7f16" fill-opacity="0.13" stroke="#3f7f16" stroke-width="2"/>
+<text x="490.0" y="396" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#14202e" font-weight="650" text-anchor="middle">Zenodo snapshot</text>
+<text x="490.0" y="420" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">doi:10.5281/...</text>
+<rect x="720" y="30" width="220" height="70" rx="10" fill="#1f6fb2" fill-opacity="0.13" stroke="#1f6fb2" stroke-width="2"/>
+<text x="830.0" y="56" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#14202e" font-weight="650" text-anchor="middle">course</text>
+<text x="830.0" y="80" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">kind course</text>
+<rect x="720" y="200" width="220" height="70" rx="10" fill="#1f6fb2" fill-opacity="0.13" stroke="#1f6fb2" stroke-width="2"/>
+<text x="830.0" y="226" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#14202e" font-weight="650" text-anchor="middle">course run</text>
+<text x="830.0" y="250" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">kind course-run</text>
+<path d="M150,200 L150,107" fill="none" stroke="#4a5a6e" stroke-width="2.2" marker-end="url(#ah-muted)"/>
+<text x="158" y="157.5" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#4a5a6e" font-weight="400" text-anchor="start">part-of</text>
+<path d="M150,370 L150,272" fill="none" stroke="#4a5a6e" stroke-width="2.2" marker-end="url(#ah-muted)"/>
+<text x="158" y="325.0" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#4a5a6e" font-weight="400" text-anchor="start">recorded-at</text>
+<path d="M262,385 L378,85" fill="none" stroke="#4a5a6e" stroke-width="2.2" marker-end="url(#ah-muted)"/>
+<text x="345" y="175" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#4a5a6e" font-weight="400" text-anchor="start">part-of</text>
+<path d="M262,225 L398,225" fill="none" stroke="#c23b2a" stroke-width="2.2" marker-end="url(#ah-coral)"/>
+<text x="330" y="215" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#c23b2a" font-weight="400" text-anchor="start">same key</text>
+<path d="M262,255 L378,390" fill="none" stroke="#4a5a6e" stroke-width="2.2" marker-end="url(#ah-muted)"/>
+<text x="340" y="345" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#4a5a6e" font-weight="400" text-anchor="start">archived-as</text>
+<path d="M830,200 L830,102" fill="none" stroke="#4a5a6e" stroke-width="2.2" marker-end="url(#ah-muted)"/>
+<text x="838" y="155.0" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#4a5a6e" font-weight="400" text-anchor="start">run-of</text>
+<text x="720" y="330" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="start">Also: based-on (lesson derived</text>
+<text x="720" y="350" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="start">from a workshop), same-as.</text>
+<rect x="40" y="469" width="14" height="14" rx="3" fill="#3f7f16" fill-opacity="0.13" stroke="#3f7f16" stroke-width="2"/>
+<text x="62" y="480" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="start">material entity</text>
+<rect x="40" y="491" width="14" height="14" rx="3" fill="#a86a00" fill-opacity="0.13" stroke="#a86a00" stroke-width="2"/>
+<text x="62" y="502" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="start">event entity</text>
+<rect x="40" y="513" width="14" height="14" rx="3" fill="#6a4fc7" fill-opacity="0.13" stroke="#6a4fc7" stroke-width="2"/>
+<text x="62" y="524" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="start">collection entity</text>
+<rect x="40" y="535" width="14" height="14" rx="3" fill="#1f6fb2" fill-opacity="0.13" stroke="#1f6fb2" stroke-width="2"/>
+<text x="62" y="546" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="start">course entities</text>
+<rect x="40" y="557" width="14" height="14" rx="3" fill="#c23b2a" fill-opacity="0.13" stroke="#c23b2a" stroke-width="2"/>
+<text x="62" y="568" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="start">shared strong key: merged into one entity</text>
+<text x="420" y="485" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="start">Edges are relations[] in observations; targets are keys</text>
+<text x="420" y="505" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="start">(github:, youtube:, doi:, url:, event:) resolved after dedup.</text>
+</svg>
