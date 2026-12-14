@@ -1,0 +1,4357 @@
+{
+ "aggregations": {
+  "access_status": {
+   "buckets": [
+    {
+     "doc_count": 96,
+     "is_selected": false,
+     "key": "open",
+     "label": "Open"
+    }
+   ],
+   "label": "Access status"
+  },
+  "file_type": {
+   "buckets": [
+    {
+     "doc_count": 66,
+     "is_selected": false,
+     "key": "pdf",
+     "label": "PDF"
+    },
+    {
+     "doc_count": 12,
+     "is_selected": false,
+     "key": "zip",
+     "label": "ZIP"
+    },
+    {
+     "doc_count": 8,
+     "is_selected": false,
+     "key": "rda",
+     "label": "RDA"
+    },
+    {
+     "doc_count": 7,
+     "is_selected": false,
+     "key": "csv",
+     "label": "CSV"
+    },
+    {
+     "doc_count": 5,
+     "is_selected": false,
+     "key": "html",
+     "label": "HTML"
+    },
+    {
+     "doc_count": 4,
+     "is_selected": false,
+     "key": "pptx",
+     "label": "PPTX"
+    },
+    {
+     "doc_count": 4,
+     "is_selected": false,
+     "key": "tsv",
+     "label": "TSV"
+    },
+    {
+     "doc_count": 3,
+     "is_selected": false,
+     "key": "bin",
+     "label": "BIN"
+    },
+    {
+     "doc_count": 3,
+     "is_selected": false,
+     "key": "gz",
+     "label": "GZ"
+    },
+    {
+     "doc_count": 3,
+     "is_selected": false,
+     "key": "rds",
+     "label": "RDS"
+    }
+   ],
+   "label": "File type"
+  },
+  "publication_date": {
+   "buckets": [
+    {
+     "doc_count": 1,
+     "is_selected": false,
+     "key": "2019",
+     "label": "2019"
+    },
+    {
+     "doc_count": 1,
+     "is_selected": false,
+     "key": "2020",
+     "label": "2020"
+    },
+    {
+     "doc_count": 0,
+     "is_selected": false,
+     "key": "2021",
+     "label": "2021"
+    },
+    {
+     "doc_count": 1,
+     "is_selected": false,
+     "key": "2022",
+     "label": "2022"
+    },
+    {
+     "doc_count": 5,
+     "is_selected": false,
+     "key": "2023",
+     "label": "2023"
+    },
+    {
+     "doc_count": 15,
+     "is_selected": false,
+     "key": "2024",
+     "label": "2024"
+    },
+    {
+     "doc_count": 39,
+     "is_selected": false,
+     "key": "2025",
+     "label": "2025"
+    },
+    {
+     "doc_count": 34,
+     "is_selected": false,
+     "key": "2026",
+     "label": "2026"
+    }
+   ],
+   "label": "Publication date"
+  },
+  "resource_type": {
+   "buckets": [
+    {
+     "doc_count": 36,
+     "inner": {
+      "buckets": []
+     },
+     "is_selected": false,
+     "key": "poster",
+     "label": "Poster"
+    },
+    {
+     "doc_count": 35,
+     "inner": {
+      "buckets": []
+     },
+     "is_selected": false,
+     "key": "presentation",
+     "label": "Presentation"
+    },
+    {
+     "doc_count": 17,
+     "inner": {
+      "buckets": []
+     },
+     "is_selected": false,
+     "key": "dataset",
+     "label": "Dataset"
+    },
+    {
+     "doc_count": 5,
+     "inner": {
+      "buckets": []
+     },
+     "is_selected": false,
+     "key": "software",
+     "label": "Software"
+    },
+    {
+     "doc_count": 1,
+     "inner": {
+      "buckets": [
+       {
+        "doc_count": 1,
+        "is_selected": false,
+        "key": "image-photo",
+        "label": "Photo"
+       }
+      ]
+     },
+     "is_selected": false,
+     "key": "image",
+     "label": "Image"
+    },
+    {
+     "doc_count": 1,
+     "inner": {
+      "buckets": []
+     },
+     "is_selected": false,
+     "key": "other",
+     "label": "Other"
+    },
+    {
+     "doc_count": 1,
+     "inner": {
+      "buckets": [
+       {
+        "doc_count": 1,
+        "is_selected": false,
+        "key": "publication-report",
+        "label": "Report"
+       }
+      ]
+     },
+     "is_selected": false,
+     "key": "publication",
+     "label": "Publication"
+    }
+   ],
+   "label": "Resource types"
+  },
+  "subject": {
+   "buckets": [
+    {
+     "doc_count": 31,
+     "is_selected": false,
+     "key": "Bioconductor",
+     "label": "Bioconductor"
+    },
+    {
+     "doc_count": 12,
+     "is_selected": false,
+     "key": "EuroBioC2025",
+     "label": "EuroBioC2025"
+    },
+    {
+     "doc_count": 10,
+     "is_selected": false,
+     "key": "bioinformatics",
+     "label": "bioinformatics"
+    },
+    {
+     "doc_count": 9,
+     "is_selected": false,
+     "key": "Bioinformatics",
+     "label": "Bioinformatics"
+    },
+    {
+     "doc_count": 5,
+     "is_selected": false,
+     "key": "EuroBioC2026",
+     "label": "EuroBioC2026"
+    },
+    {
+     "doc_count": 5,
+     "is_selected": false,
+     "key": "genomics",
+     "label": "genomics"
+    },
+    {
+     "doc_count": 5,
+     "is_selected": false,
+     "key": "mass spectrometry",
+     "label": "mass spectrometry"
+    },
+    {
+     "doc_count": 4,
+     "is_selected": false,
+     "key": "Mass Spectrometry",
+     "label": "Mass Spectrometry"
+    },
+    {
+     "doc_count": 4,
+     "is_selected": false,
+     "key": "R",
+     "label": "R"
+    },
+    {
+     "doc_count": 3,
+     "is_selected": false,
+     "key": "Proteomics",
+     "label": "Proteomics"
+    }
+   ],
+   "label": "Subjects"
+  }
+ },
+ "hits": {
+  "hits": [
+   {
+    "conceptdoi": "10.5281/zenodo.20514800",
+    "conceptrecid": "20514800",
+    "created": "2026-06-02T19:00:51.765044+00:00",
+    "doi": "10.5281/zenodo.20514801",
+    "doi_url": "https://doi.org/10.5281/zenodo.20514801",
+    "files": [
+     {
+      "checksum": "md5:e03b5bf28199b8135846d3356328bdd5",
+      "id": "f8782d95-5aef-4ea9-97a8-e9aa1b31ada0",
+      "key": "Multiplicity_Poster_A0_v5.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/20514801/files/Multiplicity_Poster_A0_v5.pdf/content"
+      },
+      "size": 3494085
+     }
+    ],
+    "id": 20514801,
+    "links": {
+     "access": "https://zenodo.org/api/records/20514801/access",
+     "access_grants": "https://zenodo.org/api/records/20514801/access/grants",
+     "access_links": "https://zenodo.org/api/records/20514801/access/links",
+     "access_request": "https://zenodo.org/api/records/20514801/access/request",
+     "access_users": "https://zenodo.org/api/records/20514801/access/users",
+     "communities": "https://zenodo.org/api/records/20514801/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/20514801/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.20514801",
+     "draft": "https://zenodo.org/api/records/20514801/draft",
+     "file_modification": "https://zenodo.org/api/records/20514801/file-modification",
+     "files": "https://zenodo.org/api/records/20514801/files",
+     "latest": "https://zenodo.org/api/records/20514801/versions/latest",
+     "latest_html": "https://zenodo.org/records/20514801/latest",
+     "media_files": "https://zenodo.org/api/records/20514801/media-files",
+     "parent": "https://zenodo.org/api/records/20514800",
+     "parent_doi": "https://doi.org/10.5281/zenodo.20514800",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20514800",
+     "parent_html": "https://zenodo.org/records/20514800",
+     "preview_html": "https://zenodo.org/records/20514801?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/20514801/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/20514801/request-deletion",
+     "requests": "https://zenodo.org/api/records/20514801/requests",
+     "reserve_doi": "https://zenodo.org/api/records/20514801/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/20514801",
+     "self_doi": "https://doi.org/10.5281/zenodo.20514801",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20514801",
+     "self_html": "https://zenodo.org/records/20514801",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:20514801/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:20514801/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:20514801:Multiplicity_Poster_A0_v5.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:20514801:Multiplicity_Poster_A0_v5.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:20514801:Multiplicity_Poster_A0_v5.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:20514801:Multiplicity_Poster_A0_v5.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:20514801:Multiplicity_Poster_A0_v5.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:20514801:Multiplicity_Poster_A0_v5.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/20514801/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": null,
+       "name": "González-Casabianca, Felipe",
+       "orcid": "0000-0001-9445-3809"
+      },
+      {
+       "affiliation": "University of Tartu",
+       "name": "Dulya, Olesya",
+       "orcid": "0000-0002-7185-8659"
+      },
+      {
+       "affiliation": null,
+       "name": "Flores-Almaraz, Valeria"
+      },
+      {
+       "affiliation": null,
+       "name": "Tedersoo, Leho",
+       "orcid": "0000-0002-1635-1249"
+      },
+      {
+       "affiliation": "University of Tartu",
+       "name": "Mikryukov, Vladimir",
+       "orcid": "0000-0003-2786-2690"
+      }
+     ],
+     "description": "<p>Presented at the European Bioconductor Conference (EuroBioC2026), Turku, June 2026.</p>",
+     "doi": "10.5281/zenodo.20514801",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "meeting": {
+      "acronym": "EuroBioC2026",
+      "dates": "3–5 June 2026",
+      "place": "BioCity Turku, Turku, Finland",
+      "title": "European Bioconductor Conference 2026",
+      "url": "https://eurobioc2026.bioconductor.org/"
+     },
+     "publication_date": "2026-06-02",
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "20514800"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Poster",
+      "type": "poster"
+     },
+     "title": "Multiplicity Quantifies Intra-Cluster Diversity in Metagenomic Analysis"
+    },
+    "modified": "2026-06-02T19:00:51.991447+00:00",
+    "owners": [
+     {
+      "id": "1150180"
+     }
+    ],
+    "recid": "20514801",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 25,
+     "unique_downloads": 19,
+     "unique_views": 51,
+     "version_downloads": 25,
+     "version_unique_downloads": 19,
+     "version_unique_views": 51,
+     "version_views": 53,
+     "views": 53
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "Multiplicity Quantifies Intra-Cluster Diversity in Metagenomic Analysis",
+    "updated": "2026-06-02T19:00:51.991447+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.20510812",
+    "conceptrecid": "20510812",
+    "created": "2026-06-02T14:20:31.546748+00:00",
+    "doi": "10.5281/zenodo.20510813",
+    "doi_url": "https://doi.org/10.5281/zenodo.20510813",
+    "files": [
+     {
+      "checksum": "md5:70516a2e7b2cdeffc3b9ba8e19605d1c",
+      "id": "64e47033-5b13-497b-9939-df3c15222988",
+      "key": "HoloFoodR_EuroBioC2026.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/20510813/files/HoloFoodR_EuroBioC2026.pdf/content"
+      },
+      "size": 3122378
+     }
+    ],
+    "id": 20510813,
+    "links": {
+     "access": "https://zenodo.org/api/records/20510813/access",
+     "access_grants": "https://zenodo.org/api/records/20510813/access/grants",
+     "access_links": "https://zenodo.org/api/records/20510813/access/links",
+     "access_request": "https://zenodo.org/api/records/20510813/access/request",
+     "access_users": "https://zenodo.org/api/records/20510813/access/users",
+     "communities": "https://zenodo.org/api/records/20510813/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/20510813/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.20510813",
+     "draft": "https://zenodo.org/api/records/20510813/draft",
+     "file_modification": "https://zenodo.org/api/records/20510813/file-modification",
+     "files": "https://zenodo.org/api/records/20510813/files",
+     "latest": "https://zenodo.org/api/records/20510813/versions/latest",
+     "latest_html": "https://zenodo.org/records/20510813/latest",
+     "media_files": "https://zenodo.org/api/records/20510813/media-files",
+     "parent": "https://zenodo.org/api/records/20510812",
+     "parent_doi": "https://doi.org/10.5281/zenodo.20510812",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20510812",
+     "parent_html": "https://zenodo.org/records/20510812",
+     "preview_html": "https://zenodo.org/records/20510813?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/20510813/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/20510813/request-deletion",
+     "requests": "https://zenodo.org/api/records/20510813/requests",
+     "reserve_doi": "https://zenodo.org/api/records/20510813/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/20510813",
+     "self_doi": "https://doi.org/10.5281/zenodo.20510813",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20510813",
+     "self_html": "https://zenodo.org/records/20510813",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:20510813/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:20510813/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:20510813:HoloFoodR_EuroBioC2026.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:20510813:HoloFoodR_EuroBioC2026.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:20510813:HoloFoodR_EuroBioC2026.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:20510813:HoloFoodR_EuroBioC2026.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:20510813:HoloFoodR_EuroBioC2026.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:20510813:HoloFoodR_EuroBioC2026.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/20510813/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "University of Turku",
+       "name": "Borman, Tuomas",
+       "orcid": "0000-0002-8563-8884"
+      },
+      {
+       "affiliation": "University of Turku",
+       "name": "Sannikov, Artur",
+       "orcid": "0000-0001-7765-123X"
+      },
+      {
+       "affiliation": "European Molecular Biology Laboratory",
+       "name": "Finn, Robert D.",
+       "orcid": "0000-0001-8626-2148"
+      },
+      {
+       "affiliation": "University of Copenhagen",
+       "name": "Limborg, Morten T.",
+       "orcid": "0000-0002-7718-6531"
+      },
+      {
+       "affiliation": "European Bioinformatics Institute",
+       "name": "Rogers, Alexander",
+       "orcid": "0000-0002-4283-6135"
+      },
+      {
+       "affiliation": null,
+       "name": "Kale, Varsha",
+       "orcid": "0000-0002-3503-6383"
+      },
+      {
+       "affiliation": "University of Turku",
+       "name": "Hanhineva, Kati",
+       "orcid": "0000-0001-6834-7375"
+      },
+      {
+       "affiliation": "University of Turku",
+       "name": "Lahti, Leo",
+       "orcid": "0000-0001-5537-637X"
+      }
+     ],
+     "custom": {
+      "code:codeRepository": "https://github.com/EBI-Metagenomics/HoloFoodR/",
+      "code:programmingLanguage": [
+       {
+        "id": "r",
+        "title": {
+         "en": "R"
+        }
+       }
+      ]
+     },
+     "dates": [
+      {
+       "type": "other"
+      }
+     ],
+     "description": "<p>Holo-omics is an emerging research area that integrates multi-omic datasets from the host organism and its microbiome to study their interactions. Recently, curated and openly accessible holo-omic databases have been developed. The HoloFood database, for instance, provides nearly 10 000 holo-omic profiles for salmon and chicken under controlled treatments. However, bridging the gap between holo-omic data resources and algorithmic frameworks remains a challenge. To address it, we introduce HoloFoodR, an R/Bioconductor package, which streamlines access to the HoloFood database. The retrieved data is available in MultiAssayExperiment and TreeSummarizedExperiment formats, enabling simple access to downstream analyses using thousands of packages from the R/Bioconductor ecosystem. Combining the latest advances in statistical programming with curated holo-omic data sets can facilitate the design of open and reproducible research workflows in the emerging field of holo-omics.</p>\n<p>Presented at the European Bioconductor Conference (EuroBioC2026), Turku, June 2026</p>",
+     "doi": "10.5281/zenodo.20510813",
+     "language": "eng",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "publication_date": "2026-06-04",
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "20510812"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Presentation",
+      "type": "presentation"
+     },
+     "title": "HoloFoodR: A statistical programming framework for holo-omics data integration workflow"
+    },
+    "modified": "2026-06-03T06:12:11.289770+00:00",
+    "owners": [
+     {
+      "id": "1672097"
+     }
+    ],
+    "recid": "20510813",
+    "revision": 6,
+    "state": "done",
+    "stats": {
+     "downloads": 105,
+     "unique_downloads": 98,
+     "unique_views": 112,
+     "version_downloads": 105,
+     "version_unique_downloads": 98,
+     "version_unique_views": 112,
+     "version_views": 118,
+     "views": 118
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "HoloFoodR: A statistical programming framework for holo-omics data integration workflow",
+    "updated": "2026-06-03T06:12:11.289770+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.20507296",
+    "conceptrecid": "20507296",
+    "created": "2026-06-02T14:19:42.638671+00:00",
+    "doi": "10.5281/zenodo.20507298",
+    "doi_url": "https://doi.org/10.5281/zenodo.20507298",
+    "files": [
+     {
+      "checksum": "md5:095ba4d1ded4d9486b8e4e863b87b3dc",
+      "id": "4496a5d7-0190-451d-be8c-f1ac2b4ff3e7",
+      "key": "Landis-EuroBioc2026.pptx",
+      "links": {
+       "self": "https://zenodo.org/api/records/20507298/files/Landis-EuroBioc2026.pptx/content"
+      },
+      "size": 49198680
+     }
+    ],
+    "id": 20507298,
+    "links": {
+     "access": "https://zenodo.org/api/records/20507298/access",
+     "access_grants": "https://zenodo.org/api/records/20507298/access/grants",
+     "access_links": "https://zenodo.org/api/records/20507298/access/links",
+     "access_request": "https://zenodo.org/api/records/20507298/access/request",
+     "access_users": "https://zenodo.org/api/records/20507298/access/users",
+     "communities": "https://zenodo.org/api/records/20507298/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/20507298/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.20507298",
+     "draft": "https://zenodo.org/api/records/20507298/draft",
+     "file_modification": "https://zenodo.org/api/records/20507298/file-modification",
+     "files": "https://zenodo.org/api/records/20507298/files",
+     "latest": "https://zenodo.org/api/records/20507298/versions/latest",
+     "latest_html": "https://zenodo.org/records/20507298/latest",
+     "media_files": "https://zenodo.org/api/records/20507298/media-files",
+     "parent": "https://zenodo.org/api/records/20507296",
+     "parent_doi": "https://doi.org/10.5281/zenodo.20507296",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20507296",
+     "parent_html": "https://zenodo.org/records/20507296",
+     "preview_html": "https://zenodo.org/records/20507298?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/20507298/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/20507298/request-deletion",
+     "requests": "https://zenodo.org/api/records/20507298/requests",
+     "reserve_doi": "https://zenodo.org/api/records/20507298/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/20507298",
+     "self_doi": "https://doi.org/10.5281/zenodo.20507298",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20507298",
+     "self_html": "https://zenodo.org/records/20507298",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:20507298/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:20507298/sequence/default",
+     "versions": "https://zenodo.org/api/records/20507298/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "University of North Carolina at Chapel Hill",
+       "name": "Landis, Justin",
+       "orcid": "0000-0001-5501-4934"
+      }
+     ],
+     "custom": {
+      "code:codeRepository": "https://github.com/jtlandis/plyxp",
+      "code:programmingLanguage": [
+       {
+        "id": "r",
+        "title": {
+         "en": "R"
+        }
+       }
+      ]
+     },
+     "description": "<p>Traditional transcript analysis, such as differential expression or differential splicing, is typically resolved at either the gene or transcript level. Using the&nbsp;<em>plyxp</em> package, we provide a framework to summarize isoforms within genes, enabling an alternative analysis that falls between these levels. The&nbsp;<em>plyxp</em> package, part of the tidyomics project, enables common&nbsp;<em>dplyr</em> operations on <em>SummarizedExperiment</em> objects, including mutation, filtering, grouping, and summarization.&nbsp;<em>plyxp</em>'s flexible framework provides the backend for numerous <em>tidySummarizedExperiment</em> operations and has potential for expansion into the <em>treeSummarizedExperiment</em> class. Presented at the European Bioconductor Conference (EuroBioC2026), Turku, June 2026.</p>",
+     "doi": "10.5281/zenodo.20507298",
+     "grants": [
+      {
+       "code": "313919",
+       "funder": {
+        "acronym": "WT",
+        "doi": "10.13039/100004440",
+        "name": "Wellcome Trust"
+       },
+       "internal_id": "10.13039/100004440::313919",
+       "title": "Opening omics data science to all with tidyomics"
+      },
+      {
+       "code": "HG009937",
+       "funder": {
+        "acronym": "NIH",
+        "doi": "10.13039/100000002",
+        "name": "National Institutes of Health"
+       },
+       "internal_id": "10.13039/100000002::HG009937"
+      }
+     ],
+     "keywords": [
+      "Bioconductor",
+      "EuroBioC2026",
+      "bioinformatics",
+      "genomics"
+     ],
+     "language": "eng",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "publication_date": "2026-06-02",
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "20507296"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Presentation",
+      "type": "presentation"
+     },
+     "title": "Utilizing tidyomics pipeline with plyxp to summarize expression informed by transcript similarity"
+    },
+    "modified": "2026-06-02T14:19:42.820076+00:00",
+    "owners": [
+     {
+      "id": "1630075"
+     }
+    ],
+    "recid": "20507298",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 109,
+     "unique_downloads": 99,
+     "unique_views": 94,
+     "version_downloads": 109,
+     "version_unique_downloads": 99,
+     "version_unique_views": 94,
+     "version_views": 95,
+     "views": 95
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "Utilizing tidyomics pipeline with plyxp to summarize expression informed by transcript similarity",
+    "updated": "2026-06-02T14:19:42.820076+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.20484333",
+    "conceptrecid": "20484333",
+    "created": "2026-06-01T09:36:57.639195+00:00",
+    "doi": "10.5281/zenodo.20484334",
+    "doi_url": "https://doi.org/10.5281/zenodo.20484334",
+    "files": [
+     {
+      "checksum": "md5:641e16fb8f175cb28a19270591b4b737",
+      "id": "f7d4c340-6a38-4c82-bbd3-cfab0d515f28",
+      "key": "SI_BioC_poster.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/20484334/files/SI_BioC_poster.pdf/content"
+      },
+      "size": 12001867
+     }
+    ],
+    "id": 20484334,
+    "links": {
+     "access": "https://zenodo.org/api/records/20484334/access",
+     "access_grants": "https://zenodo.org/api/records/20484334/access/grants",
+     "access_links": "https://zenodo.org/api/records/20484334/access/links",
+     "access_request": "https://zenodo.org/api/records/20484334/access/request",
+     "access_users": "https://zenodo.org/api/records/20484334/access/users",
+     "communities": "https://zenodo.org/api/records/20484334/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/20484334/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.20484334",
+     "draft": "https://zenodo.org/api/records/20484334/draft",
+     "file_modification": "https://zenodo.org/api/records/20484334/file-modification",
+     "files": "https://zenodo.org/api/records/20484334/files",
+     "latest": "https://zenodo.org/api/records/20484334/versions/latest",
+     "latest_html": "https://zenodo.org/records/20484334/latest",
+     "media_files": "https://zenodo.org/api/records/20484334/media-files",
+     "parent": "https://zenodo.org/api/records/20484333",
+     "parent_doi": "https://doi.org/10.5281/zenodo.20484333",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20484333",
+     "parent_html": "https://zenodo.org/records/20484333",
+     "preview_html": "https://zenodo.org/records/20484334?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/20484334/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/20484334/request-deletion",
+     "requests": "https://zenodo.org/api/records/20484334/requests",
+     "reserve_doi": "https://zenodo.org/api/records/20484334/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/20484334",
+     "self_doi": "https://doi.org/10.5281/zenodo.20484334",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20484334",
+     "self_html": "https://zenodo.org/records/20484334",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:20484334/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:20484334/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:20484334:SI_BioC_poster.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:20484334:SI_BioC_poster.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:20484334:SI_BioC_poster.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:20484334:SI_BioC_poster.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:20484334:SI_BioC_poster.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:20484334:SI_BioC_poster.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/20484334/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "Linköping University",
+       "name": "Gozzo, Alessandro",
+       "orcid": "0000-0002-6466-627X"
+      },
+      {
+       "affiliation": "Linköping University",
+       "name": "Örkenby, Lovisa",
+       "orcid": "0000-0002-6015-7240"
+      },
+      {
+       "affiliation": "Linköping University",
+       "name": "Asratian, Anna",
+       "orcid": "0000-0001-7696-0508"
+      },
+      {
+       "affiliation": "University of Turku",
+       "name": "Isacson, Signe",
+       "orcid": "0000-0002-7590-8326"
+      }
+     ],
+     "custom": {
+      "code:codeRepository": "https://github.com/OestLab/seqpac",
+      "code:developmentStatus": {
+       "id": "active",
+       "title": {
+        "en": "Active"
+       }
+      },
+      "code:programmingLanguage": [
+       {
+        "id": "r",
+        "title": {
+         "en": "R"
+        }
+       }
+      ]
+     },
+     "description": "<p><span>Presented at the European Bioconductor Conference (EuroBioC2026), Turku, June 2026</span></p>",
+     "doi": "10.5281/zenodo.20484334",
+     "language": "eng",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "meeting": {
+      "acronym": "EuroBioC2026",
+      "dates": "3-5 June 2026",
+      "place": "BioCity Turku, Turku, Finland",
+      "title": "European Bioconductor Conference",
+      "url": "https://eurobioc2026.bioconductor.org/"
+     },
+     "publication_date": "2026-06-01",
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "20484333"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Poster",
+      "type": "poster"
+     },
+     "title": "Seqpac - sequence-based analysis of small RNA in R"
+    },
+    "modified": "2026-06-01T09:36:57.899574+00:00",
+    "owners": [
+     {
+      "id": "1669976"
+     }
+    ],
+    "recid": "20484334",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 38,
+     "unique_downloads": 35,
+     "unique_views": 50,
+     "version_downloads": 38,
+     "version_unique_downloads": 35,
+     "version_unique_views": 50,
+     "version_views": 50,
+     "views": 50
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "Seqpac - sequence-based analysis of small RNA in R",
+    "updated": "2026-06-01T09:36:57.899574+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.20446275",
+    "conceptrecid": "20446275",
+    "created": "2026-05-29T17:26:17.109514+00:00",
+    "doi": "10.5281/zenodo.20446276",
+    "doi_url": "https://doi.org/10.5281/zenodo.20446276",
+    "files": [
+     {
+      "checksum": "md5:c11bf06bdfc874ef830924f78b7451f3",
+      "id": "eb9f32ba-7519-4ff3-bae3-4468753147d6",
+      "key": "EMMA_poster_EuroBioC2026.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/20446276/files/EMMA_poster_EuroBioC2026.pdf/content"
+      },
+      "size": 1007103
+     }
+    ],
+    "id": 20446276,
+    "links": {
+     "access": "https://zenodo.org/api/records/20446276/access",
+     "access_grants": "https://zenodo.org/api/records/20446276/access/grants",
+     "access_links": "https://zenodo.org/api/records/20446276/access/links",
+     "access_request": "https://zenodo.org/api/records/20446276/access/request",
+     "access_users": "https://zenodo.org/api/records/20446276/access/users",
+     "communities": "https://zenodo.org/api/records/20446276/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/20446276/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.20446276",
+     "draft": "https://zenodo.org/api/records/20446276/draft",
+     "file_modification": "https://zenodo.org/api/records/20446276/file-modification",
+     "files": "https://zenodo.org/api/records/20446276/files",
+     "latest": "https://zenodo.org/api/records/20446276/versions/latest",
+     "latest_html": "https://zenodo.org/records/20446276/latest",
+     "media_files": "https://zenodo.org/api/records/20446276/media-files",
+     "parent": "https://zenodo.org/api/records/20446275",
+     "parent_doi": "https://doi.org/10.5281/zenodo.20446275",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20446275",
+     "parent_html": "https://zenodo.org/records/20446275",
+     "preview_html": "https://zenodo.org/records/20446276?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/20446276/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/20446276/request-deletion",
+     "requests": "https://zenodo.org/api/records/20446276/requests",
+     "reserve_doi": "https://zenodo.org/api/records/20446276/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/20446276",
+     "self_doi": "https://doi.org/10.5281/zenodo.20446276",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20446276",
+     "self_html": "https://zenodo.org/records/20446276",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:20446276/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:20446276/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:20446276:EMMA_poster_EuroBioC2026.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:20446276:EMMA_poster_EuroBioC2026.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:20446276:EMMA_poster_EuroBioC2026.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:20446276:EMMA_poster_EuroBioC2026.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:20446276:EMMA_poster_EuroBioC2026.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:20446276:EMMA_poster_EuroBioC2026.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/20446276/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "University Medical Center of the Johannes Gutenberg University Mainz",
+       "name": "Abassi, Najla",
+       "orcid": "0000-0001-8357-0938"
+      },
+      {
+       "affiliation": null,
+       "name": "Nedwed, Annekathrin",
+       "orcid": "0000-0002-2475-4945"
+      },
+      {
+       "affiliation": null,
+       "name": "Marini, Federico",
+       "orcid": "0000-0003-3252-7758"
+      }
+     ],
+     "custom": {
+      "code:codeRepository": "https://github.com/imbeimainz/EMMA/tree/devel",
+      "code:programmingLanguage": [
+       {
+        "id": "r",
+        "title": {
+         "en": "R"
+        }
+       }
+      ]
+     },
+     "description": "<p><span>Presented at the European Bioconductor Conference (EuroBioC2026), Turku, Finland, June 2026</span></p>",
+     "doi": "10.5281/zenodo.20446276",
+     "keywords": [
+      "Bioconductor",
+      "Bioinformatics",
+      "EuroBioC2026",
+      "Reproducibility",
+      "Functional Enrichment Analysis",
+      "Pathway Analysis"
+     ],
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "meeting": {
+      "acronym": "EuroBioC2026",
+      "dates": "03-05 June 2026",
+      "place": "BioCity Turku, Turku, Finland",
+      "title": "European Bioconductor Conference 2025",
+      "url": "https://eurobioc2026.bioconductor.org/"
+     },
+     "publication_date": "2026-06-04",
+     "references": [
+      "Abassi N, Nedwed A, Marini F (2026). EMMA: Enrichment Methods Matter for achieving fully Reproducible Pathway Analysis"
+     ],
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "20446275"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Poster",
+      "type": "poster"
+     },
+     "title": "EMMA: Enrichment Methods Matter for achieving fully Reproducible Pathway Analysis"
+    },
+    "modified": "2026-05-29T17:26:17.383726+00:00",
+    "owners": [
+     {
+      "id": "1415178"
+     }
+    ],
+    "recid": "20446276",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 54,
+     "unique_downloads": 50,
+     "unique_views": 74,
+     "version_downloads": 54,
+     "version_unique_downloads": 50,
+     "version_unique_views": 74,
+     "version_views": 80,
+     "views": 80
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "EMMA: Enrichment Methods Matter for achieving fully Reproducible Pathway Analysis",
+    "updated": "2026-05-29T17:26:17.383726+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.20426192",
+    "conceptrecid": "20426192",
+    "created": "2026-05-28T13:42:19.213209+00:00",
+    "doi": "10.5281/zenodo.20426193",
+    "doi_url": "https://doi.org/10.5281/zenodo.20426193",
+    "files": [
+     {
+      "checksum": "md5:b450686c5f60d4c7bcc08e1ae469cb17",
+      "id": "03bc9eda-5e39-4773-ac8b-a077ffe27474",
+      "key": "Ibrahimi.et.al_EuroBioC2026.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/20426193/files/Ibrahimi.et.al_EuroBioC2026.pdf/content"
+      },
+      "size": 86152
+     }
+    ],
+    "id": 20426193,
+    "links": {
+     "access": "https://zenodo.org/api/records/20426193/access",
+     "access_grants": "https://zenodo.org/api/records/20426193/access/grants",
+     "access_links": "https://zenodo.org/api/records/20426193/access/links",
+     "access_request": "https://zenodo.org/api/records/20426193/access/request",
+     "access_users": "https://zenodo.org/api/records/20426193/access/users",
+     "communities": "https://zenodo.org/api/records/20426193/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/20426193/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.20426193",
+     "draft": "https://zenodo.org/api/records/20426193/draft",
+     "file_modification": "https://zenodo.org/api/records/20426193/file-modification",
+     "files": "https://zenodo.org/api/records/20426193/files",
+     "latest": "https://zenodo.org/api/records/20426193/versions/latest",
+     "latest_html": "https://zenodo.org/records/20426193/latest",
+     "media_files": "https://zenodo.org/api/records/20426193/media-files",
+     "parent": "https://zenodo.org/api/records/20426192",
+     "parent_doi": "https://doi.org/10.5281/zenodo.20426192",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20426192",
+     "parent_html": "https://zenodo.org/records/20426192",
+     "preview_html": "https://zenodo.org/records/20426193?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/20426193/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/20426193/request-deletion",
+     "requests": "https://zenodo.org/api/records/20426193/requests",
+     "reserve_doi": "https://zenodo.org/api/records/20426193/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/20426193",
+     "self_doi": "https://doi.org/10.5281/zenodo.20426193",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20426193",
+     "self_html": "https://zenodo.org/records/20426193",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:20426193/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:20426193/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:20426193:Ibrahimi.et.al_EuroBioC2026.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:20426193:Ibrahimi.et.al_EuroBioC2026.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:20426193:Ibrahimi.et.al_EuroBioC2026.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:20426193:Ibrahimi.et.al_EuroBioC2026.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:20426193:Ibrahimi.et.al_EuroBioC2026.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:20426193:Ibrahimi.et.al_EuroBioC2026.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/20426193/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "Department of Biology, University of Tirana",
+       "name": "Ibrahimi, Eliana",
+       "orcid": "0000-0003-0956-215X"
+      },
+      {
+       "affiliation": "Department of Clinical Epidemiology and Biostatistics, Mahidol University",
+       "name": "Yaqoob, Muhammad"
+      },
+      {
+       "affiliation": "Department of Computer Science, University of Tirana",
+       "name": "Menkshi, Anna"
+      },
+      {
+       "affiliation": "Department of Computer Science, University of Tirana",
+       "name": "Murrani, Fatjona"
+      },
+      {
+       "affiliation": "Quadram Institute",
+       "name": "Ponsero, Alise"
+      }
+     ],
+     "dates": [
+      {
+       "description": "EuroBioC2026",
+       "type": "accepted"
+      }
+     ],
+     "description": "<p>While the gut microbiome is known to influence cardiovascular health via metabolic modulation, comprehensive pathway-level characterization using machine learning approaches remains limited.</p>\n<p>We used data from the Metacardis cohort (<a href=\"http://metacardis.net\">metacardis.net</a>), comprising 275 metabolically healthy controls (HC) and 372 patients with established Ischemic Heart Disease (IHD), to identify microbial pathways associated with cardiovascular pathology. Microbiome functional profiles were generated using shotgun metagenomic sequencing data processed via the MOCAT2 pipeline. High-quality reads were mapped to the Integrated Gene Catalog (IGC) of the human gut microbiome. Functional annotation was performed using the KEGG (Kyoto Encyclopedia of Genes and Genomes) database. Using metagenomic functional profiles, we systematically evaluated six machine learning algorithms&mdash;including Random Forest, Support Vector Machine, Linear Discriminant Analysis, Logistic Regression, XGBoost, and Artificial Neural Networks&mdash;to classify IHD cases against controls. We employed 5-fold cross-validation for hyperparameter tuning, with final performance reported on an independent validation test set. Additionally, SHAP (SHapley Additive exPlanations) analysis was applied to interpret model outputs and isolate key discriminative features.</p>\n<p>Our results indicate that ANN yielded the best classification performance (AUC=0.91), effectively differentiating IHD patients from healthy controls based on pathway abundance. SHAP analysis identified 15 pivotal pathways, with F-type ATPase, the ComD/ComE two-component regulatory system, and V-type ATPase emerging as the top predictors. These results support existing microbiome-IHD links while highlighting bacterial energetics and quorum sensing as previously underappreciated pathways that warrant further investigation.</p>\n<p>Keywords: Statistical learning, Ischemic heart disease, Gut microbiome, Pathway analysis.</p>\n<p>&nbsp;</p>",
+     "doi": "10.5281/zenodo.20426193",
+     "keywords": [
+      "statistical learning"
+     ],
+     "language": "eng",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "meeting": {
+      "acronym": "EuroBioC2026",
+      "dates": "3-5 June, 2026",
+      "place": "Turku, Finland",
+      "title": "European Bioconductor Conference 2026",
+      "url": "https://eurobioc2026.bioconductor.org/"
+     },
+     "publication_date": "2026-05-28",
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "20426192"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Poster",
+      "type": "poster"
+     },
+     "title": "Comparative Analysis of Statistical Learning Algorithms for Microbiome Pathway Detection in Ischemic Heart Disease"
+    },
+    "modified": "2026-05-28T13:42:19.495545+00:00",
+    "owners": [
+     {
+      "id": "290135"
+     }
+    ],
+    "recid": "20426193",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 214,
+     "unique_downloads": 186,
+     "unique_views": 148,
+     "version_downloads": 214,
+     "version_unique_downloads": 186,
+     "version_unique_views": 148,
+     "version_views": 173,
+     "views": 173
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "Comparative Analysis of Statistical Learning Algorithms for Microbiome Pathway Detection in Ischemic Heart Disease",
+    "updated": "2026-05-28T13:42:19.495545+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.20411835",
+    "conceptrecid": "20411835",
+    "created": "2026-05-27T12:42:19.948228+00:00",
+    "doi": "10.5281/zenodo.20411836",
+    "doi_url": "https://doi.org/10.5281/zenodo.20411836",
+    "files": [
+     {
+      "checksum": "md5:cc83f233d8138836efb6b8f8631b8679",
+      "id": "2383bc80-488d-448e-a439-86ceb8c8df30",
+      "key": "20260503_ariadne_poster.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/20411836/files/20260503_ariadne_poster.pdf/content"
+      },
+      "size": 3358387
+     }
+    ],
+    "id": 20411836,
+    "links": {
+     "access": "https://zenodo.org/api/records/20411836/access",
+     "access_grants": "https://zenodo.org/api/records/20411836/access/grants",
+     "access_links": "https://zenodo.org/api/records/20411836/access/links",
+     "access_request": "https://zenodo.org/api/records/20411836/access/request",
+     "access_users": "https://zenodo.org/api/records/20411836/access/users",
+     "communities": "https://zenodo.org/api/records/20411836/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/20411836/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.20411836",
+     "draft": "https://zenodo.org/api/records/20411836/draft",
+     "file_modification": "https://zenodo.org/api/records/20411836/file-modification",
+     "files": "https://zenodo.org/api/records/20411836/files",
+     "latest": "https://zenodo.org/api/records/20411836/versions/latest",
+     "latest_html": "https://zenodo.org/records/20411836/latest",
+     "media_files": "https://zenodo.org/api/records/20411836/media-files",
+     "parent": "https://zenodo.org/api/records/20411835",
+     "parent_doi": "https://doi.org/10.5281/zenodo.20411835",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20411835",
+     "parent_html": "https://zenodo.org/records/20411835",
+     "preview_html": "https://zenodo.org/records/20411836?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/20411836/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/20411836/request-deletion",
+     "requests": "https://zenodo.org/api/records/20411836/requests",
+     "reserve_doi": "https://zenodo.org/api/records/20411836/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/20411836",
+     "self_doi": "https://doi.org/10.5281/zenodo.20411836",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20411836",
+     "self_html": "https://zenodo.org/records/20411836",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:20411836/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:20411836/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:20411836:20260503_ariadne_poster.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:20411836:20260503_ariadne_poster.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:20411836:20260503_ariadne_poster.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:20411836:20260503_ariadne_poster.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:20411836:20260503_ariadne_poster.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:20411836:20260503_ariadne_poster.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/20411836/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": null,
+       "name": "Benedetti, Giulio",
+       "orcid": "0000-0002-8732-7692"
+      },
+      {
+       "affiliation": "Amsterdam University Medical Centers",
+       "name": "Bastiaanssen, Thomaz",
+       "orcid": "0000-0001-6891-734X"
+      },
+      {
+       "affiliation": "University of Turku",
+       "name": "Borman, Tuomas",
+       "orcid": "0000-0002-8563-8884"
+      },
+      {
+       "affiliation": "University of Turku",
+       "name": "Lahti, Leo",
+       "orcid": "0000-0001-5537-637X"
+      }
+     ],
+     "custom": {
+      "code:codeRepository": "https://github.com/Minotau-R/ariadne",
+      "code:programmingLanguage": [
+       {
+        "id": "r",
+        "title": {
+         "en": "R"
+        }
+       },
+       {
+        "id": "sparql",
+        "title": {
+         "en": "SPARQL"
+        }
+       }
+      ]
+     },
+     "description": "<p>With the continuous advancement of high-throughput techniques in the biological sciences, large multi-modal datasets are becoming increasingly prevalent. In tandem, the research community has developed extensive and interconnected knowledge databases capturing known relations within and across data modalities. Leveraging this knowledge in the analysis can improve robustness and interpretation of results. However, such relational information between data modalities remains unused unless it is organised into a searchable format and made publicly accessible through online databases, thereby transforming untidy data into new usable knowledge. Although this knowledge is widely available across numerous public databases, it is often difficult to access and even more challenging to integrate into a typical 'omic data analysis workflow. In this poster tutorial, we will discuss strategies to incorporate information from large databases such as KEGG, UniProt and ENZYME (ec). Using an example gut microbiome study with both metagenomic and metabolomic measurements, we demonstrate how ariadne, an R package we developed, can be used to conveniently retrieve, wrangle and integrate prior knowledge with your datasets. We further demonstrate how this strategy can be used to leverage domain expertise, in this case microbial ecology, to ask more precise questions of your data. The aim of this poster tutorial is to provide a simple and way to integrate biological knowledge into new and existing analytical routines.</p>\n\n\n<div>\n<p>Presented at the European Bioconductor Conference (EuroBioC2026), Turku, June 2026.</p>\n</div>",
+     "doi": "10.5281/zenodo.20411836",
+     "keywords": [
+      "relational information",
+      "knowledge retrieval",
+      "database",
+      "SPARQL",
+      "graph theory"
+     ],
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "meeting": {
+      "acronym": "EuroBioC2026",
+      "dates": "3–5 June 2026",
+      "place": "University of Turku, Turku, Finland",
+      "title": "European Bioconductor Conference 2026",
+      "url": "https://eurobioc2026.bioconductor.org/"
+     },
+     "publication_date": "2026-05-27",
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "20411835"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Poster",
+      "type": "poster"
+     },
+     "title": "ariadne: enriching your 'omics analyses with prior knowledge from public databases",
+     "version": "v1"
+    },
+    "modified": "2026-05-27T12:42:20.488210+00:00",
+    "owners": [
+     {
+      "id": "1322528"
+     }
+    ],
+    "recid": "20411836",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 135,
+     "unique_downloads": 125,
+     "unique_views": 130,
+     "version_downloads": 135,
+     "version_unique_downloads": 125,
+     "version_unique_views": 130,
+     "version_views": 136,
+     "views": 136
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "ariadne: enriching your 'omics analyses with prior knowledge from public databases",
+    "updated": "2026-05-27T12:42:20.488210+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.20260926",
+    "conceptrecid": "20260926",
+    "created": "2026-05-18T11:08:31.107045+00:00",
+    "doi": "10.5281/zenodo.20260927",
+    "doi_url": "https://doi.org/10.5281/zenodo.20260927",
+    "files": [
+     {
+      "checksum": "md5:188894639b6940cf214b623d3b6b10ce",
+      "id": "4fe93a7f-dd28-44bf-88cd-d4163d654d8d",
+      "key": "EuroBioC_poster.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/20260927/files/EuroBioC_poster.pdf/content"
+      },
+      "size": 7515602
+     }
+    ],
+    "id": 20260927,
+    "links": {
+     "access": "https://zenodo.org/api/records/20260927/access",
+     "access_grants": "https://zenodo.org/api/records/20260927/access/grants",
+     "access_links": "https://zenodo.org/api/records/20260927/access/links",
+     "access_request": "https://zenodo.org/api/records/20260927/access/request",
+     "access_users": "https://zenodo.org/api/records/20260927/access/users",
+     "communities": "https://zenodo.org/api/records/20260927/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/20260927/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.20260927",
+     "draft": "https://zenodo.org/api/records/20260927/draft",
+     "file_modification": "https://zenodo.org/api/records/20260927/file-modification",
+     "files": "https://zenodo.org/api/records/20260927/files",
+     "latest": "https://zenodo.org/api/records/20260927/versions/latest",
+     "latest_html": "https://zenodo.org/records/20260927/latest",
+     "media_files": "https://zenodo.org/api/records/20260927/media-files",
+     "parent": "https://zenodo.org/api/records/20260926",
+     "parent_doi": "https://doi.org/10.5281/zenodo.20260926",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20260926",
+     "parent_html": "https://zenodo.org/records/20260926",
+     "preview_html": "https://zenodo.org/records/20260927?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/20260927/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/20260927/request-deletion",
+     "requests": "https://zenodo.org/api/records/20260927/requests",
+     "reserve_doi": "https://zenodo.org/api/records/20260927/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/20260927",
+     "self_doi": "https://doi.org/10.5281/zenodo.20260927",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20260927",
+     "self_html": "https://zenodo.org/records/20260927",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:20260927/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:20260927/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:20260927:EuroBioC_poster.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:20260927:EuroBioC_poster.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:20260927:EuroBioC_poster.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:20260927:EuroBioC_poster.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:20260927:EuroBioC_poster.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:20260927:EuroBioC_poster.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/20260927/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "RPTU",
+       "name": "Schwarzer, Johanna",
+       "orcid": "0000-0002-8973-7628"
+      },
+      {
+       "affiliation": null,
+       "name": "Bartholomäus, Alexander"
+      },
+      {
+       "affiliation": null,
+       "name": "Logemann, Ella Lu"
+      },
+      {
+       "affiliation": null,
+       "name": "Mittmann-Goesele, Julian"
+      },
+      {
+       "affiliation": null,
+       "name": "Thomsen, Simon"
+      },
+      {
+       "affiliation": null,
+       "name": "Megonigal, J. Patrick"
+      },
+      {
+       "affiliation": null,
+       "name": "Rich, Roy"
+      },
+      {
+       "affiliation": null,
+       "name": "Genevieve, Noyce"
+      },
+      {
+       "affiliation": null,
+       "name": "Liebner, Susanna"
+      },
+      {
+       "affiliation": null,
+       "name": "Mueller, Peter"
+      }
+     ],
+     "description": "<p><span>Presented at the European Bioconductor Conference (EuroBioC2026), Turku, June 2026</span></p>",
+     "doi": "10.5281/zenodo.20260927",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "meeting": {
+      "acronym": "EuroBioC2026",
+      "dates": "3–5 June 2026",
+      "place": "BioCity Turku, Turku, Finland",
+      "title": "European Bioconductor Conference 2026",
+      "url": "https://eurobioc2026.bioconductor.org/"
+     },
+     "publication_date": "2026-05-17",
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "20260926"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Poster",
+      "type": "poster"
+     },
+     "title": "No predictability of microbial community responses to warming across marsh ecosystems"
+    },
+    "modified": "2026-05-18T11:08:31.384755+00:00",
+    "owners": [
+     {
+      "id": "264072"
+     }
+    ],
+    "recid": "20260927",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 57,
+     "unique_downloads": 55,
+     "unique_views": 158,
+     "version_downloads": 57,
+     "version_unique_downloads": 55,
+     "version_unique_views": 158,
+     "version_views": 158,
+     "views": 158
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "No predictability of microbial community responses to warming across marsh ecosystems",
+    "updated": "2026-05-18T11:08:31.384755+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.18307342",
+    "conceptrecid": "18307342",
+    "created": "2026-01-20T20:07:01.515293+00:00",
+    "doi": "10.5281/zenodo.18307343",
+    "doi_url": "https://doi.org/10.5281/zenodo.18307343",
+    "files": [
+     {
+      "checksum": "md5:713d191269edf916c2dca830009bb47e",
+      "id": "806c8d78-4d7b-43dd-ad63-9c738a548f53",
+      "key": "Pascal.Belleau.bioc2025.FINAL.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/18307343/files/Pascal.Belleau.bioc2025.FINAL.pdf/content"
+      },
+      "size": 1667857
+     }
+    ],
+    "id": 18307343,
+    "links": {
+     "access": "https://zenodo.org/api/records/18307343/access",
+     "access_grants": "https://zenodo.org/api/records/18307343/access/grants",
+     "access_links": "https://zenodo.org/api/records/18307343/access/links",
+     "access_request": "https://zenodo.org/api/records/18307343/access/request",
+     "access_users": "https://zenodo.org/api/records/18307343/access/users",
+     "communities": "https://zenodo.org/api/records/18307343/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/18307343/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.18307343",
+     "draft": "https://zenodo.org/api/records/18307343/draft",
+     "file_modification": "https://zenodo.org/api/records/18307343/file-modification",
+     "files": "https://zenodo.org/api/records/18307343/files",
+     "latest": "https://zenodo.org/api/records/18307343/versions/latest",
+     "latest_html": "https://zenodo.org/records/18307343/latest",
+     "media_files": "https://zenodo.org/api/records/18307343/media-files",
+     "parent": "https://zenodo.org/api/records/18307342",
+     "parent_doi": "https://doi.org/10.5281/zenodo.18307342",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.18307342",
+     "parent_html": "https://zenodo.org/records/18307342",
+     "preview_html": "https://zenodo.org/records/18307343?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/18307343/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/18307343/request-deletion",
+     "requests": "https://zenodo.org/api/records/18307343/requests",
+     "reserve_doi": "https://zenodo.org/api/records/18307343/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/18307343",
+     "self_doi": "https://doi.org/10.5281/zenodo.18307343",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.18307343",
+     "self_html": "https://zenodo.org/records/18307343",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:18307343/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:18307343/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:18307343:Pascal.Belleau.bioc2025.FINAL.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:18307343:Pascal.Belleau.bioc2025.FINAL.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:18307343:Pascal.Belleau.bioc2025.FINAL.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:18307343:Pascal.Belleau.bioc2025.FINAL.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:18307343:Pascal.Belleau.bioc2025.FINAL.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:18307343:Pascal.Belleau.bioc2025.FINAL.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/18307343/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "Cold Spring Harbor Laboratory",
+       "name": "Belleau, Pascal",
+       "orcid": "0000-0002-0802-1071"
+      },
+      {
+       "affiliation": "Cold Spring Harbor Laboratory",
+       "name": "Li, Xintong"
+      },
+      {
+       "affiliation": "Cold Spring Harbor Laboratory",
+       "name": "Deschênes, Astrid",
+       "orcid": "0000-0001-7846-6749"
+      },
+      {
+       "affiliation": "Cold Spring Harbor Laboratory",
+       "name": "Marrah, Laine"
+      },
+      {
+       "affiliation": "Cold Spring Harbor Laboratory",
+       "name": "Tuveson, David A",
+       "orcid": "0000-0002-8017-2712"
+      },
+      {
+       "affiliation": "Cold Spring Harbor Laboratory",
+       "name": "Krasnitz, Alex"
+      }
+     ],
+     "custom": {
+      "code:codeRepository": "https://bioconductor.org/packages/RAIDS/",
+      "code:developmentStatus": {
+       "id": "active",
+       "title": {
+        "en": "Active"
+       }
+      },
+      "code:programmingLanguage": [
+       {
+        "id": "r",
+        "title": {
+         "en": "R"
+        }
+       }
+      ]
+     },
+     "description": "<p dir=\"ltr\">In order to enable a major boost in the availability of human molecular data for genetic ancestry-informed research, we have recently developed an R language package <strong>RAIDS</strong> (Robust Ancestry Inference using Data Synthesis). Initial Bioconductor release of <strong>RAIDS</strong> in the fall of 2023 provided functionalities for inference of global genetic ancestry, on a continental level of resolution, from sequence data whose use for this purpose is challenging. These included data originating in RNA-seq, small panels targeting a few hundred genes, and whole-genome or whole-exome sequences of DNA with severe somatic alterations caused by cancer. A key distinguishing feature of <strong>RAIDS</strong> is its ability, specifically for given sequence data from a given human nucleic acid donor, to tune the inference parameters for optimal performance and to assess the accuracy of inference at the optimum. Underlying this ability is a novel technique for synthesis of read data with any given coverage and read quality, with known, \"ground-truth\", genotypes throughout the donor's genome.</p>\n<p dir=\"ltr\">As a result of subsequent development, <strong>RAIDS</strong> has undergone a major upgrade and now supports inference of genetic ancestry from read data originating in ATAC-seq, single-cell RNA-seq, ChIP-seq, and bisulfite conversion assays. Furthermore, RAIDS now enables inference of ancestral admixtures, for a more in-depth characterization of the donor's ancestral background. The expanded and refined RAIDS providing these functionalities will be submitted to Bioconductor for its next release. In addition, <strong>RAIDS</strong> can now be invoked on the Galaxy platform and will, in the near future, be available from the Galaxy Tool Shed.</p>",
+     "doi": "10.5281/zenodo.18307343",
+     "grants": [
+      {
+       "code": "1U01CA289357-01",
+       "funder": {
+        "name": "National Cancer Institute"
+       },
+       "internal_id": "040gcmg81::1U01CA289357-01",
+       "title": "Computational tools for accurate inference of genetic ancestry from cancer-derived molecular data",
+       "url": "https://reporter.nih.gov/search/906aN7GOnUuFghtMUONWNg/project-details/10866804"
+      }
+     ],
+     "keywords": [
+      "genetic ancestry",
+      "ancestry inference",
+      "Bioconductor package",
+      "RAIDS software",
+      "ancestry admixtures"
+     ],
+     "language": "eng",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "meeting": {
+      "acronym": "GBCC2025",
+      "dates": "23-26 June 2025",
+      "place": "Cold Spring Harbor Laboratory",
+      "session": "2B",
+      "title": "Galaxy and Bioconductor Community Conference 2025",
+      "url": "https://gbcc2025.bioconductor.org"
+     },
+     "publication_date": "2026-01-20",
+     "related_identifiers": [
+      {
+       "identifier": "10.18129/B9.bioc.RAIDS",
+       "relation": "describes",
+       "resource_type": "software",
+       "scheme": "doi"
+      }
+     ],
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "18307342"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Presentation",
+      "type": "presentation"
+     },
+     "title": "Robust ancestry inference from challenging human molecular data with RAIDS"
+    },
+    "modified": "2026-01-20T20:07:01.906227+00:00",
+    "owners": [
+     {
+      "id": "1188310"
+     }
+    ],
+    "recid": "18307343",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 308,
+     "unique_downloads": 281,
+     "unique_views": 162,
+     "version_downloads": 308,
+     "version_unique_downloads": 281,
+     "version_unique_views": 162,
+     "version_views": 170,
+     "views": 170
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "Robust ancestry inference from challenging human molecular data with RAIDS",
+    "updated": "2026-01-20T20:07:01.906227+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.17943918",
+    "conceptrecid": "17943918",
+    "created": "2025-12-15T19:49:54.054054+00:00",
+    "doi": "10.5281/zenodo.17943919",
+    "doi_url": "https://doi.org/10.5281/zenodo.17943919",
+    "files": [
+     {
+      "checksum": "md5:9ddbada5ecaf7ce9dda71b69649c57a4",
+      "id": "cc55d1d5-57d5-4097-8e99-30b85b30c1d1",
+      "key": "2025-09-12 ISHG Conference Poster.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/17943919/files/2025-09-12%20ISHG%20Conference%20Poster.pdf/content"
+      },
+      "size": 1780740
+     }
+    ],
+    "id": 17943919,
+    "links": {
+     "access": "https://zenodo.org/api/records/17943919/access",
+     "access_grants": "https://zenodo.org/api/records/17943919/access/grants",
+     "access_links": "https://zenodo.org/api/records/17943919/access/links",
+     "access_request": "https://zenodo.org/api/records/17943919/access/request",
+     "access_users": "https://zenodo.org/api/records/17943919/access/users",
+     "communities": "https://zenodo.org/api/records/17943919/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/17943919/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.17943919",
+     "draft": "https://zenodo.org/api/records/17943919/draft",
+     "file_modification": "https://zenodo.org/api/records/17943919/file-modification",
+     "files": "https://zenodo.org/api/records/17943919/files",
+     "latest": "https://zenodo.org/api/records/17943919/versions/latest",
+     "latest_html": "https://zenodo.org/records/17943919/latest",
+     "media_files": "https://zenodo.org/api/records/17943919/media-files",
+     "parent": "https://zenodo.org/api/records/17943918",
+     "parent_doi": "https://doi.org/10.5281/zenodo.17943918",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17943918",
+     "parent_html": "https://zenodo.org/records/17943918",
+     "preview_html": "https://zenodo.org/records/17943919?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/17943919/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/17943919/request-deletion",
+     "requests": "https://zenodo.org/api/records/17943919/requests",
+     "reserve_doi": "https://zenodo.org/api/records/17943919/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/17943919",
+     "self_doi": "https://doi.org/10.5281/zenodo.17943919",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17943919",
+     "self_html": "https://zenodo.org/records/17943919",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:17943919/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:17943919/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:17943919:2025-09-12%20ISHG%20Conference%20Poster.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:17943919:2025-09-12%20ISHG%20Conference%20Poster.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:17943919:2025-09-12%20ISHG%20Conference%20Poster.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:17943919:2025-09-12%20ISHG%20Conference%20Poster.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:17943919:2025-09-12%20ISHG%20Conference%20Poster.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:17943919:2025-09-12%20ISHG%20Conference%20Poster.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/17943919/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "contributors": [
+      {
+       "affiliation": "Bioconductor",
+       "name": "Doyle, Maria",
+       "orcid": "0000-0003-4847-8436",
+       "type": "ProjectMember"
+      },
+      {
+       "affiliation": "European Bioinformatics Institute",
+       "name": "Farrell, Gavin",
+       "orcid": "0000-0001-5166-8551",
+       "type": "ProjectMember"
+      },
+      {
+       "affiliation": "University of Limerick",
+       "name": "Culhane, Aedin",
+       "orcid": "0000-0002-1395-9734",
+       "type": "ProjectMember"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "Bioconductor",
+       "name": "Doyle, Maria",
+       "orcid": "0000-0003-4847-8436"
+      }
+     ],
+     "description": "<p>Presented at the Irish Society of Human Genetics Conference (ISHG 2025), Maynooth, September 2025, and at the Virtual Institute of Bioinformatics and Evolution Conference (VIBE 2025), Dublin, December 2025.</p>\n<p>This poster highlights opportunities for Irish researchers to engage with ELIXIR Ireland and the global Bioconductor project.</p>",
+     "doi": "10.5281/zenodo.17943919",
+     "keywords": [
+      "ELIXIR",
+      "Bioconductor",
+      "genomics",
+      "bioinformatics"
+     ],
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "publication_date": "2025-12-15",
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "17943918"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Poster",
+      "type": "poster"
+     },
+     "title": "ELIXIR Ireland and Bioconductor: Opportunities for Irish Genomics Research"
+    },
+    "modified": "2025-12-15T19:49:54.337263+00:00",
+    "owners": [
+     {
+      "id": "48797"
+     }
+    ],
+    "recid": "17943919",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 102,
+     "unique_downloads": 98,
+     "unique_views": 132,
+     "version_downloads": 102,
+     "version_unique_downloads": 98,
+     "version_unique_views": 132,
+     "version_views": 134,
+     "views": 134
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "ELIXIR Ireland and Bioconductor: Opportunities for Irish Genomics Research",
+    "updated": "2025-12-15T19:49:54.337263+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.17293884",
+    "conceptrecid": "17293884",
+    "created": "2025-10-08T12:57:49.946622+00:00",
+    "doi": "10.5281/zenodo.17293885",
+    "doi_url": "https://doi.org/10.5281/zenodo.17293885",
+    "files": [
+     {
+      "checksum": "md5:25918c9b99b1d59a8ac0d6fd10d920a1",
+      "id": "eef17998-cc66-4e5e-b264-9211a19d856f",
+      "key": "2025-09-18-EuroBioC (10 min).pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/17293885/files/2025-09-18-EuroBioC%20(10%20min).pdf/content"
+      },
+      "size": 10962615
+     }
+    ],
+    "id": 17293885,
+    "links": {
+     "access": "https://zenodo.org/api/records/17293885/access",
+     "access_grants": "https://zenodo.org/api/records/17293885/access/grants",
+     "access_links": "https://zenodo.org/api/records/17293885/access/links",
+     "access_request": "https://zenodo.org/api/records/17293885/access/request",
+     "access_users": "https://zenodo.org/api/records/17293885/access/users",
+     "communities": "https://zenodo.org/api/records/17293885/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/17293885/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.17293885",
+     "draft": "https://zenodo.org/api/records/17293885/draft",
+     "file_modification": "https://zenodo.org/api/records/17293885/file-modification",
+     "files": "https://zenodo.org/api/records/17293885/files",
+     "latest": "https://zenodo.org/api/records/17293885/versions/latest",
+     "latest_html": "https://zenodo.org/records/17293885/latest",
+     "media_files": "https://zenodo.org/api/records/17293885/media-files",
+     "parent": "https://zenodo.org/api/records/17293884",
+     "parent_doi": "https://doi.org/10.5281/zenodo.17293884",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17293884",
+     "parent_html": "https://zenodo.org/records/17293884",
+     "preview_html": "https://zenodo.org/records/17293885?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/17293885/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/17293885/request-deletion",
+     "requests": "https://zenodo.org/api/records/17293885/requests",
+     "reserve_doi": "https://zenodo.org/api/records/17293885/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/17293885",
+     "self_doi": "https://doi.org/10.5281/zenodo.17293885",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17293885",
+     "self_html": "https://zenodo.org/records/17293885",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:17293885/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:17293885/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:17293885:2025-09-18-EuroBioC%20(10%20min).pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:17293885:2025-09-18-EuroBioC%20(10%20min).pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:17293885:2025-09-18-EuroBioC%20(10%20min).pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:17293885:2025-09-18-EuroBioC%20(10%20min).pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:17293885:2025-09-18-EuroBioC%20(10%20min).pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:17293885:2025-09-18-EuroBioC%20(10%20min).pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/17293885/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "European Molecular Biology Laboratory",
+       "name": "Marconato, Luca",
+       "orcid": "0000-0003-3198-1326"
+      },
+      {
+       "affiliation": "Helmholtz Center Munich",
+       "name": "Palla, Giovanni",
+       "orcid": "0000-0002-8004-4462"
+      },
+      {
+       "affiliation": "European Molecular Biology Laboratory",
+       "name": "Vierdag, Wouter-Michiel",
+       "orcid": "0000-0003-1666-5421"
+      },
+      {
+       "affiliation": "Helmholtz Munich",
+       "name": "Treis, Tim",
+       "orcid": "0000-0002-9686-4799"
+      },
+      {
+       "affiliation": null,
+       "name": "Stockhaus, Sonja",
+       "orcid": "0009-0005-7712-8154"
+      },
+      {
+       "affiliation": null,
+       "name": "Yamauchi, Kevin",
+       "orcid": "0000-0002-7818-1388"
+      },
+      {
+       "affiliation": null,
+       "name": "Crowell, Helena",
+       "orcid": "0000-0002-4801-1767"
+      },
+      {
+       "affiliation": "Max-Delbrück-Centrum für Molekulare Medizin Kettenmann Lab Zelluläre Neurowissenschaften",
+       "name": "Manukyan, Artur",
+       "orcid": "0000-0002-0441-9517"
+      },
+      {
+       "affiliation": "Harvard Medical School",
+       "name": "Carey, Vincent",
+       "orcid": "0000-0003-4046-0063"
+      },
+      {
+       "affiliation": null,
+       "name": "Deconinck, Louise",
+       "orcid": "0000-0001-8100-6823"
+      },
+      {
+       "affiliation": "Center Hospitalier Universitaire Vaudois",
+       "name": "Dong, Yixing",
+       "orcid": "0009-0003-5115-5686"
+      },
+      {
+       "affiliation": null,
+       "name": "Righelli, Dario",
+       "orcid": "0000-0003-1504-3583"
+      },
+      {
+       "affiliation": null,
+       "name": "Saka, Sinem",
+       "orcid": "0000-0002-5017-379X"
+      },
+      {
+       "affiliation": null,
+       "name": "Moore, Josh",
+       "orcid": "0000-0003-4028-811X"
+      },
+      {
+       "affiliation": null,
+       "name": "Theis, Fabian",
+       "orcid": "0000-0002-2419-1943"
+      },
+      {
+       "affiliation": "Heidelberg University",
+       "name": "Stegle, Oliver",
+       "orcid": "0000-0002-8818-7193"
+      }
+     ],
+     "dates": [
+      {
+       "description": "Presentation",
+       "type": "available"
+      }
+     ],
+     "description": "<p>The rapid growth and increasing diversity of spatial profiling technologies, combined with the demand for accelerated innovation cycles, have created a fragmented landscape characterized by incompatible file formats and isolated analysis methods. This fragmentation significantly hinders scientific reproducibility. To address these challenges, scverse, in collaboration with napari and researchers from the Open Microscopy Environment (OME), developed the SpatialData framework. This framework provides a language-agnostic, standardized storage format derived from the OME-Zarr format and OME-NGFF specification, specifically designed to maximize interoperability for spatial omics. Additionally, the SpatialData framework includes a suite of Python libraries tailored for high-performance processing and flexible visualization of spatial omics data. SpatialData aims to ease interoperability of analysis and visualization tools via its standardized storage format. In this talk, I will share recent developments of the SpatialData framework, emphasizing efforts aimed at extending interoperability beyond Python. I will present preliminary results from ongoing collaborations with the Bioconductor, and bioimaging (napari, OME) communities, highlighting key challenges, implemented solutions, and our vision for fully interoperable, cross-language analyses of spatial omics data. These efforts aim to leverage the unique strengths of each programming language and their respective analysis communities. Furthermore, I will stress the critical importance of adopting open, reusable standards to mitigate redundancy and fragmentation. Specifically, I will discuss ongoing efforts within the bioimaging community to develop a canonical parser for OME-NGFF and OME-Zarr formats in Python, which will significantly enhance interoperability and facilitate the development of sustainable, maintainable software solutions. Similar efforts within Bioconductor have the potential to significantly broaden accessibility, foster community collaboration, and unlock powerful, integrative spatial omics analyses across diverse programming environments.</p>",
+     "doi": "10.5281/zenodo.17293885",
+     "keywords": [
+      "spatialdata",
+      "spatialomics",
+      "scverse",
+      "interoperability",
+      "Bioconductor",
+      "EuroBioC2025",
+      "bioinformatics"
+     ],
+     "language": "eng",
+     "meeting": {
+      "acronym": "EuroBioC2025",
+      "dates": "17–19 September 2025",
+      "place": "Barcelona Biomedical Research Park (PRBB), Barcelona, Spain",
+      "title": "European Bioconductor Conference 2025",
+      "url": "https://eurobioc2025.bioconductor.org/"
+     },
+     "publication_date": "2025-10-08",
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "17293884"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Presentation",
+      "type": "presentation"
+     },
+     "title": "Advancing spatial biology analysis across programming languages"
+    },
+    "modified": "2025-10-08T12:57:50.814885+00:00",
+    "owners": [
+     {
+      "id": "1404607"
+     }
+    ],
+    "recid": "17293885",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 101,
+     "unique_downloads": 91,
+     "unique_views": 98,
+     "version_downloads": 101,
+     "version_unique_downloads": 91,
+     "version_unique_views": 98,
+     "version_views": 100,
+     "views": 100
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "Advancing spatial biology analysis across programming languages",
+    "updated": "2025-10-08T12:57:50.814885+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.17239081",
+    "conceptrecid": "17239081",
+    "created": "2025-10-01T23:04:20.515297+00:00",
+    "doi": "10.5281/zenodo.17239082",
+    "doi_url": "https://doi.org/10.5281/zenodo.17239082",
+    "files": [
+     {
+      "checksum": "md5:8574579c7aa77ea71ce155a43f104e60",
+      "id": "793cc8fa-898c-48c9-a5a4-d1befc811641",
+      "key": "EuroBioC2025_Liyang Fei.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/17239082/files/EuroBioC2025_Liyang%20Fei.pdf/content"
+      },
+      "size": 3399725
+     }
+    ],
+    "id": 17239082,
+    "links": {
+     "access": "https://zenodo.org/api/records/17239082/access",
+     "access_grants": "https://zenodo.org/api/records/17239082/access/grants",
+     "access_links": "https://zenodo.org/api/records/17239082/access/links",
+     "access_request": "https://zenodo.org/api/records/17239082/access/request",
+     "access_users": "https://zenodo.org/api/records/17239082/access/users",
+     "communities": "https://zenodo.org/api/records/17239082/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/17239082/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.17239082",
+     "draft": "https://zenodo.org/api/records/17239082/draft",
+     "file_modification": "https://zenodo.org/api/records/17239082/file-modification",
+     "files": "https://zenodo.org/api/records/17239082/files",
+     "latest": "https://zenodo.org/api/records/17239082/versions/latest",
+     "latest_html": "https://zenodo.org/records/17239082/latest",
+     "media_files": "https://zenodo.org/api/records/17239082/media-files",
+     "parent": "https://zenodo.org/api/records/17239081",
+     "parent_doi": "https://doi.org/10.5281/zenodo.17239081",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17239081",
+     "parent_html": "https://zenodo.org/records/17239081",
+     "preview_html": "https://zenodo.org/records/17239082?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/17239082/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/17239082/request-deletion",
+     "requests": "https://zenodo.org/api/records/17239082/requests",
+     "reserve_doi": "https://zenodo.org/api/records/17239082/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/17239082",
+     "self_doi": "https://doi.org/10.5281/zenodo.17239082",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17239082",
+     "self_html": "https://zenodo.org/records/17239082",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:17239082/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:17239082/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:17239082:EuroBioC2025_Liyang%20Fei.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:17239082:EuroBioC2025_Liyang%20Fei.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:17239082:EuroBioC2025_Liyang%20Fei.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:17239082:EuroBioC2025_Liyang%20Fei.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:17239082:EuroBioC2025_Liyang%20Fei.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:17239082:EuroBioC2025_Liyang%20Fei.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/17239082/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "Peter MacCallum Cancer Centre",
+       "name": "Fei, Liyang",
+       "orcid": "0000-0002-3293-2094"
+      },
+      {
+       "affiliation": "Peter MacCallum Cancer Centre",
+       "name": "Maksimovic, Jovana",
+       "orcid": "0000-0002-9458-3061"
+      },
+      {
+       "affiliation": "Peter MacCallum Cancer Centre",
+       "name": "Oshlack, Alicia",
+       "orcid": "0000-0001-9788-5690"
+      }
+     ],
+     "description": "<p><em>Presented at the European Bioconductor Conference (EuroBioC2025), Barcelona, September 2025.</em></p>\n<p>Tracking the clonal composition of pools of cells as they differentiate or evolve can reveal important features of development and clonal evolution in fields such as stem cell research and cancer. A variety of new single-cell lineage tracing technologies now allow us to track progeny cells back to their original progenitor cell using unique DNA barcodes that are passed from each original cell to its offspring. The barcode count for each sample indicates the number of progeny cells derived from the original cell. However, as the different clonal tracking technologies often require tailored pipelines for barcode count calling, subsequent interpretation of barcode count data is often conducted through bespoke analyses, typically relying on visualisations and heuristics. A generalized workflow for preprocessing and robust statistical analysis of barcode count data across protocols enables studies to achieve the most biologically meaningful and reproducible results by rigorously accounting for sample-to-sample variability.</p>\n<p>To address this, we introduce&nbsp;<em>barbieQ</em>, a Bioconductor R package designed for analysing barcode count data across groups of samples.&nbsp;<em>barbieQ</em>&nbsp;is built upon the widely used&nbsp;<em>SummarizedExperiment</em>&nbsp;data structure, making it interoperable with low-level sequence processing tools. It provides data-driven quality control and filtering, implements statistical analysis for testing between samples, and supports visualisations throughout the analysis. Two statistical tests included in&nbsp;<em>barbieQ</em>&nbsp;are 1) Differential barcode proportion that identifies barcodes with significantly changing proportions between groups of samples, and 2) Differential barcode occurrence that identifies barcodes more frequently seen in the samples of one condition compared to another.</p>\n<p><em>barbieQ</em>&nbsp;can handle complex experimental designs using regression models to test a factor of interest while accounting for other variables. Both tests maintain a type 1 error less than 5% under the null hypothesis using real-world and simulated data. Notably, in analysis of a real-world dataset of monkey blood stem cell differentiation,&nbsp;<em>barbieQ</em>&nbsp;effectively selected a larger set of informative barcodes and accurately identified novel NK<sup>CD56-CD16+</sup>&nbsp;cell-specific clones whilst avoiding less-specific barcodes, in contrast to the original analysis based on heuristic cutoffs and visualisations commonly used in the field. Overall,&nbsp;<em>barbieQ</em> is a powerful Bioconductor package with greater power to detect biologically meaningful changes leading to robust and reproducible analysis.</p>",
+     "doi": "10.5281/zenodo.17239082",
+     "keywords": [
+      "Bioconductor",
+      "EuroBioC2025",
+      "bioinformatics",
+      "clonal tracking",
+      "lineage tracing",
+      "compositional data"
+     ],
+     "language": "eng",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "meeting": {
+      "acronym": "EuroBioC2025",
+      "dates": "17–19 September 2025",
+      "place": "Barcelona Biomedical Research Park (PRBB), Barcelona, Spain",
+      "title": "European Bioconductor Conference 2025",
+      "url": "https://eurobioc2025.bioconductor.org/"
+     },
+     "publication_date": "2025-10-01",
+     "related_identifiers": [
+      {
+       "identifier": "10.1101/2025.09.11.675529v1",
+       "relation": "isDescribedBy",
+       "resource_type": "publication-preprint",
+       "scheme": "doi"
+      }
+     ],
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "17239081"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Presentation",
+      "type": "presentation"
+     },
+     "title": "barbieQ, a Bioconductor package designed for analysing barcode data from clonal tracking experiments"
+    },
+    "modified": "2025-10-01T23:04:21.009669+00:00",
+    "owners": [
+     {
+      "id": "1422958"
+     }
+    ],
+    "recid": "17239082",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 49,
+     "unique_downloads": 41,
+     "unique_views": 48,
+     "version_downloads": 49,
+     "version_unique_downloads": 41,
+     "version_unique_views": 48,
+     "version_views": 49,
+     "views": 49
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "barbieQ, a Bioconductor package designed for analysing barcode data from clonal tracking experiments",
+    "updated": "2025-10-01T23:04:21.009669+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.17226074",
+    "conceptrecid": "17226074",
+    "created": "2025-09-29T13:10:28.488405+00:00",
+    "doi": "10.5281/zenodo.17226075",
+    "doi_url": "https://doi.org/10.5281/zenodo.17226075",
+    "files": [
+     {
+      "checksum": "md5:b1a69da65b11584d07780863e6dd3563",
+      "id": "6fa05ff2-991f-4114-a446-207aa6bbcdef",
+      "key": "EuroBioC2025-juliamirpedrol.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/17226075/files/EuroBioC2025-juliamirpedrol.pdf/content"
+      },
+      "size": 1662370
+     }
+    ],
+    "id": 17226075,
+    "links": {
+     "access": "https://zenodo.org/api/records/17226075/access",
+     "access_grants": "https://zenodo.org/api/records/17226075/access/grants",
+     "access_links": "https://zenodo.org/api/records/17226075/access/links",
+     "access_request": "https://zenodo.org/api/records/17226075/access/request",
+     "access_users": "https://zenodo.org/api/records/17226075/access/users",
+     "communities": "https://zenodo.org/api/records/17226075/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/17226075/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.17226075",
+     "draft": "https://zenodo.org/api/records/17226075/draft",
+     "file_modification": "https://zenodo.org/api/records/17226075/file-modification",
+     "files": "https://zenodo.org/api/records/17226075/files",
+     "latest": "https://zenodo.org/api/records/17226075/versions/latest",
+     "latest_html": "https://zenodo.org/records/17226075/latest",
+     "media_files": "https://zenodo.org/api/records/17226075/media-files",
+     "parent": "https://zenodo.org/api/records/17226074",
+     "parent_doi": "https://doi.org/10.5281/zenodo.17226074",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17226074",
+     "parent_html": "https://zenodo.org/records/17226074",
+     "preview_html": "https://zenodo.org/records/17226075?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/17226075/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/17226075/request-deletion",
+     "requests": "https://zenodo.org/api/records/17226075/requests",
+     "reserve_doi": "https://zenodo.org/api/records/17226075/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/17226075",
+     "self_doi": "https://doi.org/10.5281/zenodo.17226075",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17226075",
+     "self_html": "https://zenodo.org/records/17226075",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:17226075/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:17226075/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:17226075:EuroBioC2025-juliamirpedrol.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:17226075:EuroBioC2025-juliamirpedrol.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:17226075:EuroBioC2025-juliamirpedrol.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:17226075:EuroBioC2025-juliamirpedrol.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:17226075:EuroBioC2025-juliamirpedrol.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:17226075:EuroBioC2025-juliamirpedrol.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/17226075/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "contributors": [
+      {
+       "affiliation": null,
+       "name": "Mir-Pedrol, Júlia",
+       "orcid": "0000-0001-6104-9260",
+       "type": "Producer"
+      },
+      {
+       "affiliation": "Centre for Genomic Regulation",
+       "name": "Espinosa-Carrasco, Jose",
+       "orcid": "0000-0002-1541-042X",
+       "type": "ProjectMember"
+      },
+      {
+       "affiliation": "Universitat Pompeu Fabra",
+       "name": "Castelo, Robert",
+       "orcid": "0000-0003-2229-4508",
+       "type": "ProjectMember"
+      },
+      {
+       "affiliation": "Agriaquaculture Nutritional Genomic Center",
+       "name": "notredame, cedric",
+       "orcid": "0000-0003-1461-0988",
+       "type": "Supervisor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": null,
+       "name": "Mir-Pedrol, Júlia",
+       "orcid": "0000-0001-6104-9260"
+      }
+     ],
+     "description": "<p><strong>Presented at the European Bioconductor Conference (EuroBioC2025), Barcelona, September 2025.</strong></p>",
+     "doi": "10.5281/zenodo.17226075",
+     "keywords": [
+      "eurobioc2020",
+      "bioconductor",
+      "nf-core",
+      "bioinformatics"
+     ],
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "meeting": {
+      "acronym": "EuroBioC2025",
+      "dates": "17–19 September 2025",
+      "place": "Barcelona Biomedical Research Park (PRBB), Barcelona, Spain",
+      "title": "European Bioconductor Conference 2025",
+      "url": "https://eurobioc2025.bioconductor.org/"
+     },
+     "publication_date": "2025-09-29",
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "17226074"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Poster",
+      "type": "poster"
+     },
+     "title": "Bridging Bioconductor and nf-core: toward portable, reproducible and scalable biological pipelines"
+    },
+    "modified": "2025-09-29T13:10:29.383174+00:00",
+    "owners": [
+     {
+      "id": "415250"
+     }
+    ],
+    "recid": "17226075",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 77,
+     "unique_downloads": 74,
+     "unique_views": 145,
+     "version_downloads": 77,
+     "version_unique_downloads": 74,
+     "version_unique_views": 145,
+     "version_views": 145,
+     "views": 145
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "Bridging Bioconductor and nf-core: toward portable, reproducible and scalable biological pipelines",
+    "updated": "2025-09-29T13:10:29.383174+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.17201089",
+    "conceptrecid": "17201089",
+    "created": "2025-09-25T15:23:28.021872+00:00",
+    "doi": "10.5281/zenodo.17201090",
+    "doi_url": "https://doi.org/10.5281/zenodo.17201090",
+    "files": [
+     {
+      "checksum": "md5:d1add541a0d0c80a391b43d293dbbe1f",
+      "id": "d9afb73d-5b91-4a8e-a8ba-ce277b50ae74",
+      "key": "KFH_Bioconductor_2025-09.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/17201090/files/KFH_Bioconductor_2025-09.pdf/content"
+      },
+      "size": 6174569
+     }
+    ],
+    "id": 17201090,
+    "links": {
+     "access": "https://zenodo.org/api/records/17201090/access",
+     "access_grants": "https://zenodo.org/api/records/17201090/access/grants",
+     "access_links": "https://zenodo.org/api/records/17201090/access/links",
+     "access_request": "https://zenodo.org/api/records/17201090/access/request",
+     "access_users": "https://zenodo.org/api/records/17201090/access/users",
+     "communities": "https://zenodo.org/api/records/17201090/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/17201090/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.17201090",
+     "draft": "https://zenodo.org/api/records/17201090/draft",
+     "file_modification": "https://zenodo.org/api/records/17201090/file-modification",
+     "files": "https://zenodo.org/api/records/17201090/files",
+     "latest": "https://zenodo.org/api/records/17201090/versions/latest",
+     "latest_html": "https://zenodo.org/records/17201090/latest",
+     "media_files": "https://zenodo.org/api/records/17201090/media-files",
+     "parent": "https://zenodo.org/api/records/17201089",
+     "parent_doi": "https://doi.org/10.5281/zenodo.17201089",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17201089",
+     "parent_html": "https://zenodo.org/records/17201089",
+     "preview_html": "https://zenodo.org/records/17201090?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/17201090/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/17201090/request-deletion",
+     "requests": "https://zenodo.org/api/records/17201090/requests",
+     "reserve_doi": "https://zenodo.org/api/records/17201090/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/17201090",
+     "self_doi": "https://doi.org/10.5281/zenodo.17201090",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17201090",
+     "self_html": "https://zenodo.org/records/17201090",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:17201090/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:17201090/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:17201090:KFH_Bioconductor_2025-09.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:17201090:KFH_Bioconductor_2025-09.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:17201090:KFH_Bioconductor_2025-09.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:17201090:KFH_Bioconductor_2025-09.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:17201090:KFH_Bioconductor_2025-09.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:17201090:KFH_Bioconductor_2025-09.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/17201090/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "ELIXIR",
+       "name": "Heil, Katharina F",
+       "orcid": "0000-0003-3341-3736"
+      }
+     ],
+     "description": "<p>ELIXIR is Europe&rsquo;s distributed infrastructure for life science data, connecting services, expertise, and national Nodes to support FAIR, data-driven research. With a strong focus on interoperability, data resources, tools, training, and compute across countries and domains, ELIXIR creates an ecosystem that enables researchers to address complex scientific challenges in a sustainable and collaborative way. A key part of ELIXIR&rsquo;s approach is fostering networks of collaboration between scientific domains, technical experts, and developers. Core to this are ELIXIR Communities. As part of the Communities, ELIXIR is engaging with individuals from outside ELIXIR as well as existing communities, aiming to co-develop standards, share training resources, and drive the adoption of best practices for data analysis and workflow reproducibility. Events such as BioHackathon Europe provide practical, hands-on opportunities for collaboration, innovation, and co-creation. In this talk, I will introduce the ELIXIR Communities portfolio and outline how a closer link with the Bioconductor community can lead to mutual benefit, e.g. related to resources and activities. This includes contributing to collaborative hackathon projects, tapping into training materials, interoperable data services, and joining initiatives focused on FAIR and open science practices. By strengthening links between ELIXIR and Bioconductor, we can accelerate the development of shared solutions, improve sustainability of open-source efforts, and create new opportunities for collaborative innovation.</p>",
+     "doi": "10.5281/zenodo.17201090",
+     "language": "eng",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "publication_date": "2025-09-25",
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "17201089"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Presentation",
+      "type": "presentation"
+     },
+     "title": "ELIXIR for the Bioconductor Community: Resources, Networks, and Opportunities"
+    },
+    "modified": "2025-09-25T15:23:28.374841+00:00",
+    "owners": [
+     {
+      "id": "447987"
+     }
+    ],
+    "recid": "17201090",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 81,
+     "unique_downloads": 76,
+     "unique_views": 177,
+     "version_downloads": 81,
+     "version_unique_downloads": 76,
+     "version_unique_views": 177,
+     "version_views": 177,
+     "views": 177
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "ELIXIR for the Bioconductor Community: Resources, Networks, and Opportunities",
+    "updated": "2025-09-25T15:23:28.374841+00:00"
+   },
+   {
+    "conceptrecid": "17200403",
+    "created": "2025-09-25T12:09:19.472357+00:00",
+    "doi": "10.1186/s13059-024-03231-9",
+    "doi_url": "https://doi.org/10.1186/s13059-024-03231-9",
+    "files": [
+     {
+      "checksum": "md5:0af823642a88c9165a6d94167d9e43f4",
+      "id": "c441549d-6dfa-40b9-b214-72c45af61948",
+      "key": "Poster_Eurobioc25.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/17200404/files/Poster_Eurobioc25.pdf/content"
+      },
+      "size": 571308
+     }
+    ],
+    "id": 17200404,
+    "links": {
+     "access": "https://zenodo.org/api/records/17200404/access",
+     "access_grants": "https://zenodo.org/api/records/17200404/access/grants",
+     "access_links": "https://zenodo.org/api/records/17200404/access/links",
+     "access_request": "https://zenodo.org/api/records/17200404/access/request",
+     "access_users": "https://zenodo.org/api/records/17200404/access/users",
+     "communities": "https://zenodo.org/api/records/17200404/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/17200404/communities-suggestions",
+     "doi": "https://doi.org/10.1186/s13059-024-03231-9",
+     "draft": "https://zenodo.org/api/records/17200404/draft",
+     "file_modification": "https://zenodo.org/api/records/17200404/file-modification",
+     "files": "https://zenodo.org/api/records/17200404/files",
+     "latest": "https://zenodo.org/api/records/17200404/versions/latest",
+     "latest_html": "https://zenodo.org/records/17200404/latest",
+     "media_files": "https://zenodo.org/api/records/17200404/media-files",
+     "parent": "https://zenodo.org/api/records/17200403",
+     "parent_html": "https://zenodo.org/records/17200403",
+     "preview_html": "https://zenodo.org/records/17200404?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/17200404/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/17200404/request-deletion",
+     "requests": "https://zenodo.org/api/records/17200404/requests",
+     "reserve_doi": "https://zenodo.org/api/records/17200404/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/17200404",
+     "self_doi": "https://doi.org/10.1186/s13059-024-03231-9",
+     "self_doi_html": "https://zenodo.org/doi/10.1186/s13059-024-03231-9",
+     "self_html": "https://zenodo.org/records/17200404",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:17200404/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:17200404/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:17200404:Poster_Eurobioc25.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:17200404:Poster_Eurobioc25.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:17200404:Poster_Eurobioc25.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:17200404:Poster_Eurobioc25.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:17200404:Poster_Eurobioc25.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:17200404:Poster_Eurobioc25.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/17200404/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "contributors": [
+      {
+       "affiliation": "Université de Bordeaux",
+       "name": "Thiebaut, Rodolphe",
+       "orcid": "0000-0002-5235-3962",
+       "type": "Researcher"
+      },
+      {
+       "affiliation": "Université de Bordeaux",
+       "name": "Hejblum, Boris",
+       "orcid": "0000-0003-0646-452X",
+       "type": "ContactPerson"
+      },
+      {
+       "affiliation": "RAND Corporation",
+       "name": "Agniel, Denis",
+       "orcid": "0000-0003-1483-2724",
+       "type": "Researcher"
+      },
+      {
+       "affiliation": "Université de Bordeaux",
+       "name": "Ba, Kalidou",
+       "type": "Researcher"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "Université de Bordeaux",
+       "name": "Laval, Quentin"
+      }
+     ],
+     "description": "<p><span>&nbsp;&ldquo;Presented at the European Bioconductor Conference (EuroBioC2025), Barcelona, September 2025.</span>\"</p>",
+     "doi": "10.1186/s13059-024-03231-9",
+     "keywords": [
+      "EuroBioC2025"
+     ],
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "meeting": {
+      "acronym": "EuroBioC2025",
+      "dates": "17–19 September 2025",
+      "place": "Barcelona Biomedical Research Park (PRBB), Barcelona, Spain",
+      "title": "European Bioconductor Conference 2025",
+      "url": "https://eurobioc2025.bioconductor.org/"
+     },
+     "publication_date": "2025-09-17",
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "17200403"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Poster",
+      "type": "poster"
+     },
+     "title": "Benchmark of statistical methods for differential expression analysis of bulk RNA-seq data using semi-synthetic data"
+    },
+    "modified": "2025-09-25T12:09:20.781427+00:00",
+    "owners": [
+     {
+      "id": "1408204"
+     }
+    ],
+    "recid": "17200404",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 48,
+     "unique_downloads": 43,
+     "unique_views": 37,
+     "version_downloads": 48,
+     "version_unique_downloads": 43,
+     "version_unique_views": 37,
+     "version_views": 37,
+     "views": 37
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "Benchmark of statistical methods for differential expression analysis of bulk RNA-seq data using semi-synthetic data",
+    "updated": "2025-09-25T12:09:20.781427+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.17198154",
+    "conceptrecid": "17198154",
+    "created": "2025-09-25T08:14:41.467490+00:00",
+    "doi": "10.5281/zenodo.17198155",
+    "doi_url": "https://doi.org/10.5281/zenodo.17198155",
+    "files": [
+     {
+      "checksum": "md5:47254505dd5dcfc41d65ea33e27384e7",
+      "id": "0bc29802-85bb-434e-9599-73ae21ace5af",
+      "key": "HiCaptuRe_LTomas_EuroBioC2025.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/17198155/files/HiCaptuRe_LTomas_EuroBioC2025.pdf/content"
+      },
+      "size": 5204159
+     }
+    ],
+    "id": 17198155,
+    "links": {
+     "access": "https://zenodo.org/api/records/17198155/access",
+     "access_grants": "https://zenodo.org/api/records/17198155/access/grants",
+     "access_links": "https://zenodo.org/api/records/17198155/access/links",
+     "access_request": "https://zenodo.org/api/records/17198155/access/request",
+     "access_users": "https://zenodo.org/api/records/17198155/access/users",
+     "communities": "https://zenodo.org/api/records/17198155/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/17198155/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.17198155",
+     "draft": "https://zenodo.org/api/records/17198155/draft",
+     "file_modification": "https://zenodo.org/api/records/17198155/file-modification",
+     "files": "https://zenodo.org/api/records/17198155/files",
+     "latest": "https://zenodo.org/api/records/17198155/versions/latest",
+     "latest_html": "https://zenodo.org/records/17198155/latest",
+     "media_files": "https://zenodo.org/api/records/17198155/media-files",
+     "parent": "https://zenodo.org/api/records/17198154",
+     "parent_doi": "https://doi.org/10.5281/zenodo.17198154",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17198154",
+     "parent_html": "https://zenodo.org/records/17198154",
+     "preview_html": "https://zenodo.org/records/17198155?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/17198155/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/17198155/request-deletion",
+     "requests": "https://zenodo.org/api/records/17198155/requests",
+     "reserve_doi": "https://zenodo.org/api/records/17198155/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/17198155",
+     "self_doi": "https://doi.org/10.5281/zenodo.17198155",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17198155",
+     "self_html": "https://zenodo.org/records/17198155",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:17198155/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:17198155/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:17198155:HiCaptuRe_LTomas_EuroBioC2025.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:17198155:HiCaptuRe_LTomas_EuroBioC2025.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:17198155:HiCaptuRe_LTomas_EuroBioC2025.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:17198155:HiCaptuRe_LTomas_EuroBioC2025.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:17198155:HiCaptuRe_LTomas_EuroBioC2025.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:17198155:HiCaptuRe_LTomas_EuroBioC2025.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/17198155/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "Josep Carreras Leukaemia Research Institute",
+       "name": "Tomás-Daza, Laureano",
+       "orcid": "0000-0002-6127-1694"
+      },
+      {
+       "affiliation": "Barcelona Supercomputing Center",
+       "name": "valencia, alfonso",
+       "orcid": "0000-0002-8937-6789"
+      },
+      {
+       "affiliation": "Josep Carreras Leukaemia Research Institute",
+       "name": "Javierre, Biola maria",
+       "orcid": "0000-0002-8682-6748"
+      }
+     ],
+     "custom": {
+      "code:codeRepository": "https://github.com/LaureTomas/HiCaptuRe",
+      "code:programmingLanguage": [
+       {
+        "id": "r",
+        "title": {
+         "en": "R"
+        }
+       }
+      ]
+     },
+     "description": "<p><em>HiCaptuRe</em> is an R/Bioconductor package designed to streamline the analysis of capture Hi-C and related chromatin interaction datasets. Unlike existing tools that focus narrowly on statistical modeling or interaction calling, <em>HiCaptuRe</em> provides a standardized framework for data preprocessing, format harmonization, and integration with other omics layers. The package introduces a dedicated object that organizes interaction data together with metadata, enabling reproducible workflows and transparent handling of capture-specific features such as baited versus non-baited fragments. Users can generate bait-centric or region-centric interaction summaries, making the package suitable for linking chromatin contacts with transcriptomic or epigenomic profiles. <em>HiCaptuRe</em> supports multiple input formats, resolves duplicated interactions, and offers functionality for comparative analysis across experimental conditions. By exporting results in widely used formats, it facilitates downstream visualization and integration with external tools. With a modular design and ongoing development, <em>HiCaptuRe</em> fills a critical gap in the Bioconductor ecosystem, providing a capture-aware and integration-ready solution for exploring 3D genome organization and its regulatory impact.<br><br><em>Presented at the European Bioconductor Conference (EuroBioC2025), Barcelona, September 2025.</em></p>",
+     "doi": "10.5281/zenodo.17198155",
+     "keywords": [
+      "Bioconductor",
+      "EuroBioC2025"
+     ],
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "meeting": {
+      "acronym": "EuroBioC2025",
+      "dates": "17–19 September 2025",
+      "place": "Barcelona Biomedical Research Park (PRBB), Barcelona, Spain",
+      "title": "European Bioconductor Conference 2025",
+      "url": "https://eurobioc2025.bioconductor.org/"
+     },
+     "publication_date": "2025-09-25",
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "17198154"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Poster",
+      "type": "poster"
+     },
+     "title": "HiCaptuRe: An R package for Standarized Processing & Integration of Capture Hi-C Data"
+    },
+    "modified": "2025-09-25T08:14:44.060746+00:00",
+    "owners": [
+     {
+      "id": "545914"
+     }
+    ],
+    "recid": "17198155",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 159,
+     "unique_downloads": 150,
+     "unique_views": 285,
+     "version_downloads": 159,
+     "version_unique_downloads": 150,
+     "version_unique_views": 285,
+     "version_views": 295,
+     "views": 295
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "HiCaptuRe: An R package for Standarized Processing & Integration of Capture Hi-C Data",
+    "updated": "2025-09-25T08:14:44.060746+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.17093305",
+    "conceptrecid": "17093305",
+    "created": "2025-09-24T14:33:35.069246+00:00",
+    "doi": "10.5281/zenodo.17093306",
+    "doi_url": "https://doi.org/10.5281/zenodo.17093306",
+    "files": [
+     {
+      "checksum": "md5:79f114164ae525d26ec70efc285d317e",
+      "id": "c0e11878-e1ea-46d0-b8d9-42e4c24b348c",
+      "key": "MotifPeeker_EuroBioc2025_Poster.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/17093306/files/MotifPeeker_EuroBioc2025_Poster.pdf/content"
+      },
+      "size": 2101179
+     }
+    ],
+    "id": 17093306,
+    "links": {
+     "access": "https://zenodo.org/api/records/17093306/access",
+     "access_grants": "https://zenodo.org/api/records/17093306/access/grants",
+     "access_links": "https://zenodo.org/api/records/17093306/access/links",
+     "access_request": "https://zenodo.org/api/records/17093306/access/request",
+     "access_users": "https://zenodo.org/api/records/17093306/access/users",
+     "communities": "https://zenodo.org/api/records/17093306/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/17093306/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.17093306",
+     "draft": "https://zenodo.org/api/records/17093306/draft",
+     "file_modification": "https://zenodo.org/api/records/17093306/file-modification",
+     "files": "https://zenodo.org/api/records/17093306/files",
+     "latest": "https://zenodo.org/api/records/17093306/versions/latest",
+     "latest_html": "https://zenodo.org/records/17093306/latest",
+     "media_files": "https://zenodo.org/api/records/17093306/media-files",
+     "parent": "https://zenodo.org/api/records/17093305",
+     "parent_doi": "https://doi.org/10.5281/zenodo.17093305",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17093305",
+     "parent_html": "https://zenodo.org/records/17093305",
+     "preview_html": "https://zenodo.org/records/17093306?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/17093306/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/17093306/request-deletion",
+     "requests": "https://zenodo.org/api/records/17093306/requests",
+     "reserve_doi": "https://zenodo.org/api/records/17093306/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/17093306",
+     "self_doi": "https://doi.org/10.5281/zenodo.17093306",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17093306",
+     "self_html": "https://zenodo.org/records/17093306",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:17093306/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:17093306/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:17093306:MotifPeeker_EuroBioc2025_Poster.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:17093306:MotifPeeker_EuroBioc2025_Poster.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:17093306:MotifPeeker_EuroBioc2025_Poster.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:17093306:MotifPeeker_EuroBioc2025_Poster.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:17093306:MotifPeeker_EuroBioc2025_Poster.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:17093306:MotifPeeker_EuroBioc2025_Poster.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/17093306/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "Imperial College London",
+       "name": "Dash, Hiranyamaya",
+       "orcid": "0009-0005-5514-505X"
+      },
+      {
+       "affiliation": "UK Dementia Research Institute",
+       "name": "Roberts, Thomas",
+       "orcid": "0009-0006-6244-8670"
+      },
+      {
+       "affiliation": "Imperial College London",
+       "name": "Weinert, Maria",
+       "orcid": "0000-0001-6187-1000"
+      },
+      {
+       "affiliation": "Imperial College",
+       "name": "Skene, Nathan",
+       "orcid": "0000-0002-6807-3180"
+      }
+     ],
+     "custom": {
+      "code:codeRepository": "https://github.com/neurogenomics/MotifPeeker",
+      "code:developmentStatus": {
+       "id": "active",
+       "title": {
+        "en": "Active"
+       }
+      },
+      "code:programmingLanguage": [
+       {
+        "id": "r",
+        "title": {
+         "en": "R"
+        }
+       }
+      ]
+     },
+     "description": "<p>MotifPeeker provides a novel benchmarking framework for epigenomic datasets where no established \"gold standard\" reference exists, using transcription factor motif enrichment as a principal evaluation metric. Traditional approaches often require comparison against a reference dataset&mdash;typically ChIP-seq data&mdash;under the unsubstantiated assumption that older methods inherently produce more reliable results. Our approach eliminates this requirement by instead measuring the biological relevance of peak calls through motif occurrence analysis. With minimal input parameters, users can analyse and compare multiple epigenomic datasets in a single function call, receiving a comprehensive and intuitive HTML report detailing relative performance metrics. MotifPeeker seamlessly integrates with existing Bioconductor workflows and supports various peak file formats, making it accessible to researchers with limited computational experience. This tool addresses a critical need in the epigenomics community for objective comparison methods as new techniques like CUT&amp;Tag and TIP-Seq continue to emerge, enabling more robust experimental design and interpretation of results across diverse epigenomic profiling methods.</p>\n<p><em>Presented at the European Bioconductor Conference (EuroBioC2025), Barcelona, September 2025.</em></p>",
+     "doi": "10.5281/zenodo.17093306",
+     "grants": [
+      {
+       "code": "UK DRI-5008",
+       "funder": {
+        "name": "UK Dementia Research Institute"
+       },
+       "internal_id": "02wedp412::UK DRI-5008"
+      }
+     ],
+     "keywords": [
+      "bioconductor",
+      "EuroBioc2025",
+      "epigenetics",
+      "bioinformatics",
+      "motifs",
+      "transcription factors",
+      "benchmarking",
+      "R package",
+      "ChIP-Seq",
+      "CUT&Tag",
+      "CUT&RUN",
+      "TIP-Seq"
+     ],
+     "language": "eng",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "meeting": {
+      "acronym": "EuroBioc2025",
+      "dates": "17–19 September 2025",
+      "place": "Barcelona Biomedical Research Park (PRBB), Barcelona, Spain",
+      "title": "European Bioconductor Conference 2025",
+      "url": "https://eurobioc2025.bioconductor.org/"
+     },
+     "publication_date": "2025-09-10",
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "17093305"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Poster",
+      "type": "poster"
+     },
+     "title": "MotifPeeker: Benchmarking epigenomic profiling methods using motifs"
+    },
+    "modified": "2025-09-24T14:33:35.466112+00:00",
+    "owners": [
+     {
+      "id": "1295403"
+     }
+    ],
+    "recid": "17093306",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 104,
+     "unique_downloads": 98,
+     "unique_views": 50,
+     "version_downloads": 104,
+     "version_unique_downloads": 98,
+     "version_unique_views": 50,
+     "version_views": 51,
+     "views": 51
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "MotifPeeker: Benchmarking epigenomic profiling methods using motifs",
+    "updated": "2025-09-24T14:33:35.466112+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.17193055",
+    "conceptrecid": "17193055",
+    "created": "2025-09-24T14:31:14.281345+00:00",
+    "doi": "10.5281/zenodo.17193056",
+    "doi_url": "https://doi.org/10.5281/zenodo.17193056",
+    "files": [
+     {
+      "checksum": "md5:828e46a9832c132c1f2d98738487f24d",
+      "id": "35af394a-223b-4ce9-90ea-ce4ac89d2723",
+      "key": "2025_09_18_Bioconductor.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/17193056/files/2025_09_18_Bioconductor.pdf/content"
+      },
+      "size": 71980670
+     }
+    ],
+    "id": 17193056,
+    "links": {
+     "access": "https://zenodo.org/api/records/17193056/access",
+     "access_grants": "https://zenodo.org/api/records/17193056/access/grants",
+     "access_links": "https://zenodo.org/api/records/17193056/access/links",
+     "access_request": "https://zenodo.org/api/records/17193056/access/request",
+     "access_users": "https://zenodo.org/api/records/17193056/access/users",
+     "communities": "https://zenodo.org/api/records/17193056/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/17193056/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.17193056",
+     "draft": "https://zenodo.org/api/records/17193056/draft",
+     "file_modification": "https://zenodo.org/api/records/17193056/file-modification",
+     "files": "https://zenodo.org/api/records/17193056/files",
+     "latest": "https://zenodo.org/api/records/17193056/versions/latest",
+     "latest_html": "https://zenodo.org/records/17193056/latest",
+     "media_files": "https://zenodo.org/api/records/17193056/media-files",
+     "parent": "https://zenodo.org/api/records/17193055",
+     "parent_doi": "https://doi.org/10.5281/zenodo.17193055",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17193055",
+     "parent_html": "https://zenodo.org/records/17193055",
+     "preview_html": "https://zenodo.org/records/17193056?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/17193056/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/17193056/request-deletion",
+     "requests": "https://zenodo.org/api/records/17193056/requests",
+     "reserve_doi": "https://zenodo.org/api/records/17193056/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/17193056",
+     "self_doi": "https://doi.org/10.5281/zenodo.17193056",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17193056",
+     "self_html": "https://zenodo.org/records/17193056",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:17193056/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:17193056/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:17193056:2025_09_18_Bioconductor.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:17193056:2025_09_18_Bioconductor.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:17193056:2025_09_18_Bioconductor.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:17193056:2025_09_18_Bioconductor.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:17193056:2025_09_18_Bioconductor.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:17193056:2025_09_18_Bioconductor.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/17193056/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "Institut de Biologia Molecular de Barcelona",
+       "name": "Ferruz, Noelia",
+       "orcid": "0000-0003-4172-8201"
+      }
+     ],
+     "doi": "10.5281/zenodo.17193056",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "meeting": {
+      "acronym": "EuroBioC2025",
+      "place": "Barcelona Biomedical Research Park (PRBB), Barcelona, Spain",
+      "title": "European Bioconductor Conference 2025"
+     },
+     "publication_date": "2025-09-18",
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "17193055"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Presentation",
+      "type": "presentation"
+     },
+     "title": "EuroBioC2025 keynote presentation slides: Controllable Protein Design with Language Models"
+    },
+    "modified": "2025-09-24T14:31:15.558729+00:00",
+    "owners": [
+     {
+      "id": "368586"
+     }
+    ],
+    "recid": "17193056",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 157,
+     "unique_downloads": 127,
+     "unique_views": 105,
+     "version_downloads": 157,
+     "version_unique_downloads": 127,
+     "version_unique_views": 105,
+     "version_views": 107,
+     "views": 107
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "EuroBioC2025 keynote presentation slides: Controllable Protein Design with Language Models",
+    "updated": "2025-09-24T14:31:15.558729+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.17184375",
+    "conceptrecid": "17184375",
+    "created": "2025-09-24T13:21:39.009161+00:00",
+    "doi": "10.5281/zenodo.17184376",
+    "doi_url": "https://doi.org/10.5281/zenodo.17184376",
+    "files": [
+     {
+      "checksum": "md5:cbaf98ab40e712de260315abe614dcc4",
+      "id": "70e8530d-905d-4771-9824-325be6ea5cad",
+      "key": "DeeDeeExperiment_EuroBioC2025_shortTalk.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/17184376/files/DeeDeeExperiment_EuroBioC2025_shortTalk.pdf/content"
+      },
+      "size": 12958807
+     }
+    ],
+    "id": 17184376,
+    "links": {
+     "access": "https://zenodo.org/api/records/17184376/access",
+     "access_grants": "https://zenodo.org/api/records/17184376/access/grants",
+     "access_links": "https://zenodo.org/api/records/17184376/access/links",
+     "access_request": "https://zenodo.org/api/records/17184376/access/request",
+     "access_users": "https://zenodo.org/api/records/17184376/access/users",
+     "communities": "https://zenodo.org/api/records/17184376/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/17184376/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.17184376",
+     "draft": "https://zenodo.org/api/records/17184376/draft",
+     "file_modification": "https://zenodo.org/api/records/17184376/file-modification",
+     "files": "https://zenodo.org/api/records/17184376/files",
+     "latest": "https://zenodo.org/api/records/17184376/versions/latest",
+     "latest_html": "https://zenodo.org/records/17184376/latest",
+     "media_files": "https://zenodo.org/api/records/17184376/media-files",
+     "parent": "https://zenodo.org/api/records/17184375",
+     "parent_doi": "https://doi.org/10.5281/zenodo.17184375",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17184375",
+     "parent_html": "https://zenodo.org/records/17184375",
+     "preview_html": "https://zenodo.org/records/17184376?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/17184376/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/17184376/request-deletion",
+     "requests": "https://zenodo.org/api/records/17184376/requests",
+     "reserve_doi": "https://zenodo.org/api/records/17184376/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/17184376",
+     "self_doi": "https://doi.org/10.5281/zenodo.17184376",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17184376",
+     "self_html": "https://zenodo.org/records/17184376",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:17184376/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:17184376/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:17184376:DeeDeeExperiment_EuroBioC2025_shortTalk.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:17184376:DeeDeeExperiment_EuroBioC2025_shortTalk.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:17184376:DeeDeeExperiment_EuroBioC2025_shortTalk.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:17184376:DeeDeeExperiment_EuroBioC2025_shortTalk.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:17184376:DeeDeeExperiment_EuroBioC2025_shortTalk.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:17184376:DeeDeeExperiment_EuroBioC2025_shortTalk.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/17184376/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "University Medical Center of the Johannes Gutenberg University Mainz",
+       "name": "Abassi, Najla",
+       "orcid": "0000-0001-8357-0938"
+      },
+      {
+       "affiliation": null,
+       "name": "Rothörl, Lea",
+       "orcid": "0000-0003-2554-0583"
+      },
+      {
+       "affiliation": null,
+       "name": "Marini, Federico",
+       "orcid": "0000-0003-3252-7758"
+      }
+     ],
+     "custom": {
+      "code:codeRepository": "https://github.com/imbeimainz/DeeDeeExperiment",
+      "code:programmingLanguage": [
+       {
+        "id": "r",
+        "title": {
+         "en": "R"
+        }
+       }
+      ]
+     },
+     "description": "<p><span>Presented at the European Bioconductor Conference (EuroBioC2025), Barcelona, September 2025</span></p>",
+     "doi": "10.5281/zenodo.17184376",
+     "keywords": [
+      "Bioconductor",
+      "Bioinformatics",
+      "S4 class",
+      "R",
+      "EuroBioC2025"
+     ],
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "meeting": {
+      "acronym": "EuroBioC2025",
+      "dates": "17–19 September 2025",
+      "place": "Barcelona Biomedical Research Park (PRBB), Barcelona, Spain",
+      "title": "European Bioconductor Conference 2025",
+      "url": "https://eurobioc2025.bioconductor.org/"
+     },
+     "publication_date": "2025-09-17",
+     "references": [
+      "Abassi N, Rothörl L, Marini F (2025). DeeDeeExperiment: DeeDeeExperiment: An S4 Class for managing and exploring omics analysis results. doi:10.18129/B9.bioc.DeeDeeExperiment, R package version 0.99.5, https://bioconductor.org/packages/DeeDeeExperiment"
+     ],
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "17184375"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Presentation",
+      "type": "presentation"
+     },
+     "title": "One class to rule them all: DeeDeeExperiment for managing and exploring omics analysis results"
+    },
+    "modified": "2025-09-24T13:21:39.885292+00:00",
+    "owners": [
+     {
+      "id": "1415178"
+     }
+    ],
+    "recid": "17184376",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 75,
+     "unique_downloads": 64,
+     "unique_views": 67,
+     "version_downloads": 75,
+     "version_unique_downloads": 64,
+     "version_unique_views": 67,
+     "version_views": 70,
+     "views": 70
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "One class to rule them all: DeeDeeExperiment for managing and exploring omics analysis results",
+    "updated": "2025-09-24T13:21:39.885292+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.17191255",
+    "conceptrecid": "17191255",
+    "created": "2025-09-24T13:08:12.603716+00:00",
+    "doi": "10.5281/zenodo.17191256",
+    "doi_url": "https://doi.org/10.5281/zenodo.17191256",
+    "files": [
+     {
+      "checksum": "md5:75c2b3adccdc4c1e5c26a6effee3b631",
+      "id": "db23baee-2fda-4d0a-9f0c-676b9044b4bf",
+      "key": "JacquesSerizay_keynote_EuroBioc2025.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/17191256/files/JacquesSerizay_keynote_EuroBioc2025.pdf/content"
+      },
+      "size": 11335650
+     }
+    ],
+    "id": 17191256,
+    "links": {
+     "access": "https://zenodo.org/api/records/17191256/access",
+     "access_grants": "https://zenodo.org/api/records/17191256/access/grants",
+     "access_links": "https://zenodo.org/api/records/17191256/access/links",
+     "access_request": "https://zenodo.org/api/records/17191256/access/request",
+     "access_users": "https://zenodo.org/api/records/17191256/access/users",
+     "communities": "https://zenodo.org/api/records/17191256/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/17191256/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.17191256",
+     "draft": "https://zenodo.org/api/records/17191256/draft",
+     "file_modification": "https://zenodo.org/api/records/17191256/file-modification",
+     "files": "https://zenodo.org/api/records/17191256/files",
+     "latest": "https://zenodo.org/api/records/17191256/versions/latest",
+     "latest_html": "https://zenodo.org/records/17191256/latest",
+     "media_files": "https://zenodo.org/api/records/17191256/media-files",
+     "parent": "https://zenodo.org/api/records/17191255",
+     "parent_doi": "https://doi.org/10.5281/zenodo.17191255",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17191255",
+     "parent_html": "https://zenodo.org/records/17191255",
+     "preview_html": "https://zenodo.org/records/17191256?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/17191256/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/17191256/request-deletion",
+     "requests": "https://zenodo.org/api/records/17191256/requests",
+     "reserve_doi": "https://zenodo.org/api/records/17191256/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/17191256",
+     "self_doi": "https://doi.org/10.5281/zenodo.17191256",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17191256",
+     "self_html": "https://zenodo.org/records/17191256",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:17191256/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:17191256/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:17191256:JacquesSerizay_keynote_EuroBioc2025.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:17191256:JacquesSerizay_keynote_EuroBioc2025.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:17191256:JacquesSerizay_keynote_EuroBioc2025.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:17191256:JacquesSerizay_keynote_EuroBioc2025.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:17191256:JacquesSerizay_keynote_EuroBioc2025.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:17191256:JacquesSerizay_keynote_EuroBioc2025.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/17191256/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "contributors": [
+      {
+       "affiliation": "Institut Pasteur",
+       "name": "Koszul, Romain",
+       "orcid": "0000-0002-3086-1173",
+       "type": "RelatedPerson"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "Institut Pasteur",
+       "name": "Serizay, Jacques",
+       "orcid": "0000-0002-4295-0624"
+      }
+     ],
+     "custom": {
+      "code:codeRepository": "https://github.com/js2264/momics",
+      "code:developmentStatus": {
+       "id": "active",
+       "title": {
+        "en": "Active"
+       }
+      },
+      "code:programmingLanguage": [
+       {
+        "id": "python",
+        "title": {
+         "en": "Python"
+        }
+       }
+      ]
+     },
+     "description": "<p><strong>Keynote presentation at the European Bioconductor Conference (EuroBioC2025) in Barcelona, September 2025.</strong></p>\n<p>&nbsp;</p>",
+     "doi": "10.5281/zenodo.17191256",
+     "keywords": [
+      "Bioconductor",
+      "EuroBioc2025",
+      "Bioinformatics",
+      "Multi-omics",
+      "Deep learning",
+      "Data structure"
+     ],
+     "language": "eng",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "publication_date": "2025-09-24",
+     "related_identifiers": [
+      {
+       "identifier": "10.18129/B9.bioc.tidyomics,",
+       "relation": "describes",
+       "resource_type": "software",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "10.1038/s41592-024-02299-2",
+       "relation": "cites",
+       "resource_type": "publication",
+       "scheme": "doi"
+      },
+      {
+       "identifier": "https://github.com/js2264/momics",
+       "relation": "describes",
+       "resource_type": "software",
+       "scheme": "url"
+      }
+     ],
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "17191255"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Presentation",
+      "type": "presentation"
+     },
+     "title": "Enhancing genomic research with community-driven flexible software",
+     "version": "1.0.0"
+    },
+    "modified": "2025-09-24T13:08:12.903184+00:00",
+    "owners": [
+     {
+      "id": "88081"
+     }
+    ],
+    "recid": "17191256",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 252,
+     "unique_downloads": 232,
+     "unique_views": 127,
+     "version_downloads": 252,
+     "version_unique_downloads": 232,
+     "version_unique_views": 127,
+     "version_views": 128,
+     "views": 128
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "Enhancing genomic research with community-driven flexible software",
+    "updated": "2025-09-24T13:08:12.903184+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.17191152",
+    "conceptrecid": "17191152",
+    "created": "2025-09-24T13:07:50.034267+00:00",
+    "doi": "10.5281/zenodo.17191153",
+    "doi_url": "https://doi.org/10.5281/zenodo.17191153",
+    "files": [
+     {
+      "checksum": "md5:28ece1583090fc09102417954adc9081",
+      "id": "194307d7-67bf-45f4-a4ca-eaaa45015a75",
+      "key": "EuroBioc2025_Sneha_Das_Poster.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/17191153/files/EuroBioc2025_Sneha_Das_Poster.pdf/content"
+      },
+      "size": 1287554
+     }
+    ],
+    "id": 17191153,
+    "links": {
+     "access": "https://zenodo.org/api/records/17191153/access",
+     "access_grants": "https://zenodo.org/api/records/17191153/access/grants",
+     "access_links": "https://zenodo.org/api/records/17191153/access/links",
+     "access_request": "https://zenodo.org/api/records/17191153/access/request",
+     "access_users": "https://zenodo.org/api/records/17191153/access/users",
+     "communities": "https://zenodo.org/api/records/17191153/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/17191153/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.17191153",
+     "draft": "https://zenodo.org/api/records/17191153/draft",
+     "file_modification": "https://zenodo.org/api/records/17191153/file-modification",
+     "files": "https://zenodo.org/api/records/17191153/files",
+     "latest": "https://zenodo.org/api/records/17191153/versions/latest",
+     "latest_html": "https://zenodo.org/records/17191153/latest",
+     "media_files": "https://zenodo.org/api/records/17191153/media-files",
+     "parent": "https://zenodo.org/api/records/17191152",
+     "parent_doi": "https://doi.org/10.5281/zenodo.17191152",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17191152",
+     "parent_html": "https://zenodo.org/records/17191152",
+     "preview_html": "https://zenodo.org/records/17191153?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/17191153/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/17191153/request-deletion",
+     "requests": "https://zenodo.org/api/records/17191153/requests",
+     "reserve_doi": "https://zenodo.org/api/records/17191153/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/17191153",
+     "self_doi": "https://doi.org/10.5281/zenodo.17191153",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17191153",
+     "self_html": "https://zenodo.org/records/17191153",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:17191153/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:17191153/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:17191153:EuroBioc2025_Sneha_Das_Poster.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:17191153:EuroBioc2025_Sneha_Das_Poster.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:17191153:EuroBioc2025_Sneha_Das_Poster.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:17191153:EuroBioc2025_Sneha_Das_Poster.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:17191153:EuroBioc2025_Sneha_Das_Poster.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:17191153:EuroBioc2025_Sneha_Das_Poster.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/17191153/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "University of Turku",
+       "name": "Das, Sneha",
+       "orcid": "0009-0003-5098-2372"
+      },
+      {
+       "affiliation": "University of Turku",
+       "name": "Muluh, Geraldson",
+       "orcid": "0009-0009-2068-1521"
+      },
+      {
+       "affiliation": "University of Turku",
+       "name": "Borman, Tuomas",
+       "orcid": "0000-0002-8563-8884"
+      },
+      {
+       "affiliation": "University of Turku",
+       "name": "Niiranen, Teemu",
+       "orcid": "0000-0002-7394-7487"
+      },
+      {
+       "affiliation": "University of Turku",
+       "name": "Havulinna, Aki",
+       "orcid": "0000-0002-4787-8959"
+      },
+      {
+       "affiliation": "University of Turku",
+       "name": "Lahti, Leo",
+       "orcid": "0000-0001-5537-637X"
+      }
+     ],
+     "custom": {
+      "code:programmingLanguage": [
+       {
+        "id": "r",
+        "title": {
+         "en": "R"
+        }
+       }
+      ]
+     },
+     "description": "<p><span>Presented at the European Bioconductor Conference (EuroBioC2025), Barcelona, September 2025.</span></p>",
+     "doi": "10.5281/zenodo.17191153",
+     "grants": [
+      {
+       "acronym": "HoloGen",
+       "code": "101169005",
+       "doi": "10.3030/101169005",
+       "funder": {
+        "acronym": "EC",
+        "doi": "10.13039/501100000780",
+        "name": "European Commission"
+       },
+       "internal_id": "10.13039/501100000780::101169005",
+       "program": "HORIZON.1.2",
+       "title": "Advancing the development and implementation of hologenomics in biological sciences",
+       "url": "https://cordis.europa.eu/projects/101169005"
+      }
+     ],
+     "keywords": [
+      "Bioconductor",
+      "EuroBioC2025",
+      "metagenomics",
+      "Bioinformatics"
+     ],
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "meeting": {
+      "acronym": "EuroBioC2025",
+      "dates": "17–19 September 2025",
+      "place": "Barcelona Biomedical Research Park (PRBB), Barcelona, Spain",
+      "title": "European Bioconductor Conference 2025",
+      "url": "https://eurobioc2025.bioconductor.org/"
+     },
+     "publication_date": "2025-09-24",
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "17191152"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Poster",
+      "type": "poster"
+     },
+     "title": "A Bioconductor Workflow for Microbiome-based Survival Analysis"
+    },
+    "modified": "2025-09-24T13:07:50.585986+00:00",
+    "owners": [
+     {
+      "id": "1417871"
+     }
+    ],
+    "recid": "17191153",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 47,
+     "unique_downloads": 37,
+     "unique_views": 112,
+     "version_downloads": 47,
+     "version_unique_downloads": 37,
+     "version_unique_views": 112,
+     "version_views": 112,
+     "views": 112
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "A Bioconductor Workflow for Microbiome-based Survival Analysis",
+    "updated": "2025-09-24T13:07:50.585986+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.17191548",
+    "conceptrecid": "17191548",
+    "created": "2025-09-24T13:06:08.401159+00:00",
+    "doi": "10.5281/zenodo.17191549",
+    "doi_url": "https://doi.org/10.5281/zenodo.17191549",
+    "files": [
+     {
+      "checksum": "md5:b074fca6341a80f0766719179fa1612c",
+      "id": "17792ad0-76fc-4c04-bd0f-2123ea870153",
+      "key": "poster_eurobioc_Final.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/17191549/files/poster_eurobioc_Final.pdf/content"
+      },
+      "size": 882050
+     }
+    ],
+    "id": 17191549,
+    "links": {
+     "access": "https://zenodo.org/api/records/17191549/access",
+     "access_grants": "https://zenodo.org/api/records/17191549/access/grants",
+     "access_links": "https://zenodo.org/api/records/17191549/access/links",
+     "access_request": "https://zenodo.org/api/records/17191549/access/request",
+     "access_users": "https://zenodo.org/api/records/17191549/access/users",
+     "communities": "https://zenodo.org/api/records/17191549/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/17191549/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.17191549",
+     "draft": "https://zenodo.org/api/records/17191549/draft",
+     "file_modification": "https://zenodo.org/api/records/17191549/file-modification",
+     "files": "https://zenodo.org/api/records/17191549/files",
+     "latest": "https://zenodo.org/api/records/17191549/versions/latest",
+     "latest_html": "https://zenodo.org/records/17191549/latest",
+     "media_files": "https://zenodo.org/api/records/17191549/media-files",
+     "parent": "https://zenodo.org/api/records/17191548",
+     "parent_doi": "https://doi.org/10.5281/zenodo.17191548",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17191548",
+     "parent_html": "https://zenodo.org/records/17191548",
+     "preview_html": "https://zenodo.org/records/17191549?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/17191549/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/17191549/request-deletion",
+     "requests": "https://zenodo.org/api/records/17191549/requests",
+     "reserve_doi": "https://zenodo.org/api/records/17191549/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/17191549",
+     "self_doi": "https://doi.org/10.5281/zenodo.17191549",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17191549",
+     "self_html": "https://zenodo.org/records/17191549",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:17191549/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:17191549/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:17191549:poster_eurobioc_Final.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:17191549:poster_eurobioc_Final.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:17191549:poster_eurobioc_Final.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:17191549:poster_eurobioc_Final.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:17191549:poster_eurobioc_Final.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:17191549:poster_eurobioc_Final.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/17191549/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "UCLouvain",
+       "name": "Ftouhi, Molka Anaghim"
+      },
+      {
+       "affiliation": "UCLouvain",
+       "name": "Guille, Loïc",
+       "orcid": "0000-0002-8387-1092"
+      },
+      {
+       "affiliation": "UCLouvain",
+       "name": "Linden, Jérôme",
+       "orcid": "0000-0003-2685-5368"
+      },
+      {
+       "affiliation": "de Duve Institute",
+       "name": "Loriot, Axelle",
+       "orcid": "0000-0002-5288-8561"
+      },
+      {
+       "affiliation": "UCLouvain",
+       "name": "Jodogne, Sébastien",
+       "orcid": "0000-0001-6685-7398"
+      },
+      {
+       "affiliation": "Université Catholique de Louvain",
+       "name": "Gatto, Laurent",
+       "orcid": "0000-0002-1520-2268"
+      }
+     ],
+     "custom": {
+      "code:developmentStatus": {
+       "id": "wip",
+       "title": {
+        "en": "Wip"
+       }
+      },
+      "code:programmingLanguage": [
+       {
+        "id": "java",
+        "title": {
+         "en": "Java"
+        }
+       },
+       {
+        "id": "python",
+        "title": {
+         "en": "Python"
+        }
+       },
+       {
+        "id": "r",
+        "title": {
+         "en": "R"
+        }
+       },
+       {
+        "id": "shell",
+        "title": {
+         "en": "Shell"
+        }
+       }
+      ]
+     },
+     "description": "<p>Analysing omics data often requires at least basic coding skills. Moreover, the diversity and complexity of available tools may obfuscate the results. With e-OMIX, we aimed at simplifying the user experience of omics analyses by providing a platform to analyse, store and visualise omics data.</p>",
+     "doi": "10.5281/zenodo.17191549",
+     "language": "eng",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "meeting": {
+      "dates": "17-19 september",
+      "place": "Barcelona",
+      "title": "EuroBioC2025"
+     },
+     "publication_date": "2025-09-24",
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "17191548"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Poster",
+      "type": "poster"
+     },
+     "title": "e-OMIX : a new visual interface for analysing and managing omics data"
+    },
+    "modified": "2025-09-24T13:06:08.936480+00:00",
+    "owners": [
+     {
+      "id": "1417906"
+     }
+    ],
+    "recid": "17191549",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 38,
+     "unique_downloads": 35,
+     "unique_views": 86,
+     "version_downloads": 38,
+     "version_unique_downloads": 35,
+     "version_unique_views": 86,
+     "version_views": 87,
+     "views": 87
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "e-OMIX : a new visual interface for analysing and managing omics data",
+    "updated": "2025-09-24T13:06:08.936480+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.17189966",
+    "conceptrecid": "17189966",
+    "created": "2025-09-24T08:16:19.964026+00:00",
+    "doi": "10.5281/zenodo.17189967",
+    "doi_url": "https://doi.org/10.5281/zenodo.17189967",
+    "files": [
+     {
+      "checksum": "md5:620008ed5d5532435b8c39a6344a8571",
+      "id": "13285269-03a6-40b9-80d8-b54ecc1d610f",
+      "key": "250917-EuroBioC2025.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/17189967/files/250917-EuroBioC2025.pdf/content"
+      },
+      "size": 140565918
+     }
+    ],
+    "id": 17189967,
+    "links": {
+     "access": "https://zenodo.org/api/records/17189967/access",
+     "access_grants": "https://zenodo.org/api/records/17189967/access/grants",
+     "access_links": "https://zenodo.org/api/records/17189967/access/links",
+     "access_request": "https://zenodo.org/api/records/17189967/access/request",
+     "access_users": "https://zenodo.org/api/records/17189967/access/users",
+     "communities": "https://zenodo.org/api/records/17189967/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/17189967/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.17189967",
+     "draft": "https://zenodo.org/api/records/17189967/draft",
+     "file_modification": "https://zenodo.org/api/records/17189967/file-modification",
+     "files": "https://zenodo.org/api/records/17189967/files",
+     "latest": "https://zenodo.org/api/records/17189967/versions/latest",
+     "latest_html": "https://zenodo.org/records/17189967/latest",
+     "media_files": "https://zenodo.org/api/records/17189967/media-files",
+     "parent": "https://zenodo.org/api/records/17189966",
+     "parent_doi": "https://doi.org/10.5281/zenodo.17189966",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17189966",
+     "parent_html": "https://zenodo.org/records/17189966",
+     "preview_html": "https://zenodo.org/records/17189967?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/17189967/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/17189967/request-deletion",
+     "requests": "https://zenodo.org/api/records/17189967/requests",
+     "reserve_doi": "https://zenodo.org/api/records/17189967/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/17189967",
+     "self_doi": "https://doi.org/10.5281/zenodo.17189967",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17189967",
+     "self_html": "https://zenodo.org/records/17189967",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:17189967/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:17189967/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:17189967:250917-EuroBioC2025.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:17189967:250917-EuroBioC2025.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:17189967:250917-EuroBioC2025.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:17189967:250917-EuroBioC2025.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:17189967:250917-EuroBioC2025.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:17189967:250917-EuroBioC2025.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/17189967/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "contributors": [
+      {
+       "affiliation": "Centro Nacional de Análisis Genómico",
+       "name": "Crowell, Helena Lucia",
+       "orcid": "0000-0002-4801-1767",
+       "type": "Researcher"
+      },
+      {
+       "affiliation": "Centre Nacional d'Anàlisi Genòmica",
+       "name": "Pascual-Reguant, Anna",
+       "orcid": "0000-0002-5042-3699",
+       "type": "Supervisor"
+      },
+      {
+       "affiliation": "Centre for Genomic Regulation",
+       "name": "Heyn, Holger",
+       "orcid": "0000-0002-3276-1889",
+       "type": "Supervisor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "Centro Nacional de Análisis Genómico",
+       "name": "Crowell, Helena Lucia",
+       "orcid": "0000-0002-4801-1767"
+      }
+     ],
+     "custom": {
+      "code:codeRepository": "https://github.com/HelenaLC/WTx-TVA",
+      "code:programmingLanguage": [
+       {
+        "id": "r",
+        "title": {
+         "en": "R"
+        }
+       },
+       {
+        "id": "snakemake",
+        "title": {
+         "en": "Snakemake"
+        }
+       }
+      ]
+     },
+     "description": "<p><strong>Presented at the European Bioconductor Conference (EuroBioC2025) in Barcelona, September 2025.</strong><br><br>The transformation of normal intestinal epithelium into colorectal cancer (CRC) involves coordinated changes across molecular, cellular, and architectural scales; yet, how these layers integrate remains poorly resolved. Here, we survey colorectal tumorigenesis by combining whole-transcriptome spatial molecular imaging (WTx CosMx SMI) with single-nucleus RNA-sequencing (snPATHO-seq) and digital histopathology on colon samples containing reference mucosa, adenomas and carcinomas, as well as a metastatic lymph node. Leveraging (discrete) histological annotations and (continuous) data-driven trajectories, we quantify the dynamics of cellular density, heterogeneity, function and signaling along the reference-adenoma&ndash;carcinoma axis, which is concordant in its spatial and molecular definition. This combination of analytical approaches across different data views let us chart tissue transformation across dimensions (physical/transcriptional) and scales (cell/tissue).</p>\n<p>We resolve &sim;3.5 million cells into 43 epithelial, immune, and stromal subpopulations that exhibit a bi-furcating tumor evolution: On the one hand, LGR5+ stem-like epithelial cells are enriched in highly homogeneous proliferative tumor cores. On the other hand, MMP7+ fetal-like states are restricted to immunosuppressive invasive fronts, rich in cancer-associated fibroblasts (CAFs) and tumor-associated macrophages. These subpopulations form concentric spatial layers that organize transformed regions, and their compound aligns with histological malignancy. We further define &lsquo;transition crypts&rsquo; &ndash; single colonic crypts with divided histological and transcriptional makeup &ndash; that arise from rare crypt fusion or abrupt transformation events. Finally, we trace MMP7+ fetal-like tumor cell states and concomitant myofibroblast-like FAP+ CAFs to lymphovascular invasion sites and matched lymph node metastases, thereby recapitulating invasive programs at single-cell resolution and across sites.</p>\n<p>In all, we present single cell- and WTx-resolved spatial data that are among the first of their kind. These open up spatial-centric, out-of-the-box analytical avenues to resolve the molecular, cellular and architectural dynamics that attend tissue transformation during CRC onset, progression and dissemination.</p>",
+     "doi": "10.5281/zenodo.17189967",
+     "grants": [
+      {
+       "code": "222136",
+       "funder": {
+        "acronym": "SNSF",
+        "doi": "10.13039/501100001711",
+        "name": "Swiss National Science Foundation"
+       },
+       "internal_id": "10.13039/501100001711::222136",
+       "title": "Postdoc.Mobility",
+       "url": "https://data.snf.ch/grants/grant/222136"
+      }
+     ],
+     "keywords": [
+      "Bioconductor",
+      "EuroBioC2025",
+      "Colorectal cancer",
+      "Spatial transcriptomics",
+      "CosMx",
+      "Bioinformatics"
+     ],
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "meeting": {
+      "acronym": "EuroBioC2025",
+      "dates": "17-19 September 2025",
+      "place": "Barcelona Biomedical Research Park (PRBB), Barcelona, Spain",
+      "title": "European Bioconductor Conference 2025",
+      "url": "https://eurobioc2025.bioconductor.org"
+     },
+     "publication_date": "2025-09-24",
+     "related_identifiers": [
+      {
+       "identifier": "10.1101/2025.06.23.660674",
+       "relation": "isPublishedIn",
+       "resource_type": "publication",
+       "scheme": "doi"
+      }
+     ],
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "17189966"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Presentation",
+      "type": "presentation"
+     },
+     "title": "EuroBioC2025 keynote presentation slides: Colorectal cancer through the lens of whole transcriptome imaging"
+    },
+    "modified": "2025-09-24T08:16:20.869626+00:00",
+    "owners": [
+     {
+      "id": "145664"
+     }
+    ],
+    "recid": "17189967",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 1609,
+     "unique_downloads": 1351,
+     "unique_views": 401,
+     "version_downloads": 1609,
+     "version_unique_downloads": 1351,
+     "version_unique_views": 401,
+     "version_views": 420,
+     "views": 420
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "EuroBioC2025 keynote presentation slides: Colorectal cancer through the lens of whole transcriptome imaging",
+    "updated": "2025-09-24T08:16:20.869626+00:00"
+   },
+   {
+    "conceptrecid": "17190414",
+    "created": "2025-09-24T08:15:43.284744+00:00",
+    "doi": "10.31219/osf.io/62v9p_v2",
+    "doi_url": "https://doi.org/10.31219/osf.io/62v9p_v2",
+    "files": [
+     {
+      "checksum": "md5:af03bb7be61d9876d9738dd3d656dd73",
+      "id": "67069c13-d77e-4109-b605-d51a97236ffd",
+      "key": "poster-PSMatch.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/17190415/files/poster-PSMatch.pdf/content"
+      },
+      "size": 531848
+     }
+    ],
+    "id": 17190415,
+    "links": {
+     "access": "https://zenodo.org/api/records/17190415/access",
+     "access_grants": "https://zenodo.org/api/records/17190415/access/grants",
+     "access_links": "https://zenodo.org/api/records/17190415/access/links",
+     "access_request": "https://zenodo.org/api/records/17190415/access/request",
+     "access_users": "https://zenodo.org/api/records/17190415/access/users",
+     "communities": "https://zenodo.org/api/records/17190415/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/17190415/communities-suggestions",
+     "doi": "https://doi.org/10.31219/osf.io/62v9p_v2",
+     "draft": "https://zenodo.org/api/records/17190415/draft",
+     "file_modification": "https://zenodo.org/api/records/17190415/file-modification",
+     "files": "https://zenodo.org/api/records/17190415/files",
+     "latest": "https://zenodo.org/api/records/17190415/versions/latest",
+     "latest_html": "https://zenodo.org/records/17190415/latest",
+     "media_files": "https://zenodo.org/api/records/17190415/media-files",
+     "parent": "https://zenodo.org/api/records/17190414",
+     "parent_html": "https://zenodo.org/records/17190414",
+     "preview_html": "https://zenodo.org/records/17190415?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/17190415/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/17190415/request-deletion",
+     "requests": "https://zenodo.org/api/records/17190415/requests",
+     "reserve_doi": "https://zenodo.org/api/records/17190415/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/17190415",
+     "self_doi": "https://doi.org/10.31219/osf.io/62v9p_v2",
+     "self_doi_html": "https://zenodo.org/doi/10.31219/osf.io/62v9p_v2",
+     "self_html": "https://zenodo.org/records/17190415",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:17190415/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:17190415/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:17190415:poster-PSMatch.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:17190415:poster-PSMatch.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:17190415:poster-PSMatch.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:17190415:poster-PSMatch.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:17190415:poster-PSMatch.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:17190415:poster-PSMatch.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/17190415/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "Université Catholique de Louvain",
+       "name": "Deflandre, Guillaume",
+       "orcid": "0009-0008-1257-2416"
+      },
+      {
+       "affiliation": "Université Catholique de Louvain",
+       "name": "Gatto, Laurent",
+       "orcid": "0000-0002-1520-2268"
+      }
+     ],
+     "description": "<p>We present the PSMatch package, that helps proteomics practitioners to load, manage and handle peptide spectrum matches. It provides functions to model peptide-protein relations, visualise these as graphs and make informed decisions about shared peptide filtering. The package also provides functions to calculate fragments and, in conjunction with the Spectra package, annotate and visualise MS2 scans.</p>",
+     "doi": "10.31219/osf.io/62v9p_v2",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "meeting": {
+      "acronym": "EuroBioC2025",
+      "dates": "17–19 September 2025",
+      "place": "Barcelona Biomedical Research Park (PRBB), Barcelona, Spain",
+      "title": "European Bioconductor Conference 2025",
+      "url": "https://eurobioc2025.bioconductor.org/"
+     },
+     "publication_date": "2025-09-24",
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "17190414"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Poster",
+      "type": "poster"
+     },
+     "title": "PSMatch: an R/Bioconductor package to explore proteomics identification data"
+    },
+    "modified": "2025-09-24T08:15:43.642901+00:00",
+    "owners": [
+     {
+      "id": "1357461"
+     }
+    ],
+    "recid": "17190415",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 26,
+     "unique_downloads": 19,
+     "unique_views": 17,
+     "version_downloads": 26,
+     "version_unique_downloads": 19,
+     "version_unique_views": 17,
+     "version_views": 17,
+     "views": 17
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "PSMatch: an R/Bioconductor package to explore proteomics identification data",
+    "updated": "2025-09-24T08:15:43.642901+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.17177748",
+    "conceptrecid": "17177748",
+    "created": "2025-09-22T15:48:05.227142+00:00",
+    "doi": "10.5281/zenodo.17177749",
+    "doi_url": "https://doi.org/10.5281/zenodo.17177749",
+    "files": [
+     {
+      "checksum": "md5:183fc2fa4c5b0c4deca5b3a30eec85ed",
+      "id": "9ffa22a7-b96b-4ff6-8b1d-61e3c14e4351",
+      "key": "eurobioc2025 - flashtalk - biochexwall.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/17177749/files/eurobioc2025%20-%20flashtalk%20-%20biochexwall.pdf/content"
+      },
+      "size": 3204774
+     }
+    ],
+    "id": 17177749,
+    "links": {
+     "access": "https://zenodo.org/api/records/17177749/access",
+     "access_grants": "https://zenodo.org/api/records/17177749/access/grants",
+     "access_links": "https://zenodo.org/api/records/17177749/access/links",
+     "access_request": "https://zenodo.org/api/records/17177749/access/request",
+     "access_users": "https://zenodo.org/api/records/17177749/access/users",
+     "communities": "https://zenodo.org/api/records/17177749/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/17177749/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.17177749",
+     "draft": "https://zenodo.org/api/records/17177749/draft",
+     "file_modification": "https://zenodo.org/api/records/17177749/file-modification",
+     "files": "https://zenodo.org/api/records/17177749/files",
+     "latest": "https://zenodo.org/api/records/17177749/versions/latest",
+     "latest_html": "https://zenodo.org/records/17177749/latest",
+     "media_files": "https://zenodo.org/api/records/17177749/media-files",
+     "parent": "https://zenodo.org/api/records/17177748",
+     "parent_doi": "https://doi.org/10.5281/zenodo.17177748",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17177748",
+     "parent_html": "https://zenodo.org/records/17177748",
+     "preview_html": "https://zenodo.org/records/17177749?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/17177749/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/17177749/request-deletion",
+     "requests": "https://zenodo.org/api/records/17177749/requests",
+     "reserve_doi": "https://zenodo.org/api/records/17177749/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/17177749",
+     "self_doi": "https://doi.org/10.5281/zenodo.17177749",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17177749",
+     "self_html": "https://zenodo.org/records/17177749",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:17177749/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:17177749/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:17177749:eurobioc2025%20-%20flashtalk%20-%20biochexwall.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:17177749:eurobioc2025%20-%20flashtalk%20-%20biochexwall.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:17177749:eurobioc2025%20-%20flashtalk%20-%20biochexwall.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:17177749:eurobioc2025%20-%20flashtalk%20-%20biochexwall.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:17177749:eurobioc2025%20-%20flashtalk%20-%20biochexwall.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:17177749:eurobioc2025%20-%20flashtalk%20-%20biochexwall.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/17177749/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "University of Oxford",
+       "name": "Rue-Albrecht, Kévin",
+       "orcid": "0000-0003-3899-3872"
+      }
+     ],
+     "custom": {
+      "code:codeRepository": "https://github.com/kevinrue/biochexwall",
+      "code:developmentStatus": {
+       "id": "concept",
+       "title": {
+        "en": "Concept"
+       }
+      },
+      "code:programmingLanguage": [
+       {
+        "id": "r",
+        "title": {
+         "en": "R"
+        }
+       }
+      ]
+     },
+     "description": "<p>Flash talk presented at the European Bioconductor Conference (EuroBioC2025), Barcelona, September 2025.</p>\n<p>Describes how the Bioconductor EuroBioC2025 hexwall was produced.</p>",
+     "doi": "10.5281/zenodo.17177749",
+     "keywords": [
+      "Bioconductor",
+      "EuroBioC2025"
+     ],
+     "language": "eng",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "meeting": {
+      "acronym": "EuroBioC2025",
+      "dates": "17-19 September 2025",
+      "place": "Barcelona Biomedical Research Park (PRBB), Barcelona, Spain",
+      "title": "European Bioconductor Conference 2025",
+      "url": "https://eurobioc2025.bioconductor.org/"
+     },
+     "publication_date": "2025-09-19",
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "17177748"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Presentation",
+      "type": "presentation"
+     },
+     "title": "Making the Bioconductor EuroBioC2025 hexwall"
+    },
+    "modified": "2025-09-22T15:48:05.542595+00:00",
+    "owners": [
+     {
+      "id": "39956"
+     }
+    ],
+    "recid": "17177749",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 119,
+     "unique_downloads": 96,
+     "unique_views": 175,
+     "version_downloads": 119,
+     "version_unique_downloads": 96,
+     "version_unique_views": 175,
+     "version_views": 182,
+     "views": 182
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "Making the Bioconductor EuroBioC2025 hexwall",
+    "updated": "2025-09-22T15:48:05.542595+00:00"
+   }
+  ],
+  "total": 96
+ },
+ "links": {
+  "next": "https://zenodo.org/api/communities/bioconductor/records?page=3&size=25&sort=newest",
+  "prev": "https://zenodo.org/api/communities/bioconductor/records?page=1&size=25&sort=newest",
+  "self": "https://zenodo.org/api/communities/bioconductor/records?page=2&size=25&sort=newest"
+ }
+}

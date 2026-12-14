@@ -1,0 +1,1677 @@
+{
+ "data": [
+  {
+   "attributes": {
+    "authors": [],
+    "contact": "",
+    "contributors": [],
+    "created-at": "2026-08-05T21:14:40.523Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Zenodo materials from the EuroBioC2026 conference",
+    "difficulty-level": "notspecified",
+    "doi": "",
+    "external-resources": [],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": null,
+    "learning-objectives": "",
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": "",
+    "prerequisites": "",
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [],
+    "scraper-record": false,
+    "slug": "eurobioc2026-materials",
+    "status": "",
+    "subsets": [],
+    "syllabus": "",
+    "target-audience": [],
+    "title": "EuroBioC2026: Materials",
+    "updated-at": "2026-08-05T21:14:40.523Z",
+    "url": "https://zenodo.org/communities/bioconductor/records?q=&f=subject%3AEuroBioC2026&l=list&p=1&s=10&sort=newest",
+    "version": ""
+   },
+   "id": "12286",
+   "links": {
+    "self": "/materials/eurobioc2026-materials"
+   },
+   "relationships": {
+    "collections": {
+     "data": [
+      {
+       "id": "977",
+       "type": "collections"
+      }
+     ]
+    },
+    "content-provider": {
+     "data": null
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "7436",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [],
+    "contact": "",
+    "contributors": [],
+    "created-at": "2026-08-05T21:12:58.405Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "YouTube recordings from EuroBioC2026 conference",
+    "difficulty-level": "notspecified",
+    "doi": "",
+    "external-resources": [],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": null,
+    "learning-objectives": "",
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": "",
+    "prerequisites": "",
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Video"
+    ],
+    "scientific-topics": [],
+    "scraper-record": false,
+    "slug": "eurobioc2026-videos",
+    "status": "",
+    "subsets": [],
+    "syllabus": "",
+    "target-audience": [],
+    "title": "EuroBioC2026: Videos",
+    "updated-at": "2026-08-05T21:12:58.405Z",
+    "url": "https://www.youtube.com/watch?v=A17JR3Wfn1U&list=PLdl4u5ZRDMQSeTgs5bOmbGmSMWVZits14",
+    "version": ""
+   },
+   "id": "12285",
+   "links": {
+    "self": "/materials/eurobioc2026-videos"
+   },
+   "relationships": {
+    "collections": {
+     "data": [
+      {
+       "id": "977",
+       "type": "collections"
+      }
+     ]
+    },
+    "content-provider": {
+     "data": null
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "7436",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [],
+    "contact": "",
+    "contributors": [],
+    "created-at": "2026-08-05T20:43:26.783Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "laboratory materials for the Bressanone course",
+    "difficulty-level": "notspecified",
+    "doi": "",
+    "external-resources": [],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": null,
+    "learning-objectives": "",
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": "",
+    "prerequisites": "",
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Lesson"
+    ],
+    "scientific-topics": [],
+    "scraper-record": false,
+    "slug": "csama-2026-labs",
+    "status": "",
+    "subsets": [],
+    "syllabus": "",
+    "target-audience": [],
+    "title": "CSAMA 2026: Labs",
+    "updated-at": "2026-08-05T21:29:14.404Z",
+    "url": "https://github.com/Bioconductor/CSAMA-labs",
+    "version": ""
+   },
+   "id": "12284",
+   "links": {
+    "self": "/materials/csama-2026-labs"
+   },
+   "relationships": {
+    "collections": {
+     "data": [
+      {
+       "id": "978",
+       "type": "collections"
+      }
+     ]
+    },
+    "content-provider": {
+     "data": null
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "7436",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2026-07-23T06:59:21.046Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Bioconductor Seminar Series is a new quarterly online event highlighting recent advances in computational biology and their impact on Bioconductor methods, workflows, and community practice. Conceived by Bioconductor founder Robert Gentleman, the series launched in December 2025 with a session featuring Constantin Ahlmann-Eltze, Wolfgang Huber, and Simon Anders discussing their 2025 Nature Methods paper, “Deep-learning-based Gene Perturbation Effect Prediction Does Not Yet Outperform Simple Linear Baselines.” Davide Risso served as discussant, with Robert Gentleman moderating.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Video"
+    ],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "bioconductor-seminar-series-dec-2025",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Bioconductor Seminar Series - Dec 2025",
+    "updated-at": "2026-12-14T04:03:22.245Z",
+    "url": "https://www.youtube.com/watch?v=ldYJ703CPBA&t=5s",
+    "version": null
+   },
+   "id": "12259",
+   "links": {
+    "self": "/materials/bioconductor-seminar-series-dec-2025"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Jacques Serizay"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2026-07-23T06:59:21.109Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "The integration of tidy tools into genomics analysis catalyzes a paradigm shift in the way researchers approach data manipulation and interpretation. By adhering to the principles of tidy data organization and the elegant syntax of tidyverse packages, researchers can navigate the complexities of genomic datasets with unprecedented ease and efficiency. I will unveil two novel packages: plyinteractions, specifically developed to manipulate chromatin conformation capture (3C, Hi-C micro-C, etc), and tidyCoverage, to manipulate and extract coverage tracks within the tidyomics framework. plyinteractions and tidyCoverage packages introduce novel SummarizedExperiment-derived S4 classes to store genomics data and expand tidy methods. They synergize the existing functionalities of tidyverse and Bioconductor, to seamlessly intertwine data manipulation, aggregation, visualization, and modeling within a unified framework. This integrated workflow not only enhances the clarity and reproducibility of analyses but also empowers researchers to extract deeper biological insights from their data, offering a glimpse into the future of genomics analysis.\n\nOnline tutorial: https://jserizay.com/Bioc2024tidyworkshop/",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [
+     "Tidyomics"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Online tutorial",
+     "Video"
+    ],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "bioc2024-workshop-applying-tidy-principles-to-investigating-chromatin-composition-and-architecture",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "BioC2024 Workshop: Applying tidy principles to investigating chromatin composition and architecture",
+    "updated-at": "2026-12-14T04:03:22.685Z",
+    "url": "https://www.youtube.com/watch?v=ky-N_IEe6cw",
+    "version": null
+   },
+   "id": "12260",
+   "links": {
+    "self": "/materials/bioc2024-workshop-applying-tidy-principles-to-investigating-chromatin-composition-and-architecture"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2026-07-23T06:59:21.187Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Bioconductor packages are currently annotated using the biocViews controlled vocabulary (Carey et al., 2024), structured as a graph with nearly 500 terms, of which 175 are meant for software annotation. In order to ensure the consistency of the annotations, an automated validation is performed by BiocCheck upon submission of a new package. This ensures that packages include valid biocViews terms and meet the minimum requirement of at least two non-top-level terms. However, it lacks the formal structure of an ontology and is specific to the Bioconductor project, thereby limiting both the semantic search capabilities as well as the interoperability of the packages . \n\nEDAM (Ison et al., 2013) is a domain ontology specialised in data analysis and management concepts in biosciences, making it a good candidate for the annotation of Bioconductor software packages. Furthermore, EDAM is a key component for the Findability, Accessibility, Interoperability, and Reusability (FAIR principles) within ELIXIR resources, including the ELIXIR Research Software Ecosystem (RSEc) (Ienasescu et al. 2023) and the bio.tools registry (Ison et al., 2019). bio.tools holds a collection of more than 30,000 entries, curated and annotated using EDAM terms, and provides enhanced search capacities through an API for easy programmatic access to the database.\n\nIn order to increase the visibility and interoperability of Bioconductor packages, as well as the coverage and validity of Bioconductor in the RSEc, we aim to use the EDAM ontology to describe Bioconductor package metadata, and to automate their integration into the bio.tools registry. \n\nOur first results towards these objectives include mapping the biocViews vocabulary to EDAM, initiating the curation of a reference set of packages with manual annotations to be used as a gold standard, integrating Bioconductor metadata into the RSEc with automated updates, and prototyping a tool for automated EDAM term suggestions. \n\nTogether, these achievements establish a strong foundation for further integration and refinement of Bioconductor package descriptions. It will also consequently improve their integration within the Galaxy toolshed through the bio.tools registry of software. Beyond advancing the FAIRification of resources for life science research, this initiative builds a collaborative bridge between the Bioconductor, ELIXIR and Galaxy communities.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Poster"
+    ],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "eurobioc2025-poster-interoperability-of-bioconductor-packages-within-the-elixir-research-software-ecosystem-using-the-edam-ontology",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "EuroBioC2025 poster: Interoperability of Bioconductor packages within the ELIXIR Research Software Ecosystem using the EDAM ontology",
+    "updated-at": "2026-12-14T04:03:23.429Z",
+    "url": "https://zenodo.org/records/17086359",
+    "version": null
+   },
+   "id": "12261",
+   "links": {
+    "self": "/materials/eurobioc2025-poster-interoperability-of-bioconductor-packages-within-the-elixir-research-software-ecosystem-using-the-edam-ontology"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2026-07-23T06:59:21.272Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": "2025-07-11",
+    "description": "Lectures and resources from the CSAMA 2025 Biological Data Science Summer School. Includes links to all five days covering topics such as statistical modeling, RNA-seq analysis, and reproducible research with Bioconductor.\n\nhttps://csama2025.bioconductor.eu/lectures/day1.html\nhttps://csama2025.bioconductor.eu/lectures/day2.html\nhttps://csama2025.bioconductor.eu/lectures/day3.html\nhttps://csama2025.bioconductor.eu/lectures/day4.html\nhttps://csama2025.bioconductor.eu/lectures/day5.html",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Slides"
+    ],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "csama-2025-summer-school-lectures",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "CSAMA 2025 Summer School Lectures",
+    "updated-at": "2026-12-14T04:03:23.709Z",
+    "url": "https://csama2025.bioconductor.eu/",
+    "version": null
+   },
+   "id": "12262",
+   "links": {
+    "self": "/materials/csama-2025-summer-school-lectures"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2026-07-23T06:59:20.318Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Bioconductor is an open-source software project that provides tools for the analysis and comprehension of genomic data. One of the main advantages of Bioconductor is the availability of standard data representations and large number of analysis tools tailored for genomic experiments. These tools allow researchers to seamlessly store, manipulate, and analyze data across multiple tools and workflows in R.\n\nInspired by Bioconductor, BiocPy aims to facilitate bioinformatics workflows in Python. To achieve this goal, we developed several core data structures that align closely to the Bioconductor implementations. These structures include BiocFrame, providing a Bioconductor-like data frame class, and GenomicRanges which aids in representing genomic regions and facilitating analysis. They serve as essential and foundational data structures, acting as the building blocks for extensive and complex representations. For instance, container classes like SummarizedExperiment, SingleCellExperiment and MultiAssayExperiment represent single or multi-omic experimental data and metadata.\n\nMoreover, BiocPy introduces a diverse range of data type classes designed to support the representation of atomic entities, including float, string, int lists, and named lists. These generics and utilities are provided through BiocUtils package and the delayed and file-backed array operations in the DelayedArray and their derivatives (HDF5Array, TileDbArray). To our knowledge, BiocPy is the first Python framework to provide seamless, well-integrated data structures and representations for genomic data analysis.\n\nFor convenient access to experimental data stored in RDS files, the rds2py package provides bindings to the rds2cpp library. This enables direct reading of RDS files in Python, eliminating the requirement for additional data conversion tools or intermediate formats. The package’s functionality streamlines the transition between Python and R, facilitating seamless analysis.\n\nAlthough not covered by this tutorial, BiocPy provides bindings to libscran and various other single-cell analysis methods incorporated into the scranpy package to support analysis of multi-modal single-cell datasets. It also features integration with the singleR algorithm to annotate cell types by matching cells to known references based on their expression profiles.\n\nAll packages within the BiocPy ecosystem are published to Python’s Package Index (PyPI).",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Book"
+    ],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "biocpy-facilitate-bioconductor-workflows-in-python",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "BiocPy: Facilitate Bioconductor Workflows in Python",
+    "updated-at": "2026-12-14T04:03:20.331Z",
+    "url": "https://biocpy.github.io/tutorial/",
+    "version": null
+   },
+   "id": "12252",
+   "links": {
+    "self": "/materials/biocpy-facilitate-bioconductor-workflows-in-python"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2026-07-23T06:59:20.459Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "You are reading the online book, Orchestrating Microbiome Analysis with Bioconductor (Tuomas Borman et al. 2024), where we walk through common strategies and workflows in microbiome data science.\n\nThe book shows through concrete examples how you can take advantage of the latest developments in R/Bioconductor for the manipulation, analysis, and reproducible reporting of hierarchical and heterogeneous microbiome profiling data sets. The book was borne out of necessity, while updating microbiome analysis tools to work with Bioconductor classes that provide support for multi-modal data collections. Many of these techniques are generic and widely applicable in other contexts as well.\n\nThis work has been heavily influenced by other similar resources, in particular the Orchestrating Single-Cell Analysis with Bioconductor (Amezquita et al. 2020), phyloseq tutorials (Callahan et al. 2016) and microbiome tutorials (Shetty and Lahti 2019). This book extends these resources to teach the grammar of Bioconductor workflows in the context of microbiome data science. As such, it supports the adoption of general skills in the analysis of large, hierarchical, and multi-modal data collections. We focus on microbiome analysis tools, including entirely new, partially updated as well as previously established methods.\n\nAmezquita, Robert, Aaron Lun, Stephanie Hicks, and Raphael Gottardo. 2020. Orchestrating Single-Cell Analysis with Bioconductor. Bioconductor. https://bioconductor.org/books/release/OSCA/.\nCallahan, Ben J., Kris Sankaran, Julia A. Fukuyama, Paul J. McMurdie, and Susan P. Holmes. 2016. “Bioconductor Workflow for Microbiome Data Analysis: From Raw Reads to Community Analyses [Version 2; Peer Review: 3 Approved].” F1000Research 5: 1492. https://doi.org/10.12688/f1000research.8986.2.\nShetty, Sudarshan, and Leo Lahti. 2019. “Microbiome Data Science.” Journal of Biosciences 44: 115. https://doi.org/10.1007/s12038-019-9930-2.\nSerizay, Jacques. 2023. BiocBook: Write, Publish and Maintain Versioned Quarto Books with Bioconductor. https://github.com/js2264/BiocBook.\nThis online resource and its associated ecosystem of microbiome data science tools are a result of a community-driven development process, and welcoming new contributors. Several individuals have contributed methods, workflows and improvements as acknowledged in the Introduction. You can find more information on how to find us online and join the developer community through the project homepage at microbiome.github.io. This online resource has been written in Quarto with the BiocBook package (Serizay 2023). The material is free to use with the Creative Commons Attribution-NonCommercial 3.0 License.\n\nWe assume that the reader is already familiar with R programming. For references and tips on introductory material for R and Bioconductor, see 30  Resources. In this book, we start by introducing the material and link to further resources for learning R and Bioconductor. We describe the key data infrastructure, the TreeSummarizedExperiment class that provides a container for microbiome data, and how to get started by loading microbiome data set in the context of this new framework. After becoming familiar with data containers and data importing, the book covers the common steps in microbiome data analysis, beginning with the most common steps and progressing to more specialized methods in subsequent sections. Workflows, provides case studies for the various datasets used throughout the book. For hands-on practice, the Training section provides comprehensive training resources. Finally, Appendix, links to further resources and acknowledgments.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Book"
+    ],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "orchestrating-microbiome-analysis",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Orchestrating Microbiome Analysis",
+    "updated-at": "2026-12-14T04:03:20.604Z",
+    "url": "https://microbiome.github.io/OMA/docs/devel/index.html",
+    "version": null
+   },
+   "id": "12253",
+   "links": {
+    "self": "/materials/orchestrating-microbiome-analysis"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2026-07-23T06:59:20.818Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Spatial omics technologies have advanced rapidly over the past five years, spanning both sequencing-based and imaging-based platforms, with applications across diverse tissues such as the brain and cancer. However, despite these technological leaps, many current analysis pipelines have been adapted from single-cell RNA-seq workflows without sufficient tailoring to the unique spatial context. As a result, a comprehensive, statistically-informed framework for spatial transcriptomics analysis remains largely absent. To address this gap, we have collaboratively developed an open-source online book that serves as the most comprehensive Bioconductor-based resource for spatial transcriptomics to date (https://lmweber.org/OSTA/). This book offers step-by-step tutorials built around publicly available datasets, covering a broad spectrum of spatial technologies and resolutions, from Visium, Visium HD, to Xenium and CosMx. We showcase workflows that incorporate spatial statistical methods for pattern detection, modeling spatial variability, and integrating multimodal data. Our resource also emphasizes reproducibility and interoperability between R and Python data classes and tools. In this workshop, we will present newly developed workflow chapters that establish various avenues of spatial omics data analysis. We will also demonstrate complete pipelines—from raw data ingestion to spatial visualization and biological interpretation—designed to be both user-friendly and extensible to emerging technologies. By promoting open standards and cross-language compatibility, our work aims to equip the spatial omics community with reproducible, robust, and accessible analytical tools.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Video"
+    ],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "eurobioc2025-workshop-osta-orchestrating-spatial-omics-analysis-with-bioconductor",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "EuroBioC2025 Workshop: OSTA - Orchestrating Spatial Omics Analysis with Bioconductor",
+    "updated-at": "2026-12-14T04:03:20.639Z",
+    "url": "https://www.youtube.com/watch?v=2xYScQiUt7A&list=PLdl4u5ZRDMQS_qvtLJNdDqHL6z5jj5y_7&index=13",
+    "version": null
+   },
+   "id": "12256",
+   "links": {
+    "self": "/materials/eurobioc2025-workshop-osta-orchestrating-spatial-omics-analysis-with-bioconductor"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2026-07-23T06:59:20.735Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Colorectal cancer through the lens of whole transcriptome imaging\nHelena Crowell - Postdoctoral Fellow, CNAG, Barcelona, Spain\n\nSlides: https://zenodo.org/records/17189967",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Slides",
+     "Video"
+    ],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "eurobioc2025-keynote-colorectal-cancer-through-the-lens-of-whole-transcriptome-imaging",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "EuroBioC2025 Keynote: Colorectal cancer through the lens of whole transcriptome imaging",
+    "updated-at": "2026-12-14T04:03:21.283Z",
+    "url": "https://www.youtube.com/watch?v=AZaf0v_kgm8&list=PLdl4u5ZRDMQS_qvtLJNdDqHL6z5jj5y_7&index=3",
+    "version": null
+   },
+   "id": "12255",
+   "links": {
+    "self": "/materials/eurobioc2025-keynote-colorectal-cancer-through-the-lens-of-whole-transcriptome-imaging"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2026-07-23T06:59:20.613Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "A coherent ecosystem for genomic data science: 25 years of Bioconductor\nVince Carey - Professor of Medicine, Harvard Medical School, USA",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Video"
+    ],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "eurobioc2025-keynote-a-coherent-ecosystem-for-genomic-data-science-25-years-of-bioconductor",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "EuroBioC2025 Keynote: A coherent ecosystem for genomic data science – 25 years of Bioconductor",
+    "updated-at": "2026-12-14T04:03:21.473Z",
+    "url": "https://www.youtube.com/watch?v=IGB4ocLXduU&list=PLdl4u5ZRDMQS_qvtLJNdDqHL6z5jj5y_7&index=2",
+    "version": null
+   },
+   "id": "12254",
+   "links": {
+    "self": "/materials/eurobioc2025-keynote-a-coherent-ecosystem-for-genomic-data-science-25-years-of-bioconductor"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2026-07-23T06:59:20.894Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Charlotte Soneson – Research Associate, Computational Biology Platform, Friedrich Miescher Institute for Biomedical Research\n\"From classes to community—How Bioconductor has advanced my research\"",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Video"
+    ],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "gbcc2025-keynote-from-classes-to-community-how-bioconductor-has-advanced-my-research",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "GBCC2025 Keynote: From classes to community - How Bioconductor has advanced my research",
+    "updated-at": "2026-12-14T04:03:21.623Z",
+    "url": "https://www.youtube.com/watch?v=b5sQV310Pfg&list=PLdl4u5ZRDMQTJ0O_FIO9ayqaUDfnMo4-4&index=7",
+    "version": null
+   },
+   "id": "12257",
+   "links": {
+    "self": "/materials/gbcc2025-keynote-from-classes-to-community-how-bioconductor-has-advanced-my-research"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2026-07-23T06:59:20.953Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Jason Williams – Assistant Director for External Collaborations, Cold Spring Harbor Laboratory\n“Conquest of abundance—Genomics in a time of plenty”",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Video"
+    ],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "gbcc2025-keynote-conquest-of-abundance-genomics-in-a-time-of-plenty",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "GBCC2025 Keynote: Conquest of abundance—Genomics in a time of plenty",
+    "updated-at": "2026-12-14T04:03:21.776Z",
+    "url": "https://www.youtube.com/watch?v=xi9gM_tTUfc&list=PLdl4u5ZRDMQTJ0O_FIO9ayqaUDfnMo4-4&index=8",
+    "version": null
+   },
+   "id": "12258",
+   "links": {
+    "self": "/materials/gbcc2025-keynote-conquest-of-abundance-genomics-in-a-time-of-plenty"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2026-07-23T06:59:20.212Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Orchestrating Single-Cell Analysis with Bioconductor” teaches users some common workflows for the analysis of single-cell RNA-seq data (scRNA-seq). This book will show you how to make use of cutting-edge Bioconductor tools to process, analyze, visualize, and explore scRNA-seq data. Additionally, it serves as an online companion for the paper of the same name.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Book"
+    ],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "orchestrating-single-cell-analysis-with-bioconductor-df1310f2-4c00-4721-83f8-3a782e0deaf9",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Orchestrating Single-Cell Analysis with Bioconductor",
+    "updated-at": "2026-12-14T04:03:19.792Z",
+    "url": "https://bioconductor.org/books/release/OSCA/",
+    "version": null
+   },
+   "id": "12251",
+   "links": {
+    "self": "/materials/orchestrating-single-cell-analysis-with-bioconductor-df1310f2-4c00-4721-83f8-3a782e0deaf9"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2026-07-23T06:59:20.104Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "The aim of the R for Mass Spectrometry initiative is to provide efficient, thoroughly documented, tested and flexible R software for the analysis and interpretation of high throughput mass spectrometry assays, including proteomics and metabolomics experiments. The project formalises the longtime collaborative development efforts of its core members under the RforMassSpectrometry organisation to facilitate dissemination and accessibility of their work.\n\nThis material introduces participants to the analysis and exploration of mass spectrometry (MS) based proteomics data using R and Bioconductor. The course will cover all levels of MS data, from raw data to identification and quantitation data, up to the statistical interpretation of a typical shotgun MS experiment and will focus on hands-on tutorials. At the end of this course, the participants will be able to manipulate MS data in R and use existing packages for their exploratory and statistical proteomics data analysis.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Book"
+    ],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "r-for-mass-spectrometry",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "R for Mass Spectrometry",
+    "updated-at": "2026-12-14T04:03:20.272Z",
+    "url": "https://rformassspectrometry.github.io/book/",
+    "version": null
+   },
+   "id": "12250",
+   "links": {
+    "self": "/materials/r-for-mass-spectrometry"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2026-07-23T06:59:19.548Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "The Data science lesson is based on the Carpentries Ecology Curriculum. There are no pre-requisites for this module, and the materials assume no prior knowledge about R and Bioconductor. It introduces R, RStudio, teaches data cleaning, management, analysis, and visualisation and introduces some Bioconductor concepts.",
+    "difficulty-level": "beginner",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Lesson"
+    ],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "bioconductor-carpentry-introduction-to-data-analysis-with-r-and-bioconductor",
+    "status": "active",
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Bioconductor Carpentry: Introduction to data analysis with R and Bioconductor",
+    "updated-at": "2026-12-14T04:03:21.871Z",
+    "url": "https://carpentries-incubator.github.io/bioc-intro/",
+    "version": null
+   },
+   "id": "12245",
+   "links": {
+    "self": "/materials/bioconductor-carpentry-introduction-to-data-analysis-with-r-and-bioconductor"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2026-07-23T06:59:19.359Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Analysis and interpretation of bulk RNA sequencing data with Bioconductor shows how to use Bioconductor packages to analyse bulk RNA-seq data. It expects good familiarity with R and the Bioconductor project.",
+    "difficulty-level": "intermediate",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Lesson"
+    ],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "bioconductor-carpentry-analysis-and-interpretation-of-bulk-rna-sequencing-data-with-bioconductor",
+    "status": "active",
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Bioconductor Carpentry: Analysis and interpretation of bulk RNA sequencing data with Bioconductor",
+    "updated-at": "2026-12-14T04:03:22.078Z",
+    "url": "https://carpentries-incubator.github.io/bioc-rnaseq/",
+    "version": null
+   },
+   "id": "12243",
+   "links": {
+    "self": "/materials/bioconductor-carpentry-analysis-and-interpretation-of-bulk-rna-sequencing-data-with-bioconductor"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Susan Holmes",
+     "Wolfgang Huber"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2026-07-23T06:59:19.950Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "The aim of this book is to enable scientists working in biological research to quickly learn many of the important ideas and methods that they need to make the best of their experiments and of other available data. The book takes a hands-on approach.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Book"
+    ],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "modern-statistics-for-modern-biology",
+    "status": "active",
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Modern Statistics for Modern Biology",
+    "updated-at": "2026-12-14T04:03:19.512Z",
+    "url": "https://www.huber.embl.de/msmb/",
+    "version": null
+   },
+   "id": "12249",
+   "links": {
+    "self": "/materials/modern-statistics-for-modern-biology"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2026-07-23T06:59:19.608Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "The Bioconductor project lesson provides an introduction to the Bioconductor project such as the Bioconductor home page, packages, package landing pages, and package vignettes, where to find help, Bioconductor workflows, Bioconductor release schedule and versions, some core infrastructure, … It is meant to be use in combination with other modules as part of a wider workshop.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Lesson"
+    ],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "bioconductor-carpentry-the-bioconductor-project",
+    "status": "active",
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Bioconductor Carpentry: The Bioconductor project",
+    "updated-at": "2026-12-14T04:03:19.607Z",
+    "url": "https://carpentries-incubator.github.io/bioc-project/",
+    "version": null
+   },
+   "id": "12246",
+   "links": {
+    "self": "/materials/bioconductor-carpentry-the-bioconductor-project"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2026-07-23T06:59:19.474Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Analysis and interpretation of single-cell RNA sequencing data with Bioconductor shows how to use Bioconductor packages for essential single-cell analysis steps including quality control, cell type annotation, multi-sample analysis, working with large data, and integration with public data. Pre-requisites include familiarity with R and Bioconductor. Familiarity with bulk RNA-seq data analysis is beneficial, but not strictly required.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Lesson"
+    ],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "bioconductor-carpentry-orchestrating-large-scale-single-cell-analysis-with-bioconductor",
+    "status": "active",
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Bioconductor Carpentry: Orchestrating Large-Scale Single-Cell Analysis with Bioconductor",
+    "updated-at": "2026-12-14T04:03:19.666Z",
+    "url": "https://carpentries-incubator.github.io/bioc-scrnaseq/",
+    "version": null
+   },
+   "id": "12244",
+   "links": {
+    "self": "/materials/bioconductor-carpentry-orchestrating-large-scale-single-cell-analysis-with-bioconductor"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2026-07-23T06:59:19.675Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "The primary aim of this book is to introduce the R user to Hi-C analysis. This book starts with key concepts important for the analysis of chromatin conformation capture and then presents Bioconductor tools that can be leveraged to process, analyze, explore and visualize Hi-C data.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Book"
+    ],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "orchestrating-hi-c-analysis-with-bioconductor",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Orchestrating Hi-C analysis with Bioconductor",
+    "updated-at": "2026-12-14T04:03:19.919Z",
+    "url": "https://bioconductor.org/books/release/OHCA/",
+    "version": null
+   },
+   "id": "12247",
+   "links": {
+    "self": "/materials/orchestrating-hi-c-analysis-with-bioconductor"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2026-07-23T06:59:19.799Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "This book provides reproducible examples and discussion on computational analysis workflows for spatial omics data using Bioconductor in R. The book contains chapters describing individual analysis steps as well as extended workflows, each with examples including R code and datasets. In some examples, R code is also integrated with Python tools.\n\nThe book is organized into several parts, consisting of introductory materials, and analysis steps and workflows for the two main streams of spatial omics data: sequencing-based and imaging-based.\n\nAdditional materials on analysis workflows for single-cell (non-spatial) data, as well as further introductory materials on R and Bioconductor, can be found in the related book Orchestrating Single-Cell Analysis with Bioconductor (OSCA).",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Book"
+    ],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "orchestrating-spatial-transcriptomics-analysis-with-bioconductor",
+    "status": "active",
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Orchestrating Spatial Transcriptomics Analysis with Bioconductor",
+    "updated-at": "2026-12-14T04:03:20.092Z",
+    "url": "https://bioconductor.org/books/release/OSTA/",
+    "version": null
+   },
+   "id": "12248",
+   "links": {
+    "self": "/materials/orchestrating-spatial-transcriptomics-analysis-with-bioconductor"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  }
+ ],
+ "links": {
+  "self": "/materials?include_archived=true&page_size=100"
+ },
+ "meta": {
+  "available-facets": {
+   "authors": [
+    {
+     "count": 1,
+     "value": "Jacques Serizay"
+    },
+    {
+     "count": 1,
+     "value": "Susan Holmes"
+    },
+    {
+     "count": 1,
+     "value": "Wolfgang Huber"
+    }
+   ],
+   "collections": [
+    {
+     "count": 2,
+     "value": "EuroBioC2026"
+    },
+    {
+     "count": 1,
+     "value": "CSAMA 2026"
+    }
+   ],
+   "content-provider": [
+    {
+     "count": 20,
+     "value": "Bioconductor"
+    }
+   ],
+   "contributors": [],
+   "difficulty-level": [
+    {
+     "count": 21,
+     "value": "Not specified"
+    },
+    {
+     "count": 1,
+     "value": "Beginner"
+    },
+    {
+     "count": 1,
+     "value": "Intermediate"
+    }
+   ],
+   "keywords": [
+    {
+     "count": 1,
+     "value": "Tidyomics"
+    }
+   ],
+   "licence": [
+    {
+     "count": 23,
+     "value": "License Not Specified"
+    }
+   ],
+   "operations": [],
+   "related-resources": [],
+   "resource-type": [
+    {
+     "count": 8,
+     "value": "Video"
+    },
+    {
+     "count": 7,
+     "value": "Book"
+    },
+    {
+     "count": 5,
+     "value": "Lesson"
+    },
+    {
+     "count": 2,
+     "value": "Slides"
+    },
+    {
+     "count": 1,
+     "value": "Online tutorial"
+    },
+    {
+     "count": 1,
+     "value": "Poster"
+    }
+   ],
+   "scientific-topics": [],
+   "standard-database-or-policy": [],
+   "status": [
+    {
+     "count": 6,
+     "value": "Active"
+    }
+   ],
+   "target-audience": [],
+   "tools": [],
+   "user": [
+    {
+     "count": 20,
+     "value": "scraper"
+    },
+    {
+     "count": 3,
+     "value": "maria.doyle"
+    }
+   ]
+  },
+  "facets": {
+   "include-archived": [
+    "true"
+   ]
+  },
+  "query": "",
+  "results-count": 23
+ }
+}

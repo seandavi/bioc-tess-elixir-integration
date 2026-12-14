@@ -1,0 +1,1431 @@
+[
+ {
+  "capacity": null,
+  "city": "Hinxton",
+  "contact": null,
+  "content_provider_id": 5,
+  "cost_basis": "{}",
+  "cost_value": null,
+  "country": "United Kingdom",
+  "created_at": "2016-03-05T18:23:12.895Z",
+  "description": null,
+  "eligibility": [],
+  "end": "2013-05-16T01:00:00.000Z",
+  "event_types": [
+   "workshops_and_courses"
+  ],
+  "external_id": "31845",
+  "external_resources": [],
+  "host_institutions": [],
+  "id": 1229,
+  "keywords": [
+   "toxicogenomics"
+  ],
+  "last_scraped": "2016-11-30",
+  "latitude": "52.080033",
+  "longitude": "0.186338",
+  "nodes": [],
+  "online": false,
+  "operations": [],
+  "organizer": "diXa",
+  "postcode": null,
+  "prerequisites": null,
+  "scientific_topics": [
+   {
+    "preferred_label": "Bioinformatics",
+    "uri": "http://edamontology.org/topic_0091"
+   },
+   {
+    "preferred_label": "Statistics and probability",
+    "uri": "http://edamontology.org/topic_2269"
+   },
+   {
+    "preferred_label": "Transcriptomics",
+    "uri": "http://edamontology.org/topic_3308"
+   }
+  ],
+  "scraper_record": true,
+  "slug": "microarray-analysis-using-r-and-bioconductor",
+  "source": "tess",
+  "sponsors": [],
+  "start": "2013-05-14T01:00:00.000Z",
+  "subtitle": null,
+  "target_audience": [],
+  "tech_requirements": null,
+  "title": "Microarray Analysis using R and Bioconductor",
+  "updated_at": "2016-11-30T04:19:21.543Z",
+  "url": "http://www.dixa-fp7.eu/dixa-training/dixa-training-agenda/dixa-microarray-training",
+  "user_id": 1,
+  "venue": "European Bioinformatics Institute"
+ },
+ {
+  "capacity": null,
+  "city": null,
+  "contact": "Alison Barker",
+  "content_provider_id": 2,
+  "cost_basis": "{}",
+  "cost_value": null,
+  "country": null,
+  "created_at": "2016-11-25T16:47:29.034Z",
+  "description": null,
+  "eligibility": [],
+  "end": "2013-05-14T17:00:00.000Z",
+  "event_types": [],
+  "external_id": null,
+  "external_resources": [],
+  "host_institutions": [],
+  "id": 5734,
+  "keywords": [
+   "HDRUK"
+  ],
+  "last_scraped": "2025-07-10",
+  "latitude": null,
+  "longitude": null,
+  "nodes": [
+   {
+    "name": "EMBL-EBI",
+    "node_id": 4
+   }
+  ],
+  "online": false,
+  "operations": [],
+  "organizer": null,
+  "postcode": null,
+  "prerequisites": null,
+  "scientific_topics": [],
+  "scraper_record": true,
+  "slug": "dixa-microarray-analysis-using-r-and-bioconductor-0a925efe-5d96-488e-89c0-1b8a4ee9b5c9",
+  "source": "tess",
+  "sponsors": [],
+  "start": "2013-05-14T09:00:00.000Z",
+  "subtitle": null,
+  "target_audience": [],
+  "tech_requirements": null,
+  "title": "diXa: Microarray Analysis using R and Bioconductor",
+  "updated_at": "2025-07-10T04:51:19.021Z",
+  "url": "http://www.ebi.ac.uk/training/events/2013/dixa-microarray-analysis-using-r-and-bioconductor",
+  "user_id": 4,
+  "venue": ""
+ },
+ {
+  "capacity": null,
+  "city": "Maastricht",
+  "contact": "Holly Foster",
+  "content_provider_id": 2,
+  "cost_basis": "{}",
+  "cost_value": null,
+  "country": "Netherlands",
+  "created_at": "2016-11-25T16:45:38.336Z",
+  "description": "This course will provide an introduction to microarray data analysis and training in how to perform simple analyses using R/Bioconductor.",
+  "eligibility": [],
+  "end": "2014-01-30T17:00:00.000Z",
+  "event_types": [],
+  "external_id": null,
+  "external_resources": [],
+  "host_institutions": [],
+  "id": 5625,
+  "keywords": [
+   "HDRUK"
+  ],
+  "last_scraped": "2025-07-10",
+  "latitude": "50.847165",
+  "longitude": "5.686194",
+  "nodes": [
+   {
+    "name": "EMBL-EBI",
+    "node_id": 4
+   }
+  ],
+  "online": false,
+  "operations": [],
+  "organizer": null,
+  "postcode": "6211 LK",
+  "prerequisites": null,
+  "scientific_topics": [],
+  "scraper_record": true,
+  "slug": "microarray-analysis-using-r-and-bioconductor-maastricht-netherlands",
+  "source": "tess",
+  "sponsors": [],
+  "start": "2014-01-28T09:00:00.000Z",
+  "subtitle": null,
+  "target_audience": [],
+  "tech_requirements": null,
+  "title": "Microarray Analysis using R and Bioconductor - Maastricht, Netherlands",
+  "updated_at": "2025-07-10T04:49:03.365Z",
+  "url": "http://www.ebi.ac.uk/training/events/2014/microarray-analysis-using-r-and-bioconductor-maastricht-netherlands",
+  "user_id": 4,
+  "venue": "Maastricht University, Minderbroedersberg 4-6"
+ },
+ {
+  "capacity": null,
+  "city": null,
+  "contact": "Rebecca Greenhaff",
+  "content_provider_id": 2,
+  "cost_basis": "{}",
+  "cost_value": null,
+  "country": null,
+  "created_at": "2016-11-25T16:44:51.926Z",
+  "description": null,
+  "eligibility": [],
+  "end": "2014-06-03T17:00:00.000Z",
+  "event_types": [],
+  "external_id": null,
+  "external_resources": [],
+  "host_institutions": [],
+  "id": 5579,
+  "keywords": [
+   "HDRUK"
+  ],
+  "last_scraped": "2025-07-10",
+  "latitude": null,
+  "longitude": null,
+  "nodes": [
+   {
+    "name": "EMBL-EBI",
+    "node_id": 4
+   }
+  ],
+  "online": false,
+  "operations": [],
+  "organizer": null,
+  "postcode": null,
+  "prerequisites": null,
+  "scientific_topics": [],
+  "scraper_record": true,
+  "slug": "dixa-microarray-analysis-using-r-and-bioconductor",
+  "source": "tess",
+  "sponsors": [],
+  "start": "2014-06-03T09:00:00.000Z",
+  "subtitle": null,
+  "target_audience": [],
+  "tech_requirements": null,
+  "title": "diXa: Microarray Analysis using R and Bioconductor",
+  "updated_at": "2025-07-10T04:48:01.806Z",
+  "url": "http://www.ebi.ac.uk/training/events/2014/dixa-microarray-analysis-using-r-and-bioconductor-0",
+  "user_id": 4,
+  "venue": ""
+ },
+ {
+  "capacity": null,
+  "city": "Heidelberg",
+  "contact": null,
+  "content_provider_id": 5,
+  "cost_basis": "{}",
+  "cost_value": null,
+  "country": "Germany",
+  "created_at": "2016-03-05T18:33:04.359Z",
+  "description": null,
+  "eligibility": [],
+  "end": "2014-10-16T01:00:00.000Z",
+  "event_types": [
+   "workshops_and_courses"
+  ],
+  "external_id": "32448",
+  "external_resources": [],
+  "host_institutions": [],
+  "id": 1755,
+  "keywords": [],
+  "last_scraped": "2016-11-30",
+  "latitude": "49.398752",
+  "longitude": "8.672434",
+  "nodes": [],
+  "online": false,
+  "operations": [],
+  "organizer": "EMBL",
+  "postcode": null,
+  "prerequisites": null,
+  "scientific_topics": [
+   {
+    "preferred_label": "Bioinformatics",
+    "uri": "http://edamontology.org/topic_0091"
+   }
+  ],
+  "scraper_record": true,
+  "slug": "statistical-bioinformatics-using-r-and-bioconductor",
+  "source": "tess",
+  "sponsors": [],
+  "start": "2014-10-13T01:00:00.000Z",
+  "subtitle": null,
+  "target_audience": [],
+  "tech_requirements": null,
+  "title": "Statistical Bioinformatics using R and Bioconductor",
+  "updated_at": "2016-11-30T04:23:14.261Z",
+  "url": "http://www.embl.de/training/events/2014/RPD14-01/index.html?utm_source=coursemailing&utm_medium=E-Mail&utm_content=coursemailing0314#2-newcourseclick&utm_campaign=coursemailing0314",
+  "user_id": 1,
+  "venue": null
+ },
+ {
+  "capacity": null,
+  "city": "Brisbane",
+  "contact": null,
+  "content_provider_id": 5,
+  "cost_basis": "{}",
+  "cost_value": null,
+  "country": "Australia",
+  "created_at": "2016-11-02T04:44:26.306Z",
+  "description": "The Bioconductor project (http://bioconductor.org) is a widely used collection of over 1,200 R packages for high-throughput genomic analysis. This workshop introduces established and new Bioconductor packages and workflows for analyzing high-throughput sequence data. The Shiny (http://shiny.rstudio.com) library and web server make it possible to create an interactive interface to R code and graphics. In the second part of this workshop, participants will write a simple genome browser using Shiny. By the end of the workshop, participants will be able to create their own interactive apps allowing sharing of analyses with collaborators.",
+  "eligibility": [],
+  "end": "2016-11-03T00:00:00.000Z",
+  "event_types": [
+   "workshops_and_courses"
+  ],
+  "external_id": "34073",
+  "external_resources": [],
+  "host_institutions": [],
+  "id": 4432,
+  "keywords": [
+   "ABR"
+  ],
+  "last_scraped": "2016-11-30",
+  "latitude": "-27.469771",
+  "longitude": "153.025124",
+  "nodes": [],
+  "online": false,
+  "operations": [],
+  "organizer": "Queensland University of Technology",
+  "postcode": null,
+  "prerequisites": null,
+  "scientific_topics": [
+   {
+    "preferred_label": "Bioinformatics",
+    "uri": "http://edamontology.org/topic_0091"
+   },
+   {
+    "preferred_label": "Data architecture, analysis and design",
+    "uri": "http://edamontology.org/topic_3365"
+   }
+  ],
+  "scraper_record": true,
+  "slug": "hands-on-workshop-bioconductor-shiny-for-genomic-analysis",
+  "source": "tess",
+  "sponsors": [],
+  "start": "2016-11-03T09:00:00.000Z",
+  "subtitle": null,
+  "target_audience": [],
+  "tech_requirements": null,
+  "title": "HANDS-ON WORKSHOP: BIOCONDUCTOR / SHINY FOR GENOMIC ANALYSIS",
+  "updated_at": "2017-04-25T14:54:50.445Z",
+  "url": "http://www.abacbs.org/biocasia2016workshop/",
+  "user_id": 1,
+  "venue": null
+ },
+ {
+  "capacity": null,
+  "city": "Melbourne",
+  "contact": "Dr Sonika Tyagi, bioinformatics.platform@monash.edu",
+  "content_provider_id": null,
+  "cost_basis": "{}",
+  "cost_value": null,
+  "country": "Australia",
+  "created_at": "2017-08-18T10:42:09.875Z",
+  "description": "This course introduces Bioconductor, a comprehensive collection of R packages related to bioinformatics. We will demonstrate the Bioconductor way of doing things and how to work with biological data types, and equip you to confidently approach whichever specific Bioconductor packages you need.\r\nPre-requisite\r\n\r\nTo attend this class, you must have attended our introductory R course or be reasonably familiar with the R language.",
+  "eligibility": [
+   "registration_of_interest"
+  ],
+  "end": "2017-09-04T16:00:00.000Z",
+  "event_types": [
+   "workshops_and_courses"
+  ],
+  "external_id": null,
+  "external_resources": [],
+  "host_institutions": [
+   "Monash University"
+  ],
+  "id": 6895,
+  "keywords": [
+   " R-programming",
+   "bioinformatics",
+   "Bioconductor"
+  ],
+  "last_scraped": null,
+  "latitude": "-37.813611",
+  "longitude": "144.963056",
+  "nodes": [],
+  "online": false,
+  "operations": [],
+  "organizer": "Monash Bioinformatics Platform",
+  "postcode": "",
+  "prerequisites": null,
+  "scientific_topics": [
+   {
+    "preferred_label": "Bioinformatics",
+    "uri": "http://edamontology.org/topic_0091"
+   }
+  ],
+  "scraper_record": false,
+  "slug": "sequences-and-genomic-features-in-r",
+  "source": "tess",
+  "sponsors": [],
+  "start": "2017-09-04T14:00:00.000Z",
+  "subtitle": "",
+  "target_audience": [
+   "PhD students",
+   "Post-docs",
+   "Bioinformaticians",
+   "Researchers"
+  ],
+  "tech_requirements": null,
+  "title": "Sequences and genomic features in R",
+  "updated_at": "2017-08-18T10:51:06.583Z",
+  "url": "https://www.eventbrite.com/e/sequences-and-genomic-features-in-r-tickets-37050456914",
+  "user_id": 1861,
+  "venue": "Melbourne"
+ },
+ {
+  "capacity": null,
+  "city": "Sheffield",
+  "contact": "bioinformatics-core@sheffield.ac.uk",
+  "content_provider_id": 90,
+  "cost_basis": null,
+  "cost_value": null,
+  "country": "United Kingdom",
+  "created_at": "2024-02-14T05:28:21.440Z",
+  "description": "R is a highly-regarded, free, software environment for statistical analysis, with many useful features that promote and facilitate reproducible research. In this course, we give an introduction to the R environment and explain how it can be used to import, manipulate and analyse tabular data. We will also introduce the Bioconductor project, and how it can enable the analysis of complex biological datasets. After the course you should feel confident to start exploring your own dataset using the materials and references provided.",
+  "eligibility": [],
+  "end": "2017-12-07T17:00:00.000Z",
+  "event_types": [
+   "workshops_and_courses"
+  ],
+  "external_id": null,
+  "external_resources": [],
+  "host_institutions": [],
+  "id": 50776,
+  "keywords": [
+   "R",
+   "R-programming",
+   "bioinformatics",
+   "data analysis",
+   "data science"
+  ],
+  "last_scraped": "2026-12-14",
+  "latitude": "53.380663",
+  "longitude": "-1.470228",
+  "nodes": [],
+  "online": false,
+  "operations": [],
+  "organizer": null,
+  "postcode": "S1 3JD",
+  "prerequisites": null,
+  "scientific_topics": [],
+  "scraper_record": true,
+  "slug": "introduction-to-r-and-bioconductor",
+  "source": "tess",
+  "sponsors": [],
+  "start": "2017-12-07T09:30:00.000Z",
+  "subtitle": null,
+  "target_audience": [],
+  "tech_requirements": null,
+  "title": "Introduction to R and Bioconductor",
+  "updated_at": "2026-12-14T04:15:22.485Z",
+  "url": "http://sbc.shef.ac.uk/training/r-introduction-2017-12-07",
+  "user_id": 1,
+  "venue": "Pam Liversidge Design Studio 1 - D06"
+ },
+ {
+  "capacity": null,
+  "city": "Irapuato",
+  "contact": "Derrin Crawte",
+  "content_provider_id": 2,
+  "cost_basis": "{}",
+  "cost_value": null,
+  "country": "Mexico",
+  "created_at": "2019-04-12T03:12:11.775Z",
+  "description": "This course will provide training on how to program using R, one of the most popular languages for performing bioinformatic and statistical analyses for genomics applications.",
+  "eligibility": [],
+  "end": "2019-05-24T17:00:00.000Z",
+  "event_types": [],
+  "external_id": null,
+  "external_resources": [],
+  "host_institutions": [],
+  "id": 10145,
+  "keywords": [
+   "HDRUK"
+  ],
+  "last_scraped": "2025-07-10",
+  "latitude": "20.719499",
+  "longitude": "-101.352765",
+  "nodes": [
+   {
+    "name": "EMBL-EBI",
+    "node_id": 4
+   }
+  ],
+  "online": false,
+  "operations": [],
+  "organizer": null,
+  "postcode": "36821",
+  "prerequisites": null,
+  "scientific_topics": [],
+  "scraper_record": true,
+  "slug": "cabana-workshop-introduction-to-r-and-bioconductor-for-genomic-analyses",
+  "source": "tess",
+  "sponsors": [],
+  "start": "2019-05-21T09:00:00.000Z",
+  "subtitle": null,
+  "target_audience": [],
+  "tech_requirements": null,
+  "title": "CABANA Workshop: Introduction to R and Bioconductor for genomic analyses",
+  "updated_at": "2025-07-10T04:33:30.911Z",
+  "url": "http://www.ebi.ac.uk/training/events/2019/cabana-workshop-introduction-r-and-bioconductor-genomic-analyses",
+  "user_id": 1,
+  "venue": "LANGEBIO, Cinvestav, LANGEBIO, Cinvestav"
+ },
+ {
+  "capacity": 24,
+  "city": null,
+  "contact": "Derrin Crawte - derrin@ebi.ac.uk",
+  "content_provider_id": 2,
+  "cost_basis": "{}",
+  "cost_value": null,
+  "country": "Mexico",
+  "created_at": "2022-03-09T14:18:17.633Z",
+  "description": "Bioinformatics is fast becoming an integral component of all biological projects. The deluge of genomic information has also opened up the possibility of asking new questions using only publicly available data and a personal computer. This course will go beyond bioinformatic tools that run on web interfaces. Instead, you will learn to program using R, one of the most popular languages for performing bioinformatic and statistical analyses. \n\nThe course will begin by introducing basic R commands and scripts, and move onto the use of R in genomics. Bioconductor will be covered in the second half of the course, with the final day focussing on genome annotation and downloading data using biomaRt. ",
+  "eligibility": [],
+  "end": "2019-05-24T17:00:00.000Z",
+  "event_types": [
+   "workshops_and_courses"
+  ],
+  "external_id": null,
+  "external_resources": [],
+  "host_institutions": [
+   "LANGEBIO, Cinvestav"
+  ],
+  "id": 48662,
+  "keywords": [],
+  "last_scraped": "2026-12-14",
+  "latitude": "20.719499",
+  "longitude": "-101.352765",
+  "nodes": [
+   {
+    "name": "EMBL-EBI",
+    "node_id": 4
+   }
+  ],
+  "online": false,
+  "operations": [],
+  "organizer": "European Bioinformatics Institute (EBI)",
+  "postcode": "36821",
+  "prerequisites": null,
+  "scientific_topics": [
+   {
+    "preferred_label": "Genomics",
+    "uri": "http://edamontology.org/topic_0622"
+   },
+   {
+    "preferred_label": "R script",
+    "uri": "http://edamontology.org/format_3999"
+   },
+   {
+    "preferred_label": "Genome visualisation",
+    "uri": "http://edamontology.org/operation_3208"
+   }
+  ],
+  "scraper_record": true,
+  "slug": "cabana-workshop-introduction-to-r-and-bioconductor-for-genomic-analyses-75a39662-00a4-42f3-b449-231c9f3c755f",
+  "source": "tess",
+  "sponsors": [],
+  "start": "2019-05-21T09:00:00.000Z",
+  "subtitle": null,
+  "target_audience": [
+   "The course is suitable for graduate students and young researchers with a background in biology who are&nbsp;keen to become proficient bioinformaticians within the fields of genomics and/or transcriptomics. We will start with the basics, so students with no prior programming knowledge are welcome. We have a number of Linux computers that you can use, and you can bring your own laptops*.&nbsp;\r\n\r\nPlease note this course will be taught in English, however the trainers are fluent in either Spanish or Portuguese, and can offer language support where feasible.\r\n\r\nA number of travel fellowships are available for this course - early-stage researchers and researchers from underrepresented groups are especially encouraged to apply for CABANA travel fellowships. You can apply for travel fellowships via the course application form.\r\n\r\n*If you bring your own laptop (any operating system is fine), you must have installed the following programs: R (at least version 3.5), the latest Rstudio and Bioconductor.&nbsp;\r\n\r\nTo download R please visit:&nbsp;https://www.r-project.org/\r\n\r\nTo download RStudio please visit:&nbsp;https://www.rstudio.com/products/rstudio/download/\r\n\r\nBioconductor must be downloaded and installed via R, instructions on how to do this can be found here:&nbsp;https://www.bioconductor.org/install/"
+  ],
+  "tech_requirements": null,
+  "title": "CABANA workshop: Introduction to R and Bioconductor for genomic analyses",
+  "updated_at": "2026-12-14T03:18:12.791Z",
+  "url": "https://www.ebi.ac.uk/training/events/cabana-workshop-introduction-r-and-bioconductor-genomic-analyses",
+  "user_id": 1,
+  "venue": "LANGEBIO, Cinvestav, Libramiento Norte Carretera Leon Km 9.6"
+ },
+ {
+  "capacity": null,
+  "city": "",
+  "contact": "",
+  "content_provider_id": null,
+  "cost_basis": "{}",
+  "cost_value": null,
+  "country": "",
+  "created_at": "2019-09-10T11:55:09.572Z",
+  "description": "Educators:\r\nPeters / Neumann / Meier / Treutler (CIBI / MASH)\r\n\r\nDate:\r\n2019/10/11 @ 10:00 - 11:00 CEST (UMT+2h)\r\n\r\nLocation:\r\nOnline Meeting (DFNconf service, connection details after registration)\r\n\r\nWorkshop goals:\r\nWe want to invite to the next edition of our online Metabolomics Data Clinic. The Data Clinic is a web-based video help desk which addresses (not only) beginners in the field of metabolomics and associated data analyses. We want to help people with their first steps in the exciting and multifaceted field of metabolomics, to facilitate the (sometimes) steep learning curve, and raise awareness of advanced data analysis options.\r\n\r\nIn this Metabolomics Data Clinic we will focus in particular on:\r\n- Data Sharing and data standards (MetaboLights Data Repository)\r\n- Metabolite identification (MassBank, MetFrag, MetFamily)\r\n- Other metabolomics-related topics\r\n\r\nMode of action:\r\nOur Metabolomics Data Clinic is not a webinar, you can rather think of the coffee break during a conference, where oftentimes valuable suggestions are exchanged. We usually won’t have slides, and don’t prepare a lecture.\r\n\r\nYou are interested and have a question? We will try to answer them or tell you who might be the expert to ask. If you mail your questions to denbi-mash@ipb-halle.de a few days before the data clinic we can prepare and improve our response.\r\n\r\nLooking forward to see you,\r\nYours,\r\nThe de.NBI Data Clinic Team\r\n\r\nPrerequisites:\r\nNone.\r\n\r\nKeywords:\r\nMetabolomics, mass spectrometry, R, Bioconductor, data processing, metabolite annotation, metabolite identification",
+  "eligibility": [],
+  "end": "2019-10-11T11:00:00.000Z",
+  "event_types": [
+   "workshops_and_courses"
+  ],
+  "external_id": null,
+  "external_resources": [],
+  "host_institutions": [],
+  "id": 10968,
+  "keywords": [
+   "Metabolomics",
+   "mass spectrometry",
+   "R",
+   "Bioconductor",
+   "Data processing",
+   "metabolite annotation",
+   "metabolite identification"
+  ],
+  "last_scraped": null,
+  "latitude": null,
+  "longitude": null,
+  "nodes": [
+   {
+    "name": "Germany",
+    "node_id": 22
+   }
+  ],
+  "online": true,
+  "operations": [],
+  "organizer": "de.NBI",
+  "postcode": "",
+  "prerequisites": null,
+  "scientific_topics": [
+   {
+    "preferred_label": "Metabolomics",
+    "uri": "http://edamontology.org/topic_3172"
+   }
+  ],
+  "scraper_record": false,
+  "slug": "metabolomics-data-clinic-october-2019",
+  "source": "tess",
+  "sponsors": [],
+  "start": "2019-10-11T10:00:00.000Z",
+  "subtitle": "",
+  "target_audience": [],
+  "tech_requirements": null,
+  "title": "Metabolomics Data Clinic October 2019 ",
+  "updated_at": "2019-10-04T14:04:01.236Z",
+  "url": "https://www.denbi.de/training/680-metabolomics-data-clinic-october-2019",
+  "user_id": 2536,
+  "venue": ""
+ },
+ {
+  "capacity": null,
+  "city": "Woluwe-Saint-Lambert",
+  "contact": "",
+  "content_provider_id": 114,
+  "cost_basis": "{}",
+  "cost_value": null,
+  "country": "Belgium",
+  "created_at": "2019-09-27T14:27:50.959Z",
+  "description": "The European Bioconductor meeting is aimed at biologists, bioinformaticians, statisticians, programmers and software engineers who use or contribute to the Bioconductor project, or are interested in using Bioconductor. The goals are to:\r\n\r\nfoster the exchange of technical expertise\r\nkeep contributors up to speed with the latest developments\r\ncoordinate any related efforts\r\nThe main conference will be on Monday 9 and Tuesday 10 December 2019. An optional developer/user day is scheduled on the 11 December.",
+  "eligibility": [],
+  "end": "2019-12-10T17:00:00.000Z",
+  "event_types": [
+   "meetings_and_conferences"
+  ],
+  "external_id": null,
+  "external_resources": [],
+  "host_institutions": [],
+  "id": 11070,
+  "keywords": [
+   "R/Bioconductor"
+  ],
+  "last_scraped": null,
+  "latitude": "50.851956",
+  "longitude": "4.455627",
+  "nodes": [
+   {
+    "name": "Belgium",
+    "node_id": 1
+   }
+  ],
+  "online": false,
+  "operations": [],
+  "organizer": "Bioconductor",
+  "postcode": "",
+  "prerequisites": null,
+  "scientific_topics": [],
+  "scraper_record": false,
+  "slug": "european-bioconductor-meeting",
+  "source": "tess",
+  "sponsors": [],
+  "start": "2019-12-09T09:00:00.000Z",
+  "subtitle": "",
+  "target_audience": [
+   "Biologists",
+   "bioinformaticians",
+   "software engineers",
+   "statisticians"
+  ],
+  "tech_requirements": null,
+  "title": "European Bioconductor meeting",
+  "updated_at": "2019-09-27T14:27:50.959Z",
+  "url": "http://eurobioc2019.bioconductor.org/index",
+  "user_id": 64,
+  "venue": "De Duve Institute UCLouvain, 75, Avenue Hippocrate"
+ },
+ {
+  "capacity": null,
+  "city": "",
+  "contact": "",
+  "content_provider_id": 106,
+  "cost_basis": "{}",
+  "cost_value": null,
+  "country": "",
+  "created_at": "2020-07-10T13:56:54.094Z",
+  "description": "This workshop will present how to perform analysis of RNA sequencing data following the tidy data paradigm. The tidy data paradigm provides a standard way to organise data values within a dataset, where each variable is a column, each observation is a row, and data is manipulated using an easy-to-understand vocabulary. Most importantly, the data structure remains consistent across manipulation and analysis functions. \r\n\r\nThis can be achieved for RNA sequencing data with the [tidybulk](github.com/stemangiola/tidybulk), [tidyHeatmap](github.com/stemangiola/tidyHeatmap) and tidyverse packages. The package [tidybulk](github.com/stemangiola/tidybulk) provides a tidy data structure and a modular framework for bulk transcriptional analyses. tidyHeatmap provides a tidy implementation of ComplexHeatmap. These packages are part of the tidytranscriptomics suite that introduces a tidy approach to RNA sequencing data.\r\n\r\nThe topics presented in this workshop will be\r\n\r\n- Data exploration\r\n- Data dimensionality reduction and clustering\r\n- Differential gene expression analysis \r\n- Data visualisation\r\n\r\n## Pre-requisites\r\n\r\n* Basic knowledge of RStudio\r\n* Familiarity with tidyverse syntax\r\n\r\nRecommended Background Reading \r\n[Introduction to R for Biologists](https://melbournebioinformatics.github.io/r-intro-biologists/intro_r_biologists.html)",
+  "eligibility": [],
+  "end": "2020-07-27T17:55:00.000Z",
+  "event_types": [
+   "workshops_and_courses"
+  ],
+  "external_id": null,
+  "external_resources": [
+   {
+    "api_url": "https://bio.tools/api/tool/tidybulk",
+    "created_at": "2020-07-10T13:56:54.096Z",
+    "title": "tidybulk",
+    "type": "tool",
+    "updated_at": "2020-07-10T13:56:54.096Z",
+    "url": "https://bio.tools/tool/tidybulk"
+   },
+   {
+    "api_url": "https://bio.tools/api/tool/edger",
+    "created_at": "2020-07-11T01:54:00.733Z",
+    "title": "edgeR",
+    "type": "tool",
+    "updated_at": "2020-07-11T01:54:00.733Z",
+    "url": "https://bio.tools/tool/edger"
+   }
+  ],
+  "host_institutions": [],
+  "id": 12171,
+  "keywords": [
+   "RNA-seq",
+   "Transcriptomics",
+   "Differential Expression",
+   "Gene Expression",
+   " R-programming",
+   "Bioconductor",
+   "tidyverse"
+  ],
+  "last_scraped": null,
+  "latitude": null,
+  "longitude": null,
+  "nodes": [],
+  "online": true,
+  "operations": [],
+  "organizer": "Bioc2020",
+  "postcode": "",
+  "prerequisites": null,
+  "scientific_topics": [
+   {
+    "preferred_label": "RNA-Seq",
+    "uri": "http://edamontology.org/topic_3170"
+   }
+  ],
+  "scraper_record": false,
+  "slug": "a-tidy-transcriptomics-introduction-to-rna-seq-analyses",
+  "source": "tess",
+  "sponsors": [],
+  "start": "2020-07-27T17:00:00.000Z",
+  "subtitle": "Bioc2020 conference workshop",
+  "target_audience": [
+   "Beginners"
+  ],
+  "tech_requirements": null,
+  "title": "A Tidy Transcriptomics introduction to RNA-Seq analyses",
+  "updated_at": "2020-07-11T01:51:43.104Z",
+  "url": "http://bioc2020.bioconductor.org/schedule-day-one",
+  "user_id": 7313,
+  "venue": ""
+ },
+ {
+  "capacity": 50,
+  "city": "",
+  "contact": "Melissa Burke melissa@biocommons.org.au",
+  "content_provider_id": 123,
+  "cost_basis": "{}",
+  "cost_value": null,
+  "country": "Australia",
+  "created_at": "2021-08-17T05:37:19.930Z",
+  "description": "Explore the many useful functions that the Bioconductor environment offers for working with genomic data and other biological sequences. \r\n\r\nDNA and proteins are often represented as files containing strings of nucleic acids or amino acids. They are associated with text files that provide additional contextual information such as genome annotations.\r\n\r\nThis workshop provides hands-on experience with tools, software and packages available in R via Bioconductor for manipulating, exploring and extracting information from biological sequences and annotation files. We will look at tools for working with some commonly used file formats including FASTA, GFF3, GTF, methods for identifying regions of interest, and easy methods for obtaining data packages such as genome assemblies. \r\n\r\n**Date/time:** 10am-1pm AEST, Thursday 23 September 2021\r\n\r\n**Lead Trainer:** Dr Paul Harrison, Monash Bioinformatics Platform\r\n\r\n**Learning outcomes**\r\n\r\nAfter attending this workshop, participants will be able to:\r\n\r\n\r\n\r\n1. Work with data types in R representing DNA and amino-acid sequences, and genomic ranges (representing things such as genes, transcripts, exons, motif matches, or results of peak-calling).\r\n2. Perform useful operations on genomic ranges such as finding overlaps between two sets of ranges.\r\n3. Load and save data in commonly used file formats, appreciate some of the advantages and disadvantages of different formats.\r\n4. Install Bioconductor packages, find relevant documentation, and be aware of differences between the Bioconductor and base R ways of doing things.\r\n\r\n**Who the workshop is for**\r\n\r\nThis workshop is open to Australian students and researchers who are using Bioconductor to analyse their life science data. It is not suitable for absolute beginners.\r\n\r\nSome familiarity with R is assumed (prospective participants should already be comfortable with [basic R concepts](https://monashdatafluency.github.io/r-intro-2)).\r\n\r\nParticipants will need to have [RStudio](https://rstudio.com/products/rstudio/download/) and[ R](https://cran.r-project.org/) ready for use on their laptop.\r\n\r\nParticipants should have used a few Bioconductor packages, perhaps having worked through a tutorial vignette to perform a standard data analysis task. This workshop will assist those who are now interrogating their data in a way that requires going off the beaten path, or perhaps needing to better understand package vignettes mentioning things like \"GRanges\" and \"TxDb\". \r\n\r\n**How to apply**\r\n\r\nThis workshop is free but participation is subject to application with selection. Applications close at 5pm AEST Thursday 9 Sep 2021.\r\n\r\nYou must be associated with an Australian organisation and provide an appropriate organisational email address for your application to be considered. \r\n\r\nApplications will be reviewed by the organising committee and all applicants will be informed of the status of their application (successful, waiting list, unsuccessful) by Monday 13 Sep 2021. Successful applicants will be provided with a Zoom meeting link closer to the date.\r\n\r\n**[Apply here](https://bioconductor-genomics.eventbrite.com.au/)**\r\n\r\nThis workshop is presented by the [Australian BioCommons](https://www.biocommons.org.au/) and[ Monash Bioinformatics Platform](https://www.monash.edu/researchinfrastructure/bioinformatics/home) with the assistance of a network of facilitators from the national [Bioinformatics Training Cooperative](https://www.biocommons.org.au/training-cooperative).\r\n\r\nTo hear when registrations open for other events, please [subscribe](https://www.biocommons.org.au/subscribe) to the Australian BioCommons’ eNewsletter.\r\n",
+  "eligibility": [
+   "registration_of_interest"
+  ],
+  "end": "2021-09-23T13:00:00.000Z",
+  "event_types": [
+   "workshops_and_courses"
+  ],
+  "external_id": null,
+  "external_resources": [],
+  "host_institutions": [
+   "Australian Biocommons"
+  ],
+  "id": 48212,
+  "keywords": [
+   "R",
+   "Bioconductor",
+   "Genomic sequences"
+  ],
+  "last_scraped": null,
+  "latitude": "-24.776109",
+  "longitude": "134.755",
+  "nodes": [],
+  "online": false,
+  "operations": [
+   {
+    "preferred_label": "Data handling",
+    "uri": "http://edamontology.org/operation_2409"
+   }
+  ],
+  "organizer": "Australian BioCommons",
+  "postcode": "",
+  "prerequisites": null,
+  "scientific_topics": [
+   {
+    "preferred_label": "Genomics",
+    "uri": "http://edamontology.org/topic_0622"
+   },
+   {
+    "preferred_label": "Sequence analysis",
+    "uri": "http://edamontology.org/topic_0080"
+   },
+   {
+    "preferred_label": "DNA",
+    "uri": "http://edamontology.org/topic_0654"
+   }
+  ],
+  "scraper_record": false,
+  "slug": "workshop-working-with-genomic-sequences-and-features-in-r-with-bioconductor",
+  "source": "tess",
+  "sponsors": [],
+  "start": "2021-09-23T10:00:00.000Z",
+  "subtitle": "",
+  "target_audience": [],
+  "tech_requirements": null,
+  "title": "WORKSHOP: Working with genomic sequences and features in R with Bioconductor",
+  "updated_at": "2021-08-17T05:37:19.930Z",
+  "url": "https://www.biocommons.org.au/events/bioconductor-genome",
+  "user_id": 4292,
+  "venue": ""
+ },
+ {
+  "capacity": 25,
+  "city": null,
+  "contact": "A2B2C Courses - cursos@a2b2c.org",
+  "content_provider_id": 2,
+  "cost_basis": "{}",
+  "cost_value": null,
+  "country": "",
+  "created_at": "2022-03-09T14:15:34.538Z",
+  "description": "Este taller introducirá el lenguaje de programación de R, la utilización de la interfaz gráfica RStudio y el empleo de Bioconductor para trabajar con datos provenientes de bases de datos genómicos como Ensembl y Ensembl Genomes.  \n  \n\nAdemás de introducir las funciones básicas de R y Bioconductor, se aplicarán herramientas específicas para este tipo de datos. Se explorará también el vínculo de R con bases de datos genómicas públicas, como Ensembl y Ensembl Genomes.",
+  "eligibility": [],
+  "end": "2021-11-09T17:00:00.000Z",
+  "event_types": [
+   "workshops_and_courses"
+  ],
+  "external_id": null,
+  "external_resources": [],
+  "host_institutions": [],
+  "id": 48561,
+  "keywords": [
+   "Ensembl",
+   "DNA & RNA (dna-rna)",
+   "Gene expression (gene-expression)"
+  ],
+  "last_scraped": "2026-12-14",
+  "latitude": null,
+  "longitude": null,
+  "nodes": [
+   {
+    "name": "EMBL-EBI",
+    "node_id": 4
+   }
+  ],
+  "online": true,
+  "operations": [],
+  "organizer": "European Bioinformatics Institute (EBI)",
+  "postcode": "",
+  "prerequisites": null,
+  "scientific_topics": [
+   {
+    "preferred_label": "Genomics",
+    "uri": "http://edamontology.org/topic_0622"
+   },
+   {
+    "preferred_label": "R script",
+    "uri": "http://edamontology.org/format_3999"
+   },
+   {
+    "preferred_label": "BioC",
+    "uri": "http://edamontology.org/format_3782"
+   },
+   {
+    "preferred_label": "Genome visualisation",
+    "uri": "http://edamontology.org/operation_3208"
+   }
+  ],
+  "scraper_record": true,
+  "slug": "cabana-virtual-workshop-introduccion-a-r-y-bioconductor-para-analisis-genomicos",
+  "source": "tess",
+  "sponsors": [],
+  "start": "2021-11-08T09:00:00.000Z",
+  "subtitle": null,
+  "target_audience": [
+   "Este curso introductorio está destinado principalmente a becaries doctorales de iniciación, que buscan dar sus primeros pasos en el uso de R para análisis de datos genómicos.\r\n\r\nEl curso está dirigido únicamente a académicos de países de América Latina, excluyendo a Chile y Uruguay por restricciones de financiamiento.\r\n\r\n&nbsp;\r\n\r\nPrerrequisitos\r\nNo es necesario tener conocimiento previo o experiencia en línea de comandos. Se valorarán los conocimientos de biología molecular.&nbsp;\r\nDado que la modalidad de cursada será virtual (sincrónica/ asincrónica) cada uno debe contar con acceso a PC y conexión a internet estable. No se requiere la instalación de programas, ya que se proveerá acceso a herramientas virtuales (ejemplo: RStudio virtual).\r\nTenga en cuenta que este curso se impartirá en español, aunque los formadores dominan el inglés y pueden ofrecer apoyo lingüístico cuando sea posible. Se dará prioridad en la inscripción a estudiantes de doctorado de iniciación.&nbsp;\r\n\r\nAlentamos la postulación de todes les becaries de grupos subrepresentados a este taller.\r\n\r\nSe dará prioridad de asistencia a aquellos que aún no hayan asistido a un evento de CABANA."
+  ],
+  "tech_requirements": null,
+  "title": "CABANA Virtual Workshop: Introducción a R y Bioconductor para análisis genómicos",
+  "updated_at": "2026-12-14T03:18:02.452Z",
+  "url": "https://www.ebi.ac.uk/training/events/cabana-virtual-workshop-introduccion-r-y-bioconductor-para-analisis-genomicos",
+  "user_id": 1,
+  "venue": ""
+ },
+ {
+  "capacity": 30,
+  "city": "",
+  "contact": "batool@liverpool.ac.uk",
+  "content_provider_id": null,
+  "cost_basis": "{}",
+  "cost_value": null,
+  "country": "",
+  "created_at": "2022-05-10T09:11:08.873Z",
+  "description": "**This workshop will present how to analyze &amp; visualize processed genomics data. The session will be divided into 5 parts:**\r\n\r\nPart 1: Getting started w/ readr\r\nPart 2: Reshaping data w/ tidyr\r\nPart 3: Data wrangling w/ dplyr\r\nPart 4: Visualizing tidy data w/ ggplot\r\nPart 5: Export and Wrap-up w/ rmarkdown\r\n\r\n**Learning Objectives**\r\nBy the end of this workshop, you will be able to load your genomic dataset, perform basic data tidying &amp; wrangling, data visualization, and save/export your results using tidyverse! Hopefully, you will also have a newfound appreciation for reproducible research and R!\r\n\r\n**Resources, including set-up instructions**\r\nhttps://github.com/jananiravi/workshop-tidyverse\r\n",
+  "eligibility": [],
+  "end": "2022-05-21T11:00:00.000Z",
+  "event_types": [],
+  "external_id": null,
+  "external_resources": [],
+  "host_institutions": [],
+  "id": 48742,
+  "keywords": [
+   "R/Bioconductor",
+   "bioinformatics",
+   "introduction",
+   "Data Representation"
+  ],
+  "last_scraped": null,
+  "latitude": null,
+  "longitude": null,
+  "nodes": [],
+  "online": true,
+  "operations": [],
+  "organizer": "ISCB Academy",
+  "postcode": "",
+  "prerequisites": null,
+  "scientific_topics": [],
+  "scraper_record": false,
+  "slug": "using-r-tidyverse-to-analyze-and-visualize-genomic-data",
+  "source": "tess",
+  "sponsors": [],
+  "start": "2022-05-21T08:00:00.000Z",
+  "subtitle": "How to analyze & visualize processed genomics data",
+  "target_audience": [
+   "Beginners who have very little background in using the command line and are enthusiastic to learn more",
+   "Intermediate"
+  ],
+  "tech_requirements": null,
+  "title": "Using R/tidyverse to analyze and visualize genomic data",
+  "updated_at": "2022-05-10T09:11:43.450Z",
+  "url": "https://www.iscb.org/iscbacademy",
+  "user_id": 17043,
+  "venue": ""
+ },
+ {
+  "capacity": 30,
+  "city": "",
+  "contact": "Batool Almarzouq (batool@liverpool.ac.uk)",
+  "content_provider_id": null,
+  "cost_basis": "{}",
+  "cost_value": null,
+  "country": "",
+  "created_at": "2022-06-28T11:33:29.150Z",
+  "description": "Modern bioinformatics pipelines can be incredibly complex, but all tend to follow a common pattern: they start with raw data, then pass the data through various programs until arriving at a final result. If this is done in an ad-hoc, unorganized fashion, the results may never be reproducible or even worse, unreliable and/or wrong. Pipeline management software is therefore essential to obtain results that are robust and reproducible. The targets R package is a recently developed workflow manager that comes with many excellent features for bioinformatics, including data caching, pipeline-level parallelization, and HPC support. \r\n\r\n**In this hands-on workshop, I will demonstrate how targets can be used in concert with other tools like docker and conda to orchestrate modular, reproducible bioinformatics pipelines. The workshop will feature variant-calling as an example, but the concepts and tools can be applied to nearly any analysis.**\r\n\r\n**Pre-requisites:** Basic familiarity with R. Installations of recent versions of R, conda, and docker.\r\n\r\n**Duration:** 2 hours\r\n\r\n",
+  "eligibility": [],
+  "end": "2022-06-30T09:30:00.000Z",
+  "event_types": [
+   "workshops_and_courses"
+  ],
+  "external_id": null,
+  "external_resources": [],
+  "host_institutions": [],
+  "id": 48772,
+  "keywords": [
+   " Variant-calling",
+   "workflows",
+   "R/Bioconductor",
+   "bioinformatics",
+   "Reproducibility",
+   "ReproducibleResearch"
+  ],
+  "last_scraped": null,
+  "latitude": null,
+  "longitude": null,
+  "nodes": [],
+  "online": false,
+  "operations": [],
+  "organizer": "International Society for Computational Biology",
+  "postcode": "",
+  "prerequisites": null,
+  "scientific_topics": [
+   {
+    "preferred_label": "Workflows",
+    "uri": "http://edamontology.org/topic_0769"
+   }
+  ],
+  "scraper_record": false,
+  "slug": "modular-reproducible-bioinformatics-workflows-with-the-targets-r-package",
+  "source": "tess",
+  "sponsors": [],
+  "start": "2022-06-30T07:30:00.000Z",
+  "subtitle": "",
+  "target_audience": [
+   "This workshop is aimed at researchers who are either generating or integrating molecular interaction data in their research. This could be protein-protein interaction as well as protein-RNA"
+  ],
+  "tech_requirements": null,
+  "title": "Modular, reproducible bioinformatics workflows with the targets R package",
+  "updated_at": "2022-06-28T11:33:29.150Z",
+  "url": "https://www.iscb.org/iscbacademy",
+  "user_id": 17043,
+  "venue": ""
+ },
+ {
+  "capacity": null,
+  "city": "Galway",
+  "contact": "",
+  "content_provider_id": null,
+  "cost_basis": "free",
+  "cost_value": null,
+  "country": "Ireland",
+  "created_at": "2022-12-05T14:42:05.520Z",
+  "description": "SFI CRT in genomics data science workshop led by Aedin Culhane, professor of cancer genomics at the University of Limerick and leader in the Bioconductor community with Dr Maria Doyle, Bioconductor Community Manager and Mr Michael Lynch. This workshop covers analysis of single cell sequencing using open source Bioconductor packages. ",
+  "eligibility": [
+   "by_invitation"
+  ],
+  "end": "2022-12-05T17:00:00.000Z",
+  "event_types": [
+   "workshops_and_courses"
+  ],
+  "external_id": null,
+  "external_resources": [],
+  "host_institutions": [
+   "University of Galway"
+  ],
+  "id": 49760,
+  "keywords": [
+   "singe-cell sequencing ",
+   "R/Bioconductor"
+  ],
+  "last_scraped": null,
+  "latitude": "53.274412",
+  "longitude": "-9.04906",
+  "nodes": [
+   {
+    "name": "Ireland",
+    "node_id": 11
+   }
+  ],
+  "online": false,
+  "operations": [],
+  "organizer": "SFI Centre for research training in genomics data science, University of Limerick & Elixir Ireland",
+  "postcode": "",
+  "prerequisites": "",
+  "scientific_topics": [],
+  "scraper_record": false,
+  "slug": "applications-of-data-science-to-cutting-edge-genomics-technologies-single-cell-sequencing",
+  "source": "tess",
+  "sponsors": [],
+  "start": "2022-12-05T09:00:00.000Z",
+  "subtitle": "",
+  "target_audience": [
+   "Genomics data science PhD students"
+  ],
+  "tech_requirements": "",
+  "title": "Applications of data science to cutting-edge genomics technologies - single cell sequencing",
+  "updated_at": "2022-12-05T14:43:10.682Z",
+  "url": "https://aedin.github.io/scRNAseqBasicWorkflow/",
+  "user_id": 18952,
+  "venue": "ILAS building"
+ },
+ {
+  "capacity": null,
+  "city": "Gent",
+  "contact": "Please email laurent.gatto@uclouvain.be for more information. ",
+  "content_provider_id": 106,
+  "cost_basis": "charge",
+  "cost_value": "100.0",
+  "country": "Belgium",
+  "created_at": "2023-08-01T09:01:40.681Z",
+  "description": "Bioconductor Carpentries develops and teaches workshops on the fundamental data skills needed to conduct omics data analysis. Its target audience is experimental researchers who have little to no prior computational experience, and its lessons are domain specific, building on learners' existing knowledge to enable them to quickly apply skills learned to their own research. Participants will be encouraged to help one another and to apply what they have learned to their own research problems.",
+  "eligibility": [
+   "first_come_first_served"
+  ],
+  "end": "2023-09-19T17:00:00.000Z",
+  "event_types": [
+   "workshops_and_courses"
+  ],
+  "external_id": null,
+  "external_resources": [],
+  "host_institutions": [
+   "Ghent University"
+  ],
+  "id": 50252,
+  "keywords": [
+   "R Studio",
+   "R"
+  ],
+  "last_scraped": null,
+  "latitude": "51.022495",
+  "longitude": "3.710375",
+  "nodes": [],
+  "online": false,
+  "operations": [
+   {
+    "preferred_label": "Visualisation",
+    "uri": "http://edamontology.org/operation_0337"
+   }
+  ],
+  "organizer": "Bioconductor",
+  "postcode": "9000",
+  "prerequisites": "Participants must bring a laptop with a Mac, Linux, or Windows operating system (not a tablet, Chromebook, etc.) that they have administrative privileges on. They should have a few specific software packages [installed](https://bioconductor.github.io/2023-09-18-BiocIntro-EuroBioc/#setup). ",
+  "scientific_topics": [
+   {
+    "preferred_label": "Genomics",
+    "uri": "http://edamontology.org/topic_0622"
+   }
+  ],
+  "scraper_record": false,
+  "slug": "introduction-to-genomic-data-analysis-with-r-and-bioconductor",
+  "source": "tess",
+  "sponsors": [
+   "Flanders"
+  ],
+  "start": "2023-09-18T09:00:00.000Z",
+  "subtitle": "",
+  "target_audience": [
+   "Beginners"
+  ],
+  "tech_requirements": "see above",
+  "title": "Introduction to genomic data analysis with R and Bioconductor",
+  "updated_at": "2023-08-01T13:34:43.795Z",
+  "url": "https://bioconductor.github.io/2023-09-18-BiocIntro-EuroBioc/",
+  "user_id": 64,
+  "venue": "Building S9 Universiteit Gent, 281 Krijgslaan"
+ },
+ {
+  "capacity": 30,
+  "city": "Gent",
+  "contact": "Please email laurent.gatto@uclouvain.be or charlotte.soneson@fmi.ch for more information. ",
+  "content_provider_id": 106,
+  "cost_basis": "charge",
+  "cost_value": "100.0",
+  "country": "Belgium",
+  "created_at": "2023-08-01T09:07:36.090Z",
+  "description": "Bioconductor Carpentries develops and teaches workshops on the fundamental data skills needed to conduct omics data analysis. Its target audience is experimental researchers who have little to no prior computational experience, and its lessons are domain specific, building on learners' existing knowledge to enable them to quickly apply skills learned to their own research. Participants will be encouraged to help one another and to apply what they have learned to their own research problems.",
+  "eligibility": [
+   "first_come_first_served"
+  ],
+  "end": "2023-09-19T17:00:00.000Z",
+  "event_types": [
+   "workshops_and_courses"
+  ],
+  "external_id": null,
+  "external_resources": [],
+  "host_institutions": [
+   "Ghent University"
+  ],
+  "id": 50253,
+  "keywords": [
+   "Gene set analysis",
+   "Differential expression analysis",
+   "RNA-Seq"
+  ],
+  "last_scraped": null,
+  "latitude": "51.022495",
+  "longitude": "3.710375",
+  "nodes": [],
+  "online": false,
+  "operations": [],
+  "organizer": "Bioconductor",
+  "postcode": "9000",
+  "prerequisites": "Participants must bring a laptop with a Mac, Linux, or Windows operating system (not a tablet, Chromebook, etc.) that they have administrative privileges on. They should have a few specific software packages [installed](https://bioconductor.github.io/2023-09-18-RNASeq-EuroBioc/#setup). ",
+  "scientific_topics": [
+   {
+    "preferred_label": "Transcriptomics",
+    "uri": "http://edamontology.org/topic_3308"
+   }
+  ],
+  "scraper_record": false,
+  "slug": "analysis-and-interpretation-of-bulk-rna-seq-data-using-bioconductor",
+  "source": "tess",
+  "sponsors": [
+   "Flanders"
+  ],
+  "start": "2023-09-18T09:00:00.000Z",
+  "subtitle": "",
+  "target_audience": [
+   "Beginners"
+  ],
+  "tech_requirements": "see above",
+  "title": "Analysis and Interpretation of Bulk RNA-Seq Data using Bioconductor",
+  "updated_at": "2023-08-01T13:33:44.600Z",
+  "url": "https://bioconductor.github.io/2023-09-18-RNASeq-EuroBioc/",
+  "user_id": 64,
+  "venue": "Building S9 Universiteit Gent, 281 Krijgslaan"
+ },
+ {
+  "capacity": null,
+  "city": null,
+  "contact": null,
+  "content_provider_id": 695,
+  "cost_basis": null,
+  "cost_value": null,
+  "country": null,
+  "created_at": "2024-06-19T04:54:22.116Z",
+  "description": "Our data visualisation mini-series continues!\n\nEffective communication of scientific results relies heavily on good data visualisation, whether we aim to communicate with a lay audience or other scientists.\n\nEarlier this year, we presented an introductory webinar about good data visualisation practice and techniques. And we followed up with a more practical session, teaching you the basics of data visualisation with both R and Python.\n\nThis month, we want to take things a bit further and introduce you to some more R and Bioconductor packages, that our speaker developed for visualising biological and omics datasets. The packages that he will introduce include ComplexHeatmap, EnrichedHeatmap, InteractiveComplexHeatmap, circlize, spiralize and HilbertCurve. Our speaker will introduce both basic and advanced features of these different visualization techniques with real-world examples and will demonstrate how they help to associate multiple sources of information and reveal the unseen patterns in the data.\n\nThe seminar will be given by Zuguang Gu, bioinformatician, bioinformagician, and R package developer at the DKFZ. The event is aimed at anyone who would like to learn more about visualisation of biological data. Basic R knowledge will be helpful in following this webinar. We also recommend our two previous data visualisation webinars as mentioned above.\n\nThe event is in English and will be held on 18 July 2024, 14:00 CEST (available afterwards on demand). Attendance is free, but we ask for registration.",
+  "eligibility": [],
+  "end": "2024-07-18T15:00:00.000Z",
+  "event_types": [],
+  "external_id": null,
+  "external_resources": [],
+  "host_institutions": [],
+  "id": 51397,
+  "keywords": [],
+  "last_scraped": "2026-07-02",
+  "latitude": null,
+  "longitude": null,
+  "nodes": [
+   {
+    "name": "Germany",
+    "node_id": 22
+   }
+  ],
+  "online": true,
+  "operations": [],
+  "organizer": null,
+  "postcode": null,
+  "prerequisites": null,
+  "scientific_topics": [],
+  "scraper_record": true,
+  "slug": "ghga-webinar-biological-data-visualisation-with-r-and-bioconductor",
+  "source": "tess",
+  "sponsors": [],
+  "start": "2024-07-18T14:00:00.000Z",
+  "subtitle": null,
+  "target_audience": [],
+  "tech_requirements": null,
+  "title": "GHGA Webinar: Biological Data Visualisation with R and Bioconductor",
+  "updated_at": "2026-07-02T07:14:07.689Z",
+  "url": "https://www.ghga.de/events/detail/ghga-webinar-biological-data-visualisation-in-r-and-bioconductor",
+  "user_id": 1,
+  "venue": null
+ },
+ {
+  "capacity": null,
+  "city": "",
+  "contact": "",
+  "content_provider_id": null,
+  "cost_basis": "",
+  "cost_value": null,
+  "country": "",
+  "created_at": "2026-08-28T10:57:34.534Z",
+  "description": "This series will introduce biologists and bioinformaticians to the field of single-cell RNA sequencing. We will cover a range of software and analysis workflows that extend over the spectrum from the best practices in the filtering scRNAseq data to the downstream analysis of cell clusters and temporal ordering. The series will help the attendees gain accurate insights in pre-processing, analysis and interpretation of scRNAseq data.\r\n\r\nDates: September 16 and September 23, 2026\r\nSpeaker: Dr Jacques Serizay\r\n\r\nThe seminar is open to participants at all career stages and from all regions, including those based outside Africa. Registration questions help us understand the reach of the programme and improve future activities. For Country, please select the country where you are currently based for work or study.\r\n\r\n\r\n*Tip: After registering, please use the \"Add to Calendar\" link in the confirmation email so you don't miss a session.*",
+  "eligibility": [],
+  "end": "2026-09-16T17:00:00.000Z",
+  "event_types": [
+   "workshops_and_courses"
+  ],
+  "external_id": null,
+  "external_resources": [],
+  "host_institutions": [],
+  "id": 53581,
+  "keywords": [],
+  "last_scraped": null,
+  "latitude": null,
+  "longitude": null,
+  "nodes": [],
+  "online": true,
+  "operations": [],
+  "organizer": "",
+  "postcode": "",
+  "prerequisites": "Familiarity with R and Bioconductor",
+  "scientific_topics": [],
+  "scraper_record": false,
+  "slug": "bioconductor-africa-seminar-series-single-cell-rna-sequencing-data-analysis-with-bioconductor",
+  "source": "tess",
+  "sponsors": [],
+  "start": "2026-09-15T16:00:00.000Z",
+  "subtitle": "",
+  "target_audience": [],
+  "tech_requirements": "",
+  "title": "Bioconductor Africa Seminar Series: Single-cell RNA sequencing data analysis with Bioconductor",
+  "updated_at": "2026-08-28T10:57:34.534Z",
+  "url": "https://us06web.zoom.us/meeting/register/J8zlMhDfRuWCTBT0Fv7fNg#/registration",
+  "user_id": 49975,
+  "venue": ""
+ },
+ {
+  "capacity": null,
+  "city": "",
+  "contact": "",
+  "content_provider_id": null,
+  "cost_basis": "",
+  "cost_value": null,
+  "country": "",
+  "created_at": "2026-08-28T10:58:46.272Z",
+  "description": "This series will introduce biologists and bioinformaticians to the field of single-cell RNA sequencing. We will cover a range of software and analysis workflows that extend over the spectrum from the best practices in the filtering scRNAseq data to the downstream analysis of cell clusters and temporal ordering. The series will help the attendees gain accurate insights in pre-processing, analysis and interpretation of scRNAseq data.\r\n\r\nDates: September 16 and September 23, 2026\r\nSpeaker: Dr Jacques Serizay\r\n\r\nThe seminar is open to participants at all career stages and from all regions, including those based outside Africa. Registration questions help us understand the reach of the programme and improve future activities. For Country, please select the country where you are currently based for work or study.\r\n\r\n\r\n*Tip: After registering, please use the \"Add to Calendar\" link in the confirmation email so you don't miss a session.*",
+  "eligibility": [],
+  "end": "2026-09-23T17:00:00.000Z",
+  "event_types": [
+   "workshops_and_courses"
+  ],
+  "external_id": null,
+  "external_resources": [],
+  "host_institutions": [],
+  "id": 53582,
+  "keywords": [],
+  "last_scraped": null,
+  "latitude": null,
+  "longitude": null,
+  "nodes": [],
+  "online": true,
+  "operations": [],
+  "organizer": "",
+  "postcode": "",
+  "prerequisites": "Familiarity with R and Bioconductor",
+  "scientific_topics": [],
+  "scraper_record": false,
+  "slug": "bioconductor-africa-seminar-series-single-cell-rna-sequencing-data-analysis-with-bioconductor-e61cfb27-9a90-4aff-abb6-e02dde1dbc05",
+  "source": "tess",
+  "sponsors": [],
+  "start": "2026-09-23T16:00:00.000Z",
+  "subtitle": "",
+  "target_audience": [],
+  "tech_requirements": "",
+  "title": "Bioconductor Africa Seminar Series: Single-cell RNA sequencing data analysis with Bioconductor",
+  "updated_at": "2026-08-28T10:58:46.272Z",
+  "url": "https://us06web.zoom.us/meeting/register/J8zlMhDfRuWCTBT0Fv7fNg#/registration",
+  "user_id": 49975,
+  "venue": ""
+ },
+ {
+  "capacity": null,
+  "city": "",
+  "contact": "",
+  "content_provider_id": null,
+  "cost_basis": "",
+  "cost_value": null,
+  "country": "",
+  "created_at": "2026-11-17T12:01:58.719Z",
+  "description": "This session will introduce attendees to developing reproducible research workflows using R, Bioconductor, and Quarto. We will cover the key steps involved in creating reproducible analyses, from organising and documenting code to integrating data, results, and visualisations into dynamic reports using Quarto. The session will demonstrate how these tools can be used together to improve transparency, reproducibility, and sharing of scientific research.",
+  "eligibility": [],
+  "end": "2026-11-25T17:30:00.000Z",
+  "event_types": [],
+  "external_id": null,
+  "external_resources": [],
+  "host_institutions": [],
+  "id": 53887,
+  "keywords": [],
+  "last_scraped": null,
+  "latitude": null,
+  "longitude": null,
+  "nodes": [],
+  "online": true,
+  "operations": [],
+  "organizer": "",
+  "postcode": "",
+  "prerequisites": "",
+  "scientific_topics": [],
+  "scraper_record": false,
+  "slug": "bioconductor-africa-seminar-series-reproducible-workflows-with-r-bioconductor-and-quarto",
+  "source": "tess",
+  "sponsors": [],
+  "start": "2026-11-25T16:00:00.000Z",
+  "subtitle": "",
+  "target_audience": [],
+  "tech_requirements": "",
+  "title": "Bioconductor Africa Seminar Series: Reproducible workflows with R/Bioconductor and Quarto",
+  "updated_at": "2026-11-17T12:02:25.867Z",
+  "url": "https://us06web.zoom.us/meeting/register/zxDSQ9DXQNeIl5o6E6EBsQ#/registration",
+  "user_id": 49975,
+  "venue": ""
+ },
+ {
+  "capacity": null,
+  "city": "Barcelona",
+  "contact": "academy-it@sequentiabiotech.com",
+  "content_provider_id": 856,
+  "cost_basis": "charge",
+  "cost_value": "400.0",
+  "country": "Spain",
+  "created_at": "2026-12-13T10:02:24.440Z",
+  "description": "## What is this course about?\r\n\r\nThis **5-day intensive course** (**25 hours total, 50% hands-on**) will take you from complete beginner to confidently running **end-to-end RNA-seq data analyses** using **Linux and R**.\r\n\r\nWe won’t stop at theory: you will build foundational **command-line and programming skills** from scratch before running a complete transcriptomics workflow—from **raw Illumina sequencing reads** through quality control, **differential expression analysis**, and **publication-quality visualization** in RStudio.\r\n\r\n## Who is this course for?\r\n\r\nThis course is specifically designed for **PhD students, researchers, and industry professionals** interested in designing, executing, and analyzing **RNA-seq experiments**.\r\n\r\n## Are you a PhD Student?\r\nA special discount is offered to PhD students or for those willing to enroll in multiple courses. Please inquire at: academy-it@sequentiabiotech.com",
+  "eligibility": [
+   "registration_of_interest"
+  ],
+  "end": "2027-05-14T14:00:00.000Z",
+  "event_types": [
+   "workshops_and_courses"
+  ],
+  "external_id": null,
+  "external_resources": [
+   {
+    "api_url": "https://bio.tools/api/tool/r",
+    "created_at": "2026-12-13T10:02:24.442Z",
+    "title": "R",
+    "type": "tool",
+    "updated_at": "2026-12-13T10:02:24.442Z",
+    "url": "https://bio.tools/tool/r"
+   },
+   {
+    "api_url": "https://bio.tools/api/tool/rstudio",
+    "created_at": "2026-12-13T10:02:24.907Z",
+    "title": "RStudio",
+    "type": "tool",
+    "updated_at": "2026-12-13T10:02:24.907Z",
+    "url": "https://bio.tools/tool/rstudio"
+   }
+  ],
+  "host_institutions": [
+   "Sequentia Biotech SL"
+  ],
+  "id": 54802,
+  "keywords": [
+   "Bioinformatics",
+   "RNA-seq",
+   "Transcriptomics",
+   "Differential expression",
+   "Linux",
+   "R Programming",
+   "Bioconductor"
+  ],
+  "last_scraped": null,
+  "latitude": "41.396988",
+  "longitude": "2.201092",
+  "nodes": [],
+  "online": true,
+  "operations": [],
+  "organizer": "Sequentia Biotech SL",
+  "postcode": "08005",
+  "prerequisites": "- **No preliminary** requirements are needed.\r\n- Prior experience with Linux, coding, or bioinformatics is **not required**—we start from the fundamentals of the command line and RStudio.\r\n- A **computer with internet access** to connect to the **100% online virtual classroom**.",
+  "scientific_topics": [
+   {
+    "preferred_label": "RNA-Seq",
+    "uri": "http://edamontology.org/topic_3170"
+   },
+   {
+    "preferred_label": "Transcriptomics",
+    "uri": "http://edamontology.org/topic_3308"
+   }
+  ],
+  "scraper_record": false,
+  "slug": "applied-bioinformatics-training-course-end-to-end-rna-seq-data-analysis",
+  "source": "tess",
+  "sponsors": [],
+  "start": "2027-05-10T09:00:00.000Z",
+  "subtitle": "",
+  "target_audience": [
+   "PhD Students",
+   "Research scientists",
+   "Industry professionals",
+   "Biologists"
+  ],
+  "tech_requirements": "- **No preliminary** requirements are needed.\r\n- Prior experience with Linux, coding, or bioinformatics is **not required**—we start from the fundamentals of the command line and RStudio.\r\n- A **computer with internet access** to connect to the **100% online virtual classroom**.",
+  "title": "Applied Bioinformatics Training Course: End-to-End RNA-seq Data Analysis",
+  "updated_at": "2026-12-13T10:02:24.440Z",
+  "url": "https://www.sequentiabiotech.com/new-and-event/applied-bioinformatics-training-course-end-to-end-rna-seq-data-analysis/",
+  "user_id": 50265,
+  "venue": "Online Course"
+ }
+]
