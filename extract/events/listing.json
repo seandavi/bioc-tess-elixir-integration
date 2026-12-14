@@ -1,0 +1,857 @@
+[
+ {
+  "name": "AdvBioinfGenom.yaml",
+  "sha": "74c067060a2373c6b6c4be4eb6fbaecf7558dd93",
+  "size": 499
+ },
+ {
+  "name": "BKUWorkshop.yaml",
+  "sha": "1673fdf83714b3a02698ee8b0766cc559a9a3107",
+  "size": 247
+ },
+ {
+  "name": "BerlinRNA.yaml",
+  "sha": "be76bca5e98b0841bc71e9d060de93c0eda9d0e7",
+  "size": 281
+ },
+ {
+  "name": "BerlinRNANov21.yaml",
+  "sha": "a98f89347d88c2920d45a7e4a5a0532d1507970b",
+  "size": 281
+ },
+ {
+  "name": "BioC10EuropeDevMeeting.yaml",
+  "sha": "c3e0ecd6b3882fca64c627872e89f9ac43c5c552",
+  "size": 854
+ },
+ {
+  "name": "BioC2010.yaml",
+  "sha": "d837a814dd3affa627379202470a5093f4d0de3c",
+  "size": 429
+ },
+ {
+  "name": "BioC2011.yaml",
+  "sha": "b6582d9a3bc64ae688344ae2182b07e3ffad2425",
+  "size": 429
+ },
+ {
+  "name": "BioC2012.yaml",
+  "sha": "adcbeb1263a758c9c430a04c9ac659efe2343496",
+  "size": 190
+ },
+ {
+  "name": "BioC2013.yaml",
+  "sha": "9286088f56ca7b3e280cfa6b1fe91f548eeea1e3",
+  "size": 189
+ },
+ {
+  "name": "BioC2014.yaml",
+  "sha": "48bda827e701c8140e79bf16734af607349bb1dc",
+  "size": 209
+ },
+ {
+  "name": "BioC2015.yaml",
+  "sha": "db8a5e9ac61c27420ec622df690022824c7b2256",
+  "size": 185
+ },
+ {
+  "name": "BioC2016.yaml",
+  "sha": "7ebb31be566b3df78cc577cabc581032b44044fe",
+  "size": 231
+ },
+ {
+  "name": "BioC2017.yaml",
+  "sha": "8a223ede2e91aeaeeb0735ed1abc8655f168d05f",
+  "size": 246
+ },
+ {
+  "name": "BioC2018.yaml",
+  "sha": "3277be9ede4fc04f00c511cfb5bddcad9104d919",
+  "size": 236
+ },
+ {
+  "name": "BioC2019.yaml",
+  "sha": "e3ad06a3bb24be2242fe44063f57b4b32d569da0",
+  "size": 260
+ },
+ {
+  "name": "BioC2020.yaml",
+  "sha": "fd4cea883527af7917f9bd4de6cc51a2e6970184",
+  "size": 299
+ },
+ {
+  "name": "BioC2021.yaml",
+  "sha": "85f77cec2298223170b1d466403d17f6dd5a94c3",
+  "size": 230
+ },
+ {
+  "name": "BioC2022.yaml",
+  "sha": "d4f94e9b558317a9d149851a7e9ac160ecdb54c2",
+  "size": 259
+ },
+ {
+  "name": "BioC2023.yaml",
+  "sha": "66283a2b69c7f6c5609f6b7acb238b365f59b445",
+  "size": 290
+ },
+ {
+  "name": "BioC2023CarpentriesAug2023.yaml",
+  "sha": "bdd7b4a66c6b2fa792de9437f7cab0ce5756dc2b",
+  "size": 306
+ },
+ {
+  "name": "BioC2024.yaml",
+  "sha": "b2e0c8f73a3a5fb3d94d0cb6557c86db3a6c7ca5",
+  "size": 291
+ },
+ {
+  "name": "BioC2024CarpentriesJul2024.yaml",
+  "sha": "b76deec0f2944a6b321068089c978f8e02b0ff3f",
+  "size": 274
+ },
+ {
+  "name": "BioC2026.yaml",
+  "sha": "d3a5690d4e375cbd5a1bc980f54a63730c394ba9",
+  "size": 266
+ },
+ {
+  "name": "BioCAsia2018.yaml",
+  "sha": "b3819891e34afdc417a6c6e9142ff1153d40ab70",
+  "size": 215
+ },
+ {
+  "name": "BioCAsia2019.yaml",
+  "sha": "4e2054bb6689b868faffb8c558c37defdfd29659",
+  "size": 274
+ },
+ {
+  "name": "BioCAsia2021.yaml",
+  "sha": "550241156cbf3c171b0227e1d041222ad726312e",
+  "size": 217
+ },
+ {
+  "name": "BioCAsia2024.yaml",
+  "sha": "f15e319853268d702877c2c045d693f0c834f77f",
+  "size": 257
+ },
+ {
+  "name": "BioCEurope2012.yaml",
+  "sha": "3b3d6b4ee0610f0e5eb32bb5fc1d2ac527e06cfa",
+  "size": 236
+ },
+ {
+  "name": "BioCEurope2013.yaml",
+  "sha": "8fac0be16e1530e60b7b893167b95a512aec4ea6",
+  "size": 232
+ },
+ {
+  "name": "BioCEurope2016.yaml",
+  "sha": "dd8cb5fac7e6616c0106dc5a5dc2d3208c2b9caa",
+  "size": 227
+ },
+ {
+  "name": "BioCEurope2017.yaml",
+  "sha": "3b16ea3baecb7bb8455bb2803ddbf00b2fde7253",
+  "size": 222
+ },
+ {
+  "name": "BioCEurope2019.yaml",
+  "sha": "b798c730c49dfb3f02c30ae578b771d16a76bcc8",
+  "size": 220
+ },
+ {
+  "name": "BioCEuropeCambridge2015.yaml",
+  "sha": "9c602fd779abf86a0a024753e62fbf590e4f3531",
+  "size": 242
+ },
+ {
+  "name": "BioCHeidelbergDevMeeting.yaml",
+  "sha": "15d56574abbd56b741b135074f91b51b4be92820",
+  "size": 360
+ },
+ {
+  "name": "BioCOverviewBoston2011.yaml",
+  "sha": "84a6246d4489433da4f4dd112171bbe89c0bd6da",
+  "size": 225
+ },
+ {
+  "name": "BioC_at_UseR_2013.yaml",
+  "sha": "e4297738548fae4bcba3de50e7dd9a520b4bc814",
+  "size": 304
+ },
+ {
+  "name": "BioCforMSandProteomics2020.yaml",
+  "sha": "96dbbd1351e7cb5afc445463a280a6723d38faa6",
+  "size": 277
+ },
+ {
+  "name": "BiocAsia2015.yaml",
+  "sha": "16b7ffaaaca7cb1734d418ffe3262410b6b455f8",
+  "size": 228
+ },
+ {
+  "name": "BiocAsia2017.yaml",
+  "sha": "34e5e0dd4f5b62ec206c5d967e3814aed521980d",
+  "size": 214
+ },
+ {
+  "name": "BiocAsia2026.yaml",
+  "sha": "e0c872be2968afce25e04058aa5be89431d92886",
+  "size": 225
+ },
+ {
+  "name": "BiocEurope2015.yaml",
+  "sha": "a32f3943a218207b5c633b8d662cd1042fb37a50",
+  "size": 193
+ },
+ {
+  "name": "BostonBiocApril2013.yaml",
+  "sha": "0a942b714c64cbe25e236577ac25b7a74bc8d49f",
+  "size": 246
+ },
+ {
+  "name": "BostonOct2011.yaml",
+  "sha": "01e6a163764a1fda1a3dd7dc1803e7fb93c7e6dc",
+  "size": 205
+ },
+ {
+  "name": "BrainBacteriaBehaviour.yaml",
+  "sha": "1a575f76690791da3e66146daa9be0708725753d",
+  "size": 359
+ },
+ {
+  "name": "BrazilAug2014.yaml",
+  "sha": "21fb5cb774f4da5bf71b71ce68bc4ccf4f5b8016",
+  "size": 234
+ },
+ {
+  "name": "BrazilFeb2014.yaml",
+  "sha": "2c60cdbdcede2366c62fa5808dac0f42835936d0",
+  "size": 256
+ },
+ {
+  "name": "Brisbane2016.yaml",
+  "sha": "23e7266a8b1c071eced942c6cd0fb1f47bdf4db0",
+  "size": 221
+ },
+ {
+  "name": "BrisbaneShiny2016.yaml",
+  "sha": "192ec4fabc6c857689b188942f16b88c0739a36d",
+  "size": 221
+ },
+ {
+  "name": "Brixen2011.yaml",
+  "sha": "10479e5993e527911d897fb64d502f59d87081bb",
+  "size": 255
+ },
+ {
+  "name": "Brixen2012.yaml",
+  "sha": "d1ae1c0daa959687bbcae2d63522abb90ca220a3",
+  "size": 250
+ },
+ {
+  "name": "Brixen2013.yaml",
+  "sha": "2a6c02ec7c22d096a56fb9275bead0fb93edb4f7",
+  "size": 250
+ },
+ {
+  "name": "Brixen2014.yaml",
+  "sha": "eb3c3b32be13d872dee7a06d7358f3d16d7bbf37",
+  "size": 227
+ },
+ {
+  "name": "CCG2013.yaml",
+  "sha": "6c8ff8562256351aec748b260c26a6de9908487c",
+  "size": 309
+ },
+ {
+  "name": "CDSB2019.yaml",
+  "sha": "ca457104bec137b7a13a6077d9fc47db0eabb5e1",
+  "size": 284
+ },
+ {
+  "name": "CDSB2020.yaml",
+  "sha": "cd583ce77b107accd549c99cdf268692dae843d0",
+  "size": 317
+ },
+ {
+  "name": "CSAMA10.yaml",
+  "sha": "cecfc34c53535324a52a44ce826ad748df89e04c",
+  "size": 859
+ },
+ {
+  "name": "CSAMA2015.yaml",
+  "sha": "6b9150477eaad748db6c1db55fdea4ad657d6372",
+  "size": 275
+ },
+ {
+  "name": "CSAMA2016.yaml",
+  "sha": "46b85f59f5ef67e5f75739ba22bb2018637e1c76",
+  "size": 271
+ },
+ {
+  "name": "CSAMA2017.yaml",
+  "sha": "bc255a58426806df6bfbc1d1a322b1312be1ac23",
+  "size": 246
+ },
+ {
+  "name": "CSAMA2022.yaml",
+  "sha": "1ca394561b21f58bfb8b7fbb9ba4ca326324f6e7",
+  "size": 229
+ },
+ {
+  "name": "CSAMA2023.yaml",
+  "sha": "cf4f2cc8ba691818046b1ab8456885ad0df9cb33",
+  "size": 230
+ },
+ {
+  "name": "CSAMA2024.yaml",
+  "sha": "64314836778aa54f91c971ce785492b4efc8f628",
+  "size": 265
+ },
+ {
+  "name": "CSHL2023.yaml",
+  "sha": "48a259852343955b2668f92d694ef473aef87766",
+  "size": 237
+ },
+ {
+  "name": "Cheminformatics10.yaml",
+  "sha": "aff57770821ce290ee371c9850e64e7d279b1f3a",
+  "size": 281
+ },
+ {
+  "name": "Columbia2020.yaml",
+  "sha": "c70b0c5070978afcd4893eba2aef3b114f312d46",
+  "size": 262
+ },
+ {
+  "name": "ComputationalChallenges2013.yaml",
+  "sha": "47db49b2ed7591a11d3f81eb1065a52db5720c08",
+  "size": 302
+ },
+ {
+  "name": "EMBOChina2013.yaml",
+  "sha": "9c90514486aca77baeb0c6a0899c7c8c7afa2ece",
+  "size": 263
+ },
+ {
+  "name": "EmboHtseq2013.yaml",
+  "sha": "a35b85f14fcffdd818e516a59c9b3ed681a3ce84",
+  "size": 336
+ },
+ {
+  "name": "EuroBioC2022.yaml",
+  "sha": "b420945aed75878906e0a162289699d4c8a67507",
+  "size": 174
+ },
+ {
+  "name": "EuroBioC2024CarpentriesSep2024.yaml",
+  "sha": "e86aae3a795884fad9c28968e0030c585eab1aed",
+  "size": 273
+ },
+ {
+  "name": "EuroBioc2018.yaml",
+  "sha": "5bab34994acb59801b07464fbd36a0446e48d134",
+  "size": 190
+ },
+ {
+  "name": "EuroBioc2023.yaml",
+  "sha": "3a1bdc4a8deac2ad241eb4a2b78744dbd4b5e8d8",
+  "size": 218
+ },
+ {
+  "name": "EuroBioc2024.yaml",
+  "sha": "a052387133ea75c75dd164cf4c5427f250b041d6",
+  "size": 294
+ },
+ {
+  "name": "EuroBioc2025.yaml",
+  "sha": "061210df63e3ef77b8113256cacf618f9fbbc656",
+  "size": 253
+ },
+ {
+  "name": "EuroBioc2026.yaml",
+  "sha": "30a5025929f3f995fbc0eef6389c4ff5fb1bb454",
+  "size": 266
+ },
+ {
+  "name": "Evomics2012.yaml",
+  "sha": "c6610eb9901886adfaa95b79021963082c482ee6",
+  "size": 283
+ },
+ {
+  "name": "GBCC2025.yaml",
+  "sha": "102e8d79f0eaa4cc5ddf4499b9d33b81e5e4bcf2",
+  "size": 298
+ },
+ {
+  "name": "GIW_InCoB2015.yaml",
+  "sha": "612dd2913f47edccda7f2029764ce824b7a5003a",
+  "size": 296
+ },
+ {
+  "name": "GeneChipExonFeb2011.yaml",
+  "sha": "8a4cbf727ce82bc60eb9904e94c6dde8384e57a3",
+  "size": 372
+ },
+ {
+  "name": "GridMunich2011.yaml",
+  "sha": "268f8259f47265eef59f63fffb5c342561a501df",
+  "size": 262
+ },
+ {
+  "name": "Hacktoberfest2022-Carpentries.yaml",
+  "sha": "dd90fc9a7951a7919bdac89d4887af32a93aaee0",
+  "size": 673
+ },
+ {
+  "name": "Hacktoberfest2022-biocblog.yaml",
+  "sha": "f91a51d775e56bd873fb28ef5bf4dbbd8fa7dc4a",
+  "size": 653
+ },
+ {
+  "name": "HarvardMOOCJan2015.yaml",
+  "sha": "3f471eb85e25c908b4ea52b8090fc313913c712d",
+  "size": 254
+ },
+ {
+  "name": "HeidelbergCarpentriesSep2022.yaml",
+  "sha": "593bac4e5f87a706587c97eba508377b85c87181",
+  "size": 328
+ },
+ {
+  "name": "HeidelbergJan2015.yaml",
+  "sha": "4f7b2f324df471b9bc10c1c6f3a891e9d0b7e535",
+  "size": 234
+ },
+ {
+  "name": "HeidelbergNov2011.yaml",
+  "sha": "e48b023be19e2d2ae2bf2846056cbcc45b2a4d7f",
+  "size": 223
+ },
+ {
+  "name": "Helsinki-june-2022.yaml",
+  "sha": "2991befe81802c5e8575d9c581dd049ce051ee54",
+  "size": 761
+ },
+ {
+  "name": "Hinxton2012.yaml",
+  "sha": "988f355f6db5052d88936aeba2f2dc0eb224be80",
+  "size": 370
+ },
+ {
+  "name": "HinxtonMarch2011.yaml",
+  "sha": "fdcb2f62e117b1fe72fee605ae9b9461acb4f732",
+  "size": 239
+ },
+ {
+  "name": "HinxtonMay2012.yaml",
+  "sha": "827e028dd444d70d42b28b7ad337eb532c98667b",
+  "size": 276
+ },
+ {
+  "name": "HinxtonNGSMarch2015.yaml",
+  "sha": "8972bab4ca9d29ac338c4bc8b17fd5d4d4c81147",
+  "size": 264
+ },
+ {
+  "name": "HinxtonOctober2014.yaml",
+  "sha": "95fdcc358bbeb8a342e4fc9156f38e2d66ece655",
+  "size": 246
+ },
+ {
+  "name": "HinxtonRNASeqMay2015.yaml",
+  "sha": "5f2853c95fa70469092724ccd2bb22c8508f765e",
+  "size": 248
+ },
+ {
+  "name": "ISAPR10.yaml",
+  "sha": "44880c8b6cdbab5aa5d74ce9d36edda9e9cfb988",
+  "size": 553
+ },
+ {
+  "name": "ISMB2023.yaml",
+  "sha": "0508d3cb0743dc536e4cc38b832dcae20775b66e",
+  "size": 275
+ },
+ {
+  "name": "JHU2012.yaml",
+  "sha": "96687b030d6c2b9bd90b57be912eebcba48914b0",
+  "size": 241
+ },
+ {
+  "name": "LondonJan10.yaml",
+  "sha": "61cf5a45188e796e70207f282c51280ef7009daa",
+  "size": 768
+ },
+ {
+  "name": "LondonJune2014.yaml",
+  "sha": "aef7f83e3aceb97830d366e00dd419797ed97677",
+  "size": 279
+ },
+ {
+  "name": "LondonNov10.yaml",
+  "sha": "2a32cfbdf36eba248726d2f36c51823539114ea9",
+  "size": 671
+ },
+ {
+  "name": "ManchesterDec2011.yaml",
+  "sha": "1a8d471bb55d161c83f8b47c23b8f3f489e851d7",
+  "size": 228
+ },
+ {
+  "name": "MayInstitute2019.yaml",
+  "sha": "51b05be75425984c8b1a3d6717493770f3ee5fea",
+  "size": 291
+ },
+ {
+  "name": "Milwaukee2013.yaml",
+  "sha": "3f14e8a38e7e9c8fe2ad0f9811d92a52d0b5dde2",
+  "size": 283
+ },
+ {
+  "name": "NextGenDataAnalysis2013.yaml",
+  "sha": "d2adceb3a1855b7d8f0392358396f8639dda3137",
+  "size": 273
+ },
+ {
+  "name": "Okinawa2013.yaml",
+  "sha": "42cd0494ccea8d1849a6754c70deeed9a4ac7a48",
+  "size": 226
+ },
+ {
+  "name": "OkinawaOctober2014.yaml",
+  "sha": "e7497c7be116147d61ff0491b29f6b59c4ffd1e7",
+  "size": 226
+ },
+ {
+  "name": "PracticalGenomics2011.yaml",
+  "sha": "78190458b4547392dd0e9c39e854eb91dc818eeb",
+  "size": 242
+ },
+ {
+  "name": "PracticalGenomics2014.yaml",
+  "sha": "b48daaded4ba2368240826602a7e7a7720a9106e",
+  "size": 237
+ },
+ {
+  "name": "QUBsscb14.yaml",
+  "sha": "ce62b568175d33a3d5a86c91a31ab1f543529456",
+  "size": 272
+ },
+ {
+  "name": "RBioc4MSandProteomics.yaml",
+  "sha": "88b3f81b9b23886861a3abf27038c5395ecc220d",
+  "size": 253
+ },
+ {
+  "name": "RandRustBinding.yaml",
+  "sha": "802d220fa58b5b2f16d3ca2adc23f97e4a008702",
+  "size": 230
+ },
+ {
+  "name": "Recife2013.yaml",
+  "sha": "373adc639125326187adc5f53f6fbacfe9ebaf3b",
+  "size": 213
+ },
+ {
+  "name": "Riverside20101120.yaml",
+  "sha": "098b0735bba946f918d7fc43960558a5c36cfe98",
+  "size": 257
+ },
+ {
+  "name": "Riverside2011.yaml",
+  "sha": "973c484f2743995f1a2521522c1929ffa2819f21",
+  "size": 235
+ },
+ {
+  "name": "RiversideBioCMarch10.yaml",
+  "sha": "a234fd6d4f4b1e002881215a7be3ee9efc65f5cd",
+  "size": 1188
+ },
+ {
+  "name": "RiversideClusteringMarch10.yaml",
+  "sha": "a2ee83f9305407fedb2c84beae5561d807fa5cfb",
+  "size": 797
+ },
+ {
+  "name": "RiversideDec2011.yaml",
+  "sha": "780c801f5b664586ab72f4360f897e2504fcea9c",
+  "size": 249
+ },
+ {
+  "name": "RiversideDec2012.yaml",
+  "sha": "a4c1b2a26e62351df112a7d5a88ce8f33e9f0d0f",
+  "size": 234
+ },
+ {
+  "name": "RiversideDec2014.yaml",
+  "sha": "adf406d9a979969c438c96925ce67bd301cb926f",
+  "size": 216
+ },
+ {
+  "name": "RiversideIntroRMarch10.yaml",
+  "sha": "41be36d6cb1d6ba72a55a9f73ee4b199ef7f8b70",
+  "size": 445
+ },
+ {
+  "name": "RiversideIntroToRJan10.yaml",
+  "sha": "3c5d9e111263b180ba994842433f3f657fc0bbcb",
+  "size": 417
+ },
+ {
+  "name": "RiversideOct2010.yaml",
+  "sha": "4385ba00250344527ebfb6819f066a57bad94c32",
+  "size": 288
+ },
+ {
+  "name": "RiversideRBasicsJan10.yaml",
+  "sha": "30e506e0b40d74c9a50f971cdde6a98a36b4d894",
+  "size": 335
+ },
+ {
+  "name": "RiversideSequencing10.yaml",
+  "sha": "4c463d7fec15a565c853cb4237f4d3c2a52e9dd9",
+  "size": 459
+ },
+ {
+  "name": "SMAURBMarch10.yaml",
+  "sha": "1d5fb7289806e6c203f0f8c603a0b61f4e7b9d29",
+  "size": 1091
+ },
+ {
+  "name": "SaoPaulo2014.yaml",
+  "sha": "2d57e8883c4cc2fc806bf34fac19c2e6ef76b05b",
+  "size": 275
+ },
+ {
+  "name": "Seattle-Apr-2015.yaml",
+  "sha": "b50bcd91eb59ee52eee3df64f6ea18ffc8e500ea",
+  "size": 255
+ },
+ {
+  "name": "Seattle-Oct-2012.yaml",
+  "sha": "24c1e91ab12f5ea3ccdb8f5559f454f87d1940d5",
+  "size": 226
+ },
+ {
+  "name": "SeattleDec10.yaml",
+  "sha": "a13e00e076b20c95301e3ec336637cecae01cdef",
+  "size": 218
+ },
+ {
+  "name": "SeattleFeb11.yaml",
+  "sha": "4e39a712f90d1157b59d77f8b276ec123b04eecd",
+  "size": 206
+ },
+ {
+  "name": "SeattleFeb2012.yaml",
+  "sha": "32f1b45102d3ac9e67dd15d625a7534fceeeda42",
+  "size": 255
+ },
+ {
+  "name": "SeattleFeb2013.yaml",
+  "sha": "ccf734264242f760250fc59ae48b3855a20cfaf2",
+  "size": 255
+ },
+ {
+  "name": "SeattleFeb2014.yaml",
+  "sha": "92655590ade6dc55ea8fd1ba8c4c698807a0b224",
+  "size": 255
+ },
+ {
+  "name": "SeattleJan10.yaml",
+  "sha": "93ce3340cc793c098ed8c05832625cea2e9bea66",
+  "size": 600
+ },
+ {
+  "name": "SeattleMay10.yaml",
+  "sha": "a37489c4f12946cc1e38311cb4a6e0c2a35dbfeb",
+  "size": 518
+ },
+ {
+  "name": "SeattleMay12.yaml",
+  "sha": "f4b9e6179f92c1a90d91d3066f86c66580e5a6d9",
+  "size": 233
+ },
+ {
+  "name": "SeattleMay2013.yaml",
+  "sha": "93292b4992e6eb8ed0584623693a430c41294004",
+  "size": 256
+ },
+ {
+  "name": "SeattleOct2011.yaml",
+  "sha": "35a69bd54aa6c29b1b59db986141e9065f29cfb7",
+  "size": 238
+ },
+ {
+  "name": "SeattleOct2013.yaml",
+  "sha": "3ee3d43c4fe948358ed534299d1bb6def840f260",
+  "size": 238
+ },
+ {
+  "name": "SeattleOct2014.yaml",
+  "sha": "668f561a69066d6884f81985cb1deeacff0f222c",
+  "size": 238
+ },
+ {
+  "name": "SeminarSeries202512.yaml",
+  "sha": "3f678967f50feb77f384debbaa5f3a4d99c32882",
+  "size": 201
+ },
+ {
+  "name": "Smorgasbord2023.yaml",
+  "sha": "85ff3b27729aedec2875989bf3bc8b50b7d84656",
+  "size": 233
+ },
+ {
+  "name": "StatAnaNextGenSeq2011.yaml",
+  "sha": "f525a7601baf16e7d75e4490c9397fbfb09823de",
+  "size": 285
+ },
+ {
+  "name": "TeachingWeek-sept-2022.yaml",
+  "sha": "cc60b1a980ebb01b3f899c103a9ee0a9ea6e0cc1",
+  "size": 720
+ },
+ {
+  "name": "TorinoMarch2013.yaml",
+  "sha": "31873a65bd821f8ed5c038606aac1f541768c8d4",
+  "size": 253
+ },
+ {
+  "name": "TorinoMarch2014.yaml",
+  "sha": "8400cbba920b8c582714a9f71bdd5b836baa0dd1",
+  "size": 276
+ },
+ {
+  "name": "Valencia2015.yaml",
+  "sha": "a7c84b7f96f12b759e352d7678ee26567b8c1f52",
+  "size": 250
+ },
+ {
+  "name": "ValenciaNov2010.yaml",
+  "sha": "b9cc1e291182d3adb2e6f2cbed010f99c286bbf5",
+  "size": 293
+ },
+ {
+  "name": "WinterGenomics16.yaml",
+  "sha": "2d3270e2c6da072bcf9a601b89252421c4afe5e6",
+  "size": 197
+ },
+ {
+  "name": "Workshop5_2014.yaml",
+  "sha": "11c4d9290ba7862402f1e185ebcce66ad438e004",
+  "size": 273
+ },
+ {
+  "name": "course_2023_oulu.yaml",
+  "sha": "cdf3c490e245c7ae974ccfa0c210bcd60bf7505d",
+  "size": 393
+ },
+ {
+  "name": "diXaMay2013.yaml",
+  "sha": "2e6119f23df5dde629aa9c337fed45cde9fcef91",
+  "size": 253
+ },
+ {
+  "name": "harvardx_april_2014.yaml",
+  "sha": "fb5e767b0527fb27d6a3a2370bbaed86aa6d5bb4",
+  "size": 256
+ },
+ {
+  "name": "physalia-Sep-2023.yaml",
+  "sha": "37485444047c8b0ab8065ba9be277bf394c2b6ab",
+  "size": 831
+ },
+ {
+  "name": "physalia-jan-2023-GSEA.yaml",
+  "sha": "eeef0f9e5432dcc68692af941a3fa087ff49104a",
+  "size": 1312
+ },
+ {
+  "name": "physalia-jan-2023.yaml",
+  "sha": "be195a9941c2c85953603fe83bd2df1c88fef70b",
+  "size": 733
+ },
+ {
+  "name": "physalia-jun-2023.yaml",
+  "sha": "d1d9144f3178d90d8543580e9a72182b626a4ad8",
+  "size": 645
+ },
+ {
+  "name": "physalia-june-2022.yaml",
+  "sha": "c26cf093e54f426e19552df811bf4139c7f39a5f",
+  "size": 666
+ },
+ {
+  "name": "physalia-mar-2022.yaml",
+  "sha": "690050af3c541d4e921f417ef19f81075b287d2e",
+  "size": 752
+ },
+ {
+  "name": "physalia-nov-2022.yaml",
+  "sha": "1391f02da6c32955e4d13ba3691f96388c722a6f",
+  "size": 786
+ },
+ {
+  "name": "physalia-oct-2022.yaml",
+  "sha": "642f8ba0b7ed333acd245850884453bac90a8303",
+  "size": 983
+ },
+ {
+  "name": "physalia-sept-2019.yaml",
+  "sha": "64f8dc6131291f69b1bba2c1a943488896fefb4b",
+  "size": 817
+ },
+ {
+  "name": "rnaseqchipseq2013.yaml",
+  "sha": "5d0e5b973ed9fa90229a2883f611cef0e4450ab9",
+  "size": 275
+ },
+ {
+  "name": "statisticalmicroarrayanalysisusingr.yaml",
+  "sha": "2493bb74ba7e68ff5cba70ef390d3cdc2a2b96ae",
+  "size": 650
+ },
+ {
+  "name": "teaching_committee_meeting_feb-2023.yaml",
+  "sha": "33f5813275a723555730c58d7bb02c554aabc0f7",
+  "size": 305
+ },
+ {
+  "name": "teaching_committee_meeting_jan-2023.yaml",
+  "sha": "c8b6ca63b78f6bda1eab5bace7c0ae1c47fa9eda",
+  "size": 305
+ },
+ {
+  "name": "tidyomics-aug27-2024.yaml",
+  "sha": "67e573c02360c54755b6885e1f475cf483cb81d3",
+  "size": 199
+ },
+ {
+  "name": "translation-Jul-2022.yaml",
+  "sha": "fb2898caffd64a691da8c0442c0c271cf66b4205",
+  "size": 490
+ },
+ {
+  "name": "unu-ht-2011.yaml",
+  "sha": "4a427fa5342f2b625c2048c899ecb0290b82a6ac",
+  "size": 232
+ },
+ {
+  "name": "useR-2011.yaml",
+  "sha": "b538c4d27cd7377a2c10fe8c118103faf2c6e1f8",
+  "size": 216
+ },
+ {
+  "name": "useR2015.yaml",
+  "sha": "c4a448c506d0c22f43c797b94bae12dd4b03efbb",
+  "size": 209
+ },
+ {
+  "name": "useR2017.yaml",
+  "sha": "2febfaa84d09279e8ffdac448afa80f04f18528e",
+  "size": 183
+ }
+]

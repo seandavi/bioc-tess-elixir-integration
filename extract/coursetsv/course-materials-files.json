@@ -1,0 +1,3122 @@
+{
+ "assets": {
+  "files": [
+   {
+    "path": "2011/SeattleIntro2011/AnnotationSlides.pdf",
+    "size": 244234
+   },
+   {
+    "path": "2011/SeattleIntro2011/Bioconductor-tutorial.pdf",
+    "size": 517371
+   },
+   {
+    "path": "extra/BioC2012_setup_guide/ack_iam.jpg",
+    "size": 34267
+   },
+   {
+    "path": "extra/BioC2012_setup_guide/activating.jpg",
+    "size": 39337
+   },
+   {
+    "path": "extra/BioC2012_setup_guide/callmenow.jpg",
+    "size": 46147
+   },
+   {
+    "path": "extra/BioC2012_setup_guide/cf1.jpg",
+    "size": 25651
+   },
+   {
+    "path": "extra/BioC2012_setup_guide/create_complete.jpg",
+    "size": 6071
+   },
+   {
+    "path": "extra/BioC2012_setup_guide/createstack.jpg",
+    "size": 48490
+   },
+   {
+    "path": "extra/BioC2012_setup_guide/createstack2.jpg",
+    "size": 32143
+   },
+   {
+    "path": "extra/BioC2012_setup_guide/createstack3.jpg",
+    "size": 45473
+   },
+   {
+    "path": "extra/BioC2012_setup_guide/createstack4.jpg",
+    "size": 46561
+   },
+   {
+    "path": "extra/BioC2012_setup_guide/delete.jpg",
+    "size": 27908
+   },
+   {
+    "path": "extra/BioC2012_setup_guide/outputs.jpg",
+    "size": 26266
+   },
+   {
+    "path": "extra/BioC2012_setup_guide/redeem.jpg",
+    "size": 14340
+   },
+   {
+    "path": "extra/BioC2012_setup_guide/refresh.jpg",
+    "size": 5814
+   },
+   {
+    "path": "extra/BioC2012_setup_guide/rstudiosignin.jpg",
+    "size": 14670
+   },
+   {
+    "path": "extra/BioC2012_setup_guide/signupnow.jpg",
+    "size": 5967
+   },
+   {
+    "path": "extra/BioC2012_setup_guide/threedots.jpg",
+    "size": 3740
+   }
+  ],
+  "path": "assets/help/course-materials",
+  "truncated": false
+ },
+ "pages": {
+  "files": [
+   {
+    "path": "2002.md",
+    "size": 363
+   },
+   {
+    "path": "2002.yaml",
+    "size": 19
+   },
+   {
+    "path": "2002/Heidelberg02.html",
+    "size": 6146
+   },
+   {
+    "path": "2002/Heidelberg02.yaml",
+    "size": 46
+   },
+   {
+    "path": "2002/Hopkins02.html",
+    "size": 843
+   },
+   {
+    "path": "2002/Hopkins02.yaml",
+    "size": 38
+   },
+   {
+    "path": "2002/Hopkins02/vignettes.html",
+    "size": 2698
+   },
+   {
+    "path": "2002/Hopkins02/vignettes.yaml",
+    "size": 43
+   },
+   {
+    "path": "2002/JAX02.html",
+    "size": 721
+   },
+   {
+    "path": "2002/JAX02.yaml",
+    "size": 38
+   },
+   {
+    "path": "2002/Seattle02.html",
+    "size": 1462
+   },
+   {
+    "path": "2002/Seattle02.yaml",
+    "size": 61
+   },
+   {
+    "path": "2002/ShortCourse012302.html",
+    "size": 1049
+   },
+   {
+    "path": "2002/ShortCourse012302.yaml",
+    "size": 51
+   },
+   {
+    "path": "2002/ShortCourse012302/labs.html",
+    "size": 621
+   },
+   {
+    "path": "2002/ShortCourse012302/labs.yaml",
+    "size": 17
+   },
+   {
+    "path": "2002/Summer02Course.html",
+    "size": 1843
+   },
+   {
+    "path": "2002/Summer02Course.yaml",
+    "size": 69
+   },
+   {
+    "path": "2002/Summer02Course/Labs.html",
+    "size": 526
+   },
+   {
+    "path": "2002/Summer02Course/Labs.yaml",
+    "size": 17
+   },
+   {
+    "path": "2002/Summer02Course/Labs/golub.html",
+    "size": 66884
+   },
+   {
+    "path": "2002/Summer02Course/Labs/golub.yaml",
+    "size": 26
+   },
+   {
+    "path": "2002/Wshop.html",
+    "size": 889
+   },
+   {
+    "path": "2002/Wshop.yaml",
+    "size": 25
+   },
+   {
+    "path": "2002/WyethCourse101702.html",
+    "size": 1757
+   },
+   {
+    "path": "2002/WyethCourse101702.yaml",
+    "size": 38
+   },
+   {
+    "path": "2003.md",
+    "size": 331
+   },
+   {
+    "path": "2003.yaml",
+    "size": 19
+   },
+   {
+    "path": "2003/EMBO03.html",
+    "size": 2316
+   },
+   {
+    "path": "2003/EMBO03.yaml",
+    "size": 22
+   },
+   {
+    "path": "2003/EMBO03/RCode.html",
+    "size": 661
+   },
+   {
+    "path": "2003/EMBO03/RCode.yaml",
+    "size": 18
+   },
+   {
+    "path": "2003/EMBO03/Rnw.html",
+    "size": 683
+   },
+   {
+    "path": "2003/EMBO03/Rnw.yaml",
+    "size": 16
+   },
+   {
+    "path": "2003/ENAR03.html",
+    "size": 1209
+   },
+   {
+    "path": "2003/ENAR03.yaml",
+    "size": 22
+   },
+   {
+    "path": "2003/MGED6.html",
+    "size": 895
+   },
+   {
+    "path": "2003/MGED6.yaml",
+    "size": 21
+   },
+   {
+    "path": "2003/Milan.html",
+    "size": 7326
+   },
+   {
+    "path": "2003/Milan.yaml",
+    "size": 23
+   },
+   {
+    "path": "2003/Milan/RCode.html",
+    "size": 1753
+   },
+   {
+    "path": "2003/Milan/RCode.yaml",
+    "size": 18
+   },
+   {
+    "path": "2003/Milan/Rnw.html",
+    "size": 1839
+   },
+   {
+    "path": "2003/Milan/Rnw.yaml",
+    "size": 16
+   },
+   {
+    "path": "2003/NGFN03.html",
+    "size": 5472
+   },
+   {
+    "path": "2003/NGFN03.yaml",
+    "size": 46
+   },
+   {
+    "path": "2003/Tokyo.html",
+    "size": 6238
+   },
+   {
+    "path": "2003/Tokyo.yaml",
+    "size": 38
+   },
+   {
+    "path": "2003/UCSC03.html",
+    "size": 1543
+   },
+   {
+    "path": "2003/UCSC03.yaml",
+    "size": 31
+   },
+   {
+    "path": "2003/Vienna03.html",
+    "size": 466
+   },
+   {
+    "path": "2003/Vienna03.yaml",
+    "size": 42
+   },
+   {
+    "path": "2004.md",
+    "size": 650
+   },
+   {
+    "path": "2004.yaml",
+    "size": 19
+   },
+   {
+    "path": "2004/Bressanone.html",
+    "size": 5067
+   },
+   {
+    "path": "2004/Bressanone.yaml",
+    "size": 25
+   },
+   {
+    "path": "2004/Bressanone/Friday.html",
+    "size": 354
+   },
+   {
+    "path": "2004/Bressanone/Friday.yaml",
+    "size": 19
+   },
+   {
+    "path": "2004/Bressanone/Friday/L10.html",
+    "size": 437
+   },
+   {
+    "path": "2004/Bressanone/Friday/L10.yaml",
+    "size": 16
+   },
+   {
+    "path": "2004/Bressanone/Friday/L9.html",
+    "size": 1015
+   },
+   {
+    "path": "2004/Bressanone/Friday/L9.yaml",
+    "size": 15
+   },
+   {
+    "path": "2004/Bressanone/Friday/L9/dcgr.html",
+    "size": 93517
+   },
+   {
+    "path": "2004/Bressanone/Friday/L9/dcgr.yaml",
+    "size": 26
+   },
+   {
+    "path": "2004/Bressanone/Monday.html",
+    "size": 461
+   },
+   {
+    "path": "2004/Bressanone/Monday.yaml",
+    "size": 19
+   },
+   {
+    "path": "2004/Bressanone/Monday/L1.html",
+    "size": 643
+   },
+   {
+    "path": "2004/Bressanone/Monday/L1.yaml",
+    "size": 15
+   },
+   {
+    "path": "2004/Bressanone/Monday/L2.html",
+    "size": 253
+   },
+   {
+    "path": "2004/Bressanone/Monday/L2.yaml",
+    "size": 15
+   },
+   {
+    "path": "2004/Bressanone/Monday/Lab1.html",
+    "size": 495
+   },
+   {
+    "path": "2004/Bressanone/Monday/Lab1.yaml",
+    "size": 17
+   },
+   {
+    "path": "2004/Bressanone/Thursday.html",
+    "size": 466
+   },
+   {
+    "path": "2004/Bressanone/Thursday.yaml",
+    "size": 21
+   },
+   {
+    "path": "2004/Bressanone/Thursday/L7.html",
+    "size": 373
+   },
+   {
+    "path": "2004/Bressanone/Thursday/L7.yaml",
+    "size": 15
+   },
+   {
+    "path": "2004/Bressanone/Thursday/L8.html",
+    "size": 433
+   },
+   {
+    "path": "2004/Bressanone/Thursday/L8.yaml",
+    "size": 15
+   },
+   {
+    "path": "2004/Bressanone/Thursday/LabML.html",
+    "size": 541
+   },
+   {
+    "path": "2004/Bressanone/Thursday/LabML.yaml",
+    "size": 18
+   },
+   {
+    "path": "2004/Bressanone/Tuesday.html",
+    "size": 462
+   },
+   {
+    "path": "2004/Bressanone/Tuesday.yaml",
+    "size": 20
+   },
+   {
+    "path": "2004/Bressanone/Tuesday/L3.html",
+    "size": 394
+   },
+   {
+    "path": "2004/Bressanone/Tuesday/L3.yaml",
+    "size": 15
+   },
+   {
+    "path": "2004/Bressanone/Tuesday/L4.html",
+    "size": 397
+   },
+   {
+    "path": "2004/Bressanone/Tuesday/L4.yaml",
+    "size": 15
+   },
+   {
+    "path": "2004/Bressanone/Tuesday/Lab2.html",
+    "size": 831
+   },
+   {
+    "path": "2004/Bressanone/Tuesday/Lab2.yaml",
+    "size": 17
+   },
+   {
+    "path": "2004/Bressanone/Wednesday.html",
+    "size": 485
+   },
+   {
+    "path": "2004/Bressanone/Wednesday.yaml",
+    "size": 22
+   },
+   {
+    "path": "2004/Bressanone/Wednesday/L5.html",
+    "size": 901
+   },
+   {
+    "path": "2004/Bressanone/Wednesday/L5.yaml",
+    "size": 15
+   },
+   {
+    "path": "2004/Bressanone/Wednesday/L6.html",
+    "size": 253
+   },
+   {
+    "path": "2004/Bressanone/Wednesday/L6.yaml",
+    "size": 15
+   },
+   {
+    "path": "2004/Bressanone/Wednesday/LabAnnotate.html",
+    "size": 638
+   },
+   {
+    "path": "2004/Bressanone/Wednesday/LabAnnotate.yaml",
+    "size": 24
+   },
+   {
+    "path": "2004/Bressanone/Wednesday/LabAnnotate/Brixen.html",
+    "size": 753
+   },
+   {
+    "path": "2004/Bressanone/Wednesday/LabAnnotate/Brixen.yaml",
+    "size": 19
+   },
+   {
+    "path": "2004/Bressanone/Wednesday/LabAnnotate/Brixen/R.html",
+    "size": 377
+   },
+   {
+    "path": "2004/Bressanone/Wednesday/LabAnnotate/Brixen/R.yaml",
+    "size": 14
+   },
+   {
+    "path": "2004/Bressanone/Wednesday/LabAnnotate/Brixen/chm.html",
+    "size": 939
+   },
+   {
+    "path": "2004/Bressanone/Wednesday/LabAnnotate/Brixen/chm.yaml",
+    "size": 16
+   },
+   {
+    "path": "2004/Bressanone/Wednesday/LabAnnotate/Brixen/chm/00Index.html",
+    "size": 650
+   },
+   {
+    "path": "2004/Bressanone/Wednesday/LabAnnotate/Brixen/chm/00Index.yaml",
+    "size": 26
+   },
+   {
+    "path": "2004/Bressanone/Wednesday/LabAnnotate/Brixen/chm/GetDepthMat.html",
+    "size": 2942
+   },
+   {
+    "path": "2004/Bressanone/Wednesday/LabAnnotate/Brixen/chm/GetDepthMat.yaml",
+    "size": 26
+   },
+   {
+    "path": "2004/Bressanone/Wednesday/LabAnnotate/Brixen/data.html",
+    "size": 298
+   },
+   {
+    "path": "2004/Bressanone/Wednesday/LabAnnotate/Brixen/data.yaml",
+    "size": 17
+   },
+   {
+    "path": "2004/Bressanone/Wednesday/LabAnnotate/Brixen/inst.html",
+    "size": 246
+   },
+   {
+    "path": "2004/Bressanone/Wednesday/LabAnnotate/Brixen/inst.yaml",
+    "size": 17
+   },
+   {
+    "path": "2004/Bressanone/Wednesday/LabAnnotate/Brixen/inst/Scripts.html",
+    "size": 253
+   },
+   {
+    "path": "2004/Bressanone/Wednesday/LabAnnotate/Brixen/inst/Scripts.yaml",
+    "size": 20
+   },
+   {
+    "path": "2004/Bressanone/Wednesday/LabAnnotate/Brixen/man.html",
+    "size": 264
+   },
+   {
+    "path": "2004/Bressanone/Wednesday/LabAnnotate/Brixen/man.yaml",
+    "size": 16
+   },
+   {
+    "path": "2005.md",
+    "size": 509
+   },
+   {
+    "path": "2005.yaml",
+    "size": 19
+   },
+   {
+    "path": "2005/BioC2005.md",
+    "size": 1575
+   },
+   {
+    "path": "2005/BioC2005.yaml",
+    "size": 32
+   },
+   {
+    "path": "2005/BioC2005/labs/lab01.html",
+    "size": 11266
+   },
+   {
+    "path": "2005/BioC2005/labs/lab01.yaml",
+    "size": 81
+   },
+   {
+    "path": "2005/BioC2005/labs/lab01/ApoAI.html",
+    "size": 13535
+   },
+   {
+    "path": "2005/BioC2005/labs/lab01/ApoAI.yaml",
+    "size": 76
+   },
+   {
+    "path": "2005/BioC2005/labs/lab01/Data.html",
+    "size": 852
+   },
+   {
+    "path": "2005/BioC2005/labs/lab01/Data.yaml",
+    "size": 17
+   },
+   {
+    "path": "2005/BioC2005/labs/lab01/beta7.html",
+    "size": 9421
+   },
+   {
+    "path": "2005/BioC2005/labs/lab01/beta7.yaml",
+    "size": 76
+   },
+   {
+    "path": "2005/BioC2005/labs/lab01/drosEmbryo.html",
+    "size": 12263
+   },
+   {
+    "path": "2005/BioC2005/labs/lab01/drosEmbryo.yaml",
+    "size": 71
+   },
+   {
+    "path": "2005/BioC2005/labs/lab01/estrogen.html",
+    "size": 29250
+   },
+   {
+    "path": "2005/BioC2005/labs/lab01/estrogen.yaml",
+    "size": 76
+   },
+   {
+    "path": "2005/BioC2005/labs/lab01/images-apoest.html",
+    "size": 1768
+   },
+   {
+    "path": "2005/BioC2005/labs/lab01/images-apoest.yaml",
+    "size": 26
+   },
+   {
+    "path": "2005/BioC2005/labs/lab01/printing.html",
+    "size": 868
+   },
+   {
+    "path": "2005/BioC2005/labs/lab01/printing.yaml",
+    "size": 21
+   },
+   {
+    "path": "2005/BioC2005/labs/lab02.html",
+    "size": 911
+   },
+   {
+    "path": "2005/BioC2005/labs/lab02.yaml",
+    "size": 18
+   },
+   {
+    "path": "2005/BioC2005/labs/lab02/abstract.html",
+    "size": 463
+   },
+   {
+    "path": "2005/BioC2005/labs/lab02/abstract.yaml",
+    "size": 21
+   },
+   {
+    "path": "2005/BioC2005/labs/lab03.html",
+    "size": 296
+   },
+   {
+    "path": "2005/BioC2005/labs/lab03.yaml",
+    "size": 18
+   },
+   {
+    "path": "2005/BioC2005/labs/lab03/abstract.html",
+    "size": 482
+   },
+   {
+    "path": "2005/BioC2005/labs/lab03/abstract.yaml",
+    "size": 21
+   },
+   {
+    "path": "2005/BioC2005/labs/lab04.html",
+    "size": 1203
+   },
+   {
+    "path": "2005/BioC2005/labs/lab04.yaml",
+    "size": 18
+   },
+   {
+    "path": "2005/BioC2005/labs/lab04/abstract.html",
+    "size": 856
+   },
+   {
+    "path": "2005/BioC2005/labs/lab04/abstract.yaml",
+    "size": 21
+   },
+   {
+    "path": "2005/BioC2005/labs/lab04/requiredSoftware.html",
+    "size": 495
+   },
+   {
+    "path": "2005/BioC2005/labs/lab04/requiredSoftware.yaml",
+    "size": 30
+   },
+   {
+    "path": "2005/BioC2005/labs/lab05.html",
+    "size": 420
+   },
+   {
+    "path": "2005/BioC2005/labs/lab05.yaml",
+    "size": 18
+   },
+   {
+    "path": "2005/BioC2005/labs/lab05/abstract.html",
+    "size": 1369
+   },
+   {
+    "path": "2005/BioC2005/labs/lab05/abstract.yaml",
+    "size": 21
+   },
+   {
+    "path": "2005/BioC2005/labs/lab06.html",
+    "size": 392
+   },
+   {
+    "path": "2005/BioC2005/labs/lab06.yaml",
+    "size": 18
+   },
+   {
+    "path": "2005/BioC2005/labs/lab06/abstract.html",
+    "size": 1817
+   },
+   {
+    "path": "2005/BioC2005/labs/lab06/abstract.yaml",
+    "size": 21
+   },
+   {
+    "path": "2005/BioC2005/labs/lab07.html",
+    "size": 832
+   },
+   {
+    "path": "2005/BioC2005/labs/lab07.yaml",
+    "size": 18
+   },
+   {
+    "path": "2005/BioC2005/labs/lab07/abstract.html",
+    "size": 1927
+   },
+   {
+    "path": "2005/BioC2005/labs/lab07/abstract.yaml",
+    "size": 21
+   },
+   {
+    "path": "2005/BioC2005/labs/lab07/requiredSoftware.html",
+    "size": 436
+   },
+   {
+    "path": "2005/BioC2005/labs/lab07/requiredSoftware.yaml",
+    "size": 30
+   },
+   {
+    "path": "2005/BioC2005/labs/lab08.html",
+    "size": 634
+   },
+   {
+    "path": "2005/BioC2005/labs/lab08.yaml",
+    "size": 18
+   },
+   {
+    "path": "2005/BioC2005/labs/lab08/abstract.html",
+    "size": 1757
+   },
+   {
+    "path": "2005/BioC2005/labs/lab08/abstract.yaml",
+    "size": 21
+   },
+   {
+    "path": "2005/BioC2005/labs/lab09.html",
+    "size": 427
+   },
+   {
+    "path": "2005/BioC2005/labs/lab09.yaml",
+    "size": 18
+   },
+   {
+    "path": "2005/BioC2005/labs/lab09/abstract.html",
+    "size": 1983
+   },
+   {
+    "path": "2005/BioC2005/labs/lab09/abstract.yaml",
+    "size": 21
+   },
+   {
+    "path": "2005/BioC2005/labs/lab10.html",
+    "size": 356
+   },
+   {
+    "path": "2005/BioC2005/labs/lab10.yaml",
+    "size": 18
+   },
+   {
+    "path": "2005/BioC2005/labs/lab10/abstract.html",
+    "size": 1129
+   },
+   {
+    "path": "2005/BioC2005/labs/lab10/abstract.yaml",
+    "size": 21
+   },
+   {
+    "path": "2005/BioC2005/labs/lab11.html",
+    "size": 396
+   },
+   {
+    "path": "2005/BioC2005/labs/lab11.yaml",
+    "size": 18
+   },
+   {
+    "path": "2005/BioC2005/labs/lab11/abstract.html",
+    "size": 1096
+   },
+   {
+    "path": "2005/BioC2005/labs/lab11/abstract.yaml",
+    "size": 21
+   },
+   {
+    "path": "2005/BioC2005/labs/schedule.html",
+    "size": 2845
+   },
+   {
+    "path": "2005/BioC2005/labs/schedule.yaml",
+    "size": 42
+   },
+   {
+    "path": "2005/BioC2005/talks/EricSchadt.html",
+    "size": 268
+   },
+   {
+    "path": "2005/BioC2005/talks/EricSchadt.yaml",
+    "size": 24
+   },
+   {
+    "path": "2005/BioC2005/talks/EricSchadt/abstract.html",
+    "size": 3255
+   },
+   {
+    "path": "2005/BioC2005/talks/EricSchadt/abstract.yaml",
+    "size": 21
+   },
+   {
+    "path": "2005/BioC2005/talks/JohnStorey.html",
+    "size": 268
+   },
+   {
+    "path": "2005/BioC2005/talks/JohnStorey.yaml",
+    "size": 24
+   },
+   {
+    "path": "2005/BioC2005/talks/JohnStorey/abstract.html",
+    "size": 1125
+   },
+   {
+    "path": "2005/BioC2005/talks/JohnStorey/abstract.yaml",
+    "size": 21
+   },
+   {
+    "path": "2005/BioC2005/talks/MartinMcIntosh.html",
+    "size": 418
+   },
+   {
+    "path": "2005/BioC2005/talks/MartinMcIntosh.yaml",
+    "size": 28
+   },
+   {
+    "path": "2005/BioC2005/talks/MartinMcIntosh/abstract.html",
+    "size": 2799
+   },
+   {
+    "path": "2005/BioC2005/talks/MartinMcIntosh/abstract.yaml",
+    "size": 21
+   },
+   {
+    "path": "2005/BioC2005/talks/MichaelBoutros.html",
+    "size": 272
+   },
+   {
+    "path": "2005/BioC2005/talks/MichaelBoutros.yaml",
+    "size": 28
+   },
+   {
+    "path": "2005/BioC2005/talks/MichaelBoutros/abstract.html",
+    "size": 1983
+   },
+   {
+    "path": "2005/BioC2005/talks/MichaelBoutros/abstract.yaml",
+    "size": 21
+   },
+   {
+    "path": "2005/BioC2005/talks/RachelBrem.html",
+    "size": 408
+   },
+   {
+    "path": "2005/BioC2005/talks/RachelBrem.yaml",
+    "size": 24
+   },
+   {
+    "path": "2005/BioC2005/talks/RachelBrem/abstract.html",
+    "size": 1647
+   },
+   {
+    "path": "2005/BioC2005/talks/RachelBrem/abstract.yaml",
+    "size": 21
+   },
+   {
+    "path": "2005/BioC2005/talks/RamSamudrala.html",
+    "size": 408
+   },
+   {
+    "path": "2005/BioC2005/talks/RamSamudrala.yaml",
+    "size": 26
+   },
+   {
+    "path": "2005/BioC2005/talks/RamSamudrala/abstract.html",
+    "size": 1926
+   },
+   {
+    "path": "2005/BioC2005/talks/RamSamudrala/abstract.yaml",
+    "size": 21
+   },
+   {
+    "path": "2005/BioC2005/talks/SridharRamaswamy.html",
+    "size": 274
+   },
+   {
+    "path": "2005/BioC2005/talks/SridharRamaswamy.yaml",
+    "size": 30
+   },
+   {
+    "path": "2005/BioC2005/talks/SridharRamaswamy/abstract.html",
+    "size": 658
+   },
+   {
+    "path": "2005/BioC2005/talks/SridharRamaswamy/abstract.yaml",
+    "size": 21
+   },
+   {
+    "path": "2005/BioC2005/talks/SteveLincoln.html",
+    "size": 270
+   },
+   {
+    "path": "2005/BioC2005/talks/SteveLincoln.yaml",
+    "size": 26
+   },
+   {
+    "path": "2005/BioC2005/talks/SteveLincoln/abstract.html",
+    "size": 2308
+   },
+   {
+    "path": "2005/BioC2005/talks/SteveLincoln/abstract.yaml",
+    "size": 21
+   },
+   {
+    "path": "2005/BioC2005/talks/WolfgangHuber.html",
+    "size": 271
+   },
+   {
+    "path": "2005/BioC2005/talks/WolfgangHuber.yaml",
+    "size": 27
+   },
+   {
+    "path": "2005/BioC2005/talks/WolfgangHuber/abstract.html",
+    "size": 2141
+   },
+   {
+    "path": "2005/BioC2005/talks/WolfgangHuber/abstract.yaml",
+    "size": 21
+   },
+   {
+    "path": "2005/BioC2005/talks/biocOverview.html",
+    "size": 204
+   },
+   {
+    "path": "2005/BioC2005/talks/biocOverview.yaml",
+    "size": 26
+   },
+   {
+    "path": "2005/seattle-06-2005.md",
+    "size": 344
+   },
+   {
+    "path": "2005/seattle-06-2005.yaml",
+    "size": 38
+   },
+   {
+    "path": "2006.md",
+    "size": 594
+   },
+   {
+    "path": "2006.yaml",
+    "size": 19
+   },
+   {
+    "path": "2006/BioC2006.md",
+    "size": 2722
+   },
+   {
+    "path": "2006/BioC2006.yaml",
+    "size": 32
+   },
+   {
+    "path": "2006/BioC2006/labs/awilliams.html",
+    "size": 202
+   },
+   {
+    "path": "2006/BioC2006/labs/awilliams.yaml",
+    "size": 24
+   },
+   {
+    "path": "2006/BioC2006/labs/bcarvalho.html",
+    "size": 574
+   },
+   {
+    "path": "2006/BioC2006/labs/bcarvalho.yaml",
+    "size": 30
+   },
+   {
+    "path": "2006/BioC2006/labs/dhenderson.html",
+    "size": 203
+   },
+   {
+    "path": "2006/BioC2006/labs/dhenderson.yaml",
+    "size": 25
+   },
+   {
+    "path": "2006/BioC2006/labs/gwarnes.html",
+    "size": 517
+   },
+   {
+    "path": "2006/BioC2006/labs/gwarnes.yaml",
+    "size": 28
+   },
+   {
+    "path": "2006/BioC2006/labs/hmwill.html",
+    "size": 319
+   },
+   {
+    "path": "2006/BioC2006/labs/hmwill.yaml",
+    "size": 29
+   },
+   {
+    "path": "2006/BioC2006/labs/jmacdonald.html",
+    "size": 535
+   },
+   {
+    "path": "2006/BioC2006/labs/jmacdonald.yaml",
+    "size": 25
+   },
+   {
+    "path": "2006/BioC2006/labs/kdhansen.html",
+    "size": 552
+   },
+   {
+    "path": "2006/BioC2006/labs/kdhansen.yaml",
+    "size": 25
+   },
+   {
+    "path": "2006/BioC2006/labs/kdhansen/multtest.html",
+    "size": 6263
+   },
+   {
+    "path": "2006/BioC2006/labs/kdhansen/multtest.yaml",
+    "size": 34
+   },
+   {
+    "path": "2006/BioC2006/labs/khao.html",
+    "size": 338
+   },
+   {
+    "path": "2006/BioC2006/labs/khao.yaml",
+    "size": 19
+   },
+   {
+    "path": "2006/BioC2006/labs/mmorgan.html",
+    "size": 704
+   },
+   {
+    "path": "2006/BioC2006/labs/mmorgan.yaml",
+    "size": 22
+   },
+   {
+    "path": "2006/BioC2006/labs/osklyar.html",
+    "size": 1278
+   },
+   {
+    "path": "2006/BioC2006/labs/osklyar.yaml",
+    "size": 28
+   },
+   {
+    "path": "2006/BioC2006/labs/rgentleman.html",
+    "size": 727
+   },
+   {
+    "path": "2006/BioC2006/labs/rgentleman.yaml",
+    "size": 25
+   },
+   {
+    "path": "2006/BioC2006/labs/sdurinck.html",
+    "size": 301
+   },
+   {
+    "path": "2006/BioC2006/labs/sdurinck.yaml",
+    "size": 23
+   },
+   {
+    "path": "2006/BioC2006/labs/vcarey1.html",
+    "size": 421
+   },
+   {
+    "path": "2006/BioC2006/labs/vcarey1.yaml",
+    "size": 25
+   },
+   {
+    "path": "2006/BioC2006/labs/vcarey2.html",
+    "size": 426
+   },
+   {
+    "path": "2006/BioC2006/labs/vcarey2.yaml",
+    "size": 25
+   },
+   {
+    "path": "2006/BioC2006/talks/awilliams.html",
+    "size": 337
+   },
+   {
+    "path": "2006/BioC2006/talks/awilliams.yaml",
+    "size": 26
+   },
+   {
+    "path": "2006/BioC2006/talks/hmalik.html",
+    "size": 203
+   },
+   {
+    "path": "2006/BioC2006/talks/hmalik.yaml",
+    "size": 25
+   },
+   {
+    "path": "2006/BioC2006/talks/jjohnson.html",
+    "size": 204
+   },
+   {
+    "path": "2006/BioC2006/talks/jjohnson.yaml",
+    "size": 26
+   },
+   {
+    "path": "2006/BioC2006/talks/lruzzo.html",
+    "size": 297
+   },
+   {
+    "path": "2006/BioC2006/talks/lruzzo.yaml",
+    "size": 24
+   },
+   {
+    "path": "2006/BioC2006/talks/mtewari.html",
+    "size": 205
+   },
+   {
+    "path": "2006/BioC2006/talks/mtewari.yaml",
+    "size": 27
+   },
+   {
+    "path": "2006/BioC2006/talks/rgentleman.html",
+    "size": 277
+   },
+   {
+    "path": "2006/BioC2006/talks/rgentleman.yaml",
+    "size": 29
+   },
+   {
+    "path": "2006/BioC2006/talks/ririzarry.html",
+    "size": 282
+   },
+   {
+    "path": "2006/BioC2006/talks/ririzarry.yaml",
+    "size": 28
+   },
+   {
+    "path": "2006/BioC2006/talks/slincoln.html",
+    "size": 204
+   },
+   {
+    "path": "2006/BioC2006/talks/slincoln.yaml",
+    "size": 26
+   },
+   {
+    "path": "2006/BioC2006/talks/trichmond.html",
+    "size": 305
+   },
+   {
+    "path": "2006/BioC2006/talks/trichmond.yaml",
+    "size": 26
+   },
+   {
+    "path": "2006/BioC2006/talks/vcarey.html",
+    "size": 265
+   },
+   {
+    "path": "2006/BioC2006/talks/vcarey.yaml",
+    "size": 26
+   },
+   {
+    "path": "2006/BioC2006/talks/whuber.html",
+    "size": 138
+   },
+   {
+    "path": "2006/BioC2006/talks/whuber.yaml",
+    "size": 38
+   },
+   {
+    "path": "2006/aucklandwksp.html",
+    "size": 1861
+   },
+   {
+    "path": "2006/aucklandwksp.yaml",
+    "size": 47
+   },
+   {
+    "path": "2006/biocintro_april.html",
+    "size": 1527
+   },
+   {
+    "path": "2006/biocintro_april.yaml",
+    "size": 32
+   },
+   {
+    "path": "2006/biocintro_april/fri.html",
+    "size": 443
+   },
+   {
+    "path": "2006/biocintro_april/fri.yaml",
+    "size": 19
+   },
+   {
+    "path": "2006/biocintro_april/thurs.html",
+    "size": 1254
+   },
+   {
+    "path": "2006/biocintro_april/thurs.yaml",
+    "size": 21
+   },
+   {
+    "path": "2006/biocintro_april/thurs/affy.html",
+    "size": 759
+   },
+   {
+    "path": "2006/biocintro_april/thurs/affy.yaml",
+    "size": 17
+   },
+   {
+    "path": "2006/biocintro_april/thurs/twocolor.html",
+    "size": 722
+   },
+   {
+    "path": "2006/biocintro_april/thurs/twocolor.yaml",
+    "size": 22
+   },
+   {
+    "path": "2006/biocintro_april/wed.html",
+    "size": 765
+   },
+   {
+    "path": "2006/biocintro_april/wed.yaml",
+    "size": 22
+   },
+   {
+    "path": "2006/biocintro_oct.md",
+    "size": 671
+   },
+   {
+    "path": "2006/biocintro_oct.yaml",
+    "size": 42
+   },
+   {
+    "path": "2006/biocintro_oct/labs/Affy.html",
+    "size": 837
+   },
+   {
+    "path": "2006/biocintro_oct/labs/Affy.yaml",
+    "size": 17
+   },
+   {
+    "path": "2006/biocintro_oct/labs/Annotation.html",
+    "size": 408
+   },
+   {
+    "path": "2006/biocintro_oct/labs/Annotation.yaml",
+    "size": 23
+   },
+   {
+    "path": "2006/biocintro_oct/labs/BasicR.html",
+    "size": 375
+   },
+   {
+    "path": "2006/biocintro_oct/labs/BasicR.yaml",
+    "size": 19
+   },
+   {
+    "path": "2006/biocintro_oct/labs/ExpressionSet.html",
+    "size": 1187
+   },
+   {
+    "path": "2006/biocintro_oct/labs/ExpressionSet.yaml",
+    "size": 26
+   },
+   {
+    "path": "2006/biocintro_oct/labs/GSEA.html",
+    "size": 495
+   },
+   {
+    "path": "2006/biocintro_oct/labs/GSEA.yaml",
+    "size": 17
+   },
+   {
+    "path": "2006/biocintro_oct/labs/MachineLearning.html",
+    "size": 619
+   },
+   {
+    "path": "2006/biocintro_oct/labs/MachineLearning.yaml",
+    "size": 28
+   },
+   {
+    "path": "2006/biocintro_oct/labs/cDNA.html",
+    "size": 513
+   },
+   {
+    "path": "2006/biocintro_oct/labs/cDNA.yaml",
+    "size": 40
+   },
+   {
+    "path": "2006/biocintro_oct/labs/easyDE.html",
+    "size": 375
+   },
+   {
+    "path": "2006/biocintro_oct/labs/easyDE.yaml",
+    "size": 19
+   },
+   {
+    "path": "2006/rforbioinformatics.md",
+    "size": 127
+   },
+   {
+    "path": "2006/rforbioinformatics.yaml",
+    "size": 33
+   },
+   {
+    "path": "2006/rforbioinformatics/labs/fri.html",
+    "size": 945
+   },
+   {
+    "path": "2006/rforbioinformatics/labs/fri.yaml",
+    "size": 16
+   },
+   {
+    "path": "2006/rforbioinformatics/labs/thurs.html",
+    "size": 2718
+   },
+   {
+    "path": "2006/rforbioinformatics/labs/thurs.yaml",
+    "size": 18
+   },
+   {
+    "path": "2006/rforbioinformatics/labs/wed.html",
+    "size": 775
+   },
+   {
+    "path": "2006/rforbioinformatics/labs/wed.yaml",
+    "size": 16
+   },
+   {
+    "path": "2007.md",
+    "size": 1034
+   },
+   {
+    "path": "2007.yaml",
+    "size": 19
+   },
+   {
+    "path": "2007/BioC2007.html",
+    "size": 305
+   },
+   {
+    "path": "2007/BioC2007.yaml",
+    "size": 32
+   },
+   {
+    "path": "2007/BioC2007/labs.html",
+    "size": 2799
+   },
+   {
+    "path": "2007/BioC2007/labs.yaml",
+    "size": 33
+   },
+   {
+    "path": "2007/BioC2007/labs/affycoretools.html",
+    "size": 1008
+   },
+   {
+    "path": "2007/BioC2007/labs/affycoretools.yaml",
+    "size": 81
+   },
+   {
+    "path": "2007/BioC2007/labs/aqm.html",
+    "size": 467
+   },
+   {
+    "path": "2007/BioC2007/labs/aqm.yaml",
+    "size": 44
+   },
+   {
+    "path": "2007/BioC2007/labs/aroma.html",
+    "size": 739
+   },
+   {
+    "path": "2007/BioC2007/labs/aroma.yaml",
+    "size": 65
+   },
+   {
+    "path": "2007/BioC2007/labs/beadarray.html",
+    "size": 642
+   },
+   {
+    "path": "2007/BioC2007/labs/beadarray.yaml",
+    "size": 63
+   },
+   {
+    "path": "2007/BioC2007/labs/biomart.html",
+    "size": 319
+   },
+   {
+    "path": "2007/BioC2007/labs/biomart.yaml",
+    "size": 41
+   },
+   {
+    "path": "2007/BioC2007/labs/biostrings.html",
+    "size": 2425
+   },
+   {
+    "path": "2007/BioC2007/labs/biostrings.yaml",
+    "size": 93
+   },
+   {
+    "path": "2007/BioC2007/labs/de-ma.html",
+    "size": 672
+   },
+   {
+    "path": "2007/BioC2007/labs/de-ma.yaml",
+    "size": 71
+   },
+   {
+    "path": "2007/BioC2007/labs/distr.html",
+    "size": 333
+   },
+   {
+    "path": "2007/BioC2007/labs/distr.yaml",
+    "size": 55
+   },
+   {
+    "path": "2007/BioC2007/labs/ebimage.html",
+    "size": 462
+   },
+   {
+    "path": "2007/BioC2007/labs/ebimage.yaml",
+    "size": 83
+   },
+   {
+    "path": "2007/BioC2007/labs/flowcore1.html",
+    "size": 641
+   },
+   {
+    "path": "2007/BioC2007/labs/flowcore1.yaml",
+    "size": 67
+   },
+   {
+    "path": "2007/BioC2007/labs/gaggle.html",
+    "size": 649
+   },
+   {
+    "path": "2007/BioC2007/labs/gaggle.yaml",
+    "size": 83
+   },
+   {
+    "path": "2007/BioC2007/labs/lumi.html",
+    "size": 693
+   },
+   {
+    "path": "2007/BioC2007/labs/lumi.yaml",
+    "size": 106
+   },
+   {
+    "path": "2007/BioC2007/labs/ml.html",
+    "size": 342
+   },
+   {
+    "path": "2007/BioC2007/labs/ml.yaml",
+    "size": 57
+   },
+   {
+    "path": "2007/BioC2007/labs/oligo.html",
+    "size": 540
+   },
+   {
+    "path": "2007/BioC2007/labs/oligo.yaml",
+    "size": 114
+   },
+   {
+    "path": "2007/BioC2007/labs/rwebservices.html",
+    "size": 345
+   },
+   {
+    "path": "2007/BioC2007/labs/rwebservices.yaml",
+    "size": 64
+   },
+   {
+    "path": "2007/BioC2007/talks.html",
+    "size": 847
+   },
+   {
+    "path": "2007/BioC2007/talks.yaml",
+    "size": 26
+   },
+   {
+    "path": "2007/advrbioc.html",
+    "size": 369
+   },
+   {
+    "path": "2007/advrbioc.yaml",
+    "size": 62
+   },
+   {
+    "path": "2007/bioc_copenhagen.html",
+    "size": 687
+   },
+   {
+    "path": "2007/bioc_copenhagen.yaml",
+    "size": 103
+   },
+   {
+    "path": "2007/biocadv.md",
+    "size": 565
+   },
+   {
+    "path": "2007/biocadv.yaml",
+    "size": 41
+   },
+   {
+    "path": "2007/biocadv/Labs/AffyQuality.html",
+    "size": 527
+   },
+   {
+    "path": "2007/biocadv/Labs/AffyQuality.yaml",
+    "size": 24
+   },
+   {
+    "path": "2007/biocadv/Labs/ComplexAnalysis.html",
+    "size": 455
+   },
+   {
+    "path": "2007/biocadv/Labs/ComplexAnalysis.yaml",
+    "size": 28
+   },
+   {
+    "path": "2007/biocadv/Labs/GOstats.html",
+    "size": 363
+   },
+   {
+    "path": "2007/biocadv/Labs/GOstats.yaml",
+    "size": 20
+   },
+   {
+    "path": "2007/biocadv/Labs/GOstats/ALL_hgo.html",
+    "size": 12713
+   },
+   {
+    "path": "2007/biocadv/Labs/GOstats/ALL_hgo.yaml",
+    "size": 26
+   },
+   {
+    "path": "2007/biocadv/Labs/GSEA.html",
+    "size": 507
+   },
+   {
+    "path": "2007/biocadv/Labs/GSEA.yaml",
+    "size": 17
+   },
+   {
+    "path": "2007/biocadv/Labs/M2colors.html",
+    "size": 461
+   },
+   {
+    "path": "2007/biocadv/Labs/M2colors.yaml",
+    "size": 21
+   },
+   {
+    "path": "2007/biocadv/Labs/Synthesis.html",
+    "size": 667
+   },
+   {
+    "path": "2007/biocadv/Labs/Synthesis.yaml",
+    "size": 22
+   },
+   {
+    "path": "2007/biocadv/Lectures/AffyQuality.html",
+    "size": 203
+   },
+   {
+    "path": "2007/biocadv/Lectures/AffyQuality.yaml",
+    "size": 24
+   },
+   {
+    "path": "2007/biocadv/Lectures/ComplexAnalysis.html",
+    "size": 479
+   },
+   {
+    "path": "2007/biocadv/Lectures/ComplexAnalysis.yaml",
+    "size": 28
+   },
+   {
+    "path": "2007/biocadv/Lectures/GOstats.html",
+    "size": 17463
+   },
+   {
+    "path": "2007/biocadv/Lectures/GOstats.yaml",
+    "size": 20
+   },
+   {
+    "path": "2007/biocadv/Lectures/GSEA.html",
+    "size": 276
+   },
+   {
+    "path": "2007/biocadv/Lectures/GSEA.yaml",
+    "size": 17
+   },
+   {
+    "path": "2007/biocadv/Lectures/M2Color.html",
+    "size": 306
+   },
+   {
+    "path": "2007/biocadv/Lectures/M2Color.yaml",
+    "size": 20
+   },
+   {
+    "path": "2007/biocdevmeeting.html",
+    "size": 466
+   },
+   {
+    "path": "2007/biocdevmeeting.yaml",
+    "size": 36
+   },
+   {
+    "path": "2007/chicago2007.html",
+    "size": 645
+   },
+   {
+    "path": "2007/chicago2007.yaml",
+    "size": 57
+   },
+   {
+    "path": "2007/seattle_bioc_intro_nov_07.html",
+    "size": 1038
+   },
+   {
+    "path": "2007/seattle_bioc_intro_nov_07.yaml",
+    "size": 41
+   },
+   {
+    "path": "2007/seattle_bioc_intro_nov_07/affy_a_to_z.html",
+    "size": 619
+   },
+   {
+    "path": "2007/seattle_bioc_intro_nov_07/affy_a_to_z.yaml",
+    "size": 24
+   },
+   {
+    "path": "2007/seattle_bioc_intro_nov_07/differential_expression.html",
+    "size": 396
+   },
+   {
+    "path": "2007/seattle_bioc_intro_nov_07/differential_expression.yaml",
+    "size": 36
+   },
+   {
+    "path": "2007/seattle_bioc_intro_nov_07/easy_de.html",
+    "size": 693
+   },
+   {
+    "path": "2007/seattle_bioc_intro_nov_07/easy_de.yaml",
+    "size": 20
+   },
+   {
+    "path": "2007/seattle_bioc_intro_nov_07/gsea.html",
+    "size": 711
+   },
+   {
+    "path": "2007/seattle_bioc_intro_nov_07/gsea.yaml",
+    "size": 17
+   },
+   {
+    "path": "2007/seattle_bioc_intro_nov_07/intro_lab.html",
+    "size": 618
+   },
+   {
+    "path": "2007/seattle_bioc_intro_nov_07/intro_lab.yaml",
+    "size": 25
+   },
+   {
+    "path": "2007/seattle_bioc_intro_nov_07/machine_learning.html",
+    "size": 776
+   },
+   {
+    "path": "2007/seattle_bioc_intro_nov_07/machine_learning.yaml",
+    "size": 29
+   },
+   {
+    "path": "2007/seattle_bioc_intro_nov_07/twocolor.html",
+    "size": 558
+   },
+   {
+    "path": "2007/seattle_bioc_intro_nov_07/twocolor.yaml",
+    "size": 29
+   },
+   {
+    "path": "2008.md",
+    "size": 1783
+   },
+   {
+    "path": "2008.yaml",
+    "size": 19
+   },
+   {
+    "path": "2008/BioC2008.html",
+    "size": 544
+   },
+   {
+    "path": "2008/BioC2008.yaml",
+    "size": 32
+   },
+   {
+    "path": "2008/BioC2008/labs.html",
+    "size": 2552
+   },
+   {
+    "path": "2008/BioC2008/labs.yaml",
+    "size": 40
+   },
+   {
+    "path": "2008/BioC2008/labs/GSEA.html",
+    "size": 580
+   },
+   {
+    "path": "2008/BioC2008/labs/GSEA.yaml",
+    "size": 48
+   },
+   {
+    "path": "2008/BioC2008/labs/PairwiseSequenceAlignments.html",
+    "size": 369
+   },
+   {
+    "path": "2008/BioC2008/labs/PairwiseSequenceAlignments.yaml",
+    "size": 58
+   },
+   {
+    "path": "2008/BioC2008/labs/ShortRead.html",
+    "size": 554
+   },
+   {
+    "path": "2008/BioC2008/labs/ShortRead.yaml",
+    "size": 97
+   },
+   {
+    "path": "2008/BioC2008/labs/annpacks.html",
+    "size": 543
+   },
+   {
+    "path": "2008/BioC2008/labs/annpacks.yaml",
+    "size": 87
+   },
+   {
+    "path": "2008/BioC2008/labs/annpres.html",
+    "size": 553
+   },
+   {
+    "path": "2008/BioC2008/labs/annpres.yaml",
+    "size": 116
+   },
+   {
+    "path": "2008/BioC2008/labs/arrayQA.html",
+    "size": 476
+   },
+   {
+    "path": "2008/BioC2008/labs/arrayQA.yaml",
+    "size": 59
+   },
+   {
+    "path": "2008/BioC2008/labs/biostrings.html",
+    "size": 1014
+   },
+   {
+    "path": "2008/BioC2008/labs/biostrings.yaml",
+    "size": 121
+   },
+   {
+    "path": "2008/BioC2008/labs/exonmap.html",
+    "size": 547
+   },
+   {
+    "path": "2008/BioC2008/labs/exonmap.yaml",
+    "size": 108
+   },
+   {
+    "path": "2008/BioC2008/labs/flowCore.html",
+    "size": 353
+   },
+   {
+    "path": "2008/BioC2008/labs/flowCore.yaml",
+    "size": 58
+   },
+   {
+    "path": "2008/BioC2008/labs/lattice.html",
+    "size": 329
+   },
+   {
+    "path": "2008/BioC2008/labs/lattice.yaml",
+    "size": 50
+   },
+   {
+    "path": "2008/BioC2008/labs/limma.html",
+    "size": 506
+   },
+   {
+    "path": "2008/BioC2008/labs/limma.yaml",
+    "size": 66
+   },
+   {
+    "path": "2008/BioC2008/labs/ml.html",
+    "size": 457
+   },
+   {
+    "path": "2008/BioC2008/labs/ml.yaml",
+    "size": 63
+   },
+   {
+    "path": "2008/BioC2008/labs/rtracklayer.html",
+    "size": 351
+   },
+   {
+    "path": "2008/BioC2008/labs/rtracklayer.yaml",
+    "size": 70
+   },
+   {
+    "path": "2008/BioC2008/talks.html",
+    "size": 642
+   },
+   {
+    "path": "2008/BioC2008/talks.yaml",
+    "size": 26
+   },
+   {
+    "path": "2008/BioC2008/talks/barcode.html",
+    "size": 334
+   },
+   {
+    "path": "2008/BioC2008/talks/barcode.yaml",
+    "size": 58
+   },
+   {
+    "path": "2008/BioC2008/talks/chipseq.html",
+    "size": 311
+   },
+   {
+    "path": "2008/BioC2008/talks/chipseq.yaml",
+    "size": 36
+   },
+   {
+    "path": "2008/BioC2008/talks/crossover.html",
+    "size": 398
+   },
+   {
+    "path": "2008/BioC2008/talks/crossover.yaml",
+    "size": 85
+   },
+   {
+    "path": "2008/PHSIntro.html",
+    "size": 924
+   },
+   {
+    "path": "2008/PHSIntro.yaml",
+    "size": 33
+   },
+   {
+    "path": "2008/PHSIntro/extdata.html",
+    "size": 420
+   },
+   {
+    "path": "2008/PHSIntro/extdata.yaml",
+    "size": 20
+   },
+   {
+    "path": "2008/SeattleNov08.html",
+    "size": 2211
+   },
+   {
+    "path": "2008/SeattleNov08.yaml",
+    "size": 56
+   },
+   {
+    "path": "2008/SeattleNov08/Annotations.html",
+    "size": 636
+   },
+   {
+    "path": "2008/SeattleNov08/Annotations.yaml",
+    "size": 38
+   },
+   {
+    "path": "2008/SeattleNov08/BiostringsBasics.html",
+    "size": 815
+   },
+   {
+    "path": "2008/SeattleNov08/BiostringsBasics.yaml",
+    "size": 43
+   },
+   {
+    "path": "2008/SeattleNov08/ChIP-seq.html",
+    "size": 604
+   },
+   {
+    "path": "2008/SeattleNov08/ChIP-seq.yaml",
+    "size": 47
+   },
+   {
+    "path": "2008/SeattleNov08/IO_QA.html",
+    "size": 1088
+   },
+   {
+    "path": "2008/SeattleNov08/IO_QA.yaml",
+    "size": 53
+   },
+   {
+    "path": "2008/SeattleNov08/MatchAlign.html",
+    "size": 725
+   },
+   {
+    "path": "2008/SeattleNov08/MatchAlign.yaml",
+    "size": 62
+   },
+   {
+    "path": "2008/SeattleNov08/MotifFinding.html",
+    "size": 403
+   },
+   {
+    "path": "2008/SeattleNov08/MotifFinding.yaml",
+    "size": 40
+   },
+   {
+    "path": "2008/SeattleNov08/Overview.html",
+    "size": 377
+   },
+   {
+    "path": "2008/SeattleNov08/Overview.yaml",
+    "size": 34
+   },
+   {
+    "path": "2008/SeattleNov08/RNASeq.html",
+    "size": 355
+   },
+   {
+    "path": "2008/SeattleNov08/RNASeq.yaml",
+    "size": 20
+   },
+   {
+    "path": "2008/SeattleNov08/rtracklayer.html",
+    "size": 747
+   },
+   {
+    "path": "2008/SeattleNov08/rtracklayer.yaml",
+    "size": 56
+   },
+   {
+    "path": "2008/advanced_R.html",
+    "size": 1985
+   },
+   {
+    "path": "2008/advanced_R.yaml",
+    "size": 42
+   },
+   {
+    "path": "2008/advanced_R/BiostringsLab-Feb-2008.html",
+    "size": 950
+   },
+   {
+    "path": "2008/advanced_R/BiostringsLab-Feb-2008.yaml",
+    "size": 34
+   },
+   {
+    "path": "2008/advanced_R/BiostringsLab-Feb-2008/original.html",
+    "size": 829
+   },
+   {
+    "path": "2008/advanced_R/BiostringsLab-Feb-2008/original.yaml",
+    "size": 29
+   },
+   {
+    "path": "2009.md",
+    "size": 2105
+   },
+   {
+    "path": "2009.yaml",
+    "size": 19
+   },
+   {
+    "path": "2009/BioC2009.html",
+    "size": 705
+   },
+   {
+    "path": "2009/BioC2009.yaml",
+    "size": 21
+   },
+   {
+    "path": "2009/BioC2009/devday.html",
+    "size": 510
+   },
+   {
+    "path": "2009/BioC2009/devday.yaml",
+    "size": 26
+   },
+   {
+    "path": "2009/BioC2009/labs.html",
+    "size": 2640
+   },
+   {
+    "path": "2009/BioC2009/labs.yaml",
+    "size": 40
+   },
+   {
+    "path": "2009/BioC2009/labs/ArrayExpress.html",
+    "size": 733
+   },
+   {
+    "path": "2009/BioC2009/labs/ArrayExpress.yaml",
+    "size": 88
+   },
+   {
+    "path": "2009/BioC2009/labs/Biostrings.html",
+    "size": 1481
+   },
+   {
+    "path": "2009/BioC2009/labs/Biostrings.yaml",
+    "size": 86
+   },
+   {
+    "path": "2009/BioC2009/labs/EBImage.html",
+    "size": 1038
+   },
+   {
+    "path": "2009/BioC2009/labs/EBImage.yaml",
+    "size": 74
+   },
+   {
+    "path": "2009/BioC2009/labs/GGtools.html",
+    "size": 392
+   },
+   {
+    "path": "2009/BioC2009/labs/GGtools.yaml",
+    "size": 69
+   },
+   {
+    "path": "2009/BioC2009/labs/ShortRead.html",
+    "size": 1072
+   },
+   {
+    "path": "2009/BioC2009/labs/ShortRead.yaml",
+    "size": 97
+   },
+   {
+    "path": "2009/BioC2009/labs/annotations.html",
+    "size": 770
+   },
+   {
+    "path": "2009/BioC2009/labs/annotations.yaml",
+    "size": 59
+   },
+   {
+    "path": "2009/BioC2009/labs/arrayQualityMetrics.html",
+    "size": 701
+   },
+   {
+    "path": "2009/BioC2009/labs/arrayQualityMetrics.yaml",
+    "size": 72
+   },
+   {
+    "path": "2009/BioC2009/labs/biomaRtGenomeGraphs.html",
+    "size": 1339
+   },
+   {
+    "path": "2009/BioC2009/labs/biomaRtGenomeGraphs.yaml",
+    "size": 79
+   },
+   {
+    "path": "2009/BioC2009/labs/cellHTS2.html",
+    "size": 362
+   },
+   {
+    "path": "2009/BioC2009/labs/cellHTS2.yaml",
+    "size": 49
+   },
+   {
+    "path": "2009/BioC2009/labs/chipseq.html",
+    "size": 576
+   },
+   {
+    "path": "2009/BioC2009/labs/chipseq.yaml",
+    "size": 79
+   },
+   {
+    "path": "2009/BioC2009/labs/flowcytometry.html",
+    "size": 714
+   },
+   {
+    "path": "2009/BioC2009/labs/flowcytometry.yaml",
+    "size": 58
+   },
+   {
+    "path": "2009/BioC2009/labs/gwas.html",
+    "size": 528
+   },
+   {
+    "path": "2009/BioC2009/labs/gwas.yaml",
+    "size": 44
+   },
+   {
+    "path": "2009/BioC2009/labs/limma.html",
+    "size": 362
+   },
+   {
+    "path": "2009/BioC2009/labs/limma.yaml",
+    "size": 52
+   },
+   {
+    "path": "2009/BioC2009/labs/parallelR.html",
+    "size": 493
+   },
+   {
+    "path": "2009/BioC2009/labs/parallelR.yaml",
+    "size": 36
+   },
+   {
+    "path": "2009/BioC2009/talks.html",
+    "size": 2401
+   },
+   {
+    "path": "2009/BioC2009/talks.yaml",
+    "size": 26
+   },
+   {
+    "path": "2009/EMBLJune09.html",
+    "size": 493
+   },
+   {
+    "path": "2009/EMBLJune09.yaml",
+    "size": 80
+   },
+   {
+    "path": "2009/EMBLJune09/Practicals.html",
+    "size": 814
+   },
+   {
+    "path": "2009/EMBLJune09/Practicals.yaml",
+    "size": 31
+   },
+   {
+    "path": "2009/EMBLJune09/Practicals/Biostrings.html",
+    "size": 977
+   },
+   {
+    "path": "2009/EMBLJune09/Practicals/Biostrings.yaml",
+    "size": 93
+   },
+   {
+    "path": "2009/EMBLJune09/Practicals/ShortRead.html",
+    "size": 899
+   },
+   {
+    "path": "2009/EMBLJune09/Practicals/ShortRead.yaml",
+    "size": 55
+   },
+   {
+    "path": "2009/EMBLJune09/Practicals/TSS.html",
+    "size": 660
+   },
+   {
+    "path": "2009/EMBLJune09/Practicals/TSS.yaml",
+    "size": 46
+   },
+   {
+    "path": "2009/EMBLJune09/Practicals/chipseq.html",
+    "size": 661
+   },
+   {
+    "path": "2009/EMBLJune09/Practicals/chipseq.yaml",
+    "size": 41
+   },
+   {
+    "path": "2009/EMBLJune09/Talks.html",
+    "size": 2152
+   },
+   {
+    "path": "2009/EMBLJune09/Talks.yaml",
+    "size": 18
+   },
+   {
+    "path": "2009/GenentechNov2009.html",
+    "size": 1471
+   },
+   {
+    "path": "2009/GenentechNov2009.yaml",
+    "size": 47
+   },
+   {
+    "path": "2009/GenentechNov2009/IntroBioC.html",
+    "size": 556
+   },
+   {
+    "path": "2009/GenentechNov2009/IntroBioC.yaml",
+    "size": 70
+   },
+   {
+    "path": "2009/GenentechNov2009/IntroR.html",
+    "size": 495
+   },
+   {
+    "path": "2009/GenentechNov2009/IntroR.yaml",
+    "size": 42
+   },
+   {
+    "path": "2009/GenentechNov2009/Module2.html",
+    "size": 781
+   },
+   {
+    "path": "2009/GenentechNov2009/Module2.yaml",
+    "size": 61
+   },
+   {
+    "path": "2009/GenentechNov2009/Module3.html",
+    "size": 463
+   },
+   {
+    "path": "2009/GenentechNov2009/Module3.yaml",
+    "size": 48
+   },
+   {
+    "path": "2009/GenentechNov2009/Module4.html",
+    "size": 663
+   },
+   {
+    "path": "2009/GenentechNov2009/Module4.yaml",
+    "size": 41
+   },
+   {
+    "path": "2009/GenentechNov2009/Module5.html",
+    "size": 520
+   },
+   {
+    "path": "2009/GenentechNov2009/Module5.yaml",
+    "size": 53
+   },
+   {
+    "path": "2009/GenentechNov2009/Module6.html",
+    "size": 681
+   },
+   {
+    "path": "2009/GenentechNov2009/Module6.yaml",
+    "size": 36
+   },
+   {
+    "path": "2009/GenentechNov2009/Module7.html",
+    "size": 722
+   },
+   {
+    "path": "2009/GenentechNov2009/Module7.yaml",
+    "size": 48
+   },
+   {
+    "path": "2009/SSCMay09.html",
+    "size": 1002
+   },
+   {
+    "path": "2009/SSCMay09.yaml",
+    "size": 56
+   },
+   {
+    "path": "2009/SSCMay09/IRanges.html",
+    "size": 494
+   },
+   {
+    "path": "2009/SSCMay09/IRanges.yaml",
+    "size": 45
+   },
+   {
+    "path": "2009/SSCMay09/ShortRead.html",
+    "size": 720
+   },
+   {
+    "path": "2009/SSCMay09/ShortRead.yaml",
+    "size": 55
+   },
+   {
+    "path": "2009/SSCMay09/chipseq.html",
+    "size": 504
+   },
+   {
+    "path": "2009/SSCMay09/chipseq.yaml",
+    "size": 47
+   },
+   {
+    "path": "2009/SSCMay09/gsea.html",
+    "size": 772
+   },
+   {
+    "path": "2009/SSCMay09/gsea.yaml",
+    "size": 41
+   },
+   {
+    "path": "2009/SSCMay09/rtracklayer.html",
+    "size": 566
+   },
+   {
+    "path": "2009/SSCMay09/rtracklayer.yaml",
+    "size": 51
+   },
+   {
+    "path": "2009/SeattleApr09.html",
+    "size": 1032
+   },
+   {
+    "path": "2009/SeattleApr09.yaml",
+    "size": 38
+   },
+   {
+    "path": "2009/SeattleApr09/AffyAtoZ.html",
+    "size": 612
+   },
+   {
+    "path": "2009/SeattleApr09/AffyAtoZ.yaml",
+    "size": 50
+   },
+   {
+    "path": "2009/SeattleApr09/DiffExpr.html",
+    "size": 317
+   },
+   {
+    "path": "2009/SeattleApr09/DiffExpr.yaml",
+    "size": 38
+   },
+   {
+    "path": "2009/SeattleApr09/annotate.html",
+    "size": 527
+   },
+   {
+    "path": "2009/SeattleApr09/annotate.yaml",
+    "size": 31
+   },
+   {
+    "path": "2009/SeattleApr09/explorase.html",
+    "size": 550
+   },
+   {
+    "path": "2009/SeattleApr09/explorase.yaml",
+    "size": 22
+   },
+   {
+    "path": "2009/SeattleApr09/graph.html",
+    "size": 396
+   },
+   {
+    "path": "2009/SeattleApr09/graph.yaml",
+    "size": 27
+   },
+   {
+    "path": "2009/SeattleApr09/gsea.html",
+    "size": 772
+   },
+   {
+    "path": "2009/SeattleApr09/gsea.yaml",
+    "size": 41
+   },
+   {
+    "path": "2009/SeattleApr09/mlearn.html",
+    "size": 355
+   },
+   {
+    "path": "2009/SeattleApr09/mlearn.yaml",
+    "size": 29
+   },
+   {
+    "path": "2009/SeattleJan09.html",
+    "size": 1779
+   },
+   {
+    "path": "2009/SeattleJan09.yaml",
+    "size": 89
+   },
+   {
+    "path": "2009/SeattleJan09/ChIP-seq.html",
+    "size": 902
+   },
+   {
+    "path": "2009/SeattleJan09/ChIP-seq.yaml",
+    "size": 32
+   },
+   {
+    "path": "2009/SeattleJan09/GOstats.html",
+    "size": 333
+   },
+   {
+    "path": "2009/SeattleJan09/GOstats.yaml",
+    "size": 38
+   },
+   {
+    "path": "2009/SeattleJan09/GSEA.html",
+    "size": 335
+   },
+   {
+    "path": "2009/SeattleJan09/GSEA.yaml",
+    "size": 41
+   },
+   {
+    "path": "2009/SeattleJan09/Microarray.html",
+    "size": 948
+   },
+   {
+    "path": "2009/SeattleJan09/Microarray.yaml",
+    "size": 32
+   },
+   {
+    "path": "2009/SeattleJan09/Overview.html",
+    "size": 373
+   },
+   {
+    "path": "2009/SeattleJan09/Overview.yaml",
+    "size": 34
+   },
+   {
+    "path": "2009/SeattleJan09/Sequence.html",
+    "size": 1217
+   },
+   {
+    "path": "2009/SeattleJan09/Sequence.yaml",
+    "size": 36
+   },
+   {
+    "path": "2009/SeattleJan09/ShortRead.html",
+    "size": 988
+   },
+   {
+    "path": "2009/SeattleJan09/ShortRead.yaml",
+    "size": 58
+   },
+   {
+    "path": "2009/SeattleJan09/annotate.html",
+    "size": 343
+   },
+   {
+    "path": "2009/SeattleJan09/annotate.yaml",
+    "size": 31
+   },
+   {
+    "path": "2009/SeattleJan09/biomaRt.html",
+    "size": 504
+   },
+   {
+    "path": "2009/SeattleJan09/biomaRt.yaml",
+    "size": 37
+   },
+   {
+    "path": "2009/SeattleJan09/rtracklayer.html",
+    "size": 536
+   },
+   {
+    "path": "2009/SeattleJan09/rtracklayer.yaml",
+    "size": 45
+   },
+   {
+    "path": "2009/SeattleNov09.html",
+    "size": 1408
+   },
+   {
+    "path": "2009/SeattleNov09.yaml",
+    "size": 85
+   },
+   {
+    "path": "2009/SeattleNov09/Biostrings.html",
+    "size": 1069
+   },
+   {
+    "path": "2009/SeattleNov09/Biostrings.yaml",
+    "size": 36
+   },
+   {
+    "path": "2009/SeattleNov09/ChIP-seq.html",
+    "size": 692
+   },
+   {
+    "path": "2009/SeattleNov09/ChIP-seq.yaml",
+    "size": 20
+   },
+   {
+    "path": "2009/SeattleNov09/IRanges.html",
+    "size": 579
+   },
+   {
+    "path": "2009/SeattleNov09/IRanges.yaml",
+    "size": 56
+   },
+   {
+    "path": "2009/SeattleNov09/RNASeq.html",
+    "size": 586
+   },
+   {
+    "path": "2009/SeattleNov09/RNASeq.yaml",
+    "size": 19
+   },
+   {
+    "path": "2009/SeattleNov09/RareVariants.html",
+    "size": 556
+   },
+   {
+    "path": "2009/SeattleNov09/RareVariants.yaml",
+    "size": 26
+   },
+   {
+    "path": "2009/SeattleNov09/ShortRead.html",
+    "size": 473
+   },
+   {
+    "path": "2009/SeattleNov09/ShortRead.yaml",
+    "size": 53
+   },
+   {
+    "path": "2009/SeattleNov09/StructuralVariants.html",
+    "size": 396
+   },
+   {
+    "path": "2009/SeattleNov09/StructuralVariants.yaml",
+    "size": 32
+   },
+   {
+    "path": "2009/SeattleNov09/intro.html",
+    "size": 551
+   },
+   {
+    "path": "2009/SeattleNov09/intro.yaml",
+    "size": 25
+   },
+   {
+    "path": "2010.html",
+    "size": 53
+   },
+   {
+    "path": "2010.yaml",
+    "size": 19
+   },
+   {
+    "path": "2010/AdvBioinfGenom.md",
+    "size": 82
+   },
+   {
+    "path": "2010/AdvBioinfGenom.yaml",
+    "size": 487
+   },
+   {
+    "path": "2010/AdvancedR.md",
+    "size": 743
+   },
+   {
+    "path": "2010/AdvancedR.yaml",
+    "size": 688
+   },
+   {
+    "path": "2010/BioC2010.md",
+    "size": 5172
+   },
+   {
+    "path": "2010/BioC2010.yaml",
+    "size": 862
+   },
+   {
+    "path": "2010/CSAMA10.md",
+    "size": 1579
+   },
+   {
+    "path": "2010/CSAMA10.yaml",
+    "size": 1060
+   },
+   {
+    "path": "2010/EMBL2010.md",
+    "size": 1244
+   },
+   {
+    "path": "2010/EMBL2010.yaml",
+    "size": 803
+   },
+   {
+    "path": "2010/HeidelbergNovember2010.md",
+    "size": 4676
+   },
+   {
+    "path": "2010/HeidelbergNovember2010.yaml",
+    "size": 584
+   },
+   {
+    "path": "2010/SeattleIntro.md",
+    "size": 1365
+   },
+   {
+    "path": "2010/SeattleIntro.yaml",
+    "size": 711
+   },
+   {
+    "path": "2010/SeattleJan10.md",
+    "size": 1801
+   },
+   {
+    "path": "2010/SeattleJan10.yaml",
+    "size": 777
+   },
+   {
+    "path": "2011.html",
+    "size": 54
+   },
+   {
+    "path": "2011.yaml",
+    "size": 19
+   },
+   {
+    "path": "2011/AdvancedRFeb2011Seattle.md",
+    "size": 2053
+   },
+   {
+    "path": "2011/AdvancedRFeb2011Seattle.yaml",
+    "size": 706
+   },
+   {
+    "path": "2011/BioC2011.md",
+    "size": 6143
+   },
+   {
+    "path": "2011/BioC2011.yaml",
+    "size": 817
+   },
+   {
+    "path": "2011/CSAMA.md",
+    "size": 3309
+   },
+   {
+    "path": "2011/CSAMA.yaml",
+    "size": 985
+   },
+   {
+    "path": "2011/RNASeqChIPSeq.md",
+    "size": 1096
+   },
+   {
+    "path": "2011/RNASeqChIPSeq.yaml",
+    "size": 981
+   },
+   {
+    "path": "2011/SeattleIntro2011.md",
+    "size": 1859
+   },
+   {
+    "path": "2011/SeattleIntro2011.yaml",
+    "size": 911
+   },
+   {
+    "path": "2011/intl-workshop-bioc.md",
+    "size": 782
+   },
+   {
+    "path": "2011/intl-workshop-bioc.yaml",
+    "size": 615
+   },
+   {
+    "path": "2011/useR-Bioc-2011.md",
+    "size": 1280
+   },
+   {
+    "path": "2011/useR-Bioc-2011.yaml",
+    "size": 635
+   },
+   {
+    "path": "2012.html",
+    "size": 53
+   },
+   {
+    "path": "2012.yaml",
+    "size": 19
+   },
+   {
+    "path": "2012/BioC2012.md",
+    "size": 1545
+   },
+   {
+    "path": "2012/BioC2012.yaml",
+    "size": 855
+   },
+   {
+    "path": "2012/BiocEurope2012.md",
+    "size": 2925
+   },
+   {
+    "path": "2012/BiocEurope2012.yaml",
+    "size": 964
+   },
+   {
+    "path": "2012/Bressanone2012.md",
+    "size": 1898
+   },
+   {
+    "path": "2012/Bressanone2012.yaml",
+    "size": 998
+   },
+   {
+    "path": "2012/CSC2012.md",
+    "size": 288
+   },
+   {
+    "path": "2012/CSC2012.yaml",
+    "size": 755
+   },
+   {
+    "path": "2012/Evomics2012.md",
+    "size": 204
+   },
+   {
+    "path": "2012/Evomics2012.yaml",
+    "size": 445
+   },
+   {
+    "path": "2012/Seattle-Oct-2012.md",
+    "size": 177
+   },
+   {
+    "path": "2012/Seattle-Oct-2012.yaml",
+    "size": 615
+   },
+   {
+    "path": "2012/SeattleFeb2012.md",
+    "size": 1596
+   },
+   {
+    "path": "2012/SeattleFeb2012.yaml",
+    "size": 763
+   },
+   {
+    "path": "2012/SeattleMay2012.md",
+    "size": 220
+   },
+   {
+    "path": "2012/SeattleMay2012.yaml",
+    "size": 923
+   },
+   {
+    "path": "2012/useR2012.md",
+    "size": 243
+   },
+   {
+    "path": "2012/useR2012.yaml",
+    "size": 418
+   },
+   {
+    "path": "2013.html",
+    "size": 53
+   },
+   {
+    "path": "2013.yaml",
+    "size": 18
+   },
+   {
+    "path": "2013/Akron-Oct-2013.md",
+    "size": 524
+   },
+   {
+    "path": "2013/Akron-Oct-2013.yaml",
+    "size": 530
+   },
+   {
+    "path": "2013/BioC2013.md",
+    "size": 4295
+   },
+   {
+    "path": "2013/BioC2013.yaml",
+    "size": 557
+   },
+   {
+    "path": "2013/BioC2013/developer-day-debug.md",
+    "size": 2549
+   },
+   {
+    "path": "2013/BioC2013/developer-day-debug_full.md",
+    "size": 4842
+   },
+   {
+    "path": "2013/BioC2013/developer-day.md",
+    "size": 2559
+   },
+   {
+    "path": "2013/BioC2013/developer-day.yaml",
+    "size": 122
+   },
+   {
+    "path": "2013/CSAMA2013.md",
+    "size": 5604
+   },
+   {
+    "path": "2013/CSAMA2013.yaml",
+    "size": 1537
+   },
+   {
+    "path": "2013/EMBOBGI.md",
+    "size": 2055
+   },
+   {
+    "path": "2013/EMBOBGI.yaml",
+    "size": 1487
+   },
+   {
+    "path": "2013/GenentechMay2013.md",
+    "size": 72
+   },
+   {
+    "path": "2013/GenentechMay2013.yaml",
+    "size": 419
+   },
+   {
+    "path": "2013/SeattleFeb2013.md",
+    "size": 270
+   },
+   {
+    "path": "2013/SeattleFeb2013.yaml",
+    "size": 1145
+   },
+   {
+    "path": "2013/SeattleMay2013.md",
+    "size": 316
+   },
+   {
+    "path": "2013/SeattleMay2013.yaml",
+    "size": 1145
+   },
+   {
+    "path": "2013/UnderstandingRBioc2013.md",
+    "size": 2132
+   },
+   {
+    "path": "2013/UnderstandingRBioc2013.yaml",
+    "size": 1955
+   },
+   {
+    "path": "2013/useR2013.md",
+    "size": 829
+   },
+   {
+    "path": "2013/useR2013.yaml",
+    "size": 1178
+   },
+   {
+    "path": "2014.html",
+    "size": 54
+   },
+   {
+    "path": "2014.yaml",
+    "size": 18
+   },
+   {
+    "path": "2014/BioC2014.md",
+    "size": 4974
+   },
+   {
+    "path": "2014/BioC2014.yaml",
+    "size": 791
+   },
+   {
+    "path": "2014/BioC2014/developer-day.md",
+    "size": 2183
+   },
+   {
+    "path": "2014/BioC2014/developer-day.yaml",
+    "size": 115
+   },
+   {
+    "path": "2014/CSAMA2014.md",
+    "size": 4785
+   },
+   {
+    "path": "2014/CSAMA2014.yaml",
+    "size": 1950
+   },
+   {
+    "path": "2014/Epigenomics.md",
+    "size": 1413
+   },
+   {
+    "path": "2014/Epigenomics.yaml",
+    "size": 1289
+   },
+   {
+    "path": "2014/ISMB2014.md",
+    "size": 571
+   },
+   {
+    "path": "2014/ISMB2014.yaml",
+    "size": 1791
+   },
+   {
+    "path": "2014/NewPackageHangout2014.md",
+    "size": 174
+   },
+   {
+    "path": "2014/NewPackageHangout2014.yaml",
+    "size": 533
+   },
+   {
+    "path": "2014/SeattleFeb2014.md",
+    "size": 2473
+   },
+   {
+    "path": "2014/SeattleFeb2014.yaml",
+    "size": 1299
+   },
+   {
+    "path": "2014/SeattleOct2014.md",
+    "size": 2873
+   },
+   {
+    "path": "2014/SeattleOct2014.yaml",
+    "size": 1520
+   },
+   {
+    "path": "2014/summerx.md",
+    "size": 1674
+   },
+   {
+    "path": "2014/summerx.yaml",
+    "size": 611
+   },
+   {
+    "path": "2014/useR2014.md",
+    "size": 2154
+   },
+   {
+    "path": "2014/useR2014.yaml",
+    "size": 1134
+   },
+   {
+    "path": "2015.html",
+    "size": 53
+   },
+   {
+    "path": "2015.yaml",
+    "size": 18
+   },
+   {
+    "path": "2015/BioC2015.md",
+    "size": 40187
+   },
+   {
+    "path": "2015/BioC2015.yaml",
+    "size": 784
+   },
+   {
+    "path": "2015/BioC2015/workshop-abstracts.md",
+    "size": 2128
+   },
+   {
+    "path": "2015/BiocAsia2015.md",
+    "size": 4655
+   },
+   {
+    "path": "2015/BiocAsia2015.yaml",
+    "size": 368
+   },
+   {
+    "path": "2015/BiocEurope2015.md",
+    "size": 58
+   },
+   {
+    "path": "2015/BiocEurope2015.yaml",
+    "size": 311
+   },
+   {
+    "path": "2015/CSAMA2015.md",
+    "size": 243
+   },
+   {
+    "path": "2015/CSAMA2015.yaml",
+    "size": 1640
+   },
+   {
+    "path": "2015/LearnBioconductorFeb2015.md",
+    "size": 890
+   },
+   {
+    "path": "2015/LearnBioconductorFeb2015.yaml",
+    "size": 1407
+   },
+   {
+    "path": "2015/Lyon2015.md",
+    "size": 23
+   },
+   {
+    "path": "2015/Lyon2015.yaml",
+    "size": 328
+   },
+   {
+    "path": "2015/SeattleApr2015.md",
+    "size": 2375
+   },
+   {
+    "path": "2015/SeattleApr2015.yaml",
+    "size": 1242
+   },
+   {
+    "path": "2015/Uruguay2015.md",
+    "size": 1736
+   },
+   {
+    "path": "2015/Uruguay2015.yaml",
+    "size": 657
+   },
+   {
+    "path": "2015/UseBioconductorFeb2015.md",
+    "size": 889
+   },
+   {
+    "path": "2015/UseBioconductorFeb2015.yaml",
+    "size": 1133
+   },
+   {
+    "path": "2016.html",
+    "size": 53
+   },
+   {
+    "path": "2016.yaml",
+    "size": 18
+   },
+   {
+    "path": "2016/BioC2016.md",
+    "size": 34318
+   },
+   {
+    "path": "2016/BioC2016.yaml",
+    "size": 747
+   },
+   {
+    "path": "2016/BiocIntro-May.md",
+    "size": 925
+   },
+   {
+    "path": "2016/BiocIntro-May.yaml",
+    "size": 492
+   },
+   {
+    "path": "2016/BiocIntroRPCI.md",
+    "size": 0
+   },
+   {
+    "path": "2016/BiocIntroRPCI.yaml",
+    "size": 851
+   },
+   {
+    "path": "2016/CSAMA.md",
+    "size": 4556
+   },
+   {
+    "path": "2016/CSAMA.yaml",
+    "size": 1389
+   },
+   {
+    "path": "2016/China-R.md",
+    "size": 101
+   },
+   {
+    "path": "2016/China-R.yaml",
+    "size": 527
+   },
+   {
+    "path": "2017.html",
+    "size": 54
+   },
+   {
+    "path": "2017.yaml",
+    "size": 18
+   },
+   {
+    "path": "2017/BioC2017.md",
+    "size": 81933
+   },
+   {
+    "path": "2017/BioC2017.yaml",
+    "size": 735
+   },
+   {
+    "path": "2017/BioCEurope.md",
+    "size": 377
+   },
+   {
+    "path": "2017/BioCEurope.yaml",
+    "size": 308
+   },
+   {
+    "path": "2017/CSAMA.md",
+    "size": 5864
+   },
+   {
+    "path": "2017/CSAMA.yaml",
+    "size": 1256
+   },
+   {
+    "path": "2018.html",
+    "size": 54
+   },
+   {
+    "path": "2018.yaml",
+    "size": 18
+   },
+   {
+    "path": "2018/BioC2018.md",
+    "size": 246
+   },
+   {
+    "path": "2018/BioC2018.yaml",
+    "size": 751
+   },
+   {
+    "path": "extra/BioC2012_setup_guide.md",
+    "size": 7637
+   },
+   {
+    "path": "extra/BioC2012_setup_guide.yaml",
+    "size": 80
+   }
+  ],
+  "path": "content/help/course-materials",
+  "truncated": false
+ }
+}
