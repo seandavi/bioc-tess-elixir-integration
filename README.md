@@ -12,6 +12,22 @@ overrides/  human curation, applied after normalize
 render/     Bioschemas JSON-LD for TeSS
 ```
 
+## Running
+
+Needs [uv](https://docs.astral.sh/uv/) and [just](https://just.systems/).
+
+```sh
+just sync              # install
+just harvest           # fetch + normalize every source (or: just harvest youtube zenodo)
+just normalize         # re-normalize from checked-in snapshots, no network
+just check             # lint, tests, validate data
+```
+
+Observations follow [`schemas/observation.schema.json`](schemas/observation.schema.json).
+Each source is one module in [`src/bits/harvest/`](src/bits/harvest/__init__.py)
+with `extract()` (network → `extract/<source>/`) and `normalize()` (snapshots →
+`normalize/observations/<source>.jsonl`).
+
 ## Links
 
 - Kick-off meeting doc (agenda, notes, workflow planning table): https://docs.google.com/document/d/1ImUAK7o8GzrU3YVix7ofQSEDB33d7ujWai_9H2EK0_E/edit?usp=sharing
