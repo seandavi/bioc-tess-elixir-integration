@@ -1,0 +1,10 @@
+# Links that strong keys miss. Evidence in the reason.
+- op: merge
+  ids: ["events:BioCEurope2017", "conferences:EuroBioc2017", "coursetsv:course-eurobioc2017"]
+  reason: Same meeting (European Bioconductor Meeting 2017, Cambridge) under two names (PR #26)
+- op: merge
+  ids: ["orchestra:bioc2024makepkg", "github:ttriche/makeapackageworkshop"]
+  reason: workshop-contributions#94 bot command names ttriche/MakeAPackageWorkshop for this tool (PR #29)
+- op: merge
+  ids: ["orchestra:banksybioc2024", "orchestra:banksy07252024"]
+  reason: Same BANKSY workshop (prabhakarlab/Banksy) deployed twice for BioC2024 (PR #29)
