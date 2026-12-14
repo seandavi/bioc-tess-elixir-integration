@@ -1,0 +1,196 @@
+---
+source: Rmd
+title: R and RStudio
+teaching: 30
+exercises: 0
+---
+
+```{r, include=FALSE}
+```
+
+::::::::::::::::::::::::::::::::::::::: objectives
+
+- Describe the purpose of the RStudio Script, Console, Environment, and Plots panes.
+- Organise files and directories for a set of analyses as an R project, and understand the purpose of the working directory.
+- Use the built-in RStudio help interface to search for more information on R functions.
+- Demonstrate how to provide sufficient information for troubleshooting with the R user community.
+
+::::::::::::::::::::::::::::::::::::::::::::::::::
+
+:::::::::::::::::::::::::::::::::::::::: questions
+
+- What are R and RStudio?
+
+::::::::::::::::::::::::::::::::::::::::::::::::::
+
+> This episode is based on the Data Carpentries's *Data Analysis and
+> Visualisation in R for Ecologists* lesson.
+
+## What is R? What is RStudio?
+
+The term [R](https://www.r-project.org/) is used to refer to the
+*programming language*, the *environment for statistical computing*
+and *the software* that interprets the scripts written using it.
+
+[RStudio](https://rstudio.com) is currently a very popular way to not
+only write your R scripts but also to interact with the R
+software[^plainr]. To function correctly, RStudio needs R and
+therefore both need to be installed on your computer.
+
+[^plainr]: As opposed to using R directly from the command line
+console. There exist other software that interface and integrate
+with R, but RStudio is particularly well suited for beginners
+while providing numerous very advanced features.
+
+The [RStudio IDE Cheat
+Sheet](https://raw.githubusercontent.com/rstudio/cheatsheets/main/rstudio-ide.pdf)
+provides much more information than will be covered here, but can be
+useful to learn keyboard shortcuts and discover new features.
+
+## Why learn R?
+
+### R does not involve lots of pointing and clicking, and that's a good thing
+
+The learning curve might be steeper than with other software, but with
+R, the results of your analysis do not rely on remembering a
+succession of pointing and clicking, but instead on a series of
+written commands, and that's a good thing! So, if you want to redo
+your analysis because you collected more data, you don't have to
+remember which button you clicked in which order to obtain your
+results; you just have to run your script again.
+
+Working with scripts makes the steps you used in your analysis clear,
+and the code you write can be inspected by someone else who can give
+you feedback and spot mistakes.
+
+Working with scripts forces you to have a deeper understanding of what
+you are doing, and facilitates your learning and comprehension of the
+methods you use.
+
+### R code is great for reproducibility
+
+Reproducibility means that someone else (including your future self) can
+obtain the same results from the same dataset when using the same
+analysis code.
+
+R integrates with other tools to generate manuscripts or reports from your
+code. If you collect more data, or fix a mistake in your dataset, the
+figures and the statistical tests in your manuscript or report are updated
+automatically.
+
+An increasing number of journals and funding agencies expect analyses
+to be reproducible, so knowing R will give you an edge with these
+requirements.
+
+### R is interdisciplinary and extensible
+
+With 10000+ packages[^whatarepkgs] that can be installed to extend its
+capabilities, R provides a framework that allows you to combine
+statistical approaches from many scientific disciplines to best suit
+the analytical framework you need to analyse your data. For instance,
+R has packages for image analysis, GIS, time series, population
+genetics, and a lot more.
+
+[^whatarepkgs]: i.e. add-ons that confer R with new functionality,
+such as bioinformatics data analysis.
+
+```{r, fig.cap="Exponential increase of the number of packages available on [CRAN](https://cran.r-project.org/), the Comprehensive R Archive Network. From the R Journal, Volume 10/2, December 2018.", fig.alt="Two graphs showing the exponential increase of the number of CRAN packages from 2000 to 2018. The figure on the right shows linear trend for the log of number of packages.", echo=FALSE, message=FALSE}
+knitr::include_graphics("fig/cran.png")
+```
+
+### R works on data of all shapes and sizes
+
+The skills you learn with R scale easily with the size of your
+dataset. Whether your dataset has hundreds or millions of lines, it
+won't make much difference to you.
+
+R is designed for data analysis. It comes with special data structures
+and data types that make handling of missing data and statistical
+factors convenient.
+
+R can connect to spreadsheets, databases, and many other data formats,
+on your computer or on the web.
+
+### R produces high-quality graphics
+
+The plotting functionalities in R are extensive, and allow you to adjust
+any aspect of your graph to convey most effectively the message from
+your data.
+
+### R has a large and welcoming community
+
+Thousands of people use R daily. Many of them are willing to help you
+through mailing lists and websites such as [Stack
+Overflow](https://stackoverflow.com/), or on the [RStudio
+community](https://community.rstudio.com/). These broad user communities
+extend to specialised areas such as bioinformatics. One such subset of the R community is [Bioconductor](https://bioconductor.org/), a scientific project for analysis and comprehension "of data from current and emerging biological assays." This workshop was developed by members of the Bioconductor community; for more information on Bioconductor, please see the companion workshop ["The Bioconductor Project"](https://carpentries-incubator.github.io/bioc-project/).
+
+### Not only is R free, but it is also open-source and cross-platform
+
+Anyone can inspect the source code to see how R works. Because of this
+transparency, there is less chance for mistakes, and if you (or
+someone else) find some, you can report and fix bugs.
+
+## Knowing your way around RStudio
+
+Let's start by learning about [RStudio](https://www.rstudio.com/),
+which is an Integrated Development Environment (IDE) for working with
+R.
+
+The RStudio IDE open-source product is free under the [Affero General
+Public License (AGPL) v3](https://www.gnu.org/licenses/agpl-3.0.en.html).
+The RStudio IDE is also available with a commercial license and
+priority email support from Posit, Inc.
+
+We will use the RStudio IDE to write code, navigate the files on our
+computer, inspect the variables we are going to create, and visualise
+the plots we will generate. RStudio can also be used for other things
+(e.g., version control, developing packages, writing Shiny apps) that
+we will not cover during the workshop.
+
+```{r, results="markup", fig.cap="RStudio interface screenshot. Clockwise from top left: Source, Environment/History, Files/Plots/Packages/Help/Viewer, Console.", echo=FALSE, purl=FALSE, out.width="100%", fig.align="center", fig.alt="Screenshot of the RStudio interface showing the typical four panel setup."}
+knitr::include_graphics("fig/rstudio-screenshot.png")
+```
+
+The RStudio window is divided into 4 "Panes":
+
+- the **Source** for your scripts and documents (top-left, in the
+  default layout)
+- your **Environment/History** (top-right),
+- your **Files/Plots/Packages/Help/Viewer** (bottom-right), and
+- the R **Console** (bottom-left).
+
+The placement of these panes and their content can be customised (see
+menu, `Tools -> Global Options -> Pane Layout`).
+
+One of the advantages of using RStudio is that all the information you
+need to write code is available in a single window. Additionally, with
+many shortcuts, **autocompletion**, and **highlighting** for the major
+file types you use while developing in R, RStudio will make typing
+easier and less error-prone.
+
+## Getting set up
+
+It is good practice to keep a set of related data, analyses, and text
+self-contained in a single folder, called the **working
+directory**. All of the scripts within this folder can then use
+**relative paths** to files that indicate where inside the project a
+file is located (as opposed to absolute paths, which point to where a
+file is on a specific computer). Working this way makes it a lot
+easier to move your project around on your computer and share it with
+others without worrying about whether or not the underlying scripts
+will still work.
+
+RStudio provides a helpful set of tools to do this through its "Projects"
+interface, which not only creates a working directory for you, but also remembers
+its location (allowing you to quickly navigate to it) and optionally preserves
+custom settings and open files to make it easier to resume work after a
+break. Go through the steps for creating an "R Project" for this
+tutorial below.
+
+1. Start RStudio.
+2. Under the `File` menu, click on `New project`. Choose `New directory`, then
+  `New project`.
+3. Enter a name for this new folder (or "directory"), and choose a
+  convenient location for it. This will be your **working directory**
+  for this session (or whole course) (e.g., `bioc-intro

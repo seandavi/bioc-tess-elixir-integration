@@ -1,0 +1,10 @@
+{
+ "bioc-rnaseq/episodes/01-intro-to-rnaseq.Rmd": "2026-12-14T19:54:30Z",
+ "bioc-rnaseq/episodes/02-setup.Rmd": "2026-12-14T19:54:30Z",
+ "bioc-rnaseq/episodes/03-import-annotate.Rmd": "2026-12-14T19:54:30Z",
+ "bioc-rnaseq/episodes/04-exploratory-qc.Rmd": "2026-12-14T19:54:30Z",
+ "bioc-rnaseq/episodes/05-differential-expression.Rmd": "2026-12-14T19:54:30Z",
+ "bioc-rnaseq/episodes/06-extra-design.Rmd": "2026-12-14T19:54:31Z",
+ "bioc-rnaseq/episodes/07-gene-set-analysis.Rmd": "2026-12-14T19:54:31Z",
+ "bioc-rnaseq/episodes/08-next-steps.Rmd": "2026-12-14T19:54:31Z"
+}

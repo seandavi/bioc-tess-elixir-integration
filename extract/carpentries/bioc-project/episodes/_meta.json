@@ -1,0 +1,11 @@
+{
+ "bioc-project/episodes/01-setup.Rmd": "2026-12-14T19:54:28Z",
+ "bioc-project/episodes/02-introduction-to-bioconductor.Rmd": "2026-12-14T19:54:28Z",
+ "bioc-project/episodes/03-installing-bioconductor.Rmd": "2026-12-14T19:54:28Z",
+ "bioc-project/episodes/04-getting-help.Rmd": "2026-12-14T19:54:28Z",
+ "bioc-project/episodes/05-s4.Rmd": "2026-12-14T19:54:28Z",
+ "bioc-project/episodes/06-biological-sequences.Rmd": "2026-12-14T19:54:28Z",
+ "bioc-project/episodes/07-genomic-ranges.Rmd": "2026-12-14T19:54:29Z",
+ "bioc-project/episodes/08-annotations.Rmd": "2026-12-14T19:54:29Z",
+ "bioc-project/episodes/09-summarizedexperiment.Rmd": "2026-12-14T19:54:29Z"
+}

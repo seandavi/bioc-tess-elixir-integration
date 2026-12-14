@@ -1,0 +1,249 @@
+---
+title: Cell type annotation
+teaching: 30 # Minutes of teaching in the lesson
+exercises: 15 # Minutes of exercises in the lesson
+editor_options: 
+  markdown: 
+    wrap: 72
+---
+
+::: questions
+-   How can we identify groups of cells with similar expression profiles?
+-   How can we identify genes that drive separation between these groups of cells?
+-   How to leverage reference datasets and known marker genes for the cell type annotation of new datasets?
+:::
+
+::: objectives
+-   Identify groups of cells by clustering cells based on gene expression patterns.
+-   Identify marker genes through testing for differential expression between clusters.
+-   Annotate cell types through annotation transfer from reference datasets.
+-   Annotate cell types through marker gene set enrichment testing.
+:::
+
+## Setup
+
+```{r chunk-opts, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+library(BiocStyle)
+options(digits = 3)
+```
+
+Again we'll start by loading the libraries we'll be using:
+
+```{r setup}
+library(AUCell)
+library(MouseGastrulationData)
+library(SingleR)
+library(bluster)
+library(scater)
+library(scrapper)
+library(pheatmap)
+library(GSEABase)
+```
+
+## Data retrieval
+
+We'll be using the fifth processed sample from the WT chimeric mouse embryo data: 
+
+```{r data, message = FALSE}
+sce <- WTChimeraData(samples = 5, type = "processed")
+
+sce
+```
+
+To speed up the computations, we take a random subset of 1,000 cells.
+
+```{r}
+set.seed(123)
+
+ind <- sample(ncol(sce), 1000)
+
+sce <- sce[,ind]
+```
+
+## Preprocessing
+
+The SCE object needs to contain log-normalized expression counts as well as PCA coordinates in the reduced dimensions, so we compute those here: 
+
+```{r preproc, warning = FALSE}
+sce <- sce |> 
+  normalizeRnaCounts.se() |> 
+  chooseRnaHvgs.se()
+
+sce <- sce |> 
+  runPca.se(features = rowData(sce)$hvg)
+
+```
+
+## Clustering
+
+Clustering is an unsupervised learning procedure that is used to
+empirically define groups of cells with similar expression profiles. Its
+primary purpose is to summarize complex scRNA-seq data into a digestible
+format for human interpretation. This allows us to describe population
+heterogeneity in terms of discrete labels that are easily understood,
+rather than attempting to comprehend the high-dimensional manifold on
+which the cells truly reside. After annotation based on marker genes,
+the clusters can be treated as proxies for more abstract biological
+concepts such as cell types or states.
+
+Graph-based clustering is a flexible and scalable technique for identifying
+coherent groups of cells in large scRNA-seq datasets. We first build a graph
+where each node is a cell that is connected to its nearest neighbors in the
+high-dimensional space. Edges are weighted based on the similarity between the
+cells involved, with higher weight given to cells that are more closely related.
+We then apply algorithms to identify "communities" of cells that are more
+connected to cells in the same community than they are to cells of different
+communities. Each community represents a cluster that we can use for downstream
+interpretation.
+
+Here, we use the `clusterGraph.se()` function from the
+[scrapper](https://bioconductor.org/packages/release/bioc/html/scrapper.html) package to perform
+graph-based clustering using the [Louvain
+algorithm](https://doi.org/10.1088/1742-5468/2008/10/P10008) for
+community detection. All calculations are performed using the top PCs to
+take advantage of data compression and denoising. This function adds a "clusters" column to the `colData`.
+
+
+```{r cluster}
+sce <- clusterGraph.se(sce)
+
+table(sce$clusters)
+```
+
+<!-- scrapper::clusterGraph.se is actually about 3x slower than scran::clusterCells which calls bluster::clusterRows -->
+
+You can see we ended up with `r length(levels(sce$clusters))` clusters of varying sizes.
+
+We can now overlay the cluster labels as color on a UMAP plot:
+
+```{r cluster-viz}
+sce <- runUmap.se(sce)
+
+plotReducedDim(sce, "UMAP", color_by = "clusters")
+```
+
+:::: challenge
+
+Our clusters look semi-reasonable, but what if we wanted to make them less granular? Look at the help documentation for `?clusterGraph.se` and `?buildSnnGraph` to find out what we'd need to change to get fewer, larger clusters.
+
+::: solution
+
+We see in the help documentation for `?clusterGraph.se` an argument called `num.neighbors`. Each type of clustering algorithm will have some sort of hyper-parameter that controls the granularity of the output clusters. If the clustering process has to connect larger sets of neighbors, the graph will tend to be cut into larger groups, resulting in less granular clusters. Create a new set of clusters with `k = 30`. Given their visual differences, do you think one set of clusters is "right" and the other is "wrong"?
+
+
+```{r}
+sce <- clusterGraph.se(sce, num.neighbors = 30,
+                       output.name = "clust2")
+
+plotReducedDim(sce, "UMAP", color_by = "clust2")
+```
+
+:::
+
+::::
+
+## Marker gene detection
+
+To interpret clustering results as obtained in the previous section, we
+identify the genes that drive separation between clusters. These marker
+genes allow us to assign biological meaning to each cluster based on
+their functional annotation. In the simplest case, we have *a priori*
+knowledge of the marker genes associated with particular cell types,
+allowing us to treat the clustering as a proxy for cell type identity.
+
+The most straightforward approach to marker gene detection involves
+testing for differential expression between clusters. If a gene is
+strongly DE between clusters, it is likely to have driven the separation
+of cells in the clustering algorithm.
+
+Here, we use `scoreMarkers()` to perform pairwise comparisons of gene
+expression, focusing on up-regulated (positive) markers in one cluster when
+compared to another cluster.
+
+```{r marker-detect}
+rownames(sce) <- rowData(sce)$SYMBOL
+
+markers <- scoreMarkers.se(sce, groups = sce$clusters)
+
+markers
+```
+
+The resulting object contains a sorted marker gene list for each
+cluster, in which the top genes are those that contribute the most to
+the separation of that cluster from all other clusters.
+
+Here, we inspect the ranked marker gene list for the first cluster.
+
+```{r marker-clust1}
+head(markers[[1]], 3)
+```
+
+Each column contains summary statistics for each gene in the given cluster.
+These are usually the mean/median/min/max of statistics like Cohen's *d* and AUC
+when comparing this cluster (cluster 1 in this case) to all other clusters.
+`auc.mean` is usually the most important to check. AUC is the probability that a
+randomly selected cell in cluster *A* has a greater expression of gene
+*X* than a randomly selected cell in cluster *B*. 
+
+We can then inspect the top marker genes for the first cluster using the
+`plotExpression` function from the
+[scater](https://bioconductor.org/packages/scater) package.
+
+```{r plot-markers, fig.width = 10, fig.height = 10}
+c1_markers <- markers[[1]]
+
+ord <- order(-c1_markers$auc.mean)
+
+top.markers <- head(rownames(c1_markers[ord,]))
+
+plotExpression(sce, 
+               features = top.markers, 
+               x        = "clusters",
+               color_by = "clusters")
+```
+
+Clearly, not every marker gene distinguishes cluster 1 from every other cluster. However, with a combination of multiple marker genes it's possible to clearly identify gene patterns that are unique to cluster 1. It's sort of like the 20 questions game - with answers to the right questions about a cell (e.g. "Do you highly express Ptn? Sox2?"), you can clearly identify what cluster it falls in.
+
+:::: challenge
+
+Looking at the last plot, what clusters are most difficult to distinguish from cluster 1? Now re-run the UMAP plot from the previous section. Do the difficult-to-distinguish clusters make sense?
+
+::: solution
+
+You can see that at least among the top markers, cluster 9 (purple) tends to have the least separation from cluster 1. 
+
+```{r}
+plotReducedDim(sce, "UMAP", color_by = "clusters")
+```
+
+Looking at the UMAP again, we can see that the marker gene overlap of clusters 1 and 6 makes sense. They're right next to each other on the UMAP. They're probably closely related cell types, and a less granular clustering would probably lump them together.
+
+:::
+
+::::
+
+## Cell type annotation
+
+The most challenging task in scRNA-seq data analysis is arguably the
+interpretation of the results. Obtaining clusters of cells is fairly
+straightforward, but it is more difficult to determine what biological
+state is represented by each of those clusters. Doing so requires us to
+bridge the gap between the current dataset and prior biological
+knowledge, and the latter is not always available in a consistent and
+quantitative manner. Indeed, even the concept of a "cell type" is [not
+clearly defined](https://doi.org/10.1016/j.cels.2017.03.006), with most
+practitioners possessing a "I'll know it when I see it" intuition that
+is not amenable to computational analysis. As such, interpretation of
+scRNA-seq data is often manual and a common bottleneck in the analysis
+workflow.
+
+To expedite this step, we can use various computational approaches that
+exploit prior information to assign meaning to an uncharacterized
+scRNA-seq dataset. The most obvious sources of prior information are the
+curated gene sets associated with particular biological processes, e.g.,
+from the Gene Ontology (GO) or the Kyoto Encyclopedia of Genes and
+Genomes (KEGG) collections. Alternatively, we can directly compare our
+expression profiles to published reference datasets where each sample or
+cell has already been annotated with its putative biological state by
+domain experts. Here, we will de

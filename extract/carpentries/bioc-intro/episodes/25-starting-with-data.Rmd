@@ -1,0 +1,292 @@
+---
+source: Rmd
+title: Starting with data
+teaching: 30
+exercises: 30
+---
+
+```{r, include=FALSE}
+```
+
+::::::::::::::::::::::::::::::::::::::: objectives
+
+- Describe what a `data.frame` is.
+- Load external data from a .csv file into a data frame.
+- Summarize the contents of a data frame.
+- Describe what a factor is.
+- Convert between strings and factors.
+- Reorder and rename factors.
+- Format dates.
+- Export and save data.
+
+::::::::::::::::::::::::::::::::::::::::::::::::::
+
+:::::::::::::::::::::::::::::::::::::::: questions
+
+- First data analysis in R
+
+::::::::::::::::::::::::::::::::::::::::::::::::::
+
+> This episode is based on the Data Carpentries's *Data Analysis and
+> Visualisation in R for Ecologists* lesson.
+
+## Presentation of the gene expression data
+
+We are going to use part of the data published by [Blackmore *et al.*
+(2017)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5544260/), *The
+effect of upper-respiratory infection on transcriptomic changes in the
+CNS*. The goal of the study was to determine the effect of an
+upper-respiratory infection on changes in RNA transcription occurring
+in the cerebellum and spinal cord post infection. Gender matched eight
+week old C57BL/6 mice were inoculated with saline or with Influenza A by
+intranasal route and transcriptomic changes in the cerebellum and
+spinal cord tissues were evaluated by RNA-seq at days 0
+(non-infected), 4 and 8.
+
+The dataset is stored as a comma-separated values (CSV) file.  Each row
+holds information for a single RNA expression measurement, and the first eleven
+columns represent:
+
+| Column     | Description                                                                                  |
+| ---------- | -------------------------------------------------------------------------------------------- |
+| gene       | The name of the gene that was measured                                                       |
+| sample     | The name of the sample the gene expression was measured in                                   |
+| expression | The value of the gene expression                                                             |
+| organism   | The organism/species - here all data stem from mice                                          |
+| age        | The age of the mouse (all mice were 8 weeks here)                                            |
+| sex        | The sex of the mouse                                                                         |
+| infection  | The infection state of the mouse, i.e. infected with Influenza A or not infected.            |
+| strain     | The Influenza A strain.                                                                      |
+| time       | The duration of the infection (in days).                                                     |
+| tissue     | The tissue that was used for the gene expression experiment, i.e. cerebellum or spinal cord. |
+| mouse      | The mouse unique identifier.                                                                 |
+
+We are going to use the R function `download.file()` to download the
+CSV file that contains the gene expression data, and we will use
+`read.csv()` to load into memory the content of the CSV file as an
+object of class `data.frame`.  Inside the `download.file` command, the
+first entry is a character string with the source URL. This source URL
+downloads a CSV file from a GitHub repository. The text after the
+comma (`"data/rnaseq.csv"`) is the destination of the file on your
+local machine. You'll need to have a folder on your machine called
+`"data"` where you'll download the file. So this command downloads the
+remote file, names it `"rnaseq.csv"` and adds it to a preexisting
+folder named `"data"`.
+
+```{r, eval=TRUE}
+download.file(url = "https://github.com/carpentries-incubator/bioc-intro/raw/main/episodes/data/rnaseq.csv",
+              destfile = "data/rnaseq.csv")
+```
+
+You are now ready to load the data:
+
+```{r, eval=TRUE, purl=TRUE}
+rna <- read.csv("data/rnaseq.csv")
+```
+
+This statement doesn't produce any output because, as you might
+recall, assignments don't display anything. If we want to check that
+our data has been loaded, we can see the contents of the data frame by
+typing its name:
+
+```{r, eval=FALSE}
+rna
+```
+
+Wow... that was a lot of output. At least it means the data loaded
+properly. Let's check the top (the first 6 lines) of this data frame
+using the function `head()`:
+
+```{r, purl=TRUE}
+head(rna)
+## Try also
+## View(rna)
+```
+
+**Note**
+
+`read.csv()` assumes that fields are delineated by commas, however, in
+several countries, the comma is used as a decimal separator and the
+semicolon (;) is used as a field delineator. If you want to read in
+this type of files in R, you can use the `read.csv2()` function. It
+behaves exactly like `read.csv()` but uses different parameters for
+the decimal and the field separators. If you are working with another
+format, they can be both specified by the user. Check out the help for
+`read.csv()` by typing `?read.csv` to learn more. There is also the
+`read.delim()` function for reading tab separated data files. It is important to
+note that all of these functions are actually wrapper functions for
+the main `read.table()` function with different arguments.  As such,
+the data above could have also been loaded by using `read.table()`
+with the separation argument as `,`. The code is as follows:
+
+```{r, eval=TRUE, purl=TRUE}
+rna <- read.table(file = "data/rnaseq.csv",
+                  sep = ",",
+                  header = TRUE)
+```
+
+The header argument has to be set to TRUE to be able to read the
+headers as by default `read.table()` has the header argument set to
+FALSE.
+
+## What are data frames?
+
+Data frames are the *de facto* data structure for most tabular data,
+and what we use for statistics and plotting.
+
+A data frame can be created by hand, but most commonly they are
+generated by the functions `read.csv()` or `read.table()`; in other
+words, when importing spreadsheets from your hard drive (or the web).
+
+A data frame is the representation of data in the format of a table
+where the columns are vectors that all have the same length. Because
+columns are vectors, each column must contain a single type of data
+(e.g., characters, integers, factors). For example, here is a figure
+depicting a data frame comprising a numeric, a character, and a
+logical vector.
+
+```{r, results="markup", fig.cap="Conceptual representation of a data.frame", echo=FALSE, purl=FALSE, out.width="70%", fig.align="center", fig.alt="Schematic representation of a tablular structure with different colours representing different columns and variables types."}
+knitr::include_graphics("fig/data-frame.svg")
+```
+
+
+
+
+We can see this when inspecting the <b>str</b>ucture of a data frame
+with the function `str()`:
+
+```{r}
+str(rna)
+```
+
+## Inspecting `data.frame` Objects
+
+We already saw how the functions `head()` and `str()` can be useful to
+check the content and the structure of a data frame. Here is a
+non-exhaustive list of functions to get a sense of the
+content/structure of the data. Let's try them out!
+
+**Size**:
+
+- `dim(rna)` - returns a vector with the number of rows as the first
+  element, and the number of columns as the second element (the
+  **dim**ensions of the object).
+- `nrow(rna)` - returns the number of rows.
+- `ncol(rna)` - returns the number of columns.
+
+**Content**:
+
+- `head(rna)` - shows the first 6 rows.
+- `tail(rna)` - shows the last 6 rows.
+
+**Names**:
+
+- `names(rna)` - returns the column names (synonym of `colnames()` for
+  `data.frame` objects).
+- `rownames(rna)` - returns the row names.
+
+**Summary**:
+
+- `str(rna)` - structure of the object and information about the
+  class, length and content of each column.
+- `summary(rna)` - summary statistics for each column.
+
+Note: most of these functions are "generic", they can be used on other types of
+objects besides `data.frame`.
+
+:::::::::::::::::::::::::::::::::::::::  challenge
+
+## Challenge:
+
+Based on the output of `str(rna)`, can you answer the following
+questions?
+
+- What is the class of the object `rna`?
+- How many rows and how many columns are in this object?
+
+:::::::::::::::  solution
+
+## Solution
+
+- class: data frame
+- how many rows: `r nrow(rna)`, how many columns: `r ncol(rna)`
+
+:::::::::::::::::::::::::
+
+::::::::::::::::::::::::::::::::::::::::::::::::::
+
+## Indexing and subsetting data frames
+
+Our `rna` data frame has rows and columns (it has 2 dimensions); if we
+want to extract some specific data from it, we need to specify the
+"coordinates" we want. Row numbers come first, followed by
+column numbers. However, note that different ways of specifying these
+coordinates lead to results with different classes.
+
+```{r, eval=FALSE, purl=TRUE}
+# first element in the first column of the data frame (as a vector)
+rna[1, 1]
+# first element in the 6th column (as a vector)
+rna[1, 6]
+# first column of the data frame (as a vector)
+rna[, 1]
+# first column of the data frame (as a data.frame)
+rna[1]
+# first three elements in the 7th column (as a vector)
+rna[1:3, 7]
+# the 3rd row of the data frame (as a data.frame)
+rna[3, ]
+# equivalent to head_rna <- head(rna)
+head_rna <- rna[1:6, ]
+head_rna
+```
+
+`:` is a special function that creates numeric vectors of integers in
+increasing or decreasing order, test `1:10` and `10:1` for
+instance. See section @ref(sec:genvec) for details.
+
+You can also exclude certain indices of a data frame using the "`-`" sign:
+
+```{r, eval=FALSE, purl=TRUE}
+rna[, -1]          ## The whole data frame, except the first column
+rna[-c(7:66465), ] ## Equivalent to head(rna)
+```
+
+Data frames can be subsetted by calling indices (as shown previously),
+but also by calling their column names directly:
+
+```{r, eval=FALSE, purl=TRUE}
+rna["gene"]       # Result is a data.frame
+rna[, "gene"]     # Result is a vector
+rna[["gene"]]     # Result is a vector
+rna$gene          # Result is a vector
+```
+
+In RStudio, you can use the autocompletion feature to get the full and
+correct names of the columns.
+
+:::::::::::::::::::::::::::::::::::::::  challenge
+
+## Challenge
+
+1. Create a `data.frame` (`rna_200`) containing only the data in
+  row 200 of the `rna` dataset.
+
+2. Notice how `nrow()` gave you the number of rows in a `data.frame`?
+
+- Use that number to pull out just that last row in the initial
+  `rna` data frame.
+
+- Compare that with what you see as the last row using `tail()` to
+  make sure it's meeting expectations.
+
+- Pull out that last row using `nrow()` instead of the row number.
+
+- Create a new data frame (`rna_last`) from that last row.
+
+3. Use `nrow()` to extract the row that is in the middle of the
+  `rna` dataframe. Store the content of this row in an object
+  named `rna_middle`.
+
+4. Combine `nrow()` with the `-` notation above to reproduce the
+  behavio

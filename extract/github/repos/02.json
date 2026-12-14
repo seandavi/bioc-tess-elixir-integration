@@ -1,0 +1,1976 @@
+{
+ "names": [
+  "Bioconductor/bioc_mentorship_docs",
+  "Bioconductor/BiocAdvanced",
+  "Bioconductor/BiocAsiaPacific2015",
+  "Bioconductor/BiocEMBO2015",
+  "Bioconductor/BiocGithubHelp",
+  "Bioconductor/BiocGPU",
+  "Bioconductor/BiocHowTo",
+  "Bioconductor/BiocIntro",
+  "Bioconductor/BiocLyon2015",
+  "Bioconductor/bioconductor-community-handbook",
+  "Bioconductor/bioconductor-training",
+  "Bioconductor/BiocTalks",
+  "Bioconductor/BiocTrainer",
+  "Bioconductor/BiocUruguay2015",
+  "Bioconductor/BiocWorkshops",
+  "Bioconductor/BiocWorkshops2019",
+  "Bioconductor/Brisbane2016",
+  "Bioconductor/BuildABiocWorkshop",
+  "Bioconductor/CBIIT",
+  "Bioconductor/CDSE2016",
+  "Bioconductor/ChinaR2016",
+  "Bioconductor/classes.bioconductor.org",
+  "Bioconductor/copy-number-analysis",
+  "Bioconductor/CSAMA",
+  "Bioconductor/CSAMA-labs",
+  "Bioconductor/CSAMA2015",
+  "Bioconductor/CSAMA2016",
+  "Bioconductor/CSAMAMorgan",
+  "Bioconductor/DDayChallenge",
+  "Bioconductor/docker.workshop",
+  "Bioconductor/EfficientScalableLab",
+  "Bioconductor/ENAR2016",
+  "Bioconductor/gfvWorkflows",
+  "Bioconductor/IntermediateR",
+  "Bioconductor/ISMB.OSCA",
+  "Bioconductor/LearnBioconductor",
+  "Bioconductor/newPackageAuthorsHangout",
+  "Bioconductor/OrchestratingSingleCellAnalysis",
+  "Bioconductor/pkgrevdocs",
+  "Bioconductor/Sydney2016",
+  "Bioconductor/UIdaho2017",
+  "Bioconductor/UseBioconductor",
+  "Bioconductor/useR2015",
+  "bioinformatics-core-shared-training/Quantitative-ChIPseq-Workshop",
+  "Bioinformatics-Research-Network/workshop-template",
+  "boyiguo1/escheR",
+  "boyiguo1/tpSVG",
+  "brendanf/inferrnal",
+  "brendanf/LSUx",
+  "cbg-ethz/pareg"
+ ],
+ "response": {
+  "data": {
+   "r0": {
+    "createdAt": "2021-07-27T15:19:04Z",
+    "description": "Training materials for mentors and mentees",
+    "description_file": {
+     "text": "Package: placeholder\nType: Book\nTitle: Does not matter.\nVersion: 1.0.1\nDate: 2021-07-27\nSuggests:\n  bookdown,\n  downlit,\n  xml2,\n  bslib,\n  BiocManager,\n  BiocStyle,\n  r-lib/downlit\n"
+    },
+    "forkCount": 1,
+    "homepageUrl": "https://Bioconductor.github.io/bioc_mentorship_docs/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/bioc_mentorship_docs",
+    "pkgdown": null,
+    "pushedAt": "2023-10-26T13:52:05Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 2,
+    "url": "https://github.com/Bioconductor/bioc_mentorship_docs",
+    "vignettes": null
+   },
+   "r1": {
+    "createdAt": "2017-05-05T14:56:26Z",
+    "description": "Advanced R / Bioconductor training material",
+    "description_file": {
+     "text": "Package: AdvancedRBioc\nTitle: Training material for advanced R / Bioconductor courses\nVersion: 0.0.1\nAuthors@R: c(\n    person(\n        \"Martin\", \"Morgan\", role = c(\"aut\", \"cre\"),\n        email = \"Martin.Morgan@RoswellPark.org\"\n    ),\n    person(\n        \"Herve\", \"Pages\", role = \"aut\", email = \"hpages@fredhutch.org\"\n    ))\nDescription: This package contains training material for advanced R\n    and Bioconductor courses. Each course is git branch; the README\n    file links to the github-based source repository.\nDepends: R (>= 3.4.0)\nSuggests: BiocStyle, knitr, rmarkdown\nVignetteBuilder: knitr\nLicense: Artistic-2.0\nEncoding: UTF-8\nRoxygenNote: 6.0.1\n"
+    },
+    "forkCount": 3,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/BiocAdvanced",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T20:49:27Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 20,
+    "url": "https://github.com/Bioconductor/BiocAdvanced",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "Template.Rmd"
+      }
+     ]
+    }
+   },
+   "r10": {
+    "createdAt": "2020-08-17T12:05:43Z",
+    "description": "Bioconductor teaching and education committee",
+    "description_file": {
+     "text": "Package: bioconductor-training\nTitle: Bioconductor Training Website\nVersion: 1.0.0\nAuthors@R: person(\"Maria\", \"Doyle\", email = \"maria.doyle@ul.ie\", role = c(\"aut\", \"cre\"))\nDescription: The source code for the Bioconductor Training website.\nLicense: MIT\nEncoding: UTF-8\nImports:\n    rmarkdown,\n    knitr,\n    reactable,\n    maps,\n    plotly,\n    tidygeocoder,\n    countrycode,\n    tidyverse,\n    remotes\n"
+    },
+    "forkCount": 27,
+    "homepageUrl": "https://training.bioconductor.org/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/bioconductor-training",
+    "pkgdown": null,
+    "pushedAt": "2026-12-13T01:12:55Z",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "bioconductor"
+       }
+      },
+      {
+       "topic": {
+        "name": "committee"
+       }
+      },
+      {
+       "topic": {
+        "name": "education"
+       }
+      },
+      {
+       "topic": {
+        "name": "teaching"
+       }
+      },
+      {
+       "topic": {
+        "name": "training"
+       }
+      }
+     ]
+    },
+    "stargazerCount": 60,
+    "url": "https://github.com/Bioconductor/bioconductor-training",
+    "vignettes": null
+   },
+   "r11": {
+    "createdAt": "2016-12-01T22:29:39Z",
+    "description": "Bioconductor Seminar-style Presentations",
+    "description_file": {
+     "text": "Package: BiocTalks\nTitle: Talks about the Bioconductor Project\nVersion: 0.1.2\nAuthors@R: person(\"Martin\", \"Morgan\",\n    email = \"Martin.Morgan@RoswellPark.org\",\n    role = c(\"aut\", \"cre\"))\nDescription: This repository contains talks about the R / Bioconductor\n    project for the statistical analysis and comprehension of\n    high-throughput genomic data.\nLicense: Artistic-2.0\nVignetteBuilder: knitr\nSuggests: knitr, BiocStyle\n"
+    },
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/BiocTalks",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T20:48:42Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 1,
+    "url": "https://github.com/Bioconductor/BiocTalks",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "Template.Rnw"
+      }
+     ]
+    }
+   },
+   "r12": {
+    "createdAt": "2018-09-23T17:11:49Z",
+    "description": "'Train-the-trainer' workshops",
+    "description_file": {
+     "text": "Package: BiocTrainTheTrainer\nTitle: Notes for 'train-the-trainer' sessions\nVersion: 0.0.1\nAuthors@R:\n    person(\n        \"Martin\", \"Morgan\", email = \"Martin.Morgan@RoswellPark.org\",\n        role = c(\"aut\", \"cre\")\n    )\nDescription: This package contains notes and lessons for\n    'train-the-trainer' sessions, emphasizing pedagogic approaches\n    rather than learning material.\nDepends: R (>= 3.5.1)\nSuggests: DESeq2, ChIPseeker, TxDb.Hsapiens.UCSC.hg19.knownGene, org.Hs.eg.db,\n    rtracklayer, GenomicFeatures, tidyverse\nVignetteBuilder: knitr\nLicense: CCO\nEncoding: UTF-8\nLazyData: true\n"
+    },
+    "forkCount": 1,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/BiocTrainer",
+    "pkgdown": null,
+    "pushedAt": "2018-09-27T09:42:47Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 3,
+    "url": "https://github.com/Bioconductor/BiocTrainer",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "A01-Assessing-Abilities.Rmd"
+      },
+      {
+       "name": "A02-Engaging-Users.Rmd"
+      },
+      {
+       "name": "A03-Practical-Activities.Rmd"
+      },
+      {
+       "name": "A04-Group-Activity-I.Rmd"
+      },
+      {
+       "name": "A05-Cognitive-Load.Rmd"
+      },
+      {
+       "name": "A06-Expectations-and-Objectives.Rmd"
+      },
+      {
+       "name": "A07-Effective-Instruction.Rmd"
+      },
+      {
+       "name": "A08-Group-Activity-II.Rmd"
+      },
+      {
+       "name": "A09-Lessons-Learned.Rmd"
+      },
+      {
+       "name": "Acknowledgements.Rmd"
+      },
+      {
+       "name": "ZMakefile"
+      }
+     ]
+    }
+   },
+   "r13": {
+    "createdAt": "2015-07-03T01:04:47Z",
+    "description": "R / Bioconductor Training Material for Uruguay R Bio Course",
+    "description_file": {
+     "text": "Package: BiocUruguay2015\nType: Package\nTitle: Training Material for Uruguay R / Bioconductor Course\nVersion: 0.1.2\nAuthors@R: c(\n    person(\"Martin\", \"Morgan\", role=\"cre\",\n        email=\"martin.morgan@roswellpark.org\"))\nDescription: Vignettes and data to support 2015 Uruguay R /\n    Bioconductor course 'Untangling Genomes'.\nImports: BiocInstaller\nSuggests: BiocStyle, knitr,\n    ALL, airway,\n    GenomicRanges, GenomicAlignments,\n    AnnotationDbi, AnnotationHub, GenomicFeatures, biomaRt,\n    org.Hs.eg.db, TxDb.Hsapiens.UCSC.hg19.knownGene,\n    GenomicFiles, BiocParallel,\n    DESeq2, limma,\n    csaw, ChIPseeker,\n    MotifDb,\n    Gviz, ggbio, shiny, microbenchmark,\n    BSgenome.Hsapiens.UCSC.hg19, \n    RNAseqData.HNRNPC.bam.chr14, Homo.sapiens,\n    clusterProfiler\nLicense: Artistic-2.0\nVignetteBuilder: knitr\n"
+    },
+    "forkCount": 2,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/BiocUruguay2015",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T20:26:27Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 3,
+    "url": "https://github.com/Bioconductor/BiocUruguay2015",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "ALLassay.tsv"
+      },
+      {
+       "name": "ALLphenoData.tsv"
+      },
+      {
+       "name": "AMakefile"
+      },
+      {
+       "name": "Course-Notes-Day-1.Rmd"
+      },
+      {
+       "name": "Course-Notes-Day-2.Rmd"
+      },
+      {
+       "name": "S1-RNASeq-Workflow.Rmd"
+      },
+      {
+       "name": "S2-RNASeq-Experimental-Design.Rmd"
+      },
+      {
+       "name": "V0-Overview.Rmd"
+      },
+      {
+       "name": "V1-Introduction.Rmd"
+      },
+      {
+       "name": "V2-WorkingWithData.Rmd"
+      },
+      {
+       "name": "V3-GenomicRanges.Rmd"
+      },
+      {
+       "name": "V4-Annotation.Rmd"
+      },
+      {
+       "name": "V5-LargeFiles.Rmd"
+      },
+      {
+       "name": "V6-RNASeq.Rmd"
+      },
+      {
+       "name": "V7-ChIPSeq.Rmd"
+      },
+      {
+       "name": "csaw-data.Rds"
+      },
+      {
+       "name": "csaw-normfacs.Rds"
+      },
+      {
+       "name": "our_figures"
+      },
+      {
+       "name": "script"
+      }
+     ]
+    }
+   },
+   "r14": {
+    "createdAt": "2018-05-14T16:07:14Z",
+    "description": ":warning: 2018 :warning: Bioconductor Workshops",
+    "description_file": {
+     "text": "Package: BiocWorkshops\nType: Book\nTitle: Bioconductor 2018 Conference Workshops Repository\nVersion: 3.8.0\nDepends: R (>= 3.5.0)\nImports:\n  airway,\n  ALL,\n  AnnotationDbi,\n  AnnotationFilter,\n  AnnotationHub, \n  apeglm,\n  aroma.light,\n  beachmat,\n  Biobase,\n  BiocParallel,\n  BiocStyle,\n  biomaRt,\n  bookdown,\n  BSgenome, \n  BSgenome.Hsapiens.UCSC.hg19,\n  BSgenome.Hsapiens.UCSC.hg19.masked,\n  caret,\n  caTools,\n  clusterExperiment,\n  curatedMetagenomicData,\n  curatedTCGAData,\n  DECIPHER,\n  DelayedArray,\n  DelayedMatrixStats,\n  DESeq2,\n  doParallel,\n  downloader,\n  dplyr,\n  DT,\n  edgeR,\n  EnrichmentBrowser,\n  EnsDb.Hsapiens.v75,\n  EnsDb.Hsapiens.v79,\n  EnsDb.Hsapiens.v86,\n  EnsDb.Mmusculus.v79,\n  foreach, \n  gam,\n  gdata,\n  GenomicDataCommons,\n  GEOquery,\n  ggplot2,\n  ggraph,\n  Glimma,\n  glmnet,\n  h5vcData,\n  HDF5Array,\n  HMP16SData,\n  hgu95av2.db,\n  hgu133a.db,\n  Hmisc,\n  HMP16SData,\n  Homo.sapiens,\n  htmltools,\n  httr,\n  hugene20sttranscriptcluster.db, \n  isa,\n  jsonlite,\n  limma,\n  magrittr,\n  matrixStats (>= 0.52.2),\n  memuse,\n  mirbase.db,\n  mRMRe,\n  MultiAssayExperiment,\n  Mus.musculus,\n  org.Hs.eg.db,\n  Organism.dplyr,\n  parallel,\n  piano,\n  PharmacoGx,\n  pheatmap,\n  phyloseq,\n  phytools,\n  plyranges,\n  princurve,\n  R.methodsS3 (>= 1.7.1),\n  R.oo (>= 1.21.0),\n  R.utils (>= 2.6.0),\n  RaggedExperiment,\n  randomForest,\n  RColorBrewer,\n  Rcpp,\n  RCy3,\n  RCurl,\n  Rsamtools,\n  gProfileR,\n  readr,\n  recount,\n  regioneR,\n  ReportingTools,\n  reshape2,\n  rex,\n  rhdf5,\n  rhdf5client,\n  Rtsne,\n  rvest,\n  scone,\n  SingleCellExperiment,\n  slingshot,\n  splatter,\n  SRAdb,\n  statmod,\n  stringr,\n  SummarizedExperiment,\n  survival,\n  survminer,\n  TCGAutils,\n  TCGAbiolinks,\n  TENxBrainData,\n  tidygraph,\n  tidyr,\n  TxDb.Hsapiens.UCSC.hg19.knownGene,\n  TxDb.Hsapiens.UCSC.hg38.knownGene,\n  tximport,\n  tximportData,\n  units,\n  UpSetR,\n  VariantAnnotation,\n  VennDiagram,\n  xml2,\n  xtable,\n  zinbwave\nRemotes:\n  rstudio/bookdown,\n  seandavi/SRAdbV2,\n  jmacdon/Bioc2018Anno,\n  seandavi/BiocPkgTools,\n  npcooley/FindHomology,\n  drisso/fletcher2017data,\n  bhklab/mCI,\n  bhklab/PharmacoGxML\n"
+    },
+    "forkCount": 50,
+    "homepageUrl": "https://bioconductor.github.io/BiocWorkshops/",
+    "isArchived": true,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/BiocWorkshops",
+    "pkgdown": null,
+    "pushedAt": "2019-05-15T21:49:48Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 77,
+    "url": "https://github.com/Bioconductor/BiocWorkshops",
+    "vignettes": null
+   },
+   "r15": {
+    "createdAt": "2019-05-03T15:00:39Z",
+    "description": "The official repository of the Bioconductor 2019 Conference Workshops :confetti_ball:",
+    "description_file": {
+     "text": "Package: BiocWorkshops2019\nType: Book\nTitle: Bioconductor 2019 Conference Workshops\nVersion: 3.9.1\nDepends: R (>= 3.6.0), R (< 3.7.0)\nImports:\n    plyrangesTximetaCaseStudy,\n    motifStackWorkshop,\n    PublicDataResources,\n    BioconductorOnContainers,\n    BiocCloudws,\n    EpiForBioWorkshop,\n    BioC19CWL,\n    OSCABioc2019,\n    enrichOmics,\n    CNVWorkshop,\n    plyrangesWorkshops,\n    bioc2019singlecell,\n    ATACseqQCWorkshop,\n    Bioc2019PanCancerStudy,\n    Bioc2019Anno,\n    Bioc2019pathwayPCA,\n    BiocIntro,\n    recountWorkshop2019,\n    MultiAssayWorkshop,\n    genomeRegionPooling,\n    DelayedArrayWorkshop,\n    muscWorkshop,\n    iSEEWorkshop2019,\n    MicrobiomeWorkshop\nRemotes: \n    rstudio/bookdown,\n    mikelove/plyrangesTximetaCaseStudy,\n    jianhong/motifStackWorkshop,\n    waldronlab/PublicDataResources,\n    nturaga/BioconductorOnContainers,\n    BiocCloudws=vjcitn/Bioc2019CloudWkshop,\n    cmirzayi/EpiForBioWorkshop,\n    hubentu/BioC19CWL,\n    robertamezquita/OSCABioc2019,\n    waldronlab/enrichOmics,\n    waldronlab/CNVWorkshop,\n    sa-lee/plyrangesWorkshops,\n    drisso/bioc2019singlecell,\n    haibol2016/ATACseqQCWorkshop,\n    TransBioInfoLab/Bioc2019PanCancerStudy,\n    jmacdon/Bioc2019Anno,\n    TransBioInfoLab/Bioc2019pathwayPCA,\n    Bioconductor/BiocIntro@BioC2019,\n    LieberInstitute/recountWorkshop2019,\n    waldronlab/MultiAssayWorkshop,\n    genomeRegionPooling=databio/genome-region-workshop,\n    DelayedArrayWorkshop=PeteHaitch/BioC2019_DelayedArray_workshop,\n    muscWorkshop=HelenaLC/BioC2019-workshop_multi-scRNA-seq,\n    kevinrue/iSEEWorkshop2019,\n    waldronlab/MicrobiomeWorkshop\n"
+    },
+    "forkCount": 14,
+    "homepageUrl": "https://bioconductor.github.io/BiocWorkshops2019/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/BiocWorkshops2019",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T21:05:13Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 25,
+    "url": "https://github.com/Bioconductor/BiocWorkshops2019",
+    "vignettes": null
+   },
+   "r16": {
+    "createdAt": "2016-11-01T08:22:12Z",
+    "description": "Workshop and talk for Brisbane, 2016 Bioc Asia meeting",
+    "description_file": {
+     "text": "Package: Brisbane2016\nTitle: Bioconductor Asia Workshop and Talk\nVersion: 0.1.4\nAuthors@R: person(\"Martin\", \"Morgan\",\n    email = \"Martin.Morgan@RoswellPark.org\",\n    role = c(\"aut\", \"cre\"))\nDescription: This repository contains talk and workshop material for\n   the Bioc Asia Developer Conference in Brisbane, November 3 and 4,\n   2016.\nLicense: Artistic-2.0\nVignetteBuilder: knitr\nSuggests: knitr, BiocStyle,\n    ggplot2,\n    Biostrings,\n    GenomicRanges,\n    SummarizedExperiment,\n    DESeq2,\n    VariantFiltering,\n    TxDb.Hsapiens.UCSC.hg38.knownGene,\n    TxDb.Hsapiens.UCSC.hg19.knownGene,\n    BSgenome.Hsapiens.UCSC.hg38,\n    org.Hs.eg.db,\n    airway,\n    RNAseqData.HNRNPC.bam.chr14\n"
+    },
+    "forkCount": 7,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/Brisbane2016",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T20:48:37Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 1,
+    "url": "https://github.com/Bioconductor/Brisbane2016",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "ChIPSeq-views.png"
+      },
+      {
+       "name": "DESeq-vignette-1.png"
+      },
+      {
+       "name": "DESeq-vignette-2.png"
+      },
+      {
+       "name": "DESeq-vignette-3.png"
+      },
+      {
+       "name": "GOBLET.Rnw"
+      },
+      {
+       "name": "RStudio.png"
+      },
+      {
+       "name": "Rlogo.png"
+      },
+      {
+       "name": "SequencingEcosystem.jpg"
+      },
+      {
+       "name": "SummarizedExperiment.png"
+      },
+      {
+       "name": "Talk.Rnw"
+      },
+      {
+       "name": "Workflows.png"
+      },
+      {
+       "name": "Workshop.Rmd"
+      },
+      {
+       "name": "Workshop.html"
+      },
+      {
+       "name": "biocViews.png"
+      },
+      {
+       "name": "bioconductor_logo_rgb.eps"
+      },
+      {
+       "name": "edgeR-landing-page.png"
+      },
+      {
+       "name": "install-learn-use-devel.png"
+      },
+      {
+       "name": "logo_nhgri.png"
+      },
+      {
+       "name": "nci-logo-full.png"
+      },
+      {
+       "name": "nid61380-a1-rpci-cmyk-black.eps"
+      },
+      {
+       "name": "rna4.jpg"
+      },
+      {
+       "name": "support-site.png"
+      }
+     ]
+    }
+   },
+   "r17": {
+    "createdAt": "2020-05-27T23:58:57Z",
+    "description": "Template for building a bioconductor workshop package using github actions",
+    "description_file": {
+     "text": "Package: BuildABiocWorkshop\nTitle: Bioconductor or R Workshop Template and Github Actions\nVersion: 2.0.1\nAuthors@R: \n    person(given = \"Sean\",\n           family = \"Davis\",\n           role = c(\"aut\", \"cre\"),\n           email = \"seandavi@gmail.com\",\n           comment = c(ORCID = \"0000-0002-8991-6458\"))\nDescription: This package serves as a template for using github actions to \n    prepare a Bioconductor Workshop package for use. In particular,\n    a pkgdown website and docker image are generated based on workflow \n    settings. \nLicense: MIT + file LICENSE\nEncoding: UTF-8\nLazyData: true\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.1.0\nDepends: \n    Biobase\nSuggests: \n    knitr,\n    rmarkdown,\n    pkgdown\nURL: https://seandavi.github.io/BuildABiocWorkshop/\nBugReports: https://github.com/seandavi/BuildABiocWorkshop/issues/new/choose\nVignetteBuilder: knitr\nDockerImage: ghcr.io/seandavi/buildabiocworkshop:latest\n"
+    },
+    "forkCount": 28,
+    "homepageUrl": "https://Bioconductor.github.io/BuildABiocWorkshop",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "Bioconductor/BuildABiocWorkshop",
+    "pkgdown": {
+     "id": "MDQ6QmxvYjI2NzQ1MTA4Njo2MDIzZDhhN2Y3M2JjZjU5YzgxMThhNjhkOTFkMTg4YmY4NWY5YWFl"
+    },
+    "pushedAt": "2026-08-05T22:18:46Z",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "bioconductor"
+       }
+      },
+      {
+       "topic": {
+        "name": "bioconductor-workshop-package"
+       }
+      }
+     ]
+    },
+    "stargazerCount": 23,
+    "url": "https://github.com/Bioconductor/BuildABiocWorkshop",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "HOWTO_BUILD_WORKSHOP.Rmd"
+      },
+      {
+       "name": "workshop_example.Rmd"
+      }
+     ]
+    }
+   },
+   "r18": {
+    "createdAt": "2016-03-20T20:34:54Z",
+    "description": "Material for CBIIT seminar, April 13",
+    "description_file": null,
+    "forkCount": 0,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/CBIIT",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T20:28:02Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 0,
+    "url": "https://github.com/Bioconductor/CBIIT",
+    "vignettes": null
+   },
+   "r19": {
+    "createdAt": "2016-03-14T16:49:09Z",
+    "description": "Material for a 1/2 day workshop at UB CDSE 2016",
+    "description_file": {
+     "text": "Package: CDSE2016\nType: Package\nTitle: Using R for High-Throughput (Genomic) Analysis\nVersion: 0.0.3\nAuthors@R: c(\n    person(\"Martin\", \"Morgan\", role=\"cre\",\n        email=\"martin.morgan@roswellpark.org\"))\nDescription: Vignettes and data to support a 1/2-day Computational and\n    Data-enables Science and Engineering Days workshop.\nImports: BiocInstaller\nSuggests: ggplot2, kernlab, microbenchmark, Rcpp, BiocParallel,\n    TxDb.Hsapiens.UCSC.hg19.knownGene, RNAseqData.HNRNPC.bam.chr14,\n    GenomicAlignments, airway, DESeq2, BiocStyle, knitr\nLicense: Artistic-2.0\nVignetteBuilder: knitr\n"
+    },
+    "forkCount": 2,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/CDSE2016",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T20:27:52Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 0,
+    "url": "https://github.com/Bioconductor/CDSE2016",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "HighThroughputR.Rmd"
+      },
+      {
+       "name": "ITCR.jpg"
+      },
+      {
+       "name": "ZMakefile"
+      },
+      {
+       "name": "bioconductor_logo_rgb.jpg"
+      },
+      {
+       "name": "fred_hutch_logo_40th.png"
+      },
+      {
+       "name": "logo_nih-nhgri.png"
+      },
+      {
+       "name": "rpci-logo_1.png"
+      },
+      {
+       "name": "sound_wordmark.svg"
+      },
+      {
+       "name": "top_i_pq.cpp"
+      }
+     ]
+    }
+   },
+   "r2": {
+    "createdAt": "2015-08-29T19:32:47Z",
+    "description": "Workshop and other material for BiocAsiaPacific activities in Tokyo, September 7-9 2015",
+    "description_file": {
+     "text": "Package: BiocAsiaPacific2015\nType: Package\nTitle: R / Bioconductor Material for Bioconductor Asia/Pacific Short\n    Course, Developer Meeting, and Presentation\nVersion: 0.0.8\nAuthors@R: c(\n    person(\"Martin\", \"Morgan\", role=\"cre\",\n        email=\"mtmorgan@fredhutch.org\"))\nDescription: Vignettes and data to support the first Bioconductor Asia\n    / Pacific meeting, held in 2015 in Tokyo, Japan.\nImports: BiocInstaller\nSuggests: BiocStyle, knitr, AnnotationHub, BSgenome.Hsapiens.UCSC.hg19,\n    BiocParallel, Biostrings, DESeq2, GenomicAlignments, GenomicFiles,\n    GenomicRanges, Gviz, Homo.sapiens, IRanges,\n    RNAseqData.HNRNPC.bam.chr14, Rsamtools,\n    TxDb.Hsapiens.UCSC.hg19.knownGene, VariantAnnotation, airway,\n    biomaRt, ggplot2, org.Hs.eg.db, rtracklayer, shiny\nLicense: Artistic-2.0\nVignetteBuilder: knitr\n"
+    },
+    "forkCount": 0,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/BiocAsiaPacific2015",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T20:26:55Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 1,
+    "url": "https://github.com/Bioconductor/BiocAsiaPacific2015",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "AMakefile"
+      },
+      {
+       "name": "BioconductorSlides.sty"
+      },
+      {
+       "name": "Developer-Meeting-Workshop.Rmd"
+      },
+      {
+       "name": "M1-Project-Updates.Rmd"
+      },
+      {
+       "name": "M2-Packages-Exercise.Rmd"
+      },
+      {
+       "name": "T1-Morgan-Bioc-Overview.Rnw"
+      },
+      {
+       "name": "T1_figures"
+      },
+      {
+       "name": "W0-Overview.Rmd"
+      },
+      {
+       "name": "W1-Introduction.Rmd"
+      },
+      {
+       "name": "W2-Data-Representations.Rmd"
+      },
+      {
+       "name": "W3-RNASeq.Rmd"
+      },
+      {
+       "name": "W4-Annotation.Rmd"
+      },
+      {
+       "name": "W5-Shiny.Rmd"
+      },
+      {
+       "name": "our_figures"
+      }
+     ]
+    }
+   },
+   "r20": {
+    "createdAt": "2016-03-04T10:52:35Z",
+    "description": "Bioconductor presentation for the 9th China-R Conference, Renmin University of China, May 27 - 29, 2016",
+    "description_file": null,
+    "forkCount": 0,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/ChinaR2016",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T20:27:49Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 0,
+    "url": "https://github.com/Bioconductor/ChinaR2016",
+    "vignettes": null
+   },
+   "r21": {
+    "createdAt": "2026-03-12T20:07:33Z",
+    "description": ":warning: Unofficial Bioconductor Classes Handbook",
+    "description_file": {
+     "text": "Package: biocclasses\nTitle: The Bioconductor Classes Handbook\nDescription: The S4 system is preferred for its strict\n  structure, robust error checking, and advanced dispatch capabilities, which\n  are essential for complex collaborative projects. Bioconductor leverages this\n  system to ensure interoperability and reliable code reuse across hundreds of\n  biological data analysis packages. The handbook provides an extensive catalog\n  of existing core S4 classes and encourages developers to reuse these\n  established foundations rather than creating redundant new ones.\nVersion: 0.99.0\nDate: 2026-03-12\nAuthors@R: \n    person(\n        \"Classes\", \"Working Group\", , \"maintainer@bioconductor.org\", \n        role = c(\"aut\", \"cre\")\n    )\nURL: https://github.com/Bioconductor/classes.bioconductor.org\nBugReports: https://github.com/Bioconductor/classes.bioconductor.org/issues\nDepends:\n    R (>= 4.6.0)\nImports:\n    methods\nSuggests:\n    BiocManager, \n    BiocVersion, \n    BiocStyle, \n    glue,\n    sessioninfo,\n    knitr \nEncoding: UTF-8\nRoxygen: list(markdown = TRUE)\nBiocType: Book\nLicense: Artistic-2.0\nVignetteBuilder: knitr\nBiocBookTemplate: 1.0.6\nSystemRequirements: quarto, jq\nRoxygenNote: 7.3.3\n"
+    },
+    "forkCount": 0,
+    "homepageUrl": "https://bioconductor.github.io/classes.bioconductor.org/devel/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/classes.bioconductor.org",
+    "pkgdown": null,
+    "pushedAt": "2026-03-16T19:12:26Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 2,
+    "url": "https://github.com/Bioconductor/classes.bioconductor.org",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "Makefile"
+      },
+      {
+       "name": "stub.Rmd"
+      }
+     ]
+    }
+   },
+   "r22": {
+    "createdAt": "2014-01-28T21:58:05Z",
+    "description": "Explore, compare, and evaluate Bioconductor packages related to genomic copy number analysis",
+    "description_file": null,
+    "forkCount": 13,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/copy-number-analysis",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T20:24:45Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 21,
+    "url": "https://github.com/Bioconductor/copy-number-analysis",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "seqCNA.Rnw"
+      }
+     ]
+    }
+   },
+   "r23": {
+    "createdAt": "2017-02-12T12:48:13Z",
+    "description": "Course material for CSAMA: Statistical Data Analysis for Genome Scale Biology",
+    "description_file": null,
+    "forkCount": 44,
+    "homepageUrl": "https://csama2024.bioconductor.eu/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/CSAMA",
+    "pkgdown": null,
+    "pushedAt": "2024-06-24T08:01:14Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 92,
+    "url": "https://github.com/Bioconductor/CSAMA",
+    "vignettes": null
+   },
+   "r24": {
+    "createdAt": "2024-06-24T09:51:12Z",
+    "description": "laboratory materials for the Bressanone course",
+    "description_file": null,
+    "forkCount": 6,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/CSAMA-labs",
+    "pkgdown": null,
+    "pushedAt": "2026-05-27T07:26:39Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 6,
+    "url": "https://github.com/Bioconductor/CSAMA-labs",
+    "vignettes": null
+   },
+   "r25": {
+    "createdAt": "2015-05-17T23:43:17Z",
+    "description": "Course material for CSAMA 2015: Statistics and Computing in Genome Data Science",
+    "description_file": null,
+    "forkCount": 12,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/CSAMA2015",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T20:26:07Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 11,
+    "url": "https://github.com/Bioconductor/CSAMA2015",
+    "vignettes": null
+   },
+   "r26": {
+    "createdAt": "2016-06-11T18:04:35Z",
+    "description": "Repository for CSAMA 2016 course material",
+    "description_file": null,
+    "forkCount": 4,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/CSAMA2016",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T20:28:27Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 7,
+    "url": "https://github.com/Bioconductor/CSAMA2016",
+    "vignettes": null
+   },
+   "r27": {
+    "createdAt": "2016-07-13T06:31:42Z",
+    "description": "Repository of CSAMA lecture material used by Martin Morgan",
+    "description_file": {
+     "text": "Package: CSAMA15Morgan\nVersion: 0.0.2\nTitle: CSAMA 2015 Lab and Lecture Resources for Martin Morgan\nDescription: This package contains lab and lecture vignettes, data,\n    and short functions for use in parts of the CSAMA 2015 course lead\n    by Martin Morgan.\nAuthors@R: c(\n    person(\"Martin\", \"Morgan\", email=\"mtmorgan@fredhutch.org\", role=\"cre\"),\n    person(\"Sonali\", \"Arora\", email=\"sarora@fredhutch.org\", role=\"ctb\"))\nSuggests: BiocStyle, knitr, rmarkdown\nVignetteBuilder: knitr\nLicense: Artistic-2.0\nURL: http://www.huber.embl.de/csama/,\n    https://github.com/Bioconductor/CSAMA2015\n"
+    },
+    "forkCount": 0,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/CSAMAMorgan",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T20:48:14Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 0,
+    "url": "https://github.com/Bioconductor/CSAMAMorgan",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "BioconductorSlides.sty"
+      },
+      {
+       "name": "L1.1-r-intro-morgan.Rmd"
+      },
+      {
+       "name": "L1.2-bioc-intro-morgan.Rmd"
+      },
+      {
+       "name": "L1.3-bioc-data-representation-morgan.Rmd"
+      },
+      {
+       "name": "L1.4-bioc-annotation-morgan.Rmd"
+      },
+      {
+       "name": "lab-performance.Rmd"
+      },
+      {
+       "name": "lab-r-bioc-intro.Rmd"
+      },
+      {
+       "name": "lect-annotation-demo.Rmd"
+      },
+      {
+       "name": "lect-annotation.Rnw"
+      },
+      {
+       "name": "lect-gene-set-enrichment.Rnw"
+      },
+      {
+       "name": "lect-performance.Rnw"
+      },
+      {
+       "name": "lect-r-bioc-intro.Rnw"
+      },
+      {
+       "name": "lect-sequences-and-ranges-demo.Rmd"
+      },
+      {
+       "name": "lect-sequences-and-ranges.Rnw"
+      },
+      {
+       "name": "our_figures"
+      }
+     ]
+    }
+   },
+   "r28": {
+    "createdAt": "2016-06-24T02:24:56Z",
+    "description": "A simple package containing get-to-know-you challenges related to efficient R code",
+    "description_file": {
+     "text": "Package: DDayChallenge\nType: Package\nTitle: Exercises to Correct Common Programming Errors and Inefficiences\nDescription: This package contains examples of what I feel are common\n    R errors and inefficiencies. The help pages describe the problem\n    and suggest possible solutions. Fix the problems. Implement unit\n    tests. Use github to track your work. Create a vignette!\nVersion: 0.99.0\nAuthors@R: person(\"Martin\", \"Morgan\",\n        email=\"martin.morgan@roswellpark.org\",\n        role=\"cre\")\nLicense: Artistic-2.0\nSuggests:\n    microbenchmark,\n    testthat\nRoxygenNote: 5.0.1\n"
+    },
+    "forkCount": 1,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/DDayChallenge",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T20:48:00Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 0,
+    "url": "https://github.com/Bioconductor/DDayChallenge",
+    "vignettes": null
+   },
+   "r29": {
+    "createdAt": "2015-07-08T18:03:27Z",
+    "description": "Materials for Docker workshop at BioC2015 conference",
+    "description_file": {
+     "text": "Package: docker.workshop\nType: Package\nTitle: Materials for Docker Workshop at BioC2015 Conference\nVersion: 0.99.1\nDate: 2015-07-08\nAuthor: Dan Tenenbaum\nMaintainer: Dan Tenenbaum <dtenenba@fredhutch.org>\nDescription: Materials for Docker Workshop at BioC2015 Conference\nLicense: Artistic-2.0\nSuggests: BiocStyle, rmarkdown, knitr, httr\nVignetteBuilder: knitr\n"
+    },
+    "forkCount": 0,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/docker.workshop",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T20:26:37Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 1,
+    "url": "https://github.com/Bioconductor/docker.workshop",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "docker_and_bioconductor.Rmd"
+      },
+      {
+       "name": "filesystem.jpg"
+      }
+     ]
+    }
+   },
+   "r3": {
+    "createdAt": "2015-10-17T06:36:49Z",
+    "description": "Course material for EMBO / EBI course, Hinxton, UK, October 2015",
+    "description_file": {
+     "text": "Package: BiocEMBO2015\nType: Package\nTitle: Course material for EMBO Practical Course: Analysis of\n    High-Throughput Sequencing Data, Hinxton, UK, October, 2015\nVersion: 0.1.1\nAuthor: Martin Morgan\nMaintainer: Martin Morgan <mtmorgan@fhcrc.org>\nDescription: R / Bioconductor material for portions of an EMBO course\n    on analysis of high-throughput sequence data. Material covers\n    introductory R / Bioconductor, short read sequence manipulation,\n    ranges, aligned reads, annotation, and variants.\nLicense: Artistic-2.0\nSuggests: BiocStyle, GenomicFeatures, GenomicAlignments, ShortRead\nVignetteBuilder: knitr\n"
+    },
+    "forkCount": 1,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/BiocEMBO2015",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T20:27:05Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 1,
+    "url": "https://github.com/Bioconductor/BiocEMBO2015",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "A01_RBiocForSequenceAnalysis.Rmd"
+      },
+      {
+       "name": "A02_CaseStudies.Rmd"
+      },
+      {
+       "name": "ALLphenoData.tsv"
+      },
+      {
+       "name": "AMakefile"
+      },
+      {
+       "name": "CourseNotes.Rmd"
+      },
+      {
+       "name": "README.md"
+      },
+      {
+       "name": "our_figures"
+      }
+     ]
+    }
+   },
+   "r30": {
+    "createdAt": "2015-07-07T18:55:49Z",
+    "description": "package for 'Management and analysis of large genomic data' lab",
+    "description_file": {
+     "text": "Package: EfficientScalableLab\nVersion: 0.0.2\nTitle: Lab Resources for Efficient, Scalable Analysis\nDescription: This package contains lab vignettes, data,\n    and short functions for use in short courses addressing efficient, scalable\n    code for management and analysis of large genomic data.\nAuthors@R: c(\n    person(\"Valerie\", \"Obenchain\", email=\"vobencha@fredhutch.org\", role=\"aut\"),\n    person(\"Martin\", \"Morgan\", email=\"mtmorgan@fredhutch.org\", role=\"cre\"))\nSuggests:\n    BiocParallel,\n    BiocStyle,\n    GenomicAlignments,\n    GenomicFiles,\n    GenomicRanges,\n    IRanges,\n    RNAseqData.HNRNPC.bam.chr14,\n    Rsamtools,\n    TxDb.Hsapiens.UCSC.hg19.knownGene,\n    knitr,\n    microbenchmark,\n    rmarkdown,\n    rtracklayer\nVignetteBuilder: knitr\nLicense: Artistic-2.0\nURL: https://bioconductor.org/help/course-materials\nRoxygenNote: 5.0.1\n"
+    },
+    "forkCount": 4,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/EfficientScalableLab",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T20:26:30Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 1,
+    "url": "https://github.com/Bioconductor/EfficientScalableLab",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "LargeData.Rmd"
+      }
+     ]
+    }
+   },
+   "r31": {
+    "createdAt": "2015-07-24T02:27:44Z",
+    "description": "Introduction to High Throughput Data Analysis Using R / Bioconductor",
+    "description_file": {
+     "text": "Package: ENAR2016\nType: Package\nTitle: Tutorial: Introduction to High Throughput DNA Sequence Data\n    Analysis Using R / Bioconductor\nVersion: 0.0.1\nAuthors@R: c(person(\"Martin\", \"Morgan\", role=\"cre\",\n    email=\"martin.morgan@roswellpark.org\"))\nDescription: Vignettes and resources to support a 90 minute\n    tutorial. Modern methods of high-throughput genomic data generate\n    large primary data sets that require significant data manipulation\n    and statistical summary before arriving at biological\n    insight. This workshop starts by outlining basic DNA sequence\n    analysis work flows, from primary data generation to biological\n    interpretation. We use this outline, and especially the 'RNA-seq\n    known gene differential expression' work flow, to identify\n    relevant data management and statistical issues. The workshop then\n    steps through _R_ and _Bioconductor_ code to implement essential\n    stages in data management and statistical analysis. We conclude\n    with a brief overview of the resources available for further\n    study.\nImports: BiocInstaller\nSuggests:\n    ggplot2,\n    DESeq2, airway,\n    Biostrings, GenomicRanges, SummarizedExperiment,\n    GenomicAlignments,\n    TxDb.Hsapiens.UCSC.hg19.knownGene, org.Hs.eg.db, AnnotationHub,\n    biomaRt, \n    BiocParallel,\n    BiocStyle, knitr    \nLicense: Artistic-2.0\nVignetteBuilder: knitr\n"
+    },
+    "forkCount": 3,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/ENAR2016",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T20:26:47Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 2,
+    "url": "https://github.com/Bioconductor/ENAR2016",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "Bioc-Intro.Rmd"
+      },
+      {
+       "name": "ZMakefile"
+      },
+      {
+       "name": "figures"
+      }
+     ]
+    }
+   },
+   "r32": {
+    "createdAt": "2014-02-10T21:16:14Z",
+    "description": "Workflows for the GenomicFileViews package",
+    "description_file": null,
+    "forkCount": 0,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/gfvWorkflows",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T20:24:49Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 0,
+    "url": "https://github.com/Bioconductor/gfvWorkflows",
+    "vignettes": null
+   },
+   "r33": {
+    "createdAt": "2016-09-29T10:29:39Z",
+    "description": "Intermediate R course offered to members of RPCI / SUNY at Buffalo",
+    "description_file": {
+     "text": "Package: IntermediateR\nTitle: Training Material for Intermediate R Workshop\nVersion: 0.0.1\nAuthors@R: person(\n    \"Martin\", \"Morgan\",\n    email = \"martin.morgan@roswellpark.org\",\n    role = c(\"aut\", \"cre\"))\nDescription: This package contains material used during\n    Intermediate R workshops.\nDepends:\n    R (>= 3.4.0)\nSuggests:\n    knitr\nVignetteBuilder: knitr\nLicense: Artistic-2.0\nRoxygenNote: 5.0.1\n"
+    },
+    "forkCount": 1,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/IntermediateR",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T20:48:20Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 7,
+    "url": "https://github.com/Bioconductor/IntermediateR",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "CourseSummary.Rmd"
+      }
+     ]
+    }
+   },
+   "r34": {
+    "createdAt": "2023-03-30T14:07:43Z",
+    "description": "OSCA tutorial at the ISMB 2023",
+    "description_file": {
+     "text": "Package: ISMB.OSCA\nTitle: Orchestrating Large-Scale Single-Cell Analysis with Bioconductor\nVersion: 0.99.14\nAuthors@R: \n    c(person(\"Davide\", \"Risso\", role = \"aut\", email = \"davide.risso@unipd.it\"),\n    person(\"Ludwig\", \"Geistlinger\", role = c(\"aut\", \"cre\"),\n           email = \"ludwig_geistlinger@hms.harvard.edu\"),\n    person(\"Marcel\", \"Ramos\", role = \"ctb\",\n           email = \"marcel.ramos@sph.cuny.edu\"),\n    person(\"Dario\", \"Righelli\", role = \"ctb\", email = \"drighelli@gmail.com\")) \nDescription: This tutorial aims to provide a solid foundation in using\n    Bioconductor tools for single-cell RNA-seq analysis by walking through\n    various steps of typical workflows using example datasets. \nLicense: Artistic-2.0\nEncoding: UTF-8\nLazyData: true\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.1.0\nDepends: \n    R (>= 4.3.0)\nImports:\n    AUCell,\n    CuratedAtlasQueryR,\n    DropletUtils,\n    EnsDb.Mmusculus.v79,\n    MouseGastrulationData,\n    Seurat,\n    SeuratData,\n    SingleR,\n    TENxBrainData,\n    batchelor,\n    scater,\n    scran,\n    scuttle,\n    DropletUtils,\n    EnsDb.Mmusculus.v79,\n    batchelor,\n    igraph,\n    gridExtra,\n    pheatmap,\n    scDblFinder,\n    zellkonverter,\n    ggplot2,\n    edgeR\nSuggests: \n    BiocStyle,\n    dplyr,\n    knitr,\n    rmarkdown,\n    stringr,\n    pkgdown\nRemotes:\n    lgeistlinger/SeuratData,\n    stemangiola/CuratedAtlasQueryR\nURL:\n    https://bioconductor.github.io/ISMB.OSCA/,\n    ghcr.io/bioconductor/ismb.osca\nBugReports: https://github.com/Bioconductor/ISMB.OSCA/issues/new/choose\nVignetteBuilder: knitr\nDockerImage: ghcr.io/bioconductor/ismb.osca:latest\n"
+    },
+    "forkCount": 7,
+    "homepageUrl": "https://bioconductor.github.io/ISMB.OSCA/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/ISMB.OSCA",
+    "pkgdown": {
+     "id": "B_kwDOJQk8vNoAKDBlNTYxODBlMjI3M2Y0ZjVlMDg0MDkyN2E1ZTQxYWU4MTY3NGZlMjE"
+    },
+    "pushedAt": "2024-08-27T21:20:55Z",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "bioconductor"
+       }
+      },
+      {
+       "topic": {
+        "name": "single-cell"
+       }
+      }
+     ]
+    },
+    "stargazerCount": 4,
+    "url": "https://github.com/Bioconductor/ISMB.OSCA",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "cell_type_annotation.Rmd"
+      },
+      {
+       "name": "eda_qc.Rmd"
+      },
+      {
+       "name": "figures"
+      },
+      {
+       "name": "hca.Rmd"
+      },
+      {
+       "name": "intro_bioc_sce.Rmd"
+      },
+      {
+       "name": "large_data.Rmd"
+      },
+      {
+       "name": "multi_sample.Rmd"
+      },
+      {
+       "name": "references.bib"
+      }
+     ]
+    }
+   },
+   "r35": {
+    "createdAt": "2014-09-09T12:03:39Z",
+    "description": "Training material for introductory R / Bioconductor courses",
+    "description_file": {
+     "text": "Package: LearnBioconductor\nType: Package\nTitle: Learning R / Bioconductor for Sequence Analysis\nVersion: 0.1.6\nAuthors@R: c(person(\"Martin\", \"Morgan\", role=c(\"aut\", \"cre\"),\n                    email=\"mtmorgan@fhcrc.org\"),\n             person(\"Sonali\", \"Arora\", role=\"aut\"))\nLicense: Artistic-2.0\nVignetteBuilder: knitr\nDescription: This course is directed at beginning and intermediate\n    students who would like an introduction to the analysis and\n    comprehension of high-throughput sequence data using R and\n    Bioconductor. Day 1 focuses on learning essential background: an\n    introduction to the R programming language; central concepts for\n    effective use of Bioconductor software; and an overview of\n    high-throughput sequence analysis work flows. Day 2 emphasizes use\n    of Bioconductor for specific tasks: an RNA-seq differential\n    expression work flow; exploratory, machine learning, and other\n    statistical tasks; gene set enrichment; and annotation.  Day 3\n    transitions to understanding effective approaches for managing\n    larger challenges: strategies for working with large data, writing\n    re-usable functions, developing reproducible reports and work\n    flows, and visualizing results. The course combines lectures with\n    extensive hands-on practicals; students are required to bring a\n    laptop with wireless internet access and a modern version of the\n    Chrome or Safari web browser.\nPackaged: 2014-10-27 01:31:35 UTC; dante\nAuthor: Martin Morgan [aut, cre],\n  Sonali Arora [aut]\nMaintainer: Martin Morgan <mtmorgan@fhcrc.org>\nSuggests: knitr, BiocStyle, BiocInstaller, ALL,\n    BSgenome.Hsapiens.UCSC.hg19, BiocParallel, Biostrings,\n    GenomicAlignments, GenomicFeatures, Gviz, MLSeq, PoiClaClu,\n    RColorBrewer, RNAseqData.HNRNPC.bam.chr14, Rsamtools, ShortRead,\n    TxDb.Hsapiens.UCSC.hg19.knownGene, VariantAnnotation, airway,\n    class, cn.mops, dendextend, fission, genefilter, ggplot2, gplots,\n    org.Hs.eg.db, sva, xtable, PoiClaClu, sva, fission, kernlab,\n    e1071\n"
+    },
+    "forkCount": 36,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/LearnBioconductor",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T20:25:16Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 95,
+    "url": "https://github.com/Bioconductor/LearnBioconductor",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "A01.1_IntroductionToR.Rmd"
+      },
+      {
+       "name": "A01.2_IntroductionToBioconductor.Rmd"
+      },
+      {
+       "name": "A01.3_BioconductorForSequenceAnalysis.Rmd"
+      },
+      {
+       "name": "A01_Introduction.Rmd"
+      },
+      {
+       "name": "B02.1.1_RNASeqLab.Rmd"
+      },
+      {
+       "name": "B02.1_RNASeq.Rmd"
+      },
+      {
+       "name": "B02.2.3_CopyNumber.Rmd"
+      },
+      {
+       "name": "B02.2_CommonWorkFlows.Rmd"
+      },
+      {
+       "name": "B02.3_MachineLearning.Rmd"
+      },
+      {
+       "name": "B02.4_Annotation.Rmd"
+      },
+      {
+       "name": "B02.5_GeneSetEnrichment.Rmd"
+      },
+      {
+       "name": "C03.1_LargeData.Rmd"
+      },
+      {
+       "name": "C03.2_CodeToPackages.Rmd"
+      },
+      {
+       "name": "C03.3_ReproducibleResearch.Rmd"
+      },
+      {
+       "name": "C03.4_Visualization.Rmd"
+      },
+      {
+       "name": "D04.1_InstallIGV.Rmd"
+      },
+      {
+       "name": "hg19_alias.tab"
+      },
+      {
+       "name": "our_figures"
+      }
+     ]
+    }
+   },
+   "r36": {
+    "createdAt": "2014-12-03T19:58:46Z",
+    "description": "A small presentation and announcement for a Google hangout session for new package authors.",
+    "description_file": null,
+    "forkCount": 0,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/newPackageAuthorsHangout",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T20:25:33Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 0,
+    "url": "https://github.com/Bioconductor/newPackageAuthorsHangout",
+    "vignettes": null
+   },
+   "r37": {
+    "createdAt": "2019-06-28T04:44:37Z",
+    "description": "Content for the OSCA Book.",
+    "description_file": null,
+    "forkCount": 33,
+    "homepageUrl": "http://bioconductor.org/books/devel/OSCA/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/OrchestratingSingleCellAnalysis",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T21:05:28Z",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "book"
+       }
+      },
+      {
+       "topic": {
+        "name": "book-base"
+       }
+      },
+      {
+       "topic": {
+        "name": "single-cell"
+       }
+      },
+      {
+       "topic": {
+        "name": "rna-seq"
+       }
+      },
+      {
+       "topic": {
+        "name": "single-cell-rna-seq"
+       }
+      }
+     ]
+    },
+    "stargazerCount": 69,
+    "url": "https://github.com/Bioconductor/OrchestratingSingleCellAnalysis",
+    "vignettes": null
+   },
+   "r38": {
+    "createdAt": "2021-03-18T17:19:09Z",
+    "description": "Training Material for Community Reviewers",
+    "description_file": {
+     "text": "Package: contributions\nType: Book\nTitle: The Bioconductor Contributions Guidelines\nDescription: This book contains development, maintenance, and peer review\n  guidelines for the Bioconductor project.\nVersion: 1.0.1\nDate: 2021-08-19\nImports:\n  BiocStyle,\n  emo,\n  knitr\nSuggests:\n  bookdown,\n  downlit,\n  xml2,\n  bslib,\n  BiocManager,\n  BiocStyle,\n  withr\nRemotes: hadley/emo, r-lib/downlit\n"
+    },
+    "forkCount": 28,
+    "homepageUrl": "https://contributions.bioconductor.org/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "Bioconductor/pkgrevdocs",
+    "pkgdown": null,
+    "pushedAt": "2026-11-18T14:26:36Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 17,
+    "url": "https://github.com/Bioconductor/pkgrevdocs",
+    "vignettes": null
+   },
+   "r39": {
+    "createdAt": "2016-10-09T01:17:19Z",
+    "description": "Talk and Workshop Material for Sydney, 2016",
+    "description_file": {
+     "text": "Package: Sydney2016\nTitle: Workshop: Introduction to Reproducible Research in R / Bioconductor\nVersion: 0.1.2\nAuthors@R: person(\"Martin\", \"Morgan\",\n    email = \"Martin.Morgan@RoswellPark.org\",\n    role = c(\"aut\", \"cre\"))\nDescription: This repository contains talk and workshop material for\n   Sydney presentations on October 31, 2016.\nLicense: Artistic-2.0\nVignetteBuilder: knitr\nSuggests: DESeq2, org.Hs.eg.db, knitr, BiocStyle\n"
+    },
+    "forkCount": 3,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/Sydney2016",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T20:48:24Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 0,
+    "url": "https://github.com/Bioconductor/Sydney2016",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "ChIPSeq-views.png"
+      },
+      {
+       "name": "ComplexHeatmap.png"
+      },
+      {
+       "name": "DESeq-vignette-1.png"
+      },
+      {
+       "name": "DESeq-vignette-2.png"
+      },
+      {
+       "name": "DESeq-vignette-3.png"
+      },
+      {
+       "name": "GRanges.pdf"
+      },
+      {
+       "name": "Gviz-0.png"
+      },
+      {
+       "name": "Gviz.png"
+      },
+      {
+       "name": "ReactomePA.png"
+      },
+      {
+       "name": "Rlogo.png"
+      },
+      {
+       "name": "SummarizedExperiment.pdf"
+      },
+      {
+       "name": "Talk.Rnw"
+      },
+      {
+       "name": "Workflow.Rmd"
+      },
+      {
+       "name": "Workflows.png"
+      },
+      {
+       "name": "biocViews.png"
+      },
+      {
+       "name": "bioconductor_logo_rgb.eps"
+      },
+      {
+       "name": "edgeR-landing-page.png"
+      },
+      {
+       "name": "install-learn-use-devel.png"
+      },
+      {
+       "name": "nid61380-a1-rpci-cmyk-black.eps"
+      },
+      {
+       "name": "rna4.jpg"
+      }
+     ]
+    }
+   },
+   "r4": {
+    "createdAt": "2012-10-01T18:25:28Z",
+    "description": "Notes and tips for using github with Biocondcutor",
+    "description_file": null,
+    "forkCount": 4,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/BiocGithubHelp",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T20:24:35Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 7,
+    "url": "https://github.com/Bioconductor/BiocGithubHelp",
+    "vignettes": null
+   },
+   "r40": {
+    "createdAt": "2016-10-12T09:44:35Z",
+    "description": "Talk and Workshop Material for University of Idaho, 2017",
+    "description_file": null,
+    "forkCount": 0,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/UIdaho2017",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T20:48:27Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 0,
+    "url": "https://github.com/Bioconductor/UIdaho2017",
+    "vignettes": null
+   },
+   "r41": {
+    "createdAt": "2015-01-28T21:13:32Z",
+    "description": "Training material for intermediate R / Bioconductor courses",
+    "description_file": {
+     "text": "Package: UseBioconductor\nType: Package\nTitle: Use R / Bioconductor for Sequence Analysis\nVersion: 0.1.0\nAuthors@R: c(person(\"Martin\", \"Morgan\", role=c(\"aut\", \"cre\"),\n                    email=\"mtmorgan@fhcrc.org\"),\n             person(\"Herve\", \"Pages\", role=\"aut\"))\nLicense: Artistic-2.0\nVignetteBuilder: knitr\nDescription: This course is directed at intermediate users wanting to\n    make effective use of R / Bioconductor for the analysis and\n    comprehension of high-throughput sequence data using R and\n    Bioconductor. The README.md file in the root directory of the\n    package gitub repository outlines detailed content. The course\n    combines lectures with extensive hands-on practicals; participants\n    are required to bring a laptop with wireless internet access and a\n    modern version of the Chrome or Safari web browser.\nImports: devtools\nSuggests: ALL, AnnotationHub, BSgenome.Hsapiens.UCSC.hg19,\n    BiocInstaller, BiocParallel, BiocStyle, Biostrings, ChIPseeker,\n    DESeq2, GO.db, GenomicAlignments, GenomicRanges, GenomicFeatures,\n    GenomicFiles, Gviz, MLSeq, PoiClaClu, RColorBrewer,\n    RNAseqData.HNRNPC.bam.chr14, Rsamtools, ShortRead,\n    TxDb.Hsapiens.UCSC.hg19.knownGene, VariantAnnotation, airway,\n    class, cn.mops, csaw, dendextend, e1071, edgeR, fission,\n    genefilter, ggplot2, goseq, gplots, httr, kernlab, knitr, limma,\n    microbenchmark, org.Hs.eg.db, rtracklayer, shiny, sva, xtable\n"
+    },
+    "forkCount": 6,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/UseBioconductor",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T20:25:40Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 17,
+    "url": "https://github.com/Bioconductor/UseBioconductor",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "A_Introduction.Rmd"
+      },
+      {
+       "name": "B_GenomicRanges.Rmd"
+      },
+      {
+       "name": "C_DifferentialExpression.Rmd"
+      },
+      {
+       "name": "D_MachineLearning.Rmd"
+      },
+      {
+       "name": "E_GeneSetEnrichment.Rmd"
+      },
+      {
+       "name": "F_ChIPSeq.Rmd"
+      },
+      {
+       "name": "GSEA"
+      },
+      {
+       "name": "I_LargeData.Rmd"
+      },
+      {
+       "name": "our_figures"
+      }
+     ]
+    }
+   },
+   "r42": {
+    "createdAt": "2015-06-22T01:14:19Z",
+    "description": "Course material for useR 2015 workshop -- Bioconductor for High Throughput Sequence Analysis",
+    "description_file": {
+     "text": "Package: useR2015\nType: Package\nTitle: R / Bioconductor for analysis and comprehension of\n    high-throughput genomic data\nVersion: 0.0.3\nAuthors@R: c(\n    person(\"Martin\", \"Morgan\", role=\"cre\",\n        email=\"mtmorgan@fredhutch.org\"),\n    person(\"Sonali\", \"Arora\", role=\"ctb\",\n        email=\"sarora@fredhutch.org\"))\nDescription: Vignettes and data to support a tutorial at useR! 2015.\nSuggests: BiocStyle, knitr, ggplot2, shiny, airway, AnnotationHub,\n    Biostrings, BiocParallel, DESeq2, GenomicAlignments, GenomicFiles,\n    GenomicRanges, Rsamtools, TxDb.Hsapiens.UCSC.hg19.knownGene,\n    org.Hs.eg.db, Homo.sapiens, RNAseqData.HNRNPC.bam.chr14\nLicense: Artistic-2.0\nVignetteBuilder: knitr\n"
+    },
+    "forkCount": 3,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/useR2015",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T20:26:21Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 3,
+    "url": "https://github.com/Bioconductor/useR2015",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "AMakefile"
+      },
+      {
+       "name": "ad-hoc-exercises.Rmd"
+      },
+      {
+       "name": "bioc-for-sequence-analysis.Rmd"
+      },
+      {
+       "name": "our_figures"
+      }
+     ]
+    }
+   },
+   "r43": {
+    "createdAt": "2020-11-25T16:02:52Z",
+    "description": "EuroBioc 2020 Workshop: ChIP and ATAC analysis with DiffBind",
+    "description_file": {
+     "text": "Package: QuantitativeChIPseqWorkshop\nTitle: Quantitiative analysis of ChiP-seq, ATAC-seq, and related DNA enrichment assays\nVersion: 0.1.4\nAuthors@R: \n    person(given = \"Rory\",\n           family = \"Stark\",\n           role = c(\"aut\", \"cre\"),\n           email = \"rory.stark@cruk.cam.ac.uk\",\n           comment = c(ORCID = \"https://orcid.org/0000-0002-1790-5469\"))\nDescription: This package encapsulates a workshop demonstrating the quantitative analysis (especially differential binding) of ChIP-seq, ATAC-seq and related assays using R packages (particularly DiffBind).\nLicense: MIT + file LICENSE\nEncoding: UTF-8\nLazyData: true\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.1.0\nDepends: R (>= 4.0.0),\n    Biobase,\n    DiffBind\nSuggests: \n    knitr,\n    rmarkdown,\n    bookdown,\n    pkgdown,\n    csaw,\n    GreyListChIP\nURL: https://github.com/bioinformatics-core-shared-training/Quantitative-ChIPseq-Workshop\nBugReports: https://github.com/bioinformatics-core-shared-training/Quantitative-ChIPseq-Workshop/issues/new/choose\nVignetteBuilder: knitr\nDockerImage: crukcibioinformatics/quantitative_chip_workshop\n"
+    },
+    "forkCount": 4,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "CC-BY-4.0"
+    },
+    "nameWithOwner": "bioinformatics-core-shared-training/Quantitative-ChIPseq-Workshop",
+    "pkgdown": {
+     "id": "MDQ6QmxvYjMxNTk4ODc0NTpjYWVmNDg3YTdkMGI4NTMwNjkwOWViMDA0YWUwYzAyNDFhMDA1MTBl"
+    },
+    "pushedAt": "2022-02-14T18:18:09Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 10,
+    "url": "https://github.com/bioinformatics-core-shared-training/Quantitative-ChIPseq-Workshop",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "DiffBind.bib"
+      },
+      {
+       "name": "Quantitative-ChIPseq-Workshop.Rmd"
+      },
+      {
+       "name": "mcf7_profiles.png"
+      }
+     ]
+    }
+   },
+   "r44": {
+    "createdAt": "2022-03-31T22:26:25Z",
+    "description": "Created from Sean's BuildABiocWorkshop",
+    "description_file": {
+     "text": "Package: BRNworkshop\nTitle: BRN's workshop\nVersion: 0.0.1\nAuthors@R: \n    person(given = \"Henry\",\n           family = \"Miller\",\n           role = c(\"aut\", \"cre\"),\n           email = \"henry@bioresnet.org\")\nDescription: This package serves as a template for using github actions to \n    prepare a Bioconductor Workshop package for use. In particular,\n    a pkgdown website and docker image are generated based on workflow \n    settings. \nLicense: MIT + file LICENSE\nEncoding: UTF-8\nLazyData: true\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.1.0\nDepends: \n    Biobase\nSuggests: \n    knitr,\n    rmarkdown,\n    pkgdown\nURL: https://bioinformatics-research-network.github.io/workshop-template\nBugReports: https://github.com/Bioinformatics-Research-Network/workshop-template/issues/new/choose\nVignetteBuilder: knitr\nDockerImage: ghcr.io/seandavi/buildabiocworkshop:latest\n"
+    },
+    "forkCount": 0,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "Bioinformatics-Research-Network/workshop-template",
+    "pkgdown": {
+     "id": "B_kwDOHGbFf9oAKGRjNjA3ZmMxNjM0ZmU3NzEwOTM4NWZmNmI2ZWE0NGYyYjZmM2ExYTc"
+    },
+    "pushedAt": "2022-03-31T22:51:58Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 0,
+    "url": "https://github.com/Bioinformatics-Research-Network/workshop-template",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "HOWTO_BUILD_WORKSHOP.Rmd"
+      },
+      {
+       "name": "workshop_example.Rmd"
+      }
+     ]
+    }
+   },
+   "r45": {
+    "createdAt": "2023-03-10T01:15:03Z",
+    "description": "R package to visualize colocalization for single cell & spatially-resolved genomics data",
+    "description_file": {
+     "text": "Package: escheR\nTitle: Unified multi-dimensional visualizations with Gestalt principles\nVersion: 1.3.2\nAuthors@R: c(\n    person(\"Boyi\", \"Guo\",\n           email = \"boyi.guo.work@gmail.com\", role = c(\"aut\", \"cre\"),\n           comment = c(ORCID = \"0000-0003-2950-2349\")),\n    person(c(\"Stephanie\", \"C.\"), \"Hicks\",  role = c(\"aut\"), \n            email = \"shicks19@jhu.edu\", \n            comment = c(ORCID = \"0000-0002-7858-0231\")),\n    person(c(\"Erik\", \"D.\"), \"Nelson\",\n           email = \"erik.nelson116@gmail.com\", role = c(\"ctb\"),\n           comment = c(ORCID = \"0000-0001-8477-0982\"))\n            )\nDescription: The creation of effective visualizations is a fundamental component\n    of data analysis. In biomedical research, new challenges are emerging to \n    visualize multi-dimensional data in a 2D space, but current data \n    visualization tools have limited capabilities. To address this problem,\n    we leverage Gestalt principles to improve the design and interpretability\n    of multi-dimensional data in 2D data visualizations, layering aesthetics\n    to display multiple variables. The proposed visualization can be applied\n    to spatially-resolved transcriptomics data, but also broadly to data\n    visualized in 2D space, such as embedding visualizations. We provide this\n    open source R package escheR, which is built off of the state-of-the-art\n    ggplot2 visualization framework and can be seamlessly integrated into\n    genomics toolboxes and workflows.\nLicense: MIT + file LICENSE\nEncoding: UTF-8\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.2.3\nbiocViews: \n    Spatial, \n    SingleCell,\n    Transcriptomics,\n    Visualization,\n    Software\nDepends:\n    ggplot2,\n    R (>= 4.3)\nImports: \n    SpatialExperiment (>= 1.6.1),\n    SingleCellExperiment, \n    rlang,\n    SummarizedExperiment\nBugReports: https://github.com/boyiguo1/escheR/issues\nURL: https://github.com/boyiguo1/escheR\nSuggests: \n    STexampleData,\n    BumpyMatrix,\n    knitr,\n    rmarkdown,\n    BiocStyle,\n    ggpubr,\n    scran,\n    scater,\n    scuttle,\n    Seurat,\n    hexbin\nVignetteBuilder: knitr\n"
+    },
+    "forkCount": 3,
+    "homepageUrl": "https://boyi-guo.com/escheR/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "boyiguo1/escheR",
+    "pkgdown": {
+     "id": "B_kwDOJHpTr9oAKGQ3MWFjZmI5MGM4MWIwOWJjOGIyNWFhZDIxMTU5MjVhZmNkMWZmN2Q"
+    },
+    "pushedAt": "2024-01-12T21:44:43Z",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "multidimensional"
+       }
+      },
+      {
+       "topic": {
+        "name": "rstats"
+       }
+      },
+      {
+       "topic": {
+        "name": "single-cell"
+       }
+      },
+      {
+       "topic": {
+        "name": "spatial-omics"
+       }
+      },
+      {
+       "topic": {
+        "name": "visualization"
+       }
+      }
+     ]
+    },
+    "stargazerCount": 8,
+    "url": "https://github.com/boyiguo1/escheR",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "SRT_eg.Rmd"
+      },
+      {
+       "name": "more_than_visium.Rmd"
+      }
+     ]
+    }
+   },
+   "r46": {
+    "createdAt": "2023-04-15T14:38:43Z",
+    "description": "Scalable thin plate spline model to analyze spatially resolved transcirptomics data",
+    "description_file": {
+     "text": "Package: tpSVG\nTitle: Thin plate models to detect spatially variable genes \nVersion: 0.99.7\nAuthors@R: c(\n    person(\"Boyi\", \"Guo\",\n           email = \"boyi.guo.work@gmail.com\",\n           role = c(\"aut\", \"cre\"),\n           comment = c(ORCID = \"0000-0003-2950-2349\")),\n    person(\"Lukas M.\", \"Weber\", \n           email = \"lukas.weber.edu@gmail.com\", \n           role = c(\"ctb\"), \n           comment = c(ORCID = \"0000-0002-3282-1730\")), \n    person(\"Stephanie C.\", \"Hicks\", \n           email = \"shicks19@jhu.edu\", \n           role = c(\"aut\"), \n           comment = c(ORCID = \"0000-0002-7858-0231\")))\nDescription: The goal of `tpSVG` is to detect and visualize spatial variation in\n  the gene expression for spatially resolved transcriptomics data analysis.\n  Specifically, `tpSVG` introduces a family of count-based models, with \n  generalizable parametric assumptions such as Poisson distribution or \n  negative binomial distribution. In addition, comparing to currently \n  available count-based model for spatially resolved data analysis, the \n  `tpSVG` models improves computational time, and hence greatly improves \n  the applicability of count-based models in SRT data analysis. \nLicense: MIT + file LICENSE\nURL: https://github.com/boyiguo1/tpSVG\nBugReports: https://github.com/boyiguo1/tpSVG/issues\nbiocViews: \n    Spatial, \n    Transcriptomics, \n    GeneExpression, \n    Software,\n    StatisticalMethod,\n    DimensionReduction,\n    Regression,\n    Preprocessing\nEncoding: UTF-8\nDepends: \n    mgcv,\n    R (>= 4.4)\nRoxygen: list(markdown = TRUE)\nRoxygenNote: 7.2.3\nImports: \n    stats,\n    BiocParallel,\n    MatrixGenerics,\n    methods,\n    SingleCellExperiment,\n    SummarizedExperiment,\n    SpatialExperiment\nSuggests: \n    BiocStyle,\n    knitr,\n    nnSVG,\n    rmarkdown,\n    scran,\n    scuttle,\n    STexampleData,\n    escheR,\n    ggpubr,\n    colorspace,\n    BumpyMatrix,\n    sessioninfo,\n    testthat (>= 3.0.0)\nVignetteBuilder: knitr\nConfig/testthat/edition: 3\n"
+    },
+    "forkCount": 0,
+    "homepageUrl": "https://boyi-guo.com/tpSVG",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "boyiguo1/tpSVG",
+    "pkgdown": {
+     "id": "B_kwDOJXMwstoAKGQ3MWFjZmI5MGM4MWIwOWJjOGIyNWFhZDIxMTU5MjVhZmNkMWZmN2Q"
+    },
+    "pushedAt": "2024-02-28T17:41:04Z",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "rstats"
+       }
+      },
+      {
+       "topic": {
+        "name": "spatially-variable-genes"
+       }
+      },
+      {
+       "topic": {
+        "name": "spatially-resolve"
+       }
+      }
+     ]
+    },
+    "stargazerCount": 2,
+    "url": "https://github.com/boyiguo1/tpSVG",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "intro_to_tpSVG.Rmd"
+      }
+     ]
+    }
+   },
+   "r47": {
+    "createdAt": "2020-01-14T10:13:57Z",
+    "description": "R Interface to Call Programs from Infernal RNA Covariance Model Package",
+    "description_file": {
+     "text": "Package: inferrnal\nTitle: Interface to Call Programs from Infernal RNA Covariance Model Package\nVersion: 0.99.9\nAuthors@R: \n    person(given = \"Brendan\",\n           family = \"Furneaux\",\n           role = c(\"aut\", \"cre\"),\n           email = \"brendan.furneaux@gmail.com\",\n           comment = c(ORCID = \"0000-0003-3522-7363\"))\nDescription: Search for matches to a covariance model in RNA sequences, or\n    align RNA sequences to a covariance model. Covariance models use a\n    combination of primary structure (nucleotide sequence) and secondary\n    structure (base pairing) to model non-protein-coding RNA families.\n    This package is a thin wrapper around the Infernal package, which is not\n    included and needs to be installed independently. Functions to read,\n    write, and manipulate multiple sequence alignments in Stockholm\n    format are also included.\nLicense: MIT + file LICENSE\nEncoding: UTF-8\nLazyData: FALSE\nSystemRequirements: Infernal\nURL: https://github.com/brendanf/inferrnal\nBugReports: https://github.com/brendanf/inferrnal/issues\nImports: \n    assertthat,\n    Biostrings,\n    IRanges,\n    methods,\n    stats,\n    utils\nRoxygenNote: 7.3.2\nRoxygen: list(markdown = TRUE)\nbiocViews:\n    SequenceMatching,\n    ThirdPartyClient,\n    Metagenomics,\n    HiddenMarkovModel,\n    DNASeq,\n    RNASeq,\n    Annotation,\n    Alignment,\n    MultipleSequenceAlignment\nSuggests: \n    testthat (>= 3.0.0),\n    knitr,\n    rmarkdown,\n    covr,\n    ShortRead\nVignetteBuilder: knitr\nConfig/testthat/edition: 3\n"
+    },
+    "forkCount": 1,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "brendanf/inferrnal",
+    "pkgdown": null,
+    "pushedAt": "2024-11-24T10:24:32Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 5,
+    "url": "https://github.com/brendanf/inferrnal",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "inferrnal.Rmd"
+      }
+     ]
+    }
+   },
+   "r48": {
+    "createdAt": "2020-01-13T15:19:37Z",
+    "description": "Cut rDNA sequences into domains using covariance models",
+    "description_file": {
+     "text": "Package: LSUx\nTitle: Cut rDNA Sequences Into Domains Using Covariance Models\nVersion: 0.99.8\nAuthors@R: \n    person(given = \"Brendan\",\n           family = \"Furneaux\",\n           role = c(\"aut\", \"cre\"),\n           email = \"brendan.furneaux@gmail.com\",\n           comment = c(ORCID = \"0000-0003-3522-7363\"))\nDescription: LSUx is a tool to extract domains from rDNA using covariance models\n    as implemented in the Infernal package.\nLicense: MIT + file LICENSE\nEncoding: UTF-8\nLazyData: true\nImports:\n    magrittr,\n    assertthat,\n    Biostrings,\n    ShortRead,\n    dplyr,\n    futile.logger,\n    inferrnal (>= 0.99.8),\n    IRanges,\n    methods,\n    purrr,\n    rlang,\n    stats,\n    stringr,\n    stringi,\n    tibble,\n    tidyr,\n    tidyselect\nSuggests:\n    rITSx (>= 0.0.5),\n    knitr,\n    rmarkdown,\n    covr,\n    testthat (>= 2.1.0)\nRoxygenNote: 7.3.2\nbiocViews:\n    SequenceMatching,\n    ThirdPartyClient,\n    Metagenomics,\n    HiddenMarkovModel,\n    DNASeq,\n    RNASeq,\n    Annotation,\n    Alignment,\n    MultipleSequenceAlignment\nVignetteBuilder: knitr\nRemotes:\n    brendanf/inferrnal,\n    brendanf/rITSx\nDepends: \n    R (>= 4.1)\nRoxygen: list(markdown = TRUE)\n"
+    },
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "brendanf/LSUx",
+    "pkgdown": null,
+    "pushedAt": "2024-09-30T07:48:53Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 2,
+    "url": "https://github.com/brendanf/LSUx",
+    "vignettes": {
+     "entries": [
+      {
+       "name": ".gitignore"
+      },
+      {
+       "name": "LSUx.Rmd"
+      }
+     ]
+    }
+   },
+   "r49": {
+    "createdAt": "2019-06-04T08:28:36Z",
+    "description": "Pathway enrichment computations using a regularized regression approach to incorporate inter-pathway relations in the statistical model.",
+    "description_file": {
+     "text": "Package: pareg\nTitle: Pathway enrichment using a regularized regression approach\nVersion: 1.5.1\nAuthors@R:\n    c(\n        person(\n            given = \"Kim Philipp\", family = \"Jablonski\",\n            role = c(\"aut\", \"cre\"),\n            email = \"kim.philipp.jablonski@gmail.com\",\n            comment = c(ORCID = \"0000-0002-4166-4343\")\n        )\n    )\nDescription: Compute pathway enrichment scores while accounting for term-term relations.\n    This package uses a regularized multiple linear regression to regress differential expression p-values obtained from multi-condition experiments on a pathway membership matrix.\n    By doing so, it is able to incorporate additional biological knowledge into the enrichment analysis and to estimate pathway enrichment scores more robustly.\nURL: https://github.com/cbg-ethz/pareg\nBugReports: https://github.com/cbg-ethz/pareg/issues\nbiocViews: Software, StatisticalMethod, GraphAndNetwork, Regression, GeneExpression, DifferentialExpression, NetworkEnrichment, Network\nLicense: GPL-3\nEncoding: UTF-8\nLazyData: false\nDepends:\n    R (>= 4.2),\n    tensorflow (>= 2.2.0),\n    tfprobability (>= 0.10.0)\nSuggests:\n    knitr,\n    rmarkdown,\n    testthat (>= 2.1.0),\n    BiocStyle,\n    formatR,\n    plotROC,\n    PRROC,\n    mgsa,\n    topGO,\n    msigdbr,\n    betareg,\n    fgsea,\n    ComplexHeatmap,\n    GGally,\n    ggsignif,\n    circlize,\n    enrichplot,\n    ggnewscale,\n    tidyverse,\n    cowplot,\n    ggfittext,\n    simplifyEnrichment,\n    GSEABenchmarkeR,\n    BiocParallel,\n    ggupset,\n    latex2exp,\n    org.Hs.eg.db,\n    GO.db\nVignetteBuilder: knitr\nRoxygenNote: 7.2.3\nImports:\n    stats,\n    tidyr,\n    purrr,\n    future,\n    doFuture,\n    foreach,\n    doRNG,\n    tibble,\n    glue,\n    tidygraph,\n    igraph,\n    proxy,\n    dplyr,\n    magrittr,\n    ggplot2,\n    ggraph,\n    rlang,\n    progress,\n    Matrix,\n    keras,\n    nloptr,\n    ggrepel,\n    methods,\n    DOSE,\n    stringr,\n    reticulate,\n    logger,\n    hms,\n    devtools,\n    basilisk\nStagedInstall: no\n"
+    },
+    "forkCount": 3,
+    "homepageUrl": "https://cbg-ethz.github.io/pareg/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "cbg-ethz/pareg",
+    "pkgdown": {
+     "id": "MDQ6QmxvYjE5MDE2MDg1MDplYzgzMTY5Y2YwZTI3OTcyZDVhMGQ4NGNkOTEwYmE2ZjU4OWE5ZWYz"
+    },
+    "pushedAt": "2023-07-12T07:59:41Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 8,
+    "url": "https://github.com/cbg-ethz/pareg",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "bibliography.bib"
+      },
+      {
+       "name": "pareg.Rmd"
+      },
+      {
+       "name": "pathway_similarities.Rmd"
+      }
+     ]
+    }
+   },
+   "r5": {
+    "createdAt": "2022-03-18T15:44:40Z",
+    "description": "Usage of Bioconductor packages on GPUs, available docker images for bioconductor-ml",
+    "description_file": null,
+    "forkCount": 0,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/BiocGPU",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T21:10:26Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 1,
+    "url": "https://github.com/Bioconductor/BiocGPU",
+    "vignettes": null
+   },
+   "r6": {
+    "createdAt": "2025-01-14T12:52:18Z",
+    "description": null,
+    "description_file": {
+     "text": "Package: BiocHowTo\nType: Package\nTitle: A Collection of How To Documents For Bioconductor\nVersion: 0.1.0\nAuthors@R: c(\n    person(\n        \"Charlotte\", \"Soneson\",\n        email = \"charlottesoneson@gmail.com\",\n        role = c(\"aut\", \"cre\")\n    ),\n    person(\n        \"Hervé\", \"Pagès\",\n        role = \"aut\"\n    ),\n    person(\n        \"Dan\", \"Tenenbaum\",\n        role = \"aut\"\n    ),\n    person(\n        \"Valerie\", \"Obenchain\",\n        role = \"aut\"\n    ),\n    person(\n        \"Marc\", \"Carlson\",\n        role = \"aut\"\n    ),\n    person(\n        \"Martin\", \"Morgan\",\n        role = \"aut\"\n    ),\n    person(\n        \"James\", \"Hester\",\n        role = \"aut\"\n    ),\n    person(\n        \"Vince\", \"Carey\",\n        role = \"aut\"\n    ),\n    person(\n        \"Laurent\", \"Gatto\",\n        role = \"aut\"\n    ),\n    person(\n        \"Pedro\", \"Baldoni\",\n        role = \"aut\"\n    ),\n    person(\n        \"Jenny\", \"Drnevich\",\n        role = \"aut\"\n    ),\n    person(\n        \"Robert\", \"Castelo\",\n        role = \"aut\"\n    ),\n    person(\n        \"Michael\", \"Stadler\",\n        role = \"aut\"\n    ),\n    person(\n        \"Fabricio\", \"Almeida-Silva\",\n        role = \"aut\"\n    ),\n    person(\n        \"Jacques\", \"Serizay\",\n        role = \"aut\"\n    )\n  )\nDescription: This package provides a crowd-sourced collection of 'How To'\n    documents related to Bioconductor packages.\nLicense: MIT + file LICENSE\nEncoding: UTF-8\nLazyData: false\nSuggests:\n    knitr,\n    rmarkdown\nRoxygenNote: 7.3.2\nVignetteBuilder:\n    quarto\nImports:\n    quarto,\n    BiocStyle,\n    GenomicAlignments,\n    pasillaBamSubset,\n    txdbmaker,\n    mzR,\n    MsDataHub,\n    Spectra,\n    AnnotationHub,\n    TxDb.Hsapiens.UCSC.hg38.knownGene,\n    BSgenome.Hsapiens.UCSC.hg38,\n    GenomicFeatures,\n    Biostrings,\n    Rsamtools,\n    GSEABase,\n    GSVA,\n    rtracklayer,\n    GenomicRanges,\n    BSgenome, \n    tidyomics, \n    airway, \n    readxl\nURL: https://github.com/bioconductor/BiocHowTo, \n    https://bioconductor.github.io/BiocHowTo/\n"
+    },
+    "forkCount": 8,
+    "homepageUrl": "https://bioconductor.github.io/BiocHowTo/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": {
+     "spdxId": "NOASSERTION"
+    },
+    "nameWithOwner": "Bioconductor/BiocHowTo",
+    "pkgdown": {
+     "id": "B_kwDONqJqmdoAKGFhZjYxMWFkODQ1NTEzZTI5N2M1ODQyODRiYjcyMWY1YjM4OTAyOTk"
+    },
+    "pushedAt": "2026-03-18T02:26:00Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 6,
+    "url": "https://github.com/Bioconductor/BiocHowTo",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "how-to-compute-read-coverage.qmd"
+      },
+      {
+       "name": "how-to-compute-sequence-composition-for-genomic-regions.qmd"
+      },
+      {
+       "name": "how-to-extract-promoter-sequences.qmd"
+      },
+      {
+       "name": "how-to-get-exon-intron-sequence-for-gene.qmd"
+      },
+      {
+       "name": "how-to-load-gene-from-gff-gtf.qmd"
+      },
+      {
+       "name": "how-to-read-big-bam-file-in-chunks.qmd"
+      },
+      {
+       "name": "how-to-read-gene-sets-from-gmt-files.qmd"
+      },
+      {
+       "name": "how-to-read-mass-spectrometry-data.qmd"
+      },
+      {
+       "name": "how-to-read-paired-end-reads-from-bam-file.qmd"
+      },
+      {
+       "name": "how-to-read-single-end-reads-from-bam-file.qmd"
+      },
+      {
+       "name": "how-to-retrieve-gene-model-from-annotationhub.qmd"
+      },
+      {
+       "name": "how-to-use-tidy-principles-for-granges-manipulation.qmd"
+      },
+      {
+       "name": "how-to-use-tidy-principles-for-rna-seq-analysis.qmd"
+      }
+     ]
+    }
+   },
+   "r7": {
+    "createdAt": "2015-12-01T15:07:28Z",
+    "description": "Course material for introductory R / Bioconductor courses",
+    "description_file": {
+     "text": "Package: BiocIntro\nType: Package\nTitle: Training Material for Introductory R Courses\nVersion: 0.0.8\nAuthors@R: c(\n    person(\"Martin\", \"Morgan\", role=c(\"aut\", \"cre\"),\n        email=\"martin.morgan@roswellpark.org\"))\nDescription: Vignettes and resources to support introductory R\n    training courses.\nSuggests: BiocStyle, knitr\nLicense: Artistic-2.0\nVignetteBuilder: knitr\n"
+    },
+    "forkCount": 44,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/BiocIntro",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T20:27:19Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 44,
+    "url": "https://github.com/Bioconductor/BiocIntro",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "ZMakefile"
+      }
+     ]
+    }
+   },
+   "r8": {
+    "createdAt": "2015-09-30T15:35:40Z",
+    "description": "Course material for Lyon, France 2015",
+    "description_file": {
+     "text": "Package: BiocLyon2015\nType: Package\nTitle: Training Material for Bioconductor Course, IARC, Lyon, France,\n    2015\nVersion: 0.0.1\nAuthors@R: c(\n    person(\"Martin\", \"Morgan\", role=\"cre\",\n        email=\"mtmorgan@fredhutch.org\"))\nDescription: Vignettes and resources to support a three-day R /\n    Bioconductor training course offered at IARC, Lyon, France,\n    26-28 October 2015.\nImports: BiocInstaller\nSuggests: BiocStyle, knitr\nLicense: Artistic-2.0\nVignetteBuilder: knitr\n"
+    },
+    "forkCount": 0,
+    "homepageUrl": null,
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/BiocLyon2015",
+    "pkgdown": null,
+    "pushedAt": "2023-03-15T20:26:58Z",
+    "repositoryTopics": {
+     "nodes": []
+    },
+    "stargazerCount": 2,
+    "url": "https://github.com/Bioconductor/BiocLyon2015",
+    "vignettes": {
+     "entries": [
+      {
+       "name": "ALLphenoData.tsv"
+      },
+      {
+       "name": "AMakefile"
+      },
+      {
+       "name": "L0-Overview.Rmd"
+      },
+      {
+       "name": "L1-Introduction.Rmd"
+      },
+      {
+       "name": "L2-Data-Representation.Rmd"
+      },
+      {
+       "name": "L3-Variants.Rmd"
+      },
+      {
+       "name": "L4-RNASeq.Rmd"
+      },
+      {
+       "name": "L5-Large-Data.Rmd"
+      },
+      {
+       "name": "L6-Visualization.Rmd"
+      },
+      {
+       "name": "hg19_alias.tab"
+      },
+      {
+       "name": "our_figures"
+      }
+     ]
+    }
+   },
+   "r9": {
+    "createdAt": "2026-08-12T10:56:14Z",
+    "description": "Playbook for producing FAIR Bioconductor assets.",
+    "description_file": null,
+    "forkCount": 2,
+    "homepageUrl": "https://bioconductor.github.io/bioconductor-community-handbook/",
+    "isArchived": false,
+    "isFork": false,
+    "licenseInfo": null,
+    "nameWithOwner": "Bioconductor/bioconductor-community-handbook",
+    "pkgdown": null,
+    "pushedAt": "2026-11-16T11:16:16Z",
+    "repositoryTopics": {
+     "nodes": [
+      {
+       "topic": {
+        "name": "bioconductor"
+       }
+      },
+      {
+       "topic": {
+        "name": "fair-principles"
+       }
+      }
+     ]
+    },
+    "stargazerCount": 2,
+    "url": "https://github.com/Bioconductor/bioconductor-community-handbook",
+    "vignettes": null
+   }
+  }
+ }
+}

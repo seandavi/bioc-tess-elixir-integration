@@ -1,0 +1,252 @@
+---
+title: Multi-sample analyses
+teaching: 30 # Minutes of teaching in the lesson
+exercises: 15 # Minutes of exercises in the lesson
+---
+
+:::::::::::::::::::::::::::::::::::::: questions 
+
+- How can we integrate data from multiple batches, samples, and studies?
+- How can we identify differentially expressed genes between experimental conditions for each cell type?
+- How can we identify changes in cell type abundance between experimental conditions?
+
+::::::::::::::::::::::::::::::::::::::::::::::::
+
+::::::::::::::::::::::::::::::::::::: objectives
+
+- Correct batch effects and diagnose potential problems such as over-correction.
+- Perform differential expression comparisons between conditions based on pseudo-bulk samples.
+- Perform differential abundance comparisons between conditions.
+
+::::::::::::::::::::::::::::::::::::::::::::::::
+
+
+## Setup and data exploration
+
+As before, we will use the the wild-type data from the Tal1 chimera experiment:
+
+- Sample 5: E8.5 injected cells (tomato positive), pool 3
+- Sample 6: E8.5 host cells (tomato negative), pool 3
+- Sample 7: E8.5 injected cells (tomato positive), pool 4
+- Sample 8: E8.5 host cells (tomato negative), pool 4
+- Sample 9: E8.5 injected cells (tomato positive), pool 5
+- Sample 10: E8.5 host cells (tomato negative), pool 5
+
+Note that this is a paired design in which for each biological replicate (pool 3, 4, and 5), we have both host and injected cells.
+
+We start by loading the data and doing a quick exploratory analysis, essentially applying the normalization and visualization techniques that we have seen in the previous lectures to all samples. Note that this time we're selecting samples 5 to 10, not just 5 by itself. Also note the `type = "processed"` argument: we are explicitly selecting the version of the data that has already been QC processed.
+
+```{r chunk-opts, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+library(BiocStyle)
+```
+
+```{r setup}
+library(MouseGastrulationData)
+library(edgeR)
+library(scater)
+library(ggplot2)
+library(scrapper)
+library(pheatmap)
+
+sce <- WTChimeraData(samples = 5:10, type = "processed")
+
+sce
+
+colData(sce)
+```
+
+For the sake of making these examples run faster, we drop low quality cells (stripped nuclei and doublets) and also randomly select 50% cells per sample.
+
+```{r}
+drop <- sce$celltype.mapped %in% c("stripped", "Doublet")
+
+sce <- sce[,!drop]
+
+set.seed(29482)
+
+idx <- unlist(tapply(colnames(sce), sce$sample, function(x) {
+    perc <- round(0.50 * length(x))
+    sample(x, perc)
+}))
+
+sce <- sce[,idx]
+```
+
+We now normalize the data, run some dimensionality reduction steps, and visualize the data in a tSNE plot. In this case we have many different cell types, so we define a custom palette with many visually distinct colors (adapted from the `polychrome` palette in the [`pals` package](https://cran.r-project.org/web/packages/pals/vignettes/pals_examples.html)). 
+
+```{r}
+sce <- sce |> 
+  normalizeRnaCounts.se() |>
+  chooseRnaHvgs.se()
+
+sce <- sce |> 
+  runPca.se(features = rowData(sce)$hvg) |> 
+  runTsne.se()
+
+sce$sample <- as.factor(sce$sample)
+
+plotTSNE(sce, colour_by = "sample")
+
+color_vec <- c("#5A5156", "#E4E1E3", "#F6222E", "#FE00FA", "#16FF32", "#3283FE", 
+               "#FEAF16", "#B00068", "#1CFFCE", "#90AD1C", "#2ED9FF", "#DEA0FD", 
+               "#AA0DFE", "#F8A19F", "#325A9B", "#C4451C", "#1C8356", "#85660D", 
+               "#B10DA1", "#3B00FB", "#1CBE4F", "#FA0087", "#333333", "#F7E1A0", 
+               "#C075A6", "#782AB6", "#AAF400", "#BDCDFF", "#822E1C", "#B5EFB5", 
+               "#7ED7D1", "#1C7F93", "#D85FF7", "#683B79", "#66B0FF", "#FBE426")
+
+plotTSNE(sce, colour_by = "celltype.mapped") +
+    scale_color_manual(values = color_vec) +
+    theme(legend.position = "bottom")
+```
+
+There are evident sample effects. Depending on the analysis that you want to perform you may want to remove or retain the sample effect. For instance, if the goal is to identify cell types with a clustering method, one may want to remove the sample effects with "batch effect" correction methods.
+
+For now, let's assume that we want to remove this effect.
+
+:::: challenge
+
+It seems like samples 5 and 6 are clearly separated off the other samples in gene expression space. Given the group of cells in each sample, why might this make sense for these samples as opposed to some other pair of samples? What is the factor presumably leading to this difference?
+
+::: solution
+
+Samples 5 and 6 were from the same "pool" of cells. Looking at the documentation for the dataset under `?WTChimeraData` we see that the pool variable is defined as: "Integer, embryo pool from which cell derived; samples with same value are matched." So samples 5 and 6 have an experimental factor in common which causes a shared, systematic difference in their gene expression profiles compared to the other samples. That's why you can see many isolated blue/orange clusters on the first TSNE plot. If you were developing single-cell library preparation protocols you might want to preserve this effect to understand how variation in pools leads to variation in expression, but for now, given that we're investigating other effects, we'll want to remove this as undesired technical variation.
+
+:::
+
+::::
+
+## Correcting batch effects
+
+We "correct" the effect of samples with the `correctMnn.se()` function
+in the `r Biocpkg("scrapper")` package, using the `sample` column as the batch variable.
+
+
+```{r}
+set.seed(10102)
+
+merged <- correctMnn.se(sce,
+                        block = sce$sample)
+
+merged <- runTsne.se(merged, 
+                     reddim.type = "MNN")
+
+plotTSNE(merged, colour_by = "sample")
+```
+
+We can also see that when coloring cells by cell type, the cell types are now largely confined to individual clusters:
+
+```{r}
+plotTSNE(merged, colour_by = "celltype.mapped") +
+    scale_color_manual(values = color_vec) +
+    theme(legend.position = "bottom")
+```
+
+Once we have removed the sample effect, we can proceed with the differential 
+expression (DE) analysis.
+
+:::: challenge
+
+True or False? After batch correction, no batch-level information is present in the corrected data.
+
+::: solution
+
+False. Batch-level data can be retained through confounding with experimental factors or poor ability to distinguish experimental effects from batch effects. Remember, the changes needed to correct the data are empirically estimated, so they can carry along error. 
+
+While batch effect correction algorithms usually do a pretty good job, it's smart to do a sanity check for batch effects at the end of your analysis. You always want to make sure that that effect you're resting your paper submission on isn't driven by batch effects.
+
+:::
+
+::::
+
+
+## Differential Expression
+
+In order to perform a differential expression (DE) analysis, we need to identify
+groups of cells across samples/conditions (depending on the experimental 
+design and the overall goal of the experiment). 
+
+As we have seen before, there are two ways of grouping cells, cell clustering and cell
+labeling. Here, we apply the second approach to group cells
+according to the already annotated cell types to proceed with the computation of
+the pseudo-bulk samples.
+
+### Pseudo-bulk samples
+
+To compute differences between groups of cells, a possible way is to compute
+pseudo-bulk samples, where we summarize the gene expression for all the cells of each
+specific cell type. We are then able to detect differences in gene expression 
+between two different conditions for one cell type at a time.
+
+To compute pseudo-bulk samples, we use the `aggregateAcrossCells` function in the 
+`scrapper` package, which takes as input not only a SingleCellExperiment, 
+but also the label used for the identification of cell groups/types.
+Here, we use not just the cell type label, but also the sample ID, as
+we want be able to discern between replicates and conditions later in the analysis.
+
+```{r}
+# Using 'label' and 'sample' as our two factors; each column of the output
+# corresponds to one unique combination of these two factors.
+
+summed <- aggregateAcrossCells.se(
+    merged, 
+    factors = colData(merged)[,c("celltype.mapped", "sample")]
+)
+
+summed
+```
+
+### Differential Expression (DE) Analysis
+
+The main advantage of using pseudo-bulk samples is that we can use
+established methods for bulk DE analysis like 
+[edgeR](https://bioconductor.org/packages/edgeR) and
+[DESeq2](https://bioconductor.org/packages/DESeq2). Both, 
+[edgeR](https://bioconductor.org/packages/edgeR) and
+[DESeq2](https://bioconductor.org/packages/DESeq2),
+are based on negative binomial models, but differ in their normalization strategies
+and several implementation details.
+
+First, let's start with a specific cell type, for instance the "Mesenchymal stem
+cells", and analyze gene expression differences between conditions for this cell type.
+We store the counts table in a `DGEList` data container called `y`, along with experimental
+metadata.
+
+```{r}
+current <- summed[, summed$celltype.mapped == "Mesenchyme"]
+
+y <- DGEList(assay(current, "sums"), 
+             samples = colData(current))
+
+y
+```
+
+We usually want to discard low quality samples with low sequencing depth / library
+size as they have the potential to skew normalization and/or DE analysis.
+
+We can see that in our case we don't have low quality samples, so there is no need
+for such a filtering step.
+
+```{r}
+discarded <- current$counts < 10
+
+y <- y[,!discarded]
+
+table(discarded)
+```
+
+Typically, we also want to filter out genes
+with too low of an expression to be meaningfully retained in a statistical analysis
+for differential expression.
+
+```{r}
+keep <- filterByExpr(y, group = current$tomato)
+
+y <- y[keep,]
+
+table(keep)
+```
+
+We can now proceed with normalizing the data. There are several approaches for
+normalizing bulk data, that are thus readily applicable to pseudo-bulk data.
+Here, we use the Trimmed Mean of 
