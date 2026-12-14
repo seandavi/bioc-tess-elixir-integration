@@ -34,3 +34,13 @@ with `extract()` (network → `extract/<source>/`) and `normalize()` (snapshots 
 - Design and roadmap: [#1](https://github.com/seandavi/bioc-tess-elixir-integration/issues/1)
 - Bioconductor TeSS space: https://bioconductor.tesshub.org
 - Bioschemas profiles: [TrainingMaterial](https://bioschemas.org/profiles/TrainingMaterial/1.0-RELEASE), [Course](https://bioschemas.org/profiles/Course/1.0-RELEASE), [CourseInstance](https://bioschemas.org/profiles/CourseInstance/1.0-RELEASE)
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). This project follows the
+[Bioconductor Code of Conduct](CODE_OF_CONDUCT.md).
+
+## License and funding
+
+Code is [MIT licensed](LICENSE). Harvested metadata remains subject to each
+source's terms. Funded by NCI U24CA289073 (ITCR Bioconductor).
