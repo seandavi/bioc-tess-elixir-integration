@@ -1,0 +1,6673 @@
+{
+ "data": [
+  {
+   "attributes": {
+    "authors": [
+     "Joana Carlevaro",
+     "Martin Emons",
+     "SIB Swiss Institute of Bioinformatics",
+     "Peiying Cai",
+     "Deepak Tanwar",
+     "Mark Robinson",
+     "Julien Roux",
+     "Ivan Berest",
+     "David Francisco",
+     "Samuel Gunz",
+     "Deepak Tanwar",
+     "Peiying Cai",
+     "Mark Robinson",
+     "Julien Roux",
+     "Ivan Berest"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2026-05-21T03:00:46.778Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "## Overview\n\nSpatial transcriptomics is a rapidly evolving technology that allows researchers to study gene expression within the spatial context of tissue architecture. This course provides a practical introduction to the analysis of both sequencing-based and imaging-based spatially resolved transcriptomics (SRT) data, combining theoretical background with hands-on exercises using mostly the [R/Bioconductor](https://www.bioconductor.org/) ecosystem. Participants will gain an understanding of experimental design, data preprocessing, and downstream analysis workflows. Through lectures and guided practicals, the course aims to equip participants with the skills needed to perform their own spatial transcriptomics analyses and interpret the results in a biological context.\n\n## Audience\n\nThis course is designed for PhD students, postdoctoral and other researchers in the life sciences from both academia and industry who are seeking to understand and analyze spatial transcriptomics data.\n\n## Learning outcomes\n\nAt the end of the course, the participants are expected to:\n\n- **Explain** the principles and describe applications of both sequencing-based and imaging-based spatially-resolved transcriptomics (SRT)\n- **Identify** potential pitfalls and limitations of SRT experiments and analysis workflows.\n- **Define** applications for cell segmentation and apply frequently-used cell segmentation methods\n- **Assess** and interpret raw outputs and spatial metadata files, understanding their structure and relevance for downstream analyses.\n- **Define** important aspects of quality control, feature selection, dimensionality reduction and differential gene expression to SRT data and apply those. \n- **Clarify** various spatial statistics and their application to biological questions.\n- **Use** frequently-used methods to analyze multi-sample SRT experiments.\n\n## Prerequisites\n\n### Knowledge / competencies\n\n**Participants must have basic knowledge in UNIX, R, dimensionality reduction, clustering and Next-Generation Sequencing (NGS) techniques.**\n\nThis course is part of the [Omics Data Analysis learning path](https://www.sib.swiss/training/learning-paths?path=omics-data-analysis). To get the most out of this course, you should meet the learning outcomes of [Single-Cell Transcriptomics with R](https://www.sib.swiss/training/course/ISCTR), [Introduction to bulk RNA-Seq: From Quality Control to Pathway Analysis](https://www.sib.swiss/training/course/IRNAS), [NGS - Quality control, Alignment, Visualisation](https://www.sib.swiss/training/course/NGSQC), [First Steps with R in Life Sciences](https://www.sib.swiss/training/course/FSWRR) and [UNIX Fundamentals](https://www.sib.swiss/training/course/2012_UNIXF). \n\nIn summary, participants must already have a basic knowledge in:\n\n- Next Generation Sequencing (NGS) techniques\n- Analyzing gene expression data\n- Dimensionality reduction (PCA, UMAP)\n- Graph-based clustering \n- R (evaluate your R skills [here](https://docs.google.com/forms/d/e/1FAIpQLSdIyeuabd_ZOWXgI1MWHapmaOMu20L9ESkLDZiWnpmkpujyOg/viewform?usp=sf_link))\n- UNIX (self-assess your skills with the e-learning course [UNIX Fundamentals](https://www.sib.swiss/training/course/2012_UNIXF), and this [quiz](https://docs.google.com/forms/d/e/1FAIpQLSd2BEWeOKLbIRGBT_aDEGPce1FOaVYBbhBiaqcaHoBKNB27MQ/viewform?usp=sf_link))\n\n### Technical\n\nAttendees should have a Wi-Fi enabled computer. An online R and RStudio environment will be provided. However, in case you wish to perform the practical exercises on your own computer, please take a moment to install R (&gt; 4.5) and Rstudio before the course.\n\n## Schedule – CE(S)T time zone\n\n## Application\n\nThe registration fees for academics are **300 CHF** and **1500 CHF** for for-profit companies.\n\nWhile participants are registered on a first come, first served basis, exceptions may be made to ensure diversity and equity, which may increase the time before your registration is confirmed.\n\nApplications will close on **01.12.2026** or as soon as the places will be filled up. Cancellation after **01.12.2026** will not be reimbursed. Please note that participation in SIB courses is subject to our [general conditions](https://www.sib.swiss/legal-documents).\n\nYou will be informed by email of your registration confirmation. Upon reception of the confirmation email, participants will be asked to confirm attendance by paying the fees within **5 working days**.\n\n## Venue and Time\n\nThe course will take place at the University of Lausanne.\n\nThe course will start at 9:00 CET and end around 17:00 CET.\n\nPrecise information will be provided to the registered participants in due time.\n\n## Additional information\n\nCoordination: Geert van Geest, SIB Training group.\n\nA **Certificate of Attendance** will be sent provided you were present at the course, whereas a **Certificate of Achievement** recommending 0.75 ECTS will be sent provided you passed the exam.\n\nYou are welcome to register to the SIB courses mailing list to be informed of all future courses and workshops, as well as all important deadlines using the form [here](https://lists.sib.swiss/mailman/listinfo/courses).\n\nSIB abides by the [ELIXIR Code of Conduct](https://elixir-europe.org/events/code-of-conduct). Participants of SIB courses are also required to abide by the same code.\n\nFor more information, please contact [training@sib.swiss](mailto://training@sib.swiss).",
+    "difficulty-level": "beginner",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "introduction-to-spatial-transcriptomics-data-analysis",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Introduction to Spatial Transcriptomics Data Analysis",
+    "updated-at": "2026-12-14T03:01:18.618Z",
+    "url": "https://sib-swiss.github.io/intro-spatial-transcriptomics-training/",
+    "version": null
+   },
+   "id": "5479",
+   "links": {
+    "self": "/materials/introduction-to-spatial-transcriptomics-data-analysis"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "11",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Anna Delgado Tejedor",
+     "Toni Hermoso Pulido",
+     "Fabian Andrade Lozano",
+     "Sarah Bonnin",
+     "Luca Cozzuto",
+     "Julia Ponomarenko"
+    ],
+    "contact": "biocore@crg.eu",
+    "contributors": [
+     "Antonia Taiani"
+    ],
+    "created-at": "2026-03-27T08:49:45.560Z",
+    "date-created": "2026-03-17",
+    "date-modified": "2026-03-26",
+    "date-published": "2026-03-17",
+    "description": "Training material of the computational part of the Course held at the CRG: [Decoding Transcriptomes: A Practical Course on RNA-seq](https://courses.crg.eu/events/decoding-transcriptomes-practical-course-rna-seq).\r\nThe material provides an introduction to the skills needed to design robust RNA-seq experiments and to apply reproducible analysis workflows following the FAIR practices. Both theoretical lectures on the state-of-the-art transcriptomics and bioinformatics and hands-on exercises are offered, so students can deepen into the topic.",
+    "difficulty-level": "beginner",
+    "doi": "",
+    "external-resources": [
+     {
+      "api-url": "https://bio.tools/api/tool/nf-core-rnaseq",
+      "created-at": "2026-03-27T08:49:45.619Z",
+      "title": "nf-core-rnaseq",
+      "type": "tool",
+      "updated-at": "2026-03-27T08:49:45.619Z",
+      "url": "https://bio.tools/tool/nf-core-rnaseq"
+     },
+     {
+      "api-url": "https://bio.tools/api/tool/rstudio",
+      "created-at": "2026-03-27T08:49:45.751Z",
+      "title": "RStudio",
+      "type": "tool",
+      "updated-at": "2026-03-27T08:49:45.751Z",
+      "url": "https://bio.tools/tool/rstudio"
+     },
+     {
+      "api-url": "https://bio.tools/api/tool/fastqc",
+      "created-at": "2026-03-27T08:49:45.753Z",
+      "title": "FastQC",
+      "type": "tool",
+      "updated-at": "2026-03-27T08:49:45.753Z",
+      "url": "https://bio.tools/tool/fastqc"
+     },
+     {
+      "api-url": "https://bio.tools/api/tool/trim_galore",
+      "created-at": "2026-03-27T08:49:45.754Z",
+      "title": "Trim Galore",
+      "type": "tool",
+      "updated-at": "2026-03-27T08:49:45.754Z",
+      "url": "https://bio.tools/tool/trim_galore"
+     },
+     {
+      "api-url": "https://bio.tools/api/tool/multiqc",
+      "created-at": "2026-03-27T08:49:45.755Z",
+      "title": "MultiQC",
+      "type": "tool",
+      "updated-at": "2026-03-27T08:49:45.755Z",
+      "url": "https://bio.tools/tool/multiqc"
+     },
+     {
+      "api-url": "https://bio.tools/api/tool/ucsc_genome_browser",
+      "created-at": "2026-03-27T08:49:45.757Z",
+      "title": "UCSC Genome Browser",
+      "type": "tool",
+      "updated-at": "2026-03-27T08:49:45.757Z",
+      "url": "https://bio.tools/tool/ucsc_genome_browser"
+     },
+     {
+      "api-url": "https://bio.tools/api/tool/star",
+      "created-at": "2026-03-27T08:49:45.757Z",
+      "title": "STAR",
+      "type": "tool",
+      "updated-at": "2026-03-27T08:49:45.757Z",
+      "url": "https://bio.tools/tool/star"
+     },
+     {
+      "api-url": "https://bio.tools/api/tool/samtools",
+      "created-at": "2026-03-27T08:49:45.759Z",
+      "title": "SAMtools",
+      "type": "tool",
+      "updated-at": "2026-03-27T08:49:45.759Z",
+      "url": "https://bio.tools/tool/samtools"
+     },
+     {
+      "api-url": "https://bio.tools/api/tool/qualimap",
+      "created-at": "2026-03-27T08:49:45.759Z",
+      "title": "QualiMap",
+      "type": "tool",
+      "updated-at": "2026-03-27T08:49:45.759Z",
+      "url": "https://bio.tools/tool/qualimap"
+     },
+     {
+      "api-url": "https://bio.tools/api/tool/salmon",
+      "created-at": "2026-03-27T08:49:45.762Z",
+      "title": "Salmon",
+      "type": "tool",
+      "updated-at": "2026-03-27T08:49:45.762Z",
+      "url": "https://bio.tools/tool/salmon"
+     },
+     {
+      "api-url": "https://bio.tools/api/tool/bioconductor",
+      "created-at": "2026-03-27T08:49:45.763Z",
+      "title": "Bioconductor",
+      "type": "tool",
+      "updated-at": "2026-03-27T08:49:45.763Z",
+      "url": "https://bio.tools/tool/bioconductor"
+     },
+     {
+      "api-url": "https://bio.tools/api/tool/biomart",
+      "created-at": "2026-03-27T08:49:45.769Z",
+      "title": "biomaRt",
+      "type": "tool",
+      "updated-at": "2026-03-27T08:49:45.769Z",
+      "url": "https://bio.tools/tool/biomart"
+     },
+     {
+      "api-url": "https://bio.tools/api/tool/deseq",
+      "created-at": "2026-03-27T08:49:45.770Z",
+      "title": "DESeq",
+      "type": "tool",
+      "updated-at": "2026-03-27T08:49:45.770Z",
+      "url": "https://bio.tools/tool/deseq"
+     },
+     {
+      "api-url": "https://bio.tools/api/tool/ggplot2",
+      "created-at": "2026-03-27T08:49:45.771Z",
+      "title": "ggplot2",
+      "type": "tool",
+      "updated-at": "2026-03-27T08:49:45.771Z",
+      "url": "https://bio.tools/tool/ggplot2"
+     },
+     {
+      "api-url": "https://bio.tools/api/tool/enrichr",
+      "created-at": "2026-03-27T08:49:45.772Z",
+      "title": "Enrichr",
+      "type": "tool",
+      "updated-at": "2026-03-27T08:49:45.772Z",
+      "url": "https://bio.tools/tool/enrichr"
+     },
+     {
+      "api-url": "https://bio.tools/api/tool/gsea",
+      "created-at": "2026-03-27T08:49:45.773Z",
+      "title": "GSEA",
+      "type": "tool",
+      "updated-at": "2026-03-27T08:49:45.773Z",
+      "url": "https://bio.tools/tool/gsea"
+     },
+     {
+      "api-url": "https://bio.tools/api/tool/nextflow",
+      "created-at": "2026-03-27T08:49:45.774Z",
+      "title": "Nextflow",
+      "type": "tool",
+      "updated-at": "2026-03-27T08:49:45.774Z",
+      "url": "https://bio.tools/tool/nextflow"
+     },
+     {
+      "api-url": "https://bio.tools/api/tool/biocontainers",
+      "created-at": "2026-03-27T08:49:45.775Z",
+      "title": "BioContainers",
+      "type": "tool",
+      "updated-at": "2026-03-27T08:49:45.775Z",
+      "url": "https://bio.tools/tool/biocontainers"
+     }
+    ],
+    "fields": [],
+    "keywords": [
+     "RNA-seq",
+     "BIoinformatics",
+     "Transcriptomics",
+     "nf-co.re",
+     "Nextflow",
+     "Workflows",
+     "RStudio"
+    ],
+    "last-scraped": null,
+    "learning-objectives": "",
+    "licence": "MIT",
+    "operations": [],
+    "other-types": "",
+    "prerequisites": "Basic Linux skills\r\nBasic knowledge of R is preferred",
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Training materials",
+     "Course materials"
+    ],
+    "scientific-topics": [
+     {
+      "preferred-label": "RNA-Seq",
+      "uri": "http://edamontology.org/topic_3170"
+     },
+     {
+      "preferred-label": "Transcriptomics",
+      "uri": "http://edamontology.org/topic_3308"
+     },
+     {
+      "preferred-label": "Bioinformatics",
+      "uri": "http://edamontology.org/topic_0091"
+     },
+     {
+      "preferred-label": "FAIR data",
+      "uri": "http://edamontology.org/topic_4012"
+     },
+     {
+      "preferred-label": "Workflows",
+      "uri": "http://edamontology.org/topic_0769"
+     }
+    ],
+    "scraper-record": false,
+    "slug": "rna-seq-bioinformatics-course",
+    "status": "active",
+    "subsets": [],
+    "syllabus": "",
+    "target-audience": [
+     "Biologists interested in learning about RNA-seq"
+    ],
+    "title": "RNA-seq Bioinformatics Course",
+    "updated-at": "2026-03-27T08:49:45.560Z",
+    "url": "https://biocorecrg.github.io/RNAseq_coursesCRG_2026",
+    "version": ""
+   },
+   "id": "5451",
+   "links": {
+    "self": "/materials/rna-seq-bioinformatics-course"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "647",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": [
+      {
+       "id": "16",
+       "type": "nodes"
+      }
+     ]
+    },
+    "user": {
+     "data": {
+      "id": "41411",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Williams, Sarah"
+    ],
+    "contact": null,
+    "contributors": [
+     "Jaya, Frederick",
+     "Sinclair, James",
+     "Mori, Giorgia",
+     "O'Brien, Mitchell J",
+     "Winter, Uwe",
+     "Burke, Melissa"
+    ],
+    "created-at": "2026-02-28T03:02:25.959Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "This record includes training materials associated with the Australian BioCommons workshop ‘Spatial omics sampler’. This workshop took place on 25 February 2025.\n\n**Event description**\n\nThis workshop provides a practical introduction to comparative analysis of spatial omics data. Starting with a pre-processed in situ spatial dataset, we will undertake some basic differential expression, look at differences of proportions of cell types, and exploratory plotting. We will work in R, using mostly Bioconductor tools. We will use a cosMx dataset, but these approaches are applicable to other technologies like Xenium or vizgen.\n\nAlong the way we will discuss considerations specific to spatial analyses, how to scale it up to a full analysis, and how to assess our results. We will also introduce the[Spatial Sampler](https://swbioinf.github.io/spatialsnippets/index.html) collection of worked examples and code snippets for analyses on spatial datasets.\n\n**Lead trainer and content developer: **\n\nDr Sarah Williams, QCIF\n\n**Facilitators: **\n\nFred Jaya, Sydney Informatics Hub, University of Sydney\n\nJames Sinclair, Griffith University\n\n**Infrastructure provision: **\n\nDr Giorgia Mori, Australian BioCommons\n\nDr Mitchell O'Brien, Sydney Informatics Hub, University of Sydney\n\nUwe Winter, Australian BioCommons\n\n**Coordination and host:**\n\nDr Melissa Burke, Australian BioCommons.\n\n**Training materials**\n\nMaterials are shared under a Creative Commons Attribution 4.0 International agreement unless otherwise specified and were current at the time of the event.\n\nFiles and materials included in this record:\n\n- Event metadata (PDF): Information about the event including, description, event URL, learning objectives, prerequisites, technical requirements etc.\n\n- 2026-02-25 Spatial\\_Sampler\\_slides (PDF): The slides presented during this workshop\n\n** **\n\nMaterials shared elsewhere:\n\nTraining materials including detailed notes, exercises and code: [https://swbioinf.github.io/spatial-taster-workshop/](https://swbioinf.github.io/spatial-taster-workshop/)\n\nRmd files of R code used during the workshop via GitHub: [https://github.com/swbioinf/spatial-taster-workshop](https://github.com/swbioinf/spatial-taster-workshop)",
+    "difficulty-level": "notspecified",
+    "doi": "10.5281/zenodo.18795925",
+    "external-resources": [],
+    "fields": [],
+    "keywords": [
+     "Spatial omics"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "CC-BY-4.0",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "workshop-spatial-omics-sampler",
+    "status": "active",
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "WORKSHOP: Spatial omics sampler",
+    "updated-at": "2026-12-14T03:01:31.975Z",
+    "url": "https://zenodo.org/records/18795925",
+    "version": null
+   },
+   "id": "5409",
+   "links": {
+    "self": "/materials/workshop-spatial-omics-sampler"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "123",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Deepak Tanwar",
+     "SIB Swiss Institute of Bioinformatics"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2026-02-14T03:01:28.147Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "## Overview\n\nIntegrating multiple omics datasets allows researchers to gain a holistic view of biological systems. For example, combining ATAC-seq, RNA-seq, ChIP-seq, and bisulphite-seq can reveal the interplay between chromatin accessibility, gene expression, histone modifications, and DNA methylation. \n\nThis 3-day course focuses on the practical application of R to integrate and visualise such multiomics data. Participants will learn to process and combine these datasets, create overlap matrices to identify regions of co-occurrence, perform functional analysis of results, and master visualisation techniques to communicate complex findings effectively. The course emphasizes hands-on exercises and a project-based approach, enabling participants to directly apply these skills to their own research questions. Participants will work on group projects with published multiomics research data.\n\n## Audience\n\nThis course is designed for PhD students, postdoctoral and other researchers in the life sciences from both academia and industry who wish to integrate, analyse, interpret, and visualise high throughput multiomics data using R.\n\n\n## Learning outcomes\n\nAt the end of the course, the participants are expected to:\n\n* Explain the conceptual basis and necessary data structures for integrating ATAC-seq, RNA-seq, ChIP-seq, and bisulphite-seq.\n* Execute the full pipeline to import, normalize, and integrate pre-processed multiomics data using R and Bioconductor packages.\n* Differentiate and compare the results obtained from functional analysis methods to identify key regulated regions.\n* Design and generate advanced visualisations, for example enriched heatmaps, to effectively communicate the complex findings of multiomics data integration.\n* Lead the analysis and biological interpretation of a multiomics dataset, functioning as a culminating, challenging application of the entire workflow. \n\n\n## Prerequisites\n\n### Knowledge / competencies\n\nYou should meet the learning outcomes of [First Steps with R in Life Sciences](https://www.sib.swiss/training/course/FSWRR).\n\nWhile this course is designed for beginners in multiomics data integration, knowledge of fundamental biological concepts related to gene expression (RNA-seq), chromatin accessibility (ATAC-seq), histone modifications (ChIP-seq), and DNA methylation is highly recommended. Basic to intermediate R programming skills are required as participants will be challenged with more coding and interpretation exercises. We recommend you can confidently handle data manipulation and basic functions in R. **Test your R skills [here](https://docs.google.com/forms/d/e/1FAIpQLSdIyeuabd_ZOWXgI1MWHapmaOMu20L9ESkLDZiWnpmkpujyOg/viewform?usp=sf_link) before registering.**\n\n### Technical\n\nAttendees should have a Wi-Fi enabled computer. **An online R and RStudio-server environment will be provided**. \n\nIn case you wish to perform the practical exercises on your own computer, please make sure that your laptop contain over 8GB of RAM, and please take a moment to install the following before the course:\n\n- [R version](https://www.r-project.org/) &gt; 4.2.\n- Latest [RStudio](https://www.rstudio.com/products/rstudio/download/#download) version, the free version is perfectly fine.\n\n\n## Application\n\nThe registration fees for academics are **CHF 300** and **CHF 1500** for for-profit companies. While participants are registered on a first come, first served basis, exceptions may be made to ensure diversity and equity, which may increase the time before your registration is confirmed. \n\nYou will be informed by email of your registration confirmation. Upon reception of the confirmation email, participants will be asked to confirm attendance by paying the fees within 5 days.\n\nApplications close on **06/02/2026** or as soon as the places will be filled up. Deadline for free-of-charge cancellation is set to **06/02/2026**. Cancellation after this date will not be reimbursed. Please note that participation in SIB courses is subject to our [general conditions](https://www.sib.swiss/training/terms-and-conditions).\n\n## Venue and Time\n\nThis course will take place in Zurich.  \n\nIt will start at 9:00 and end around 17:00 every day. \n\nPrecise information will be provided to the participants in due time.\n\n\n## Additional information\n\nCoordination: Monique Zahn, SIB Training group.\n\nAt the end of the course, we will provide a *Certificate of Attendance* or a *Certificate of Achievement* recommending 0.75 ECTS credits (given a passed exam).\n\nYou are welcome to register to the SIB courses mailing list to be informed of all future courses and workshops, as well as all important deadlines using the form [here](https://lists.sib.swiss/postorius/lists/courses.lists.sib.swiss/).\n\nPlease note that participation in SIB courses is subject to our [general conditions](https://www.sib.swiss/training/terms-and-conditions).\n\nSIB abides by the [ELIXIR Code of Conduct](https://elixir-europe.org/events/code-of-conduct). Participants of SIB courses are also required to abide by the same code.\n\nFor more information, please contact [training@sib.swiss](mailto:training@sib.swiss).",
+    "difficulty-level": "beginner",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "biology-informed-integration-and-visualisation-of-multiomics-data",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Biology-informed Integration and Visualisation of Multiomics Data",
+    "updated-at": "2026-12-14T03:01:23.235Z",
+    "url": "https://sib-swiss.github.io/multiomics-biological-integration-training/",
+    "version": null
+   },
+   "id": "5325",
+   "links": {
+    "self": "/materials/biology-informed-integration-and-visualisation-of-multiomics-data"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "11",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Deepak Tanwar",
+     "Joana Carlevaro",
+     "Mark Robinson",
+     "Martin Emons",
+     "Peiying Cai",
+     "SIB Swiss Institute of Bioinformatics"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2025-12-03T03:00:49.953Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "# Introduction to Sequencing-based Spatial Transcriptomics Data Analysis\n\n## Overview\n\nSpatial transcriptomics is a rapidly evolving technology that allows researchers to study gene expression within the spatial context of tissue architecture. This course provides a practical introduction to the analysis of sequencing-based spatially resolved transcriptomics (SRT) data, combining theoretical background with hands-on exercises using mostly the R/[Bioconductor](https://www.bioconductor.org/) ecosystem. Participants will gain an understanding of experimental design, data preprocessing, and downstream analysis workflows. Through lectures and guided practicals, the course aims to equip participants with the skills needed to perform their own spatial transcriptomics analyses and interpret the results in a biological context.\n\n\n## Audience\n\nThis course is aimed at PhD students, postdoctoral and other researchers in the life sciences who are seeking to understand and analyze spatial transcriptomics data.\n\n## Learning outcomes\n\nAt the end of the course, the participants are expected to:\n\n- Explain the principles and describe applications of sequencing-based spatially-resolved transcriptomics (SRT)\n- Define the differences between sequencing-based SRT methods and imaging-based SRT methods.\n- Identify potential pitfalls and limitations of sequencing-based SRT experiments and analysis workflows.\n- Assess and interpret raw sequencing outputs and spatial metadata files, understanding their structure and relevance for downstream analyses.\n- Define important aspects of quality control, feature selection, dimensionality reduction and differentail gene expression to SRT data and apply those. \n- Clarify various spatial statistics and their application to biological questions.\n- Use frequently-used methods to analyze multi-sample SRT experiments.\n\n\n## Prerequisites\n\n### Knowledge\nYou should meet the learning outcomes of: \n\n- [Introduction to bulk RNA-Seq: From Quality Control to Pathway Analysis](https://www.sib.swiss/training/course/20250922_IRNAS)\n- [Introduction to Sequencing Data Analysis](https://www.sib.swiss/training/course/20251119_ISEDA)\n- [First Steps with R in Life Sciences](https://www.sib.swiss/training/course/20251013_FSWR)\n- [Single-Cell Transcriptomics with R](https://www.sib.swiss/training/course/20241112_ISCTR)\n\nIn summary, participants must already have a basic knowledge in:\n- Next Generation Sequencing (NGS) techniques\n- Analyzing gene expression data\n- Dimensionality reduction (PCA, UMAP)\n- Graph-based clustering \n- `R` (evaluate your `R` skills [here](https://docs.google.com/forms/d/e/1FAIpQLSdIyeuabd_ZOWXgI1MWHapmaOMu20L9ESkLDZiWnpmkpujyOg/viewform?usp=sf_link))\n- `UNIX` (self-assess your skills with the e-learning course [`UNIX` Fundamentals](https://www.sib.swiss/training/course/2012_UNIXF), and this [quiz](https://docs.google.com/forms/d/e/1FAIpQLSd2BEWeOKLbIRGBT_aDEGPce1FOaVYBbhBiaqcaHoBKNB27MQ/viewform?usp=sf_link))\n\n### Technical\n\nAttendees should have a Wi-Fi enabled computer. An online R and RStudio environment will be provided. However, in case you wish to perform the practical exercises on your own computer, please take a moment to install R (&gt; 4.5) and Rstudio before the course.\n\n## Application\n\nThe registration fees for academics are **CHF 200** and **CHF 1000** for for-profit companies. While participants are registered on a first come, first served basis, exceptions may be made to ensure diversity and equity, which may increase the time before your registration is confirmed. \n\nYou will be informed by email of your registration confirmation. Upon reception of the confirmation email, participants will be asked to confirm attendance by paying the fees within 5 days.\n\nApplications close on **02/12/2025** or as soon as the places will be filled up. Deadline for free-of-charge cancellation is set to **02/12/2025**. Cancellation after this date will not be reimbursed. Please note that participation in SIB courses is subject to our [general conditions](https://www.sib.swiss/training/terms-and-conditions).\n\n## Venue and Time\n\nThe course will take at Bern University. \n\nThe course will start at 9:15 and end around 17:00. \n\nPrecise information will be provided to the participants in due time.\n\n\n## Additional information\n\nCoordination: Geert van Geest\n\nWe will recommend 0.5 ECTS credits for this course (given a passed exam at the end of the course).\n\nYou are welcome to register to the SIB courses mailing list to be informed of all future courses and workshops, as well as all important deadlines using the form [here](https://lists.sib.swiss/postorius/lists/courses.lists.sib.swiss/).\n\nPlease note that participation in SIB courses is subject to our [general conditions](https://www.sib.swiss/training/terms-and-conditions).\n\nSIB abides by the [ELIXIR Code of Conduct](https://elixir-europe.org/events/code-of-conduct). Participants of SIB courses are also required to abide by the same code.\n\nFor more information, please contact [training@sib.swiss](mailto:training@sib.swiss).",
+    "difficulty-level": "beginner",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "introduction-to-sequencing-based-spatial-transcriptomics-data-analysis",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Introduction to Sequencing-based Spatial Transcriptomics Data Analysis",
+    "updated-at": "2026-12-14T03:01:23.320Z",
+    "url": "https://sib-swiss.github.io/seq-spatial-transcriptomics-training/",
+    "version": null
+   },
+   "id": "5241",
+   "links": {
+    "self": "/materials/introduction-to-sequencing-based-spatial-transcriptomics-data-analysis"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "11",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Deepak Tanwar",
+     "SIB Swiss Institute of Bioinformatics"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2025-06-18T03:01:09.167Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "## Overview\n\nIntegrating multiple omics datasets allows researchers to gain a holistic view of biological systems. For example, combining ATAC-seq, RNA-seq, ChIP-seq, and Bisulfite-seq can reveal the interplay between chromatin accessibility, gene expression, histone modifications, and DNA methylation. This 2-day course focuses on the practical application of R for integrating and visualizing such multi-omics data. Participants will learn to process and combine these datasets, create overlap matrices to identify regions of co-occurrence, perform functional analysis of results, and master visualization techniques to communicate complex findings effectively. The course emphasizes hands-on exercises and a project-based approach, enabling participants to directly apply these skills to their own research questions.\n\n## Audience\n\nThis course is aimed at PhD students, postdoctoral and other researchers in the life sciences who are seeking to understand and visualize multi-omics data, aiming to integrate and interpret high-throughput biological data using R.\n\n\n## Learning outcomes\n\nAt the end of the course, the participants are expected to:\n\n- Import and integrate pre-processed ATAC-seq, RNA-seq, ChIP-seq, and Bisulfite-seq data using R and Bioconductor packages.\n- Generate and interpret overlap matrices to identify regions of co-occurrence and regulation.\n- Perform functional analysis of the results.\n- Create informative and visually appealing plots to represent multi-omics data.\n\n## Prerequisites\n\n### Knowledge / competencies\n\nYou should meet the learning outcomes of [First Steps with R in Life Sciences](https://www.sib.swiss/training/course/20250203_FSWR).\n\nThis course is designed for beginners in multi-omics analysis, thus no requirement for prior experience in multi-omics analysis is needed. **A basic understanding of R programming** and fundamental biological concepts related to gene expression and epigenetics is highly recommended. Please evaluate your R skills [here](https://docs.google.com/forms/d/e/1FAIpQLSdIyeuabd_ZOWXgI1MWHapmaOMu20L9ESkLDZiWnpmkpujyOg/viewform?usp=sf_link) before registering.\n\n### Technical\n\nAttendees should have a Wi-Fi enabled computer. **An online R and RStudio-server environment will be provided**. \n\nIn case you wish to perform the practical exercises on your own computer, please make sure that your laptop contain over 8GB of RAM, and please take a moment to install the following before the course:\n\n- R version &gt; 4.2.\n- Latest RStudio version, the free version is perfectly fine.\n\n\n## Application\n\nThe registration fees for academics are **CHF 200** and **CHF 1000** for for-profit companies. While participants are registered on a first come, first served basis, exceptions may be made to ensure diversity and equity, which may increase the time before your registration is confirmed. \n\nYou will be informed by email of your registration confirmation. Upon reception of the confirmation email, participants will be asked to confirm attendance by paying the fees within 5 days.\n\nApplications close on **09/06/2025** or as soon as the places will be filled up. Deadline for free-of-charge cancellation is set to **09/06/2025**. Cancellation after this date will not be reimbursed. Please note that participation in SIB courses is subject to our [general conditions](https://www.sib.swiss/training/terms-and-conditions).\n\n## Venue and Time\n\nThe course will take at the University of Zürich. \n\nThe course will start at 9:15 and end around 17:00. \n\nPrecise information will be provided to the participants in due time.\n\n\n## Additional information\n\nCoordination: Geert van Geest\n\nWe will recommend 0.5 ECTS credits for this course (given a passed exam at the end of the course).\n\nYou are welcome to register to the SIB courses mailing list to be informed of all future courses and workshops, as well as all important deadlines using the form [here](https://lists.sib.swiss/postorius/lists/courses.lists.sib.swiss/).\n\nPlease note that participation in SIB courses is subject to our [general conditions](https://www.sib.swiss/training/terms-and-conditions).\n\nSIB abides by the [ELIXIR Code of Conduct](https://elixir-europe.org/events/code-of-conduct). Participants of SIB courses are also required to abide by the same code.\n\nFor more information, please contact [training@sib.swiss](mailto:training@sib.swiss).",
+    "difficulty-level": "beginner",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "biology-informed-multiomics-data-integration-and-visualization",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Biology-informed Multiomics Data Integration and Visualisation",
+    "updated-at": "2026-12-14T03:01:23.937Z",
+    "url": "https://sib-swiss.github.io/biology-informed-multiomics-training/",
+    "version": null
+   },
+   "id": "4956",
+   "links": {
+    "self": "/materials/biology-informed-multiomics-data-integration-and-visualization"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "11",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Lukas Weber"
+    ],
+    "contact": null,
+    "contributors": [
+     "Lukas Weber",
+     "Artür Manukyan",
+     "Mark Robinson",
+     "Estella Yixing Dong",
+     "Davide Risso",
+     "Alexandru Mahmoud",
+     "Ilaria Billato",
+     "Martin Emons",
+     "CATALYST-project",
+     "Boyi Guo",
+     "Michael Totty",
+     "Peiying Cai",
+     "Lori (Shepherd) Kern",
+     "Pratibha Panwar",
+     "Jieran S.",
+     "Callum Sargeant",
+     "Shreya Rao",
+     "Samuel Gunz",
+     "Julien Roux",
+     "Helena L. Crowell"
+    ],
+    "created-at": "2025-02-12T05:09:56.957Z",
+    "date-created": "2020-06-08",
+    "date-modified": "2026-11-11",
+    "date-published": null,
+    "description": "\"Orchestrating Spatial Transcriptomics Analysis with Bioconductor\" (OSTA) online book",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [
+     "Spatial transcriptomics",
+     "R"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [
+     {
+      "preferred-label": "R script",
+      "uri": "http://edamontology.org/format_3999"
+     }
+    ],
+    "scraper-record": true,
+    "slug": "lmweber-osta",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "lmweber/OSTA",
+    "updated-at": "2026-12-14T03:49:16.523Z",
+    "url": "https://bioconductor.org/books/OSTA/",
+    "version": null
+   },
+   "id": "4807",
+   "links": {
+    "self": "/materials/lmweber-osta"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "692",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Helge Hecht",
+     "Kristina Gomoryova"
+    ],
+    "contact": null,
+    "contributors": [
+     "Helge Hecht",
+     "Kristina Gomoryova",
+     "Pavankumar Videm"
+    ],
+    "created-at": "2025-02-08T04:43:02.594Z",
+    "date-created": null,
+    "date-modified": "2026-09-23",
+    "date-published": "2025-02-07",
+    "description": "## Abstract\n\nSingle-cell proteomics (SCP) is a cutting-edge field that focuses on analyzing the protein composition of individual cells. Unlike bulk proteomics, which measures average protein levels across large cell populations, single-cell proteomics captures the unique protein expression of each cell. This approach reveals cellular heterogeneity, uncovers rare cell subpopulations, and provides deeper insights into complex biological processes, disease progression, and treatment responses. Advances in mass spectrometry and data analysis tools have made it possible to study proteins at single-cell resolution, opening new opportunities for discoveries in biomedicine,,.\n\n\n## About This Material\n\nThis is a Hands-on Tutorial from the GTN which is usable either for individual self-study, or as a teaching material in a classroom.\n\n\n## Questions this  will address\n\n - Which biological questions can single cell proteomics (SCP) help find us answers to?\n - Which tools can be used to analyze the SCP data?\n - Which are the keys steps in the analysis of SCP data?\n\n\n## Learning Objectives\n\n- To learn about the individual steps in the SCP workflow, and which steps to pay attention to.\n- To learn how to perform quality control checks during the workflow.\n- To analyze a subset of a real biological dataset.",
+    "difficulty-level": "beginner",
+    "doi": null,
+    "external-resources": [
+     {
+      "api-url": "https://bio.tools/api/tool/galaxy",
+      "created-at": "2025-02-08T04:43:02.646Z",
+      "title": "Galaxy",
+      "type": "tool",
+      "updated-at": "2025-02-08T04:43:02.646Z",
+      "url": "https://bio.tools/tool/galaxy"
+     },
+     {
+      "api-url": "https://bio.tools/api/tool/scp",
+      "created-at": "2025-02-11T04:45:07.544Z",
+      "title": "scp",
+      "type": "tool",
+      "updated-at": "2025-02-11T04:45:07.544Z",
+      "url": "https://bio.tools/tool/scp"
+     },
+     {
+      "api-url": null,
+      "created-at": "2026-09-24T06:10:13.863Z",
+      "title": "Associated Training Datasets",
+      "type": "other",
+      "updated-at": "2026-09-24T06:10:13.863Z",
+      "url": "https://zenodo.org/record/14650887"
+     }
+    ],
+    "fields": [],
+    "keywords": [
+     "Proteomics"
+    ],
+    "last-scraped": "2026-12-13",
+    "learning-objectives": "- To learn about the individual steps in the SCP workflow, and which steps to pay attention to.\n- To learn how to perform quality control checks during the workflow.\n- To analyze a subset of a real biological dataset.",
+    "licence": "CC-BY-4.0",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": "Introduction to Galaxy Analyses",
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "e-learning"
+    ],
+    "scientific-topics": [
+     {
+      "preferred-label": "Proteomics",
+      "uri": "http://edamontology.org/topic_0121"
+     }
+    ],
+    "scraper-record": true,
+    "slug": "single-cell-proteomics-data-analysis-with-bioconductor-scp",
+    "status": "Active",
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [
+     "Students"
+    ],
+    "title": "Single Cell Proteomics data analysis with bioconductor-scp",
+    "updated-at": "2026-12-13T04:10:07.651Z",
+    "url": "https://training.galaxyproject.org/training-material/topics/proteomics/tutorials/bioconductor-scp/tutorial.html",
+    "version": "3"
+   },
+   "id": "4804",
+   "links": {
+    "self": "/materials/single-cell-proteomics-data-analysis-with-bioconductor-scp"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "78",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "CDSB"
+    ],
+    "contact": null,
+    "contributors": [
+     "Leonardo Collado-Torres",
+     "Kevin Meza",
+     "Laura-Gomez",
+     "Ana B. Villaseñor Altamirano",
+     "Yalbi Balderas-Martinez",
+     "CitlaliGA",
+     "Elisa Márquez Zavala",
+     "Joselyn  Chávez",
+     "Melissa Mayén"
+    ],
+    "created-at": "2024-09-19T05:00:05.934Z",
+    "date-created": "2021-06-16",
+    "date-modified": "2023-09-22",
+    "date-published": null,
+    "description": "Taller de la CDSB 2021 sobre análisis de datos de scRNA-seq con Bioconductor",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [
+     "Single-cell sequencing",
+     "Transcriptomics",
+     "Next generation sequencing",
+     "R"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [
+     {
+      "preferred-label": "Sequencing",
+      "uri": "http://edamontology.org/topic_3168"
+     },
+     {
+      "preferred-label": "Transcriptomics",
+      "uri": "http://edamontology.org/topic_3308"
+     },
+     {
+      "preferred-label": "Single-cell sequencing",
+      "uri": "http://edamontology.org/topic_4028"
+     }
+    ],
+    "scraper-record": true,
+    "slug": "comunidadbioinfo-cdsb2021_scrnaseq",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "ComunidadBioInfo/cdsb2021_scRNAseq",
+    "updated-at": "2026-12-14T03:49:07.816Z",
+    "url": "https://comunidadbioinfo.github.io/cdsb2021_scRNAseq/",
+    "version": null
+   },
+   "id": "4602",
+   "links": {
+    "self": "/materials/comunidadbioinfo-cdsb2021_scrnaseq"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "692",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Vince Carey"
+    ],
+    "contact": null,
+    "contributors": [
+     "Vince Carey",
+     "Alexandru Mahmoud"
+    ],
+    "created-at": "2024-02-03T03:20:32.590Z",
+    "date-created": "2023-06-07",
+    "date-modified": "2023-07-26",
+    "date-published": null,
+    "description": "Material for Bioconductor 2023 workshop on interoperation with python",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [
+     "R",
+     "Python"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [
+     {
+      "preferred-label": "Python script",
+      "uri": "http://edamontology.org/format_3996"
+     },
+     {
+      "preferred-label": "R script",
+      "uri": "http://edamontology.org/format_3999"
+     }
+    ],
+    "scraper-record": true,
+    "slug": "vjcitn-biocpyinterop",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "vjcitn/BiocPyInterop",
+    "updated-at": "2026-12-14T03:48:32.107Z",
+    "url": "https://vjcitn.github.io/BiocPyInterop/",
+    "version": null
+   },
+   "id": "4240",
+   "links": {
+    "self": "/materials/vjcitn-biocpyinterop"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "692",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Aedin Culhane"
+    ],
+    "contact": null,
+    "contributors": [
+     "Aedin Culhane",
+     "Maria Doyle"
+    ],
+    "created-at": "2024-02-03T03:20:30.777Z",
+    "date-created": "2022-12-02",
+    "date-modified": "2022-12-04",
+    "date-published": null,
+    "description": "A short workflow with a basic scRNAseq workflow extracted and extended from the Unfiltered human PBMCs (10X Genomics) workflows in the \"Orchestrating Single Cell Analysis with Bioconductor\" book.     This was cloned from https://github.com/OSCA-source/OSCA.workflows, edited and extended. Dep",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [
+     "Single-cell sequencing",
+     "Transcriptomics",
+     "RNA-seq"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "MIT",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [
+     {
+      "preferred-label": "Single-cell sequencing",
+      "uri": "http://edamontology.org/topic_4028"
+     },
+     {
+      "preferred-label": "RNA-Seq",
+      "uri": "http://edamontology.org/topic_3170"
+     },
+     {
+      "preferred-label": "Transcriptomics",
+      "uri": "http://edamontology.org/topic_3308"
+     }
+    ],
+    "scraper-record": true,
+    "slug": "aedin-scrnaseqbasicworkflow",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "aedin/scRNAseqBasicWorkflow",
+    "updated-at": "2026-12-14T03:47:54.201Z",
+    "url": "https://github.com/aedin/scRNAseqBasicWorkflow",
+    "version": null
+   },
+   "id": "4226",
+   "links": {
+    "self": "/materials/aedin-scrnaseqbasicworkflow"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "692",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Saskia"
+    ],
+    "contact": null,
+    "contributors": [
+     "Saskia",
+     "Raniere Silva",
+     "François Michonneau",
+     "Maxim Belkin",
+     "Greg Wilson",
+     "Laurent Gatto",
+     "actions-user",
+     "Zhian N. Kamvar",
+     "Toby Hodges",
+     "Abby Cabunoc Mayes",
+     "Katrin Leinweber",
+     "Erin Becker",
+     "Maria Doyle",
+     "João Rodrigues",
+     "Marco Chiapello",
+     "Jenny Drnevich",
+     "Rayna M Harris",
+     "Rémi Emonet",
+     "Piotr Banaszkiewicz",
+     "David Mawdsley",
+     "Jemma Stachelek",
+     "Renato Alves",
+     "William L. Close",
+     "Michael R. Crusoe",
+     "Paula Andrea Martinez",
+     "James Allen",
+     "Jon Pipitone",
+     "Michael Hansen",
+     "Nick Young",
+     "Tracy Teal",
+     "EvanWill",
+     "Allen Lee",
+     "Jonah Duckles",
+     "Ian Lee",
+     "Brandon Curtis",
+     "Ana Conrado",
+     "Sarah Brown",
+     "Alan O'Callaghan",
+     "Michael Joseph",
+     "K.E. Koziar",
+     "Henry Schreiner",
+     "Christina K.",
+     "Charlotte Soneson",
+     "Andy Boughton",
+     "W. Trevor King",
+     "Katie Anne Mills",
+     "Colin Sauze",
+     "Stephan Druskat",
+     "Jeff Oliver",
+     "maneesha",
+     "naught101",
+     "trk",
+     "Remi Rampin",
+     "Joel Nothman",
+     "Gerard Capes",
+     "Gabriel A. Devenyi",
+     "David Pérez-Suárez",
+     "Andrew Sanchez",
+     "Alex Whan",
+     "Andrew Reid",
+     "Trevor Keller",
+     "Benson Muite",
+     "Kilian Lieret",
+     "Paola Prieto",
+     "Bailey Harrington",
+     "Anthony Gitter"
+    ],
+    "created-at": "2024-02-03T03:20:19.496Z",
+    "date-created": "2022-04-13",
+    "date-modified": "2023-02-28",
+    "date-published": null,
+    "description": "Bioconductor data science introduction",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [
+     "R"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [
+     {
+      "preferred-label": "R script",
+      "uri": "http://edamontology.org/format_3999"
+     }
+    ],
+    "scraper-record": true,
+    "slug": "saskiafreytag-biocommons-r-intro",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "SaskiaFreytag/biocommons-r-intro",
+    "updated-at": "2026-12-14T03:48:09.807Z",
+    "url": "https://saskiafreytag.github.io/biocommons-r-intro/",
+    "version": null
+   },
+   "id": "4160",
+   "links": {
+    "self": "/materials/saskiafreytag-biocommons-r-intro"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "692",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Bioconductor"
+    ],
+    "contact": null,
+    "contributors": [
+     "lgeistlinger",
+     "Davide Risso",
+     "dario righelli",
+     "Ilaria Billato",
+     "Marcel Ramos Pérez",
+     "Alexandru Mahmoud"
+    ],
+    "created-at": "2024-02-03T03:20:11.890Z",
+    "date-created": "2023-03-30",
+    "date-modified": "2026-04-13",
+    "date-published": null,
+    "description": "OSCA tutorial at the ISMB 2023",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [
+     "Single-cell sequencing",
+     "Transcriptomics",
+     "RNA-seq"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [
+     {
+      "preferred-label": "Transcriptomics",
+      "uri": "http://edamontology.org/topic_3308"
+     },
+     {
+      "preferred-label": "Single-cell sequencing",
+      "uri": "http://edamontology.org/topic_4028"
+     },
+     {
+      "preferred-label": "RNA-Seq",
+      "uri": "http://edamontology.org/topic_3170"
+     }
+    ],
+    "scraper-record": true,
+    "slug": "bioconductor-ismb-osca",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Bioconductor/ISMB.OSCA",
+    "updated-at": "2026-12-14T03:48:32.022Z",
+    "url": "https://bioconductor.github.io/ISMB.OSCA/",
+    "version": null
+   },
+   "id": "4119",
+   "links": {
+    "self": "/materials/bioconductor-ismb-osca"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "692",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Sean Davis"
+    ],
+    "contact": null,
+    "contributors": [
+     "Sean Davis"
+    ],
+    "created-at": "2024-02-03T03:20:09.228Z",
+    "date-created": "2017-06-30",
+    "date-modified": "2022-08-24",
+    "date-published": null,
+    "description": "Learning and teaching materials for R and Bioconductor",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [
+     "R"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [
+     {
+      "preferred-label": "R script",
+      "uri": "http://edamontology.org/format_3999"
+     }
+    ],
+    "scraper-record": true,
+    "slug": "seandavi-itr",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "seandavi/ITR",
+    "updated-at": "2026-12-14T03:48:09.989Z",
+    "url": "https://seandavi.github.io/ITR",
+    "version": null
+   },
+   "id": "4101",
+   "links": {
+    "self": "/materials/seandavi-itr"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "692",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Bioinformatics, Rockefeller University"
+    ],
+    "contact": null,
+    "contributors": [
+     "Thomas Carroll",
+     "Matt Paul",
+     "BRC @ Rockefeller University - Alt account"
+    ],
+    "created-at": "2024-02-03T03:20:06.767Z",
+    "date-created": "2018-04-01",
+    "date-modified": "2023-10-15",
+    "date-published": null,
+    "description": "Bioconductor Training",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [
+     "R"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "GPL-3.0-only",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [
+     {
+      "preferred-label": "R script",
+      "uri": "http://edamontology.org/format_3999"
+     }
+    ],
+    "scraper-record": true,
+    "slug": "rockefelleruniversity-bioconductor_introduction",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "RockefellerUniversity/Bioconductor_Introduction",
+    "updated-at": "2026-12-14T03:48:14.617Z",
+    "url": "https://rockefelleruniversity.github.io/Bioconductor_Introduction/",
+    "version": null
+   },
+   "id": "4084",
+   "links": {
+    "self": "/materials/rockefelleruniversity-bioconductor_introduction"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "692",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Qian Liu"
+    ],
+    "contact": null,
+    "contributors": [
+     "Qian Liu",
+     "qhu"
+    ],
+    "created-at": "2024-02-03T03:20:01.984Z",
+    "date-created": "2020-03-02",
+    "date-modified": "2024-04-11",
+    "date-published": null,
+    "description": "Bioconductor toolchain for usage and development of reproducible bioinformatics pipelines",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [
+     "R",
+     "CWL"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [
+     {
+      "preferred-label": "CWL",
+      "uri": "http://edamontology.org/format_3857"
+     }
+    ],
+    "scraper-record": true,
+    "slug": "liubuntu-bioc2020rcwl",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Liubuntu/Bioc2020RCWL",
+    "updated-at": "2026-12-14T03:48:06.950Z",
+    "url": "https://github.com/liubuntu/Bioc2020Rcwl",
+    "version": null
+   },
+   "id": "4053",
+   "links": {
+    "self": "/materials/liubuntu-bioc2020rcwl"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "692",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "The Carpentries Incubator"
+    ],
+    "contact": null,
+    "contributors": [
+     "Charlotte Soneson",
+     "Jenny Drnevich",
+     "Zhian N. Kamvar",
+     "Zuguang Gu",
+     "Givanna Putri",
+     "Maria Doyle",
+     "Robert Castelo",
+     "almutlue",
+     "Sehyun Oh",
+     "David J. H. Shih",
+     "Zedias Chikwambi",
+     "Laurent Gatto",
+     "Toby Hodges",
+     "Fabrício Almeida-Silva",
+     "Frederick Tan",
+     "JennyZadeh"
+    ],
+    "created-at": "2024-02-03T03:19:51.778Z",
+    "date-created": "2020-09-15",
+    "date-modified": "2026-11-19",
+    "date-published": null,
+    "description": "Analysis and Interpretation of Bulk RNA-Seq Data using Bioconductor",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [
+     "Transcriptomics",
+     "RNA-seq",
+     "R"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [
+     {
+      "preferred-label": "Transcriptomics",
+      "uri": "http://edamontology.org/topic_3308"
+     },
+     {
+      "preferred-label": "RNA-Seq",
+      "uri": "http://edamontology.org/topic_3170"
+     }
+    ],
+    "scraper-record": true,
+    "slug": "carpentries-incubator-bioc-rnaseq",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "carpentries-incubator/bioc-rnaseq",
+    "updated-at": "2026-12-14T03:47:58.575Z",
+    "url": "https://carpentries-incubator.github.io/bioc-rnaseq",
+    "version": null
+   },
+   "id": "3982",
+   "links": {
+    "self": "/materials/carpentries-incubator-bioc-rnaseq"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "692",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Waldron Lab at the CUNY SPH"
+    ],
+    "contact": null,
+    "contributors": [
+     "Sehyun Oh",
+     "Marcel Ramos Pérez",
+     "Levi Waldron"
+    ],
+    "created-at": "2024-02-03T03:19:50.227Z",
+    "date-created": "2019-03-13",
+    "date-modified": "2026-11-05",
+    "date-published": null,
+    "description": "Workshop for CNV analysis with Bioconductor",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [
+     "Next generation sequencing",
+     "Variant analysis"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [
+     {
+      "preferred-label": "Sequencing",
+      "uri": "http://edamontology.org/topic_3168"
+     },
+     {
+      "preferred-label": "Variant pattern analysis",
+      "uri": "http://edamontology.org/operation_3504"
+     }
+    ],
+    "scraper-record": true,
+    "slug": "waldronlab-cnvworkshop",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "waldronlab/CNVWorkshop",
+    "updated-at": "2026-12-14T03:48:13.401Z",
+    "url": "https://waldronlab.io/CNVWorkshop",
+    "version": null
+   },
+   "id": "3971",
+   "links": {
+    "self": "/materials/waldronlab-cnvworkshop"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "692",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "The Carpentries Incubator"
+    ],
+    "contact": null,
+    "contributors": [
+     "Kevin Rue-Albrecht",
+     "Zhian N. Kamvar",
+     "Doug Joubert",
+     "Milan Malfait",
+     "Charlotte Soneson",
+     "Maria Doyle",
+     "Nitesh Turaga",
+     "Kozo Nishida",
+     "Laurent Gatto",
+     "Leo Lahti",
+     "Toby Hodges",
+     "lissandrakruse"
+    ],
+    "created-at": "2024-02-03T03:19:50.569Z",
+    "date-created": "2020-09-14",
+    "date-modified": "2026-10-19",
+    "date-published": null,
+    "description": "Introduction to the Bioconductor project",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [
+     "R"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [
+     {
+      "preferred-label": "R script",
+      "uri": "http://edamontology.org/format_3999"
+     }
+    ],
+    "scraper-record": true,
+    "slug": "carpentries-incubator-bioc-project",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "carpentries-incubator/bioc-project",
+    "updated-at": "2026-12-14T03:47:58.376Z",
+    "url": "https://carpentries-incubator.github.io/bioc-project",
+    "version": null
+   },
+   "id": "3974",
+   "links": {
+    "self": "/materials/carpentries-incubator-bioc-project"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "692",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Boston University",
+     "Lukas Weber"
+    ],
+    "contact": null,
+    "contributors": [
+     "Boston University",
+     "Lukas Weber"
+    ],
+    "created-at": "2024-02-03T03:19:46.042Z",
+    "date-created": "2020-06-08",
+    "date-modified": "2024-09-26",
+    "date-published": null,
+    "description": "'Best Practices for Spatial Transcriptomics Analysis with Bioconductor' book",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [
+     "R",
+     "Next generation sequencing",
+     "Spatial transcriptomics",
+     "Transcriptomics"
+    ],
+    "last-scraped": "2024-09-27",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [
+     {
+      "preferred-label": "Sequencing",
+      "uri": "http://edamontology.org/topic_3168"
+     },
+     {
+      "preferred-label": "Transcriptomics",
+      "uri": "http://edamontology.org/topic_3308"
+     }
+    ],
+    "scraper-record": true,
+    "slug": "lmweber-bestpracticesst",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "lmweber/BestPracticesST",
+    "updated-at": "2024-09-27T04:56:19.759Z",
+    "url": "https://lmweber.org/BestPracticesST/",
+    "version": null
+   },
+   "id": "3942",
+   "links": {
+    "self": "/materials/lmweber-bestpracticesst"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "692",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "The Carpentries Incubator"
+    ],
+    "contact": null,
+    "contributors": [
+     "Laurent Gatto",
+     "Kozo Nishida",
+     "Jenny Drnevich",
+     "Zhian N. Kamvar",
+     "Charlotte Soneson",
+     "Toby Hodges",
+     "Marco Chiapello",
+     "Manon Martin",
+     "actions-user",
+     "Lisa Breckels",
+     "Sara Tavares",
+     "Charlotte Dawson",
+     "Maria Doyle",
+     "almutlue",
+     "François Michonneau",
+     "EE",
+     "Chia Sin Liew",
+     "Federico Marini",
+     "Oliver M. Crook",
+     "Roger Andre",
+     "Tuomas Borman",
+     "csmagnano"
+    ],
+    "created-at": "2024-02-03T03:19:44.697Z",
+    "date-created": "2020-09-14",
+    "date-modified": "2026-11-03",
+    "date-published": null,
+    "description": "Bioconductor data science introduction",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [
+     "R"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [
+     {
+      "preferred-label": "R script",
+      "uri": "http://edamontology.org/format_3999"
+     }
+    ],
+    "scraper-record": true,
+    "slug": "carpentries-incubator-bioc-intro",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "carpentries-incubator/bioc-intro",
+    "updated-at": "2026-12-14T03:48:16.827Z",
+    "url": "https://carpentries-incubator.github.io/bioc-intro",
+    "version": null
+   },
+   "id": "3933",
+   "links": {
+    "self": "/materials/carpentries-incubator-bioc-intro"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "692",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "OSCA Source Code Management"
+    ],
+    "contact": null,
+    "contributors": [
+     "actions-user",
+     "Aaron Lun",
+     "Hervé Pagès",
+     "Alan O'Callaghan",
+     "Nitesh Turaga",
+     "Alexandru Mahmoud"
+    ],
+    "created-at": "2024-02-03T03:19:35.111Z",
+    "date-created": "2020-08-22",
+    "date-modified": "2026-11-19",
+    "date-published": null,
+    "description": "The package wrapping the book, for deployment via the Bioconductor build system.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [
+     "Single-cell sequencing",
+     "Transcriptomics",
+     "RNA-seq",
+     "Next generation sequencing",
+     "R"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [
+     {
+      "preferred-label": "Single-cell sequencing",
+      "uri": "http://edamontology.org/topic_4028"
+     },
+     {
+      "preferred-label": "RNA-Seq",
+      "uri": "http://edamontology.org/topic_3170"
+     },
+     {
+      "preferred-label": "Sequencing",
+      "uri": "http://edamontology.org/topic_3168"
+     },
+     {
+      "preferred-label": "Transcriptomics",
+      "uri": "http://edamontology.org/topic_3308"
+     }
+    ],
+    "scraper-record": true,
+    "slug": "osca-source-osca",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "OSCA-source/OSCA",
+    "updated-at": "2026-12-14T03:48:22.325Z",
+    "url": "https://bioconductor.org/checkResults/devel/books-LATEST/OSCA",
+    "version": null
+   },
+   "id": "3858",
+   "links": {
+    "self": "/materials/osca-source-osca"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "692",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Bioconductor"
+    ],
+    "contact": null,
+    "contributors": [
+     "Alexandru Mahmoud",
+     "bioc-docker-bot",
+     "Nitesh Turaga",
+     "Sean Davis",
+     "Enis Afgan",
+     "Marcel Ramos Pérez",
+     "jwokaty",
+     "Lori (Shepherd) Kern",
+     "Martin Grigorov",
+     "Rush Tehrani",
+     "Sergio Oller",
+     "Vince Carey",
+     "Levi Waldron"
+    ],
+    "created-at": "2024-02-03T03:19:35.956Z",
+    "date-created": "2019-11-14",
+    "date-modified": "2026-12-06",
+    "date-published": null,
+    "description": "Docker Containers for Bioconductor",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [
+     "R",
+     "Containerization",
+     "Docker"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "Artistic-2.0",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [
+     {
+      "preferred-label": "R script",
+      "uri": "http://edamontology.org/format_3999"
+     }
+    ],
+    "scraper-record": true,
+    "slug": "bioconductor-bioconductor_docker",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Bioconductor/bioconductor_docker",
+    "updated-at": "2026-12-14T03:47:55.165Z",
+    "url": "https://bioconductor.org/help/docker/",
+    "version": null
+   },
+   "id": "3864",
+   "links": {
+    "self": "/materials/bioconductor-bioconductor_docker"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "692",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [],
+    "contact": "",
+    "contributors": [],
+    "created-at": "2023-06-22T15:19:20.452Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Bioconductor provides tools for the analysis and comprehension of high-throughput genomic data. Bioconductor uses the R statistical programming language, and is open source and open development. It has two releases each year, 1383 software packages, and an active user community. Bioconductor is also available as an AMI (Amazon Machine Image) and a series of Docker images.\r\n\r\nIf you have problems with Bioconductor, take a look at the help pages (https://bioconductor.org/help/). The help pages include course material, workflows, videos etc. For further questions, you can contact the developers:\r\n\r\nWolfgang Huber (wolfgang.huber@embl.de)\r\nMike Smith (mike.smith@embl.de)",
+    "difficulty-level": "notspecified",
+    "doi": "",
+    "external-resources": [],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": null,
+    "learning-objectives": "",
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": "",
+    "prerequisites": "",
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [],
+    "scraper-record": false,
+    "slug": "help-for-bioconductor",
+    "status": "",
+    "subsets": [],
+    "syllabus": "",
+    "target-audience": [],
+    "title": "Help for Bioconductor",
+    "updated-at": "2023-06-23T08:40:29.242Z",
+    "url": "https://www.denbi.de/online-training-media-library/402-help-for-bioconductor",
+    "version": ""
+   },
+   "id": "3592",
+   "links": {
+    "self": "/materials/help-for-bioconductor"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "63",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": [
+      {
+       "id": "22",
+       "type": "nodes"
+      }
+     ]
+    },
+    "user": {
+     "data": {
+      "id": "2536",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Lieven Clement"
+    ],
+    "contact": "https://statomics.github.io/pages/about.html",
+    "contributors": [],
+    "created-at": "2022-12-19T08:09:23.451Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Mass spectrometry based proteomic experiments generate ever larger datasets and, as a consequence, complex data interpretation challenges. This course focuses on the statistical concepts for peptide identification, quantification, and differential analysis. Moreover, more advanced experimental designs and blocking will also be introduced. The core focus will be on shotgun proteomics data, and quantification using label-free precursor peptide (MS1) ion intensities. The course will rely exclusively on free and userfriendly opensource tools in R/Bioconductor. The course will provide a solid basis for beginners, but will also bring new perspectives to those already familiar with standard data interpretation procedures in proteomics.\r\n\r\nStudents can sharpen their background knowledge on Mass Spectrometry, Proteomics &amp; Bioinformatics for Proteomics here: [Mass Spectrometry and Bioinformatics for Proteomics](https://www.compomics.com/bioinformatics-for-proteomics/)",
+    "difficulty-level": "intermediate",
+    "doi": "",
+    "external-resources": [],
+    "fields": [],
+    "keywords": [
+     "proteomics",
+     "quantitative proteomics"
+    ],
+    "last-scraped": null,
+    "learning-objectives": "",
+    "licence": "CC-BY-SA-4.0",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": "[Install msqrob2 software](https://statomics.github.io/PDA/software.html)\r\n\r\n[Download data](https://github.com/statOmics/PDA/archive/refs/heads/data.zip)\r\n\r\nNote, that users who develop R/markdown scripts can access data both from the web or from disk within their scripts. So they do not need to download the data first. The msqrob2gui Shiny App only works with data that is available on disk.\r\n\r\nMore information on our tools can be found in our papers (L. J. Goeminne, Gevaert, and Clement 2016), (L. J. E. Goeminne et al. 2020) and (Sticker et al. 2020). Please refer to our work when using our tools.",
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "slides",
+     "R Shiny application"
+    ],
+    "scientific-topics": [
+     {
+      "preferred-label": "Proteomics",
+      "uri": "http://edamontology.org/topic_0121"
+     }
+    ],
+    "scraper-record": false,
+    "slug": "proteomics-data-analysis-pda",
+    "status": "active",
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [
+     "biologists",
+     "bioinformaticians"
+    ],
+    "title": "Proteomics Data Analysis (PDA)",
+    "updated-at": "2022-12-19T08:10:29.543Z",
+    "url": "https://statomics.github.io/PDA/",
+    "version": ""
+   },
+   "id": "3350",
+   "links": {
+    "self": "/materials/proteomics-data-analysis-pda"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "649",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": [
+      {
+       "id": "1",
+       "type": "nodes"
+      }
+     ]
+    },
+    "user": {
+     "data": {
+      "id": "64",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2022-12-06T05:30:55.408Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "In this webinar we will discuss how to perform comparative multi-omics pathway analyses using the ReactomeGSA pathway analysis system. We will be comparing independent studies that use different 'omics approaches, as well as different 'omics measurements from the same study. Additionally, we will be looking at simple to use methods to integrate public datasets into one's own analysis. Finally, we will use the ReactomeGSA R package to improve the annotations of single-cell RNAseq data. During the webinar we will use Reactome's web interface as well as the ReactomeGSA Bioconductor R package.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": "2024-02-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Recorded webinar"
+    ],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "a-guide-to-multiomics-pathway-analysis",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "A guide to multi-omics pathway analysis",
+    "updated-at": "2024-02-14T03:15:56.449Z",
+    "url": "https://www.ebi.ac.uk/training/events/guide-multi-omics-pathway-analysis",
+    "version": null
+   },
+   "id": "3265",
+   "links": {
+    "self": "/materials/a-guide-to-multiomics-pathway-analysis"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "2",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Freytag, Saskia",
+     "Barugahare, Adele",
+     "Doyle, Maria",
+     "Ansell, Brendan",
+     "Varshney, Akriti",
+     "Bourke, Caitlin",
+     "Conradsen, Cara",
+     "Jung, Chol-Hee",
+     "Sandoval, Claudia",
+     "Chandrananda, Dineika",
+     "Zhang, Eden",
+     "Rosello, Fernando",
+     "Iacono, Giulia",
+     "Tarasova, Ilariya",
+     "Chung, Jessica",
+     "Moffet, Joel",
+     "Gustafsson, Johan",
+     "Ding, Ke",
+     "Feher, Kristen",
+     "Perlaza-Jimenez, Laura",
+     "Crowe, Mark",
+     "Ma, Mengyao",
+     "Kandhari, Nitika",
+     "Williams, Sarah",
+     "Nelson, Tiffanie",
+     "Schreiber, Veronika",
+     "Pinzon Perez, William"
+    ],
+    "contact": "training@biocommons.org.au",
+    "contributors": [],
+    "created-at": "2022-08-19T09:48:05.086Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "This record includes training materials associated with the Australian BioCommons workshop ‘R: fundamental skills for biologists’. This workshop took place over four, three-hour sessions on 1, 8, 15 and 22 June 2022.\r\n\r\n\r\n**Event description**\r\n\r\nBiologists need data analysis skills to be able to interpret, visualise and communicate their research results. While Excel can cover some data analysis needs, there is a better choice, particularly for large and complex datasets. \r\n\r\nR is a free, open-source software and programming language that enables data exploration, statistical analysis, visualisation and more. The large variety of R packages available for analysing biological data make it a robust and flexible option for data of all shapes and sizes. \r\n\r\nGetting started can be a little daunting for those without a background in statistics and programming. In this workshop we will equip you with the foundations for getting the most out of R and RStudio, an interactive way of structuring and keeping track of your work in R. Using biological data from a model of influenza infection, you will learn how to efficiently and reproducibly organise, read, wrangle, analyse, visualise and generate reports from your data in R.\r\n\r\nTopics covered in this workshop include:\r\n\t\r\n- Spreadsheets, organising data and first steps with R\r\n- Manipulating and analysing data with dplyr\r\n- Data visualisation\r\n- Summarized experiments and getting started with Bioconductor\r\n\t\r\nThis workshop is presented by the Australian BioCommons and Saskia Freytag from WEHI  with the assistance of a network of facilitators from the national Bioinformatics Training Cooperative.\r\n\r\nMaterials are shared under a Creative Commons Attribution 4.0 International agreement unless otherwise specified and were current at the time of the event.\r\n\r\n**Files and materials included in this record:**\r\n\r\nEvent metadata (PDF): Information about the event including, description, event URL, learning objectives, prerequisites, technical requirements etc.\r\n\t\r\nIndex of training materials (PDF): List and description of all materials associated with this event including the name, format, location and a brief description of each file.\r\n\t\r\nSchedule (PDF): A breakdown of the topics and timings for the workshop\r\n\t\r\nRecommended resources (PDF): A list of resources recommended by trainers and participants\r\n\t\r\nQ_and_A(PDF): Archive of questions and their answers from the workshop Slack Channel.\r\n\t\r\nMaterials shared elsewhere:\r\n\r\nThis workshop follows the tutorial ‘Introduction to data analysis with R and Bioconductor’ which is publicly available.\r\n\r\nhttps://saskiafreytag.github.io/biocommons-r-intro/\r\n\r\nThis is derived from material produced as part of The Carpentries Incubator project\r\n\r\nhttps://carpentries-incubator.github.io/bioc-intro/",
+    "difficulty-level": "notspecified",
+    "doi": "10.5281/zenodo.6766951",
+    "external-resources": [],
+    "fields": [],
+    "keywords": [
+     "Bioinformatics",
+     "Analysis",
+     "Statistics",
+     "R software",
+     "RStudio",
+     "Data visualisation"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": "",
+    "licence": "CC-BY-4.0",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": "",
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [
+     {
+      "preferred-label": "Data visualisation",
+      "uri": "http://edamontology.org/topic_0092"
+     },
+     {
+      "preferred-label": "Data architecture, analysis and design",
+      "uri": "http://edamontology.org/topic_3365"
+     }
+    ],
+    "scraper-record": true,
+    "slug": "workshop-r-fundamental-skills-for-biologists",
+    "status": "active",
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "WORKSHOP: R: fundamental skills for biologists",
+    "updated-at": "2026-12-14T03:01:39.247Z",
+    "url": "https://zenodo.org/records/6766951",
+    "version": ""
+   },
+   "id": "2908",
+   "links": {
+    "self": "/materials/workshop-r-fundamental-skills-for-biologists"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "123",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Harrison, Paul",
+     "Deshpande, Nandan",
+     "Barugahare, Adele",
+     "Perry, Andrew",
+     "Wong, Nick",
+     "Reames, Benjamin"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2022-08-19T09:48:05.462Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "This record includes training materials associated with the Australian BioCommons workshop ‘Working with genomics sequences and features in R with Bioconductor’. This workshop took place on 23 September 2021.\n\n_**Workshop description**_\n\nExplore the many useful functions that the Bioconductor environment offers for working with genomic data and other biological sequences. \n\nDNA and proteins are often represented as files containing strings of nucleic acids or amino acids. They are associated with text files that provide additional contextual information such as genome annotations.\n\nThis workshop provides hands-on experience with tools, software and packages available in R via Bioconductor for manipulating, exploring and extracting information from biological sequences and annotation files. We will look at tools for working with some commonly used file formats including FASTA, GFF3, GTF, methods for identifying regions of interest, and easy methods for obtaining data packages such as genome assemblies. \n\nThis workshop is presented by the[Australian BioCommons](https://www.biocommons.org.au/) and[Monash Bioinformatics Platform](https://www.monash.edu/researchinfrastructure/bioinformatics/home) with the assistance of a network of facilitators from the national[Bioinformatics Training Cooperative](https://www.biocommons.org.au/training-cooperative).\n\nMaterials are shared under a Creative Commons Attribution 4.0 International agreement unless otherwise specified and were current at the time of the event.\n\n_**Files and materials included in this record:**_\n\n- Event metadata (PDF): Information about the event including, description, event URL, learning objectives, prerequisites, technical requirements etc.\n\n- Index of training materials (PDF): List and description of all materials associated with this event including the name, format, location and a brief description of each file.\n\n- Schedule (PDF): schedule for the workshop providing a breakdown of topics and timings\n\n \n\n_**Materials shared elsewhere:**_\n\nThis workshop follows the tutorial ‘Working with DNA sequences and features in R with Bioconductor - version 2’ developed for Monash Bioinformatics Platform and Monash Data Fluency by Paul Harrison.\n\n[https://monashdatafluency.github.io/r-bioc-2/](https://monashdatafluency.github.io/r-bioc-2/)",
+    "difficulty-level": "notspecified",
+    "doi": "10.5281/zenodo.5781776",
+    "external-resources": [],
+    "fields": [],
+    "keywords": [
+     "R software",
+     "Bioconductor",
+     "Bioinformatics",
+     "Analysis",
+     "Genomics",
+     "Sequence analysis"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "CC-BY-4.0",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "workshop-working-with-genomics-sequences-and-features-in-r-with-bioconductor",
+    "status": "active",
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "WORKSHOP: Working with genomics sequences and features in R with Bioconductor",
+    "updated-at": "2026-12-14T03:01:39.588Z",
+    "url": "https://zenodo.org/records/5781776",
+    "version": null
+   },
+   "id": "2916",
+   "links": {
+    "self": "/materials/workshop-working-with-genomics-sequences-and-features-in-r-with-bioconductor"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "123",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Freytag, Saskia"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2022-08-19T09:48:05.595Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "This record includes training materials associated with the Australian BioCommons webinar ‘Getting started with R’. This webinar took place on 16 August 2021.\n\nData analysis skills are now central to most biological experiments. While Excel can cover some of your data analysis needs, it is not always the best choice, particularly for large and complex datasets.\n\nR is an open-source software and programming language that enables data exploration, statistical analysis visualisation and more. While it is the tool of choice for data analysis, getting started can be a little daunting for those without a background in statistics.\n\nIn this webinar Saskia Freytag, an R user with over a decade of experience and member of the[Bioconductor Community Advisory Board](https://www.bioconductor.org/about/community-advisory-board/), will walk you through their hints and tips for getting started with R and data analysis. She’ll cover topics like[R Studio](https://www.rstudio.com/) and why you need it, where to get help, basic data manipulation, visualisations and extending R with libraries. The webinar will be followed by a short Q&amp;A session\n\nMaterials are shared under a Creative Commons Attribution 4.0 International agreement unless otherwise specified and were current at the time of the event.\n\n**Files and materials included in this record:**\n\n- Event metadata (PDF): Information about the event including, description, event URL, learning objectives, prerequisites, technical requirements etc.\n\n- Index of training materials (PDF): List and description of all materials associated with this event including the name, format, location and a brief description of each file.\n\n- Getting started with R - slides (PDF): Slides used in the presentation\n\n**Materials shared elsewhere:**\n\nA recording of the webinar is available on the Australian BioCommons YouTube Channel:\n\n[https://youtu.be/JS7yZw7bnX8](https://youtu.be/JS7yZw7bnX8)",
+    "difficulty-level": "notspecified",
+    "doi": "10.5281/zenodo.5214277",
+    "external-resources": [],
+    "fields": [],
+    "keywords": [
+     "R statistical software",
+     "R studio",
+     "Tidyverse",
+     "Bioinformatics",
+     "Data analysis"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "CC-BY-4.0",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "webinar-getting-started-with-r",
+    "status": "active",
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "WEBINAR: Getting started with R",
+    "updated-at": "2026-12-14T03:01:40.561Z",
+    "url": "https://zenodo.org/records/5214277",
+    "version": null
+   },
+   "id": "2922",
+   "links": {
+    "self": "/materials/webinar-getting-started-with-r"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "123",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "The Gulbenkian Training Programme in Bioinformatics"
+    ],
+    "contact": null,
+    "contributors": [
+     "Lisete Sousa",
+     "Carina Silva"
+    ],
+    "created-at": "2020-05-07T15:13:17.043Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "This course is targeted for Biostatistical techniques often employed in analytical tools for high throughput data and multivariate data. Participants can expect to attend a thorough set of lectures that will reveal the conceptual frameworks that are needed to understand the methods. Extensive hands-on practice will be the main vehicle for providing the skills and user independence. To keep things in context, the course is exclusively based on biological examples. We will be using custom-built R scripts and packages that are available from the CRAN and/or Bioconductor repositories. Care has been taken not to use any proprietary data or software, so that the hands-on experience can carry on after the course, providing maximum user independence. We will be using custom-built R scripts and packages that are available from the CRAN and Bioconductor repositories.",
+    "difficulty-level": "intermediate",
+    "doi": "10.5281/zenodo.3813623",
+    "external-resources": [],
+    "fields": [],
+    "keywords": [
+     "Statistics and probability"
+    ],
+    "last-scraped": null,
+    "learning-objectives": null,
+    "licence": "CC-BY-4.0",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Documentation",
+     "Exercise",
+     "Handout",
+     "Scripts"
+    ],
+    "scientific-topics": [],
+    "scraper-record": false,
+    "slug": "abstat18-advanced-biostatistics-for-bioinformatics-tool-users-using-r-2018",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [
+     "Academia/ Research Institution",
+     "Industry",
+     "Non-Profit Organisation",
+     "Healthcare"
+    ],
+    "title": "ABSTAT18 - Advanced Biostatistics for Bioinformatics Tool Users using R (2018)",
+    "updated-at": "2020-05-07T16:02:53.002Z",
+    "url": "https://gtpb.github.io/ABSTAT18/",
+    "version": null
+   },
+   "id": "1949",
+   "links": {
+    "self": "/materials/abstat18-advanced-biostatistics-for-bioinformatics-tool-users-using-r-2018"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "68",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": [
+      {
+       "id": "14",
+       "type": "nodes"
+      }
+     ]
+    },
+    "user": {
+     "data": {
+      "id": "2634",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Egon Willighagen"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2020-01-18T04:04:31.400Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "This tutorial describes how to use the BridgeDbR package for identifier mapping.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [
+     "ELIXIR RIR",
+     "BridgeDb"
+    ],
+    "last-scraped": "2024-03-20",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "bridgedbr-tutorial-ce581787-b018-4a34-b161-5ed1b9cc8902",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "BridgeDbR Tutorial",
+    "updated-at": "2024-03-20T04:05:17.547Z",
+    "url": "https://bioconductor.org/packages/devel/bioc/vignettes/BridgeDbR/inst/doc/tutorial.html",
+    "version": null
+   },
+   "id": "1915",
+   "links": {
+    "self": "/materials/bridgedbr-tutorial-ce581787-b018-4a34-b161-5ed1b9cc8902"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Nan Xiao"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2020-01-18T04:02:23.725Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Bioconductor provides tools for the analysis and comprehension of high-throughput genomic data.\n                    Bioconductor uses the R statistical programming language, and is open source and open development. \n                    It has two releases each year, 1560 software packages, and an active user community. \n                    Bioconductor is also available as an AMI (Amazon Machine Image) and a series of Docker images.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [
+     {
+      "api-url": "https://bio.tools/api/bioconductor",
+      "created-at": "2020-01-18T04:02:23.728Z",
+      "title": "Bioconductor",
+      "type": "tool",
+      "updated-at": "2020-01-18T04:02:23.728Z",
+      "url": "https://bio.tools/bioconductor"
+     }
+    ],
+    "fields": [],
+    "keywords": [
+     "Workflows"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "detecting-differential-binding-in-chip-seq-data-with-csaw-7a3a67bf-a44b-4bcb-a54f-02412e71104c",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Liftr & sbgr",
+    "updated-at": "2026-12-14T04:05:54.762Z",
+    "url": "https://bioconductor.org/BioC2015/#ami",
+    "version": null
+   },
+   "id": "1913",
+   "links": {
+    "self": "/materials/detecting-differential-binding-in-chip-seq-data-with-csaw-7a3a67bf-a44b-4bcb-a54f-02412e71104c"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Stephanie Hicks"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2019-10-22T03:00:10.147Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Bioconductor provides tools for the analysis and comprehension of high-throughput genomic data.\n                    Bioconductor uses the R statistical programming language, and is open source and open development. \n                    It has two releases each year, 1560 software packages, and an active user community. \n                    Bioconductor is also available as an AMI (Amazon Machine Image) and a series of Docker images.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [
+     {
+      "api-url": "https://bio.tools/api/bioconductor",
+      "created-at": "2019-10-22T03:00:10.152Z",
+      "title": "Bioconductor",
+      "type": "tool",
+      "updated-at": "2019-10-22T03:00:10.152Z",
+      "url": "https://bio.tools/bioconductor"
+     }
+    ],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Talk"
+    ],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "discussion-guidelines-for-submitting-data-to-experimenthub",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Discussion: Guidelines for submitting data to ExperimentHub",
+    "updated-at": "2026-12-14T04:01:52.371Z",
+    "url": "https://bioconductor.org/help/course-materials/2019/BiocDevelForum/03-ExperimentHub.pdf",
+    "version": null
+   },
+   "id": "1889",
+   "links": {
+    "self": "/materials/discussion-guidelines-for-submitting-data-to-experimenthub"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Daniel van Twisk"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2019-10-17T03:00:09.642Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Bioconductor provides tools for the analysis and comprehension of high-throughput genomic data.\n                    Bioconductor uses the R statistical programming language, and is open source and open development. \n                    It has two releases each year, 1560 software packages, and an active user community. \n                    Bioconductor is also available as an AMI (Amazon Machine Image) and a series of Docker images.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [
+     {
+      "api-url": "https://bio.tools/api/bioconductor",
+      "created-at": "2019-10-17T03:00:09.644Z",
+      "title": "Bioconductor",
+      "type": "tool",
+      "updated-at": "2019-10-17T03:00:09.644Z",
+      "url": "https://bio.tools/bioconductor"
+     }
+    ],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Talk"
+    ],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "hca-data-access",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "HCA Data Access",
+    "updated-at": "2026-12-14T04:01:54.604Z",
+    "url": "https://bioconductor.org/help/course-materials/2019/HCA/HCA_Data_Access.pptx",
+    "version": null
+   },
+   "id": "1884",
+   "links": {
+    "self": "/materials/hca-data-access"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Aaron Lun"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2019-10-02T03:00:16.101Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Bioconductor provides tools for the analysis and comprehension of high-throughput genomic data.\n                    Bioconductor uses the R statistical programming language, and is open source and open development. \n                    It has two releases each year, 1560 software packages, and an active user community. \n                    Bioconductor is also available as an AMI (Amazon Machine Image) and a series of Docker images.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [
+     {
+      "api-url": "https://bio.tools/api/bioconductor",
+      "created-at": "2019-10-02T03:00:16.103Z",
+      "title": "Bioconductor",
+      "type": "tool",
+      "updated-at": "2019-10-02T03:00:16.103Z",
+      "url": "https://bio.tools/bioconductor"
+     }
+    ],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Talk"
+    ],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "single-cell-updates",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Single cell updates",
+    "updated-at": "2026-12-14T04:02:05.891Z",
+    "url": "https://bioconductor.org/help/course-materials/2019/BiocDevelForum/01-SingleCell.pptx",
+    "version": null
+   },
+   "id": "1871",
+   "links": {
+    "self": "/materials/single-cell-updates"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Lori Shepherd"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2019-10-02T03:00:15.288Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Bioconductor provides tools for the analysis and comprehension of high-throughput genomic data.\n                    Bioconductor uses the R statistical programming language, and is open source and open development. \n                    It has two releases each year, 1560 software packages, and an active user community. \n                    Bioconductor is also available as an AMI (Amazon Machine Image) and a series of Docker images.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [
+     {
+      "api-url": "https://bio.tools/api/bioconductor",
+      "created-at": "2019-10-02T03:00:15.290Z",
+      "title": "Bioconductor",
+      "type": "tool",
+      "updated-at": "2019-10-02T03:00:15.290Z",
+      "url": "https://bio.tools/bioconductor"
+     }
+    ],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Talk"
+    ],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "pitfalls-and-best-practices-for-serializing-bioconductor-objects",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Pitfalls and best practices for serializing Bioconductor objects",
+    "updated-at": "2026-12-14T04:02:03.559Z",
+    "url": "https://bioconductor.org/help/course-materials/2019/BiocDevelForum/02-Serialization.pdf",
+    "version": null
+   },
+   "id": "1870",
+   "links": {
+    "self": "/materials/pitfalls-and-best-practices-for-serializing-bioconductor-objects"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Herv&eacute; Pag&egrave;s"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2019-10-02T03:00:14.161Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Bioconductor provides tools for the analysis and comprehension of high-throughput genomic data.\n                    Bioconductor uses the R statistical programming language, and is open source and open development. \n                    It has two releases each year, 1560 software packages, and an active user community. \n                    Bioconductor is also available as an AMI (Amazon Machine Image) and a series of Docker images.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [
+     {
+      "api-url": "https://bio.tools/api/bioconductor",
+      "created-at": "2019-10-02T03:00:14.163Z",
+      "title": "Bioconductor",
+      "type": "tool",
+      "updated-at": "2019-10-02T03:00:14.163Z",
+      "url": "https://bio.tools/bioconductor"
+     }
+    ],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Talk"
+    ],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "introduction-to-dataframes-and-the-impact-of-recent-changes",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Introduction to DataFrames and the impact of recent changes",
+    "updated-at": "2026-12-14T04:02:00.396Z",
+    "url": "https://bioconductor.org/help/course-materials/2019/BiocDevelForum/02-DataFrame.pdf",
+    "version": null
+   },
+   "id": "1869",
+   "links": {
+    "self": "/materials/introduction-to-dataframes-and-the-impact-of-recent-changes"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [],
+    "contact": null,
+    "contributors": [
+     "Martin Morgan",
+     "Laurent Gatto",
+     "Janick Mathys",
+     "Lieven Clement",
+     "Charlotte Soneson",
+     "Koen Van den Berge",
+     "Oliver Crook"
+    ],
+    "created-at": "2019-09-03T09:25:44.829Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "This one-week intensive summer school in bioinformatics will focus on data analysis and high throughput biology, with a special focus on R/Bioconductor and its application to a wide range of topics across bioinformatics and computational biology. The course is intended for researchers who are familiar with omics experimental technologies and their applications in biology, have had some exposure with R, and who want to learn or expand their bioinformatics skills.",
+    "difficulty-level": "intermediate",
+    "doi": "",
+    "external-resources": [],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": null,
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [
+     {
+      "preferred-label": "Data handling",
+      "uri": "http://edamontology.org/operation_2409"
+     }
+    ],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [
+     {
+      "preferred-label": "Proteomics",
+      "uri": "http://edamontology.org/topic_0121"
+     },
+     {
+      "preferred-label": "RNA-Seq",
+      "uri": "http://edamontology.org/topic_3170"
+     },
+     {
+      "preferred-label": "Omics",
+      "uri": "http://edamontology.org/topic_3391"
+     },
+     {
+      "preferred-label": "Statistics and probability",
+      "uri": "http://edamontology.org/topic_2269"
+     }
+    ],
+    "scraper-record": false,
+    "slug": "bioinformatics-summer-school-2019",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [
+     "PhD students"
+    ],
+    "title": "Bioinformatics Summer School 2019",
+    "updated-at": "2019-09-03T09:28:25.949Z",
+    "url": "https://uclouvain-cbio.github.io/BSS2019/#schedule",
+    "version": null
+   },
+   "id": "1850",
+   "links": {
+    "self": "/materials/bioinformatics-summer-school-2019"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "114",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "64",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Martin Morgan"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2019-07-29T03:00:27.147Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Bioconductor provides tools for the analysis and comprehension of high-throughput genomic data.\n                    Bioconductor uses the R statistical programming language, and is open source and open development. \n                    It has two releases each year, 1560 software packages, and an active user community. \n                    Bioconductor is also available as an AMI (Amazon Machine Image) and a series of Docker images.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [
+     {
+      "api-url": "https://bio.tools/api/bioconductor",
+      "created-at": "2019-07-29T03:00:27.149Z",
+      "title": "Bioconductor",
+      "type": "tool",
+      "updated-at": "2019-07-29T03:00:27.149Z",
+      "url": "https://bio.tools/bioconductor"
+     }
+    ],
+    "fields": [],
+    "keywords": [
+     "Big data"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "evening-session-efficient-r",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Evening session: Efficient R",
+    "updated-at": "2026-12-14T04:02:19.616Z",
+    "url": "https://bioconductor.org/help/course-materials/2019/CSAMA/efficient_r.html",
+    "version": null
+   },
+   "id": "1838",
+   "links": {
+    "self": "/materials/evening-session-efficient-r"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Martin Morgan"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2019-07-29T03:00:26.486Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Bioconductor provides tools for the analysis and comprehension of high-throughput genomic data.\n                    Bioconductor uses the R statistical programming language, and is open source and open development. \n                    It has two releases each year, 1560 software packages, and an active user community. \n                    Bioconductor is also available as an AMI (Amazon Machine Image) and a series of Docker images.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [
+     {
+      "api-url": "https://bio.tools/api/bioconductor",
+      "created-at": "2019-07-29T03:00:26.488Z",
+      "title": "Bioconductor",
+      "type": "tool",
+      "updated-at": "2019-07-29T03:00:26.488Z",
+      "url": "https://bio.tools/bioconductor"
+     }
+    ],
+    "fields": [],
+    "keywords": [
+     "Big data"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "lab-9-1-efficient-and-parallel-evaluation",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Lab 9-1: Efficient and Parallel Evaluation",
+    "updated-at": "2026-12-14T04:02:16.973Z",
+    "url": "https://bioconductor.org/help/course-materials/2019/CSAMA/L9.1-efficient-and-parallel-r.html",
+    "version": null
+   },
+   "id": "1837",
+   "links": {
+    "self": "/materials/lab-9-1-efficient-and-parallel-evaluation"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Martin Morgan"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2019-07-29T03:00:25.789Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Bioconductor provides tools for the analysis and comprehension of high-throughput genomic data.\n                    Bioconductor uses the R statistical programming language, and is open source and open development. \n                    It has two releases each year, 1560 software packages, and an active user community. \n                    Bioconductor is also available as an AMI (Amazon Machine Image) and a series of Docker images.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [
+     {
+      "api-url": "https://bio.tools/api/bioconductor",
+      "created-at": "2019-07-29T03:00:25.790Z",
+      "title": "Bioconductor",
+      "type": "tool",
+      "updated-at": "2019-07-29T03:00:25.790Z",
+      "url": "https://bio.tools/bioconductor"
+     }
+    ],
+    "fields": [],
+    "keywords": [
+     "Big data"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "lecture-20-1-working-with-large-data",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Lecture 20-1: Working with Large Data",
+    "updated-at": "2026-12-14T04:02:13.751Z",
+    "url": "https://bioconductor.org/help/course-materials/2019/CSAMA/lecture-20-1-big-data.html",
+    "version": null
+   },
+   "id": "1836",
+   "links": {
+    "self": "/materials/lecture-20-1-working-with-large-data"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Martin Morgan"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2019-07-29T03:00:24.809Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Bioconductor provides tools for the analysis and comprehension of high-throughput genomic data.\n                    Bioconductor uses the R statistical programming language, and is open source and open development. \n                    It has two releases each year, 1560 software packages, and an active user community. \n                    Bioconductor is also available as an AMI (Amazon Machine Image) and a series of Docker images.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [
+     {
+      "api-url": "https://bio.tools/api/bioconductor",
+      "created-at": "2019-07-29T03:00:24.811Z",
+      "title": "Bioconductor",
+      "type": "tool",
+      "updated-at": "2019-07-29T03:00:24.811Z",
+      "url": "https://bio.tools/bioconductor"
+     }
+    ],
+    "fields": [],
+    "keywords": [
+     "GSEA"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "lecture-19-gene-set-enrichment-analysis",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Lecture 19: Gene Set Enrichment Analysis",
+    "updated-at": "2026-12-14T04:02:11.888Z",
+    "url": "https://bioconductor.org/help/course-materials/2019/CSAMA/lecture-19-gene-set-enrichment.pdf",
+    "version": null
+   },
+   "id": "1835",
+   "links": {
+    "self": "/materials/lecture-19-gene-set-enrichment-analysis"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Martin Morgan"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2019-07-22T03:00:23.566Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Bioconductor provides tools for the analysis and comprehension of high-throughput genomic data.\n                    Bioconductor uses the R statistical programming language, and is open source and open development. \n                    It has two releases each year, 1560 software packages, and an active user community. \n                    Bioconductor is also available as an AMI (Amazon Machine Image) and a series of Docker images.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [
+     {
+      "api-url": "https://bio.tools/api/bioconductor",
+      "created-at": "2019-07-22T03:00:23.567Z",
+      "title": "Bioconductor",
+      "type": "tool",
+      "updated-at": "2019-07-22T03:00:23.567Z",
+      "url": "https://bio.tools/bioconductor"
+     }
+    ],
+    "fields": [],
+    "keywords": [
+     "introduction"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "lab-1-introduction-to-r-and-bioconductor",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Lab 1: Introduction to R and Bioconductor",
+    "updated-at": "2026-12-14T04:02:24.773Z",
+    "url": "https://bioconductor.org/help/course-materials/2019/CSAMA/lab-1-intro-to-r-bioc.html",
+    "version": null
+   },
+   "id": "1828",
+   "links": {
+    "self": "/materials/lab-1-introduction-to-r-and-bioconductor"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Martin Morgan"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2019-07-22T03:00:22.865Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Bioconductor provides tools for the analysis and comprehension of high-throughput genomic data.\n                    Bioconductor uses the R statistical programming language, and is open source and open development. \n                    It has two releases each year, 1560 software packages, and an active user community. \n                    Bioconductor is also available as an AMI (Amazon Machine Image) and a series of Docker images.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [
+     {
+      "api-url": "https://bio.tools/api/bioconductor",
+      "created-at": "2019-07-22T03:00:22.867Z",
+      "title": "Bioconductor",
+      "type": "tool",
+      "updated-at": "2019-07-22T03:00:22.867Z",
+      "url": "https://bio.tools/bioconductor"
+     }
+    ],
+    "fields": [],
+    "keywords": [
+     "introduction"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "lecture-1-introduction-to-r-and-bioconductor",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Lecture 1: Introduction to R and Bioconductor",
+    "updated-at": "2026-12-14T04:02:22.925Z",
+    "url": "https://bioconductor.org/help/course-materials/2019/CSAMA/lecture-01-r-intro.html",
+    "version": null
+   },
+   "id": "1827",
+   "links": {
+    "self": "/materials/lecture-1-introduction-to-r-and-bioconductor"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Martin Morgan"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2019-07-10T03:00:29.583Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Bioconductor provides tools for the analysis and comprehension of high-throughput genomic data.\n                    Bioconductor uses the R statistical programming language, and is open source and open development. \n                    It has two releases each year, 1560 software packages, and an active user community. \n                    Bioconductor is also available as an AMI (Amazon Machine Image) and a series of Docker images.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [
+     {
+      "api-url": "https://bio.tools/api/bioconductor",
+      "created-at": "2019-07-10T03:00:29.585Z",
+      "title": "Bioconductor",
+      "type": "tool",
+      "updated-at": "2019-07-10T03:00:29.585Z",
+      "url": "https://bio.tools/bioconductor"
+     }
+    ],
+    "fields": [],
+    "keywords": [
+     "Intro"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "06-gene-set-enrichment-analysis",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "06: Gene Set Enrichment Analysis",
+    "updated-at": "2026-12-14T04:02:39.880Z",
+    "url": "https://bioconductor.org/help/course-materials/2019/BSS2019/06_GeneSetEnrichment.html",
+    "version": null
+   },
+   "id": "1817",
+   "links": {
+    "self": "/materials/06-gene-set-enrichment-analysis"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Martin Morgan"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2019-07-10T03:00:28.268Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Bioconductor provides tools for the analysis and comprehension of high-throughput genomic data.\n                    Bioconductor uses the R statistical programming language, and is open source and open development. \n                    It has two releases each year, 1560 software packages, and an active user community. \n                    Bioconductor is also available as an AMI (Amazon Machine Image) and a series of Docker images.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [
+     {
+      "api-url": "https://bio.tools/api/bioconductor",
+      "created-at": "2019-07-10T03:00:28.269Z",
+      "title": "Bioconductor",
+      "type": "tool",
+      "updated-at": "2019-07-10T03:00:28.269Z",
+      "url": "https://bio.tools/bioconductor"
+     }
+    ],
+    "fields": [],
+    "keywords": [
+     "Intro"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "05-bioconductor-annotation-resources",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "05: Bioconductor Annotation Resources",
+    "updated-at": "2026-12-14T04:02:36.161Z",
+    "url": "https://bioconductor.org/help/course-materials/2019/BSS2019/05_Annotations.html",
+    "version": null
+   },
+   "id": "1815",
+   "links": {
+    "self": "/materials/05-bioconductor-annotation-resources"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Martin Morgan"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2019-07-10T03:00:28.934Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Bioconductor provides tools for the analysis and comprehension of high-throughput genomic data.\n                    Bioconductor uses the R statistical programming language, and is open source and open development. \n                    It has two releases each year, 1560 software packages, and an active user community. \n                    Bioconductor is also available as an AMI (Amazon Machine Image) and a series of Docker images.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [
+     {
+      "api-url": "https://bio.tools/api/bioconductor",
+      "created-at": "2019-07-10T03:00:28.936Z",
+      "title": "Bioconductor",
+      "type": "tool",
+      "updated-at": "2019-07-10T03:00:28.936Z",
+      "url": "https://bio.tools/bioconductor"
+     }
+    ],
+    "fields": [],
+    "keywords": [
+     "Intro"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "06-gene-set-enrichment-introduction",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "06: Gene Set Enrichment -- Introduction",
+    "updated-at": "2026-12-14T04:02:37.839Z",
+    "url": "https://bioconductor.org/help/course-materials/2019/BSS2019/06_GeneSetEnrichmentSlides.pdf",
+    "version": null
+   },
+   "id": "1816",
+   "links": {
+    "self": "/materials/06-gene-set-enrichment-introduction"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Martin Morgan"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2019-07-10T03:00:27.333Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Bioconductor provides tools for the analysis and comprehension of high-throughput genomic data.\n                    Bioconductor uses the R statistical programming language, and is open source and open development. \n                    It has two releases each year, 1560 software packages, and an active user community. \n                    Bioconductor is also available as an AMI (Amazon Machine Image) and a series of Docker images.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [
+     {
+      "api-url": "https://bio.tools/api/bioconductor",
+      "created-at": "2019-07-10T03:00:27.334Z",
+      "title": "Bioconductor",
+      "type": "tool",
+      "updated-at": "2019-07-10T03:00:27.334Z",
+      "url": "https://bio.tools/bioconductor"
+     }
+    ],
+    "fields": [],
+    "keywords": [
+     "Intro"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "04-practical-organizing-data-with-summarizedexperiment",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "04: Practical: Organizing data with SummarizedExperiment",
+    "updated-at": "2026-12-14T04:02:34.470Z",
+    "url": "https://bioconductor.org/help/course-materials/2019/BSS2019/04_Practical_CoreApproachesInBioconductor.html",
+    "version": null
+   },
+   "id": "1814",
+   "links": {
+    "self": "/materials/04-practical-organizing-data-with-summarizedexperiment"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Martin Morgan"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2019-07-10T03:00:26.620Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Bioconductor provides tools for the analysis and comprehension of high-throughput genomic data.\n                    Bioconductor uses the R statistical programming language, and is open source and open development. \n                    It has two releases each year, 1560 software packages, and an active user community. \n                    Bioconductor is also available as an AMI (Amazon Machine Image) and a series of Docker images.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [
+     {
+      "api-url": "https://bio.tools/api/bioconductor",
+      "created-at": "2019-07-10T03:00:26.622Z",
+      "title": "Bioconductor",
+      "type": "tool",
+      "updated-at": "2019-07-10T03:00:26.622Z",
+      "url": "https://bio.tools/bioconductor"
+     }
+    ],
+    "fields": [],
+    "keywords": [
+     "Intro"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "03-core-approaches-in-bioconductor",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "03: Core approaches in Bioconductor",
+    "updated-at": "2026-12-14T04:02:32.722Z",
+    "url": "https://bioconductor.org/help/course-materials/2019/BSS2019/03_CoreApproachesInBioconductor.html",
+    "version": null
+   },
+   "id": "1813",
+   "links": {
+    "self": "/materials/03-core-approaches-in-bioconductor"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Martin Morgan"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2019-07-10T03:00:25.945Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Bioconductor provides tools for the analysis and comprehension of high-throughput genomic data.\n                    Bioconductor uses the R statistical programming language, and is open source and open development. \n                    It has two releases each year, 1560 software packages, and an active user community. \n                    Bioconductor is also available as an AMI (Amazon Machine Image) and a series of Docker images.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [
+     {
+      "api-url": "https://bio.tools/api/bioconductor",
+      "created-at": "2019-07-10T03:00:25.947Z",
+      "title": "Bioconductor",
+      "type": "tool",
+      "updated-at": "2019-07-10T03:00:25.947Z",
+      "url": "https://bio.tools/bioconductor"
+     }
+    ],
+    "fields": [],
+    "keywords": [
+     "Intro"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "02-practical-r-bioconductor-and-reproducible-research",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "02: Practical: R / Bioconductor and Reproducible Research",
+    "updated-at": "2026-12-14T04:02:30.422Z",
+    "url": "https://bioconductor.org/help/course-materials/2019/BSS2019/02_Practical_RBioconductorAndReproductibleResearch.html",
+    "version": null
+   },
+   "id": "1812",
+   "links": {
+    "self": "/materials/02-practical-r-bioconductor-and-reproducible-research"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Martin Morgan"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2019-07-10T03:00:24.893Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Bioconductor provides tools for the analysis and comprehension of high-throughput genomic data.\n                    Bioconductor uses the R statistical programming language, and is open source and open development. \n                    It has two releases each year, 1560 software packages, and an active user community. \n                    Bioconductor is also available as an AMI (Amazon Machine Image) and a series of Docker images.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [
+     {
+      "api-url": "https://bio.tools/api/bioconductor",
+      "created-at": "2019-07-10T03:00:24.907Z",
+      "title": "Bioconductor",
+      "type": "tool",
+      "updated-at": "2019-07-10T03:00:24.907Z",
+      "url": "https://bio.tools/bioconductor"
+     }
+    ],
+    "fields": [],
+    "keywords": [
+     "Intro"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "01-introduction-to-r-and-bioconductor",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "01: Introduction to R and Bioconductor",
+    "updated-at": "2026-12-14T04:02:28.804Z",
+    "url": "https://bioconductor.org/help/course-materials/2019/BSS2019/01_IntroToRAndBioconductor.html",
+    "version": null
+   },
+   "id": "1811",
+   "links": {
+    "self": "/materials/01-introduction-to-r-and-bioconductor"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Martin Morgan"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2019-05-04T03:00:09.704Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Bioconductor provides tools for the analysis and comprehension of high-throughput genomic data.\n                    Bioconductor uses the R statistical programming language, and is open source and open development. \n                    It has two releases each year, 1560 software packages, and an active user community. \n                    Bioconductor is also available as an AMI (Amazon Machine Image) and a series of Docker images.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [
+     {
+      "api-url": "https://bio.tools/api/bioconductor",
+      "created-at": "2019-05-04T03:00:09.706Z",
+      "title": "Bioconductor",
+      "type": "tool",
+      "updated-at": "2019-05-04T03:00:09.706Z",
+      "url": "https://bio.tools/bioconductor"
+     }
+    ],
+    "fields": [],
+    "keywords": [
+     "Workshop"
+    ],
+    "last-scraped": "2026-12-14",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "developing-robust-and-efficient-code",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Developing robust and efficient code",
+    "updated-at": "2026-12-14T04:02:44.971Z",
+    "url": "https://bioconductor.org/help/course-materials/2019/NURDS/NURDS.html",
+    "version": null
+   },
+   "id": "1801",
+   "links": {
+    "self": "/materials/developing-robust-and-efficient-code"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Sonali Arora"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2018-11-02T04:02:08.142Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Bioconductor provides tools for the analysis and comprehension of high-throughput genomic data.\n                    Bioconductor uses the R statistical programming language, and is open source and open development. \n                    It has two releases each year, 1560 software packages, and an active user community. \n                    Bioconductor is also available as an AMI (Amazon Machine Image) and a series of Docker images.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [
+     {
+      "api-url": "https://bio.tools/api/bioconductor",
+      "created-at": "2018-11-02T04:02:08.144Z",
+      "title": "Bioconductor",
+      "type": "tool",
+      "updated-at": "2018-11-02T04:02:08.144Z",
+      "url": "https://bio.tools/bioconductor"
+     }
+    ],
+    "fields": [],
+    "keywords": [
+     "Data Representation"
+    ],
+    "last-scraped": "2020-01-17",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "genomic-ranges-slides",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Working with DNA Sequences",
+    "updated-at": "2020-01-17T04:03:24.168Z",
+    "url": "https://bioconductor.org/help/course-materials/2014/SeattleFeb2014/Bioconductor_sequences.pdf",
+    "version": null
+   },
+   "id": "1699",
+   "links": {
+    "self": "/materials/genomic-ranges-slides"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Wolfgang Huber"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2018-11-02T04:00:40.533Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Bioconductor provides tools for the analysis and comprehension of high-throughput genomic data.\n                    Bioconductor uses the R statistical programming language, and is open source and open development. \n                    It has two releases each year, 1560 software packages, and an active user community. \n                    Bioconductor is also available as an AMI (Amazon Machine Image) and a series of Docker images.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [
+     {
+      "api-url": "https://bio.tools/api/bioconductor",
+      "created-at": "2018-11-02T04:00:40.535Z",
+      "title": "Bioconductor",
+      "type": "tool",
+      "updated-at": "2018-11-02T04:00:40.535Z",
+      "url": "https://bio.tools/bioconductor"
+     }
+    ],
+    "fields": [],
+    "keywords": [],
+    "last-scraped": "2020-01-17",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [
+     {
+      "preferred-label": "Statistics and probability",
+      "uri": "http://edamontology.org/topic_2269"
+     }
+    ],
+    "scraper-record": true,
+    "slug": "hypothesis-testing-27ffb208-e582-48db-a8c0-ad22a87a1329",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Multiple testing",
+    "updated-at": "2020-01-17T04:01:29.488Z",
+    "url": "https://bioconductor.org/help/course-materials/2016/CSAMA/lect-02+13-testing/160711-brixen-testing-huber.pdf",
+    "version": null
+   },
+   "id": "1608",
+   "links": {
+    "self": "/materials/hypothesis-testing-27ffb208-e582-48db-a8c0-ad22a87a1329"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "106",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Egon Willighagen"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2018-07-12T09:00:22.921Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "BridgeDb is a combination of an application programming interface (API), library, and set of data files for mapping identifiers for identical objects [1]. Identifier mapping databases are available for gene products and metabolites. This Bioconductor Vignette explains how to use BridgeDb in the R environment and describes the basic concepts (identifiers, data sources, mapping databases), and how to use BridgeDb mapping databases for identifier mapping, using several code examples.",
+    "difficulty-level": "beginner",
+    "doi": "",
+    "external-resources": [
+     {
+      "api-url": null,
+      "created-at": "2018-07-12T09:02:11.605Z",
+      "title": "Ensembl",
+      "type": "other",
+      "updated-at": "2018-07-12T09:02:11.605Z",
+      "url": "https://fairsharing.org/bsg-d000330"
+     },
+     {
+      "api-url": null,
+      "created-at": "2018-07-12T09:02:11.606Z",
+      "title": "Chemical Entities of Biological Interest",
+      "type": "other",
+      "updated-at": "2018-07-12T09:02:11.606Z",
+      "url": "https://fairsharing.org/bsg-s000039"
+     },
+     {
+      "api-url": null,
+      "created-at": "2018-07-12T09:02:11.608Z",
+      "title": "Wikidata",
+      "type": "other",
+      "updated-at": "2018-07-12T09:02:11.608Z",
+      "url": "https://fairsharing.org/bsg-d000805"
+     },
+     {
+      "api-url": null,
+      "created-at": "2018-07-12T09:02:11.609Z",
+      "title": "The Human Metabolome Database",
+      "type": "other",
+      "updated-at": "2018-07-12T09:02:11.609Z",
+      "url": "https://fairsharing.org/bsg-d000552"
+     },
+     {
+      "api-url": "https://bio.tools/api/tool/bridgedb",
+      "created-at": "2018-07-12T09:03:29.073Z",
+      "title": "BridgeDb",
+      "type": "tool",
+      "updated-at": "2018-07-12T09:03:29.073Z",
+      "url": "https://bio.tools/tool/bridgedb"
+     },
+     {
+      "api-url": "https://bio.tools/api/tool/bridgedbr",
+      "created-at": "2018-07-12T09:03:29.074Z",
+      "title": "BridgeDbR",
+      "type": "tool",
+      "updated-at": "2018-07-12T09:03:29.074Z",
+      "url": "https://bio.tools/tool/bridgedbr"
+     },
+     {
+      "api-url": "https://bio.tools/api/tool/BridgeDb_API",
+      "created-at": "2018-07-12T09:03:29.075Z",
+      "title": "BridgeDb API",
+      "type": "tool",
+      "updated-at": "2018-07-12T09:03:29.075Z",
+      "url": "https://bio.tools/tool/BridgeDb_API"
+     },
+     {
+      "api-url": null,
+      "created-at": "2018-07-12T09:03:29.077Z",
+      "title": "Identifiers.org Registry",
+      "type": "other",
+      "updated-at": "2018-07-12T09:03:29.077Z",
+      "url": "https://fairsharing.org/bsg-d000068"
+     }
+    ],
+    "fields": [],
+    "keywords": [
+     "ELIXIR RIR, BridgeDb"
+    ],
+    "last-scraped": null,
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [
+     "Tutorial",
+     "Vignette"
+    ],
+    "scientific-topics": [],
+    "scraper-record": false,
+    "slug": "bridgedbr-tutorial",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [
+     "Biologists",
+     "Chemists"
+    ],
+    "title": "BridgeDbR Tutorial",
+    "updated-at": "2021-10-05T15:01:05.561Z",
+    "url": "https://bioconductor.org/packages/release/bioc/vignettes/BridgeDbR/inst/doc/tutorial.html",
+    "version": null
+   },
+   "id": "1490",
+   "links": {
+    "self": "/materials/bridgedbr-tutorial"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "93",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": [
+      {
+       "id": "12",
+       "type": "nodes"
+      }
+     ]
+    },
+    "user": {
+     "data": {
+      "id": "1968",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Mark Fernandes"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2017-03-30T13:59:18.410Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "An LXDE Rstudio with pre-loaded Bioconductor tools for rna-seq DE analysis &amp; visualisation",
+    "difficulty-level": "notspecified",
+    "doi": "",
+    "external-resources": [],
+    "fields": [],
+    "keywords": [
+     " RNA-Seq",
+     "IFR",
+     "Institute of Food Research",
+     "Quadram Institute"
+    ],
+    "last-scraped": null,
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": null,
+    "remote-updated-date": null,
+    "resource-type": [],
+    "scientific-topics": [],
+    "scraper-record": false,
+    "slug": "lxde-rstudio-with-support-for-bioconductor-tools",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "LXDE RStudio with support for bioconductor tools",
+    "updated-at": "2017-04-05T14:50:37.983Z",
+    "url": "https://hub.docker.com/r/foodresearch/ifr_rstudio_bioc/",
+    "version": null
+   },
+   "id": "1064",
+   "links": {
+    "self": "/materials/lxde-rstudio-with-support-for-bioconductor-tools"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "61",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "151",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Michelle Brazas"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2016-03-05T17:57:31.010Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "MOOCs in Bioinformatics: The Online Course Model to Online Bioinformatics Education\nDr. Michael Love, edX Faculty and post-doctoral fellow in Dept. Biostatistics, Dana Farber Cancer Institute and Harvard School of Public Health.\nDr. Love teaches the Data Analysis for Genomics course offered through edX. His research focuses on inferring biologically meaningful patterns from high-throughput sequencing read counts. He also develops open-source statistical software for the analysis of exome sequencing and RNA sequencing experiments for the Bioconductor Project. Dr. Love spoke on how open online courses operate and how they can (or cannot) be used to teach bioinformatics at WEB 2014 at ISMB 2014.",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [
+     "Bioinformatics",
+     "Mooc"
+    ],
+    "last-scraped": "2020-09-11",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": "2014-08-14",
+    "remote-updated-date": "2017-10-09",
+    "resource-type": [],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "workshop-on-education-in-bioinformatics-2014-ismb-2014-michael-love",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Workshop on Education in Bioinformatics 2014 - ISMB 2014 - Michael Love",
+    "updated-at": "2020-09-11T04:09:33.216Z",
+    "url": "https://www.mygoblet.org/training-portal/materials/workshop-education-bioinformatics-2014-ismb-2014-michael-love",
+    "version": null
+   },
+   "id": "170",
+   "links": {
+    "self": "/materials/workshop-on-education-in-bioinformatics-2014-ismb-2014-michael-love"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "4",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  },
+  {
+   "attributes": {
+    "authors": [
+     "Michelle Brazas"
+    ],
+    "contact": null,
+    "contributors": [],
+    "created-at": "2016-03-05T17:55:30.978Z",
+    "date-created": null,
+    "date-modified": null,
+    "date-published": null,
+    "description": "Lecture on FlowCAP (Flow Cytometry: Critical Assessment of Population Identification Methods) project\n\n\t\tK-means explained\n\n\t\tflowMeans: smart k-means for FCM data\n\n\t\tflowClust3.0, SPADE, flowBin, flowFP, SamSPECTRAL clustering\n\n\t\tBiomarker discovery: flowType and RchyOptimyx, advanced tools used to explore novel phenotypes and find ones which correlate with a clinical diagnosis\n\n\t\tMore R: Bioconductor.org, an open source software project full of bioinformatics packages created for R, including sample work flows\n\n\t\tGenePattern.org: web-interface for running analysis modules such as sample deidentication, extracting specic keywords, quality control, normalization, clustering, classification\n\n\t\tFlowRepository.org: online FCM data repository to share public or private data sets with collaborators while providing detailed descriptions of the experiment set up and each FCS file",
+    "difficulty-level": "notspecified",
+    "doi": null,
+    "external-resources": [],
+    "fields": [],
+    "keywords": [
+     "Biomarker discovery",
+     "Flow cytometry data",
+     "Flowcap"
+    ],
+    "last-scraped": "2020-09-11",
+    "learning-objectives": null,
+    "licence": "notspecified",
+    "operations": [],
+    "other-types": null,
+    "prerequisites": null,
+    "remote-created-date": "2013-06-26",
+    "remote-updated-date": "2017-10-09",
+    "resource-type": [],
+    "scientific-topics": [],
+    "scraper-record": true,
+    "slug": "flow-cytometry-2013-module-6-clustering-and-additional-fcm-tools",
+    "status": null,
+    "subsets": [],
+    "syllabus": null,
+    "target-audience": [],
+    "title": "Flow Cytometry 2013 Module 6 - Clustering and Additional FCM Tools",
+    "updated-at": "2020-09-11T04:07:50.607Z",
+    "url": "https://www.mygoblet.org/training-portal/materials/flow-cytometry-2013-module-6-clustering-and-additional-fcm-tools",
+    "version": null
+   },
+   "id": "113",
+   "links": {
+    "self": "/materials/flow-cytometry-2013-module-6-clustering-and-additional-fcm-tools"
+   },
+   "relationships": {
+    "collections": {
+     "data": []
+    },
+    "content-provider": {
+     "data": {
+      "id": "4",
+      "type": "content-providers"
+     }
+    },
+    "events": {
+     "data": []
+    },
+    "nodes": {
+     "data": []
+    },
+    "user": {
+     "data": {
+      "id": "1",
+      "type": "users"
+     }
+    }
+   },
+   "type": "materials"
+  }
+ ],
+ "links": {
+  "self": "/materials?include_archived=true&page_size=100&q=bioconductor"
+ },
+ "meta": {
+  "available-facets": {
+   "authors": [
+    {
+     "count": 14,
+     "value": "Martin Morgan"
+    },
+    {
+     "count": 4,
+     "value": "Deepak Tanwar"
+    },
+    {
+     "count": 4,
+     "value": "SIB Swiss Institute of Bioinformatics"
+    },
+    {
+     "count": 3,
+     "value": "The Carpentries Incubator"
+    },
+    {
+     "count": 2,
+     "value": "Barugahare, Adele"
+    },
+    {
+     "count": 2,
+     "value": "Bioconductor"
+    },
+    {
+     "count": 2,
+     "value": "Egon Willighagen"
+    },
+    {
+     "count": 2,
+     "value": "Freytag, Saskia"
+    },
+    {
+     "count": 2,
+     "value": "Joana Carlevaro"
+    },
+    {
+     "count": 2,
+     "value": "Lukas Weber"
+    },
+    {
+     "count": 2,
+     "value": "Mark Robinson"
+    },
+    {
+     "count": 2,
+     "value": "Martin Emons"
+    },
+    {
+     "count": 2,
+     "value": "Michelle Brazas"
+    },
+    {
+     "count": 2,
+     "value": "Peiying Cai"
+    },
+    {
+     "count": 2,
+     "value": "Williams, Sarah"
+    },
+    {
+     "count": 1,
+     "value": "Aaron Lun"
+    },
+    {
+     "count": 1,
+     "value": "Aedin Culhane"
+    },
+    {
+     "count": 1,
+     "value": "Anna Delgado Tejedor"
+    },
+    {
+     "count": 1,
+     "value": "Ansell, Brendan"
+    },
+    {
+     "count": 1,
+     "value": "Bioinformatics, Rockefeller University"
+    },
+    {
+     "count": 1,
+     "value": "Boston University"
+    },
+    {
+     "count": 1,
+     "value": "Bourke, Caitlin"
+    },
+    {
+     "count": 1,
+     "value": "CDSB"
+    },
+    {
+     "count": 1,
+     "value": "Chandrananda, Dineika"
+    },
+    {
+     "count": 1,
+     "value": "Chung, Jessica"
+    },
+    {
+     "count": 1,
+     "value": "Conradsen, Cara"
+    },
+    {
+     "count": 1,
+     "value": "Crowe, Mark"
+    },
+    {
+     "count": 1,
+     "value": "Daniel van Twisk"
+    },
+    {
+     "count": 1,
+     "value": "David Francisco"
+    },
+    {
+     "count": 1,
+     "value": "Deshpande, Nandan"
+    },
+    {
+     "count": 1,
+     "value": "Ding, Ke"
+    },
+    {
+     "count": 1,
+     "value": "Doyle, Maria"
+    },
+    {
+     "count": 1,
+     "value": "Fabian Andrade Lozano"
+    },
+    {
+     "count": 1,
+     "value": "Feher, Kristen"
+    },
+    {
+     "count": 1,
+     "value": "Gustafsson, Johan"
+    },
+    {
+     "count": 1,
+     "value": "Harrison, Paul"
+    },
+    {
+     "count": 1,
+     "value": "Helge Hecht"
+    },
+    {
+     "count": 1,
+     "value": "Herv&eacute; Pag&egrave;s"
+    },
+    {
+     "count": 1,
+     "value": "Iacono, Giulia"
+    },
+    {
+     "count": 1,
+     "value": "Ivan Berest"
+    },
+    {
+     "count": 1,
+     "value": "Julia Ponomarenko"
+    },
+    {
+     "count": 1,
+     "value": "Julien Roux"
+    },
+    {
+     "count": 1,
+     "value": "Jung, Chol-Hee"
+    },
+    {
+     "count": 1,
+     "value": "Kandhari, Nitika"
+    },
+    {
+     "count": 1,
+     "value": "Kristina Gomoryova"
+    },
+    {
+     "count": 1,
+     "value": "Lieven Clement"
+    },
+    {
+     "count": 1,
+     "value": "Lori Shepherd"
+    },
+    {
+     "count": 1,
+     "value": "Luca Cozzuto"
+    },
+    {
+     "count": 1,
+     "value": "Ma, Mengyao"
+    },
+    {
+     "count": 1,
+     "value": "Mark Fernandes"
+    },
+    {
+     "count": 1,
+     "value": "Moffet, Joel"
+    },
+    {
+     "count": 1,
+     "value": "Nan Xiao"
+    },
+    {
+     "count": 1,
+     "value": "Nelson, Tiffanie"
+    },
+    {
+     "count": 1,
+     "value": "OSCA Source Code Management"
+    },
+    {
+     "count": 1,
+     "value": "Perlaza-Jimenez, Laura"
+    },
+    {
+     "count": 1,
+     "value": "Perry, Andrew"
+    },
+    {
+     "count": 1,
+     "value": "Pinzon Perez, William"
+    },
+    {
+     "count": 1,
+     "value": "Qian Liu"
+    },
+    {
+     "count": 1,
+     "value": "Reames, Benjamin"
+    },
+    {
+     "count": 1,
+     "value": "Rosello, Fernando"
+    },
+    {
+     "count": 1,
+     "value": "Samuel Gunz"
+    },
+    {
+     "count": 1,
+     "value": "Sandoval, Claudia"
+    },
+    {
+     "count": 1,
+     "value": "Sarah Bonnin"
+    },
+    {
+     "count": 1,
+     "value": "Saskia"
+    },
+    {
+     "count": 1,
+     "value": "Schreiber, Veronika"
+    },
+    {
+     "count": 1,
+     "value": "Sean Davis"
+    },
+    {
+     "count": 1,
+     "value": "Sonali Arora"
+    },
+    {
+     "count": 1,
+     "value": "Stephanie Hicks"
+    },
+    {
+     "count": 1,
+     "value": "Tarasova, Ilariya"
+    },
+    {
+     "count": 1,
+     "value": "The Gulbenkian Training Programme in Bioinformatics"
+    },
+    {
+     "count": 1,
+     "value": "Toni Hermoso Pulido"
+    },
+    {
+     "count": 1,
+     "value": "Varshney, Akriti"
+    },
+    {
+     "count": 1,
+     "value": "Vince Carey"
+    },
+    {
+     "count": 1,
+     "value": "Waldron Lab at the CUNY SPH"
+    },
+    {
+     "count": 1,
+     "value": "Wolfgang Huber"
+    },
+    {
+     "count": 1,
+     "value": "Wong, Nick"
+    },
+    {
+     "count": 1,
+     "value": "Zhang, Eden"
+    }
+   ],
+   "collections": [],
+   "content-provider": [
+    {
+     "count": 23,
+     "value": "Bioconductor"
+    },
+    {
+     "count": 16,
+     "value": "Glittr.org"
+    },
+    {
+     "count": 4,
+     "value": "Australian BioCommons"
+    },
+    {
+     "count": 4,
+     "value": "SIB Swiss Institute of Bioinformatics"
+    },
+    {
+     "count": 2,
+     "value": "GOBLET"
+    },
+    {
+     "count": 1,
+     "value": "Bioinformatics and Biomathematics Training Hub"
+    },
+    {
+     "count": 1,
+     "value": "Centre for Genomic Regulation (CRG)"
+    },
+    {
+     "count": 1,
+     "value": "Department of Bioinformatics - BiGCaT, Maastricht University"
+    },
+    {
+     "count": 1,
+     "value": "ELIXIR Portugal"
+    },
+    {
+     "count": 1,
+     "value": "European Bioinformatics Institute (EBI)"
+    },
+    {
+     "count": 1,
+     "value": "GTN"
+    },
+    {
+     "count": 1,
+     "value": "UCLouvain Bioinformatics Platform"
+    },
+    {
+     "count": 1,
+     "value": "VIB Training & Conferences"
+    },
+    {
+     "count": 1,
+     "value": "de.NBI"
+    }
+   ],
+   "contributors": [
+    {
+     "count": 5,
+     "value": "Alexandru Mahmoud"
+    },
+    {
+     "count": 5,
+     "value": "Charlotte Soneson"
+    },
+    {
+     "count": 5,
+     "value": "Laurent Gatto"
+    },
+    {
+     "count": 5,
+     "value": "Maria Doyle"
+    },
+    {
+     "count": 4,
+     "value": "Toby Hodges"
+    },
+    {
+     "count": 4,
+     "value": "Zhian N. Kamvar"
+    },
+    {
+     "count": 3,
+     "value": "Jenny Drnevich"
+    },
+    {
+     "count": 3,
+     "value": "Marcel Ramos Pérez"
+    },
+    {
+     "count": 3,
+     "value": "Nitesh Turaga"
+    },
+    {
+     "count": 3,
+     "value": "actions-user"
+    },
+    {
+     "count": 2,
+     "value": "Alan O'Callaghan"
+    },
+    {
+     "count": 2,
+     "value": "Davide Risso"
+    },
+    {
+     "count": 2,
+     "value": "François Michonneau"
+    },
+    {
+     "count": 2,
+     "value": "Ilaria Billato"
+    },
+    {
+     "count": 2,
+     "value": "Kozo Nishida"
+    },
+    {
+     "count": 2,
+     "value": "Levi Waldron"
+    },
+    {
+     "count": 2,
+     "value": "Lori (Shepherd) Kern"
+    },
+    {
+     "count": 2,
+     "value": "Lukas Weber"
+    },
+    {
+     "count": 2,
+     "value": "Marco Chiapello"
+    },
+    {
+     "count": 2,
+     "value": "Sean Davis"
+    },
+    {
+     "count": 2,
+     "value": "Sehyun Oh"
+    },
+    {
+     "count": 2,
+     "value": "Vince Carey"
+    },
+    {
+     "count": 2,
+     "value": "almutlue"
+    },
+    {
+     "count": 1,
+     "value": "Aaron Lun"
+    },
+    {
+     "count": 1,
+     "value": "Abby Cabunoc Mayes"
+    },
+    {
+     "count": 1,
+     "value": "Aedin Culhane"
+    },
+    {
+     "count": 1,
+     "value": "Alex Whan"
+    },
+    {
+     "count": 1,
+     "value": "Allen Lee"
+    },
+    {
+     "count": 1,
+     "value": "Ana B. Villaseñor Altamirano"
+    },
+    {
+     "count": 1,
+     "value": "Ana Conrado"
+    },
+    {
+     "count": 1,
+     "value": "Andrew Reid"
+    },
+    {
+     "count": 1,
+     "value": "Andrew Sanchez"
+    },
+    {
+     "count": 1,
+     "value": "Andy Boughton"
+    },
+    {
+     "count": 1,
+     "value": "Anthony Gitter"
+    },
+    {
+     "count": 1,
+     "value": "Antonia Taiani"
+    },
+    {
+     "count": 1,
+     "value": "Artür Manukyan"
+    },
+    {
+     "count": 1,
+     "value": "BRC @ Rockefeller University - Alt account"
+    },
+    {
+     "count": 1,
+     "value": "Bailey Harrington"
+    },
+    {
+     "count": 1,
+     "value": "Benson Muite"
+    },
+    {
+     "count": 1,
+     "value": "Boston University"
+    },
+    {
+     "count": 1,
+     "value": "Boyi Guo"
+    },
+    {
+     "count": 1,
+     "value": "Brandon Curtis"
+    },
+    {
+     "count": 1,
+     "value": "Burke, Melissa"
+    },
+    {
+     "count": 1,
+     "value": "CATALYST-project"
+    },
+    {
+     "count": 1,
+     "value": "Callum Sargeant"
+    },
+    {
+     "count": 1,
+     "value": "Carina Silva"
+    },
+    {
+     "count": 1,
+     "value": "Charlotte Dawson"
+    },
+    {
+     "count": 1,
+     "value": "Chia Sin Liew"
+    },
+    {
+     "count": 1,
+     "value": "Christina K."
+    },
+    {
+     "count": 1,
+     "value": "CitlaliGA"
+    },
+    {
+     "count": 1,
+     "value": "Colin Sauze"
+    },
+    {
+     "count": 1,
+     "value": "David J. H. Shih"
+    },
+    {
+     "count": 1,
+     "value": "David Mawdsley"
+    },
+    {
+     "count": 1,
+     "value": "David Pérez-Suárez"
+    },
+    {
+     "count": 1,
+     "value": "Doug Joubert"
+    },
+    {
+     "count": 1,
+     "value": "EE"
+    },
+    {
+     "count": 1,
+     "value": "Elisa Márquez Zavala"
+    },
+    {
+     "count": 1,
+     "value": "Enis Afgan"
+    },
+    {
+     "count": 1,
+     "value": "Erin Becker"
+    },
+    {
+     "count": 1,
+     "value": "Estella Yixing Dong"
+    },
+    {
+     "count": 1,
+     "value": "EvanWill"
+    },
+    {
+     "count": 1,
+     "value": "Fabrício Almeida-Silva"
+    },
+    {
+     "count": 1,
+     "value": "Federico Marini"
+    },
+    {
+     "count": 1,
+     "value": "Frederick Tan"
+    },
+    {
+     "count": 1,
+     "value": "Gabriel A. Devenyi"
+    },
+    {
+     "count": 1,
+     "value": "Gerard Capes"
+    },
+    {
+     "count": 1,
+     "value": "Givanna Putri"
+    },
+    {
+     "count": 1,
+     "value": "Greg Wilson"
+    },
+    {
+     "count": 1,
+     "value": "Helena L. Crowell"
+    },
+    {
+     "count": 1,
+     "value": "Helge Hecht"
+    },
+    {
+     "count": 1,
+     "value": "Henry Schreiner"
+    },
+    {
+     "count": 1,
+     "value": "Hervé Pagès"
+    },
+    {
+     "count": 1,
+     "value": "Ian Lee"
+    },
+    {
+     "count": 1,
+     "value": "James Allen"
+    },
+    {
+     "count": 1,
+     "value": "Janick Mathys"
+    },
+    {
+     "count": 1,
+     "value": "Jaya, Frederick"
+    },
+    {
+     "count": 1,
+     "value": "Jeff Oliver"
+    },
+    {
+     "count": 1,
+     "value": "Jemma Stachelek"
+    },
+    {
+     "count": 1,
+     "value": "JennyZadeh"
+    },
+    {
+     "count": 1,
+     "value": "Jieran S."
+    },
+    {
+     "count": 1,
+     "value": "Joel Nothman"
+    },
+    {
+     "count": 1,
+     "value": "Jon Pipitone"
+    },
+    {
+     "count": 1,
+     "value": "Jonah Duckles"
+    },
+    {
+     "count": 1,
+     "value": "Joselyn  Chávez"
+    },
+    {
+     "count": 1,
+     "value": "João Rodrigues"
+    },
+    {
+     "count": 1,
+     "value": "Julien Roux"
+    },
+    {
+     "count": 1,
+     "value": "K.E. Koziar"
+    },
+    {
+     "count": 1,
+     "value": "Katie Anne Mills"
+    },
+    {
+     "count": 1,
+     "value": "Katrin Leinweber"
+    },
+    {
+     "count": 1,
+     "value": "Kevin Meza"
+    },
+    {
+     "count": 1,
+     "value": "Kevin Rue-Albrecht"
+    },
+    {
+     "count": 1,
+     "value": "Kilian Lieret"
+    },
+    {
+     "count": 1,
+     "value": "Koen Van den Berge"
+    },
+    {
+     "count": 1,
+     "value": "Kristina Gomoryova"
+    },
+    {
+     "count": 1,
+     "value": "Laura-Gomez"
+    },
+    {
+     "count": 1,
+     "value": "Leo Lahti"
+    },
+    {
+     "count": 1,
+     "value": "Leonardo Collado-Torres"
+    },
+    {
+     "count": 1,
+     "value": "Lieven Clement"
+    },
+    {
+     "count": 1,
+     "value": "Lisa Breckels"
+    },
+    {
+     "count": 1,
+     "value": "Lisete Sousa"
+    }
+   ],
+   "difficulty-level": [
+    {
+     "count": 48,
+     "value": "Not specified"
+    },
+    {
+     "count": 7,
+     "value": "Beginner"
+    },
+    {
+     "count": 3,
+     "value": "Intermediate"
+    }
+   ],
+   "keywords": [
+    {
+     "count": 13,
+     "value": "R"
+    },
+    {
+     "count": 7,
+     "value": "Intro"
+    },
+    {
+     "count": 7,
+     "value": "Transcriptomics"
+    },
+    {
+     "count": 5,
+     "value": "RNA-seq"
+    },
+    {
+     "count": 4,
+     "value": "Bioinformatics"
+    },
+    {
+     "count": 4,
+     "value": "Next generation sequencing"
+    },
+    {
+     "count": 4,
+     "value": "Single-cell sequencing"
+    },
+    {
+     "count": 3,
+     "value": "Big data"
+    },
+    {
+     "count": 2,
+     "value": "Analysis"
+    },
+    {
+     "count": 2,
+     "value": "R software"
+    },
+    {
+     "count": 2,
+     "value": "RStudio"
+    },
+    {
+     "count": 2,
+     "value": "Spatial transcriptomics"
+    },
+    {
+     "count": 2,
+     "value": "Workflows"
+    },
+    {
+     "count": 2,
+     "value": "introduction"
+    },
+    {
+     "count": 1,
+     "value": " RNA-Seq"
+    },
+    {
+     "count": 1,
+     "value": "BIoinformatics"
+    },
+    {
+     "count": 1,
+     "value": "Bioconductor"
+    },
+    {
+     "count": 1,
+     "value": "Biomarker discovery"
+    },
+    {
+     "count": 1,
+     "value": "BridgeDb"
+    },
+    {
+     "count": 1,
+     "value": "CWL"
+    },
+    {
+     "count": 1,
+     "value": "Containerization"
+    },
+    {
+     "count": 1,
+     "value": "Data Representation"
+    },
+    {
+     "count": 1,
+     "value": "Data analysis"
+    },
+    {
+     "count": 1,
+     "value": "Data visualisation"
+    },
+    {
+     "count": 1,
+     "value": "Docker"
+    },
+    {
+     "count": 1,
+     "value": "ELIXIR RIR"
+    },
+    {
+     "count": 1,
+     "value": "ELIXIR RIR, BridgeDb"
+    },
+    {
+     "count": 1,
+     "value": "Flow cytometry data"
+    },
+    {
+     "count": 1,
+     "value": "Flowcap"
+    },
+    {
+     "count": 1,
+     "value": "GSEA"
+    },
+    {
+     "count": 1,
+     "value": "Genomics"
+    },
+    {
+     "count": 1,
+     "value": "IFR"
+    },
+    {
+     "count": 1,
+     "value": "Institute of Food Research"
+    },
+    {
+     "count": 1,
+     "value": "Mooc"
+    },
+    {
+     "count": 1,
+     "value": "Nextflow"
+    },
+    {
+     "count": 1,
+     "value": "Proteomics"
+    },
+    {
+     "count": 1,
+     "value": "Python"
+    },
+    {
+     "count": 1,
+     "value": "Quadram Institute"
+    },
+    {
+     "count": 1,
+     "value": "R statistical software"
+    },
+    {
+     "count": 1,
+     "value": "R studio"
+    },
+    {
+     "count": 1,
+     "value": "Sequence analysis"
+    },
+    {
+     "count": 1,
+     "value": "Spatial omics"
+    },
+    {
+     "count": 1,
+     "value": "Statistics"
+    },
+    {
+     "count": 1,
+     "value": "Statistics and probability"
+    },
+    {
+     "count": 1,
+     "value": "Tidyverse"
+    },
+    {
+     "count": 1,
+     "value": "Variant analysis"
+    },
+    {
+     "count": 1,
+     "value": "Workshop"
+    },
+    {
+     "count": 1,
+     "value": "nf-co.re"
+    },
+    {
+     "count": 1,
+     "value": "proteomics"
+    },
+    {
+     "count": 1,
+     "value": "quantitative proteomics"
+    }
+   ],
+   "licence": [
+    {
+     "count": 47,
+     "value": "License Not Specified"
+    },
+    {
+     "count": 6,
+     "value": "Creative Commons Attribution 4.0 International"
+    },
+    {
+     "count": 2,
+     "value": "MIT License"
+    },
+    {
+     "count": 1,
+     "value": "Artistic License 2.0"
+    },
+    {
+     "count": 1,
+     "value": "Creative Commons Attribution Share Alike 4.0 International"
+    },
+    {
+     "count": 1,
+     "value": "GNU General Public License v3.0 only"
+    }
+   ],
+   "node": [
+    {
+     "count": 20,
+     "value": "Switzerland"
+    },
+    {
+     "count": 2,
+     "value": "Belgium"
+    },
+    {
+     "count": 1,
+     "value": "EMBL-EBI"
+    },
+    {
+     "count": 1,
+     "value": "Germany"
+    },
+    {
+     "count": 1,
+     "value": "Netherlands"
+    },
+    {
+     "count": 1,
+     "value": "Portugal"
+    },
+    {
+     "count": 1,
+     "value": "Spain"
+    },
+    {
+     "count": 1,
+     "value": "United Kingdom"
+    }
+   ],
+   "operations": [
+    {
+     "count": 1,
+     "value": "Data handling"
+    },
+    {
+     "count": 1,
+     "value": "File handling"
+    },
+    {
+     "count": 1,
+     "value": "File processing"
+    },
+    {
+     "count": 1,
+     "value": "Processing"
+    },
+    {
+     "count": 1,
+     "value": "Report handling"
+    },
+    {
+     "count": 1,
+     "value": "Utility operation"
+    }
+   ],
+   "related-resources": [
+    {
+     "count": 1,
+     "value": "Associated Training Datasets"
+    }
+   ],
+   "resource-type": [
+    {
+     "count": 5,
+     "value": "Talk"
+    },
+    {
+     "count": 1,
+     "value": "Course materials"
+    },
+    {
+     "count": 1,
+     "value": "Documentation"
+    },
+    {
+     "count": 1,
+     "value": "Exercise"
+    },
+    {
+     "count": 1,
+     "value": "Handout"
+    },
+    {
+     "count": 1,
+     "value": "R Shiny application"
+    },
+    {
+     "count": 1,
+     "value": "Recorded webinar"
+    },
+    {
+     "count": 1,
+     "value": "Scripts"
+    },
+    {
+     "count": 1,
+     "value": "Training materials"
+    },
+    {
+     "count": 1,
+     "value": "Tutorial"
+    },
+    {
+     "count": 1,
+     "value": "Vignette"
+    },
+    {
+     "count": 1,
+     "value": "e-learning"
+    },
+    {
+     "count": 1,
+     "value": "slides"
+    }
+   ],
+   "scientific-topics": [
+    {
+     "count": 8,
+     "value": "R"
+    },
+    {
+     "count": 8,
+     "value": "R program"
+    },
+    {
+     "count": 8,
+     "value": "R script"
+    },
+    {
+     "count": 7,
+     "value": "Comparative transcriptomics"
+    },
+    {
+     "count": 7,
+     "value": "Transcriptome"
+    },
+    {
+     "count": 7,
+     "value": "Transcriptomics"
+    },
+    {
+     "count": 6,
+     "value": "MicroRNA sequencing"
+    },
+    {
+     "count": 6,
+     "value": "RNA sequencing"
+    },
+    {
+     "count": 6,
+     "value": "RNA-Seq"
+    },
+    {
+     "count": 6,
+     "value": "RNA-Seq analysis"
+    },
+    {
+     "count": 6,
+     "value": "Small RNA sequencing"
+    },
+    {
+     "count": 6,
+     "value": "Small RNA-Seq"
+    },
+    {
+     "count": 6,
+     "value": "Small-Seq"
+    },
+    {
+     "count": 6,
+     "value": "Transcriptome profiling"
+    },
+    {
+     "count": 6,
+     "value": "WTSS"
+    },
+    {
+     "count": 6,
+     "value": "Whole transcriptome shotgun sequencing"
+    },
+    {
+     "count": 6,
+     "value": "miRNA-seq"
+    },
+    {
+     "count": 4,
+     "value": "Chromosome walking"
+    },
+    {
+     "count": 4,
+     "value": "Clone verification"
+    },
+    {
+     "count": 4,
+     "value": "DNA-Seq"
+    },
+    {
+     "count": 4,
+     "value": "DNase-Seq"
+    },
+    {
+     "count": 4,
+     "value": "High throughput sequencing"
+    },
+    {
+     "count": 4,
+     "value": "High-throughput sequencing"
+    },
+    {
+     "count": 4,
+     "value": "NGS"
+    },
+    {
+     "count": 4,
+     "value": "NGS data analysis"
+    },
+    {
+     "count": 4,
+     "value": "Next gen sequencing"
+    },
+    {
+     "count": 4,
+     "value": "Next generation sequencing"
+    },
+    {
+     "count": 4,
+     "value": "Panels"
+    },
+    {
+     "count": 4,
+     "value": "Primer walking"
+    },
+    {
+     "count": 4,
+     "value": "Sanger sequencing"
+    },
+    {
+     "count": 4,
+     "value": "Sequencing"
+    },
+    {
+     "count": 4,
+     "value": "Single-cell genomics"
+    },
+    {
+     "count": 4,
+     "value": "Single-cell sequencing"
+    },
+    {
+     "count": 4,
+     "value": "Targeted next-generation sequencing panels"
+    },
+    {
+     "count": 3,
+     "value": "Bottom-up proteomics"
+    },
+    {
+     "count": 3,
+     "value": "Discovery proteomics"
+    },
+    {
+     "count": 3,
+     "value": "MS-based targeted proteomics"
+    },
+    {
+     "count": 3,
+     "value": "MS-based untargeted proteomics"
+    },
+    {
+     "count": 3,
+     "value": "Metaproteomics"
+    },
+    {
+     "count": 3,
+     "value": "Peptide identification"
+    },
+    {
+     "count": 3,
+     "value": "Protein and peptide identification"
+    },
+    {
+     "count": 3,
+     "value": "Proteomics"
+    },
+    {
+     "count": 3,
+     "value": "Quantitative proteomics"
+    },
+    {
+     "count": 3,
+     "value": "Targeted proteomics"
+    },
+    {
+     "count": 3,
+     "value": "Top-down proteomics"
+    },
+    {
+     "count": 2,
+     "value": "Bayesian methods"
+    },
+    {
+     "count": 2,
+     "value": "Biostatistics"
+    },
+    {
+     "count": 2,
+     "value": "Descriptive statistics"
+    },
+    {
+     "count": 2,
+     "value": "Gaussian processes"
+    },
+    {
+     "count": 2,
+     "value": "Inferential statistics"
+    },
+    {
+     "count": 2,
+     "value": "Markov processes"
+    },
+    {
+     "count": 2,
+     "value": "Multivariate statistics"
+    },
+    {
+     "count": 2,
+     "value": "Probabilistic graphical model"
+    },
+    {
+     "count": 2,
+     "value": "Probability"
+    },
+    {
+     "count": 2,
+     "value": "Statistics"
+    },
+    {
+     "count": 2,
+     "value": "Statistics and probability"
+    },
+    {
+     "count": 1,
+     "value": "Bioinformatics"
+    },
+    {
+     "count": 1,
+     "value": "CWL"
+    },
+    {
+     "count": 1,
+     "value": "Common Workflow Language"
+    },
+    {
+     "count": 1,
+     "value": "CommonWL"
+    },
+    {
+     "count": 1,
+     "value": "Data analysis"
+    },
+    {
+     "count": 1,
+     "value": "Data architecture"
+    },
+    {
+     "count": 1,
+     "value": "Data architecture, analysis and design"
+    },
+    {
+     "count": 1,
+     "value": "Data design"
+    },
+    {
+     "count": 1,
+     "value": "Data rendering"
+    },
+    {
+     "count": 1,
+     "value": "Data visualisation"
+    },
+    {
+     "count": 1,
+     "value": "FAIR data"
+    },
+    {
+     "count": 1,
+     "value": "Findable, accessible, interoperable, reusable data"
+    },
+    {
+     "count": 1,
+     "value": "Omics"
+    },
+    {
+     "count": 1,
+     "value": "Pipelines"
+    },
+    {
+     "count": 1,
+     "value": "Python"
+    },
+    {
+     "count": 1,
+     "value": "Python program"
+    },
+    {
+     "count": 1,
+     "value": "Python script"
+    },
+    {
+     "count": 1,
+     "value": "Software integration"
+    },
+    {
+     "count": 1,
+     "value": "Tool integration"
+    },
+    {
+     "count": 1,
+     "value": "Tool interoperability"
+    },
+    {
+     "count": 1,
+     "value": "Variant pattern analysis"
+    },
+    {
+     "count": 1,
+     "value": "Workflows"
+    },
+    {
+     "count": 1,
+     "value": "py"
+    }
+   ],
+   "standard-database-or-policy": [
+    {
+     "count": 1,
+     "value": "Chemical Entities of Biological Interest"
+    },
+    {
+     "count": 1,
+     "value": "Ensembl"
+    },
+    {
+     "count": 1,
+     "value": "Identifiers.org Registry"
+    },
+    {
+     "count": 1,
+     "value": "The Human Metabolome Database"
+    },
+    {
+     "count": 1,
+     "value": "Wikidata"
+    }
+   ],
+   "status": [
+    {
+     "count": 6,
+     "value": "Active"
+    }
+   ],
+   "target-audience": [
+    {
+     "count": 1,
+     "value": "Academia/ Research Institution"
+    },
+    {
+     "count": 1,
+     "value": "Biologists"
+    },
+    {
+     "count": 1,
+     "value": "Biologists interested in learning about RNA-seq"
+    },
+    {
+     "count": 1,
+     "value": "Chemists"
+    },
+    {
+     "count": 1,
+     "value": "Healthcare"
+    },
+    {
+     "count": 1,
+     "value": "Industry"
+    },
+    {
+     "count": 1,
+     "value": "Non-Profit Organisation"
+    },
+    {
+     "count": 1,
+     "value": "PhD students"
+    },
+    {
+     "count": 1,
+     "value": "Students"
+    },
+    {
+     "count": 1,
+     "value": "bioinformaticians"
+    },
+    {
+     "count": 1,
+     "value": "biologists"
+    }
+   ],
+   "tools": [
+    {
+     "count": 23,
+     "value": "Bioconductor"
+    },
+    {
+     "count": 1,
+     "value": "BioContainers"
+    },
+    {
+     "count": 1,
+     "value": "BridgeDb"
+    },
+    {
+     "count": 1,
+     "value": "BridgeDb API"
+    },
+    {
+     "count": 1,
+     "value": "BridgeDbR"
+    },
+    {
+     "count": 1,
+     "value": "DESeq"
+    },
+    {
+     "count": 1,
+     "value": "Enrichr"
+    },
+    {
+     "count": 1,
+     "value": "FastQC"
+    },
+    {
+     "count": 1,
+     "value": "GSEA"
+    },
+    {
+     "count": 1,
+     "value": "Galaxy"
+    },
+    {
+     "count": 1,
+     "value": "MultiQC"
+    },
+    {
+     "count": 1,
+     "value": "Nextflow"
+    },
+    {
+     "count": 1,
+     "value": "QualiMap"
+    },
+    {
+     "count": 1,
+     "value": "RStudio"
+    },
+    {
+     "count": 1,
+     "value": "SAMtools"
+    },
+    {
+     "count": 1,
+     "value": "STAR"
+    },
+    {
+     "count": 1,
+     "value": "Salmon"
+    },
+    {
+     "count": 1,
+     "value": "Trim Galore"
+    },
+    {
+     "count": 1,
+     "value": "UCSC Genome Browser"
+    },
+    {
+     "count": 1,
+     "value": "biomaRt"
+    },
+    {
+     "count": 1,
+     "value": "ggplot2"
+    },
+    {
+     "count": 1,
+     "value": "nf-core-rnaseq"
+    },
+    {
+     "count": 1,
+     "value": "scp"
+    }
+   ],
+   "user": [
+    {
+     "count": 51,
+     "value": "scraper"
+    },
+    {
+     "count": 2,
+     "value": "alexander.botzki@vib.be"
+    },
+    {
+     "count": 1,
+     "value": "Miguel Cardoso"
+    },
+    {
+     "count": 1,
+     "value": "chrisftaylor"
+    },
+    {
+     "count": 1,
+     "value": "egonw"
+    },
+    {
+     "count": 1,
+     "value": "toniher"
+    },
+    {
+     "count": 1,
+     "value": "wibberg"
+    }
+   ]
+  },
+  "facets": {
+   "include-archived": [
+    "true"
+   ]
+  },
+  "query": "bioconductor",
+  "results-count": 58
+ }
+}

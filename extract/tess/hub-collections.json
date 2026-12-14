@@ -1,0 +1,23 @@
+[
+ {
+  "description": "A collection for BioC2026 conference event and materials",
+  "id": 976,
+  "image_url": null,
+  "title": "BioC2026",
+  "url": "https://bioconductor.tesshub.org/collections/bioc2026"
+ },
+ {
+  "description": "A collection for CSAMA: Statistical Data Analysis for Genome Scale Biology summer school",
+  "id": 978,
+  "image_url": null,
+  "title": "CSAMA 2026",
+  "url": "https://bioconductor.tesshub.org/collections/csama-2026"
+ },
+ {
+  "description": "A collection for EuroBioC2026 conference event and materials",
+  "id": 977,
+  "image_url": null,
+  "title": "EuroBioC2026",
+  "url": "https://bioconductor.tesshub.org/collections/eurobioc2026"
+ }
+]

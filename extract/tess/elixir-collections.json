@@ -1,0 +1,163 @@
+[
+ {
+  "description": "Byte-sized RSE (Research Software Engineering) is a series of short interactive tutorial sessions where you can learn key skills to improve how you write and manage your research software in just 1 hour. They provide opportunities to gain hands-on experience and to ask questions, in an informal and informative environment.\r\n\r\nHosted and run by the UKRI and EPSRC-funded [UNIVERSE-HPC project](https://excalibur.ac.uk/projects/universe-hpc/), the sessions cover a wide variety of topics including GitHub tips, writing a good README file, Python testing, package managers, code style and linting, and code review. Each session has a companion podcast episode in the [Code for Thought podcast series](https://codeforthought.buzzsprout.com/).",
+  "id": 31,
+  "image_url": null,
+  "title": "Byte-sized RSE series",
+  "url": "https://tess.elixir-europe.org/collections/byte-sized-rse-series"
+ },
+ {
+  "description": "Collection of e-learning courses which introduce basics in data management.",
+  "id": 930,
+  "image_url": null,
+  "title": "Elements of Data Management",
+  "url": "https://tess.elixir-europe.org/collections/elements-of-data-management"
+ },
+ {
+  "description": "The ELIXIR human Copy Number Variation (hCNV)   - collection of courses and materials.",
+  "id": 38,
+  "image_url": "https://elixir-europe.org/sites/default/files/images/hcnv-icon.svg",
+  "title": "ELIXIR  hCNV  community - collection of courses and materials.",
+  "url": "https://tess.elixir-europe.org/collections/elixir-hcnv-community-collection-of-courses-and-materials"
+ },
+ {
+  "description": "This is a curated collection of biodiversity-relevant training resources (e.g. Galaxy for Ecology initiative), including materials (aiming for FAIR and open materials) and trainings  published and made accessible through TeSS, GTN, etc. and shared through the networks being mapped by activities in the community.",
+  "id": 945,
+  "image_url": null,
+  "title": "ELIXIR Biodiversity Community",
+  "url": "https://tess.elixir-europe.org/collections/elixir-biodiversity-community"
+ },
+ {
+  "description": "A collection of training resources generated for and by the ELIXIR Federated Human Data Community.",
+  "id": 126,
+  "image_url": null,
+  "title": "ELIXIR Federated Human Data Community",
+  "url": "https://tess.elixir-europe.org/collections/elixir-federated-human-data-community"
+ },
+ {
+  "description": "Training resources (material and courses) on reproducible containers and workflows, providing a wide range of topics from design to implementation and deployment. \r\n\r\nThis collection has been compiled in the framework of the ELIXIR Strategic Implementation Study “[Making container services integratable, sustainable and widely adopted](https://elixir-europe.org/internal-projects/commissioned-services/making-container-services-integratable)”.",
+  "id": 42,
+  "image_url": null,
+  "title": "ELIXIR SIS-Containers - collection of training materials",
+  "url": "https://tess.elixir-europe.org/collections/elixir-sis-containers-collection-of-training-materials"
+ },
+ {
+  "description": "The ELIXIR Systems Biology Community aims to coordinate and promote systems biology activities within ELIXIR .",
+  "id": 51,
+  "image_url": null,
+  "title": "ELIXIR Systems Biology Community: training events and materials",
+  "url": "https://tess.elixir-europe.org/collections/elixir-systems-biology-community-training-events-and-materials1"
+ },
+ {
+  "description": "Toxicology has been an active research field for many decades, with academic, industrial and government involvement. Modern omics and computational approaches are changing the field, from merely disease-specific observational models into target-specific predictive models. \r\n\r\nTraditionally, toxicology has strong links with other fields such as biology, chemistry, pharmacology and medicine. With the rise of synthetic and new engineered materials, alongside ongoing prioritisation needs in chemical risk assessment for existing chemicals, early predictive evaluations are becoming of utmost importance to both scientific and regulatory purposes.\r\n\r\nThe current main goal of the Toxicology Community is to support the integration of standards, tools and resources to support toxicology research projects and risk governance at the national and international level.",
+  "id": 196,
+  "image_url": "https://elixir-europe.org/sites/default/files/images/icons/toxicology-community-icon.svg",
+  "title": "ELIXIR Toxicology Community",
+  "url": "https://tess.elixir-europe.org/collections/elixir-toxicology-community"
+ },
+ {
+  "description": "A curated collection of resources on making training materials Findable, Accessible, Interoperable and Reusable (FAIR). It brings together the guidance, methods, tools and examples that trainers, training coordinators and developers can use to design, describe and publish FAIR training materials. The collection includes general guidelines applicable to all types of training materials, as well as resources developed for specific projects and communities.",
+  "id": 983,
+  "image_url": null,
+  "title": "FAIR Training",
+  "url": "https://tess.elixir-europe.org/collections/fair-training"
+ },
+ {
+  "description": "This collection brings together training materials from the HemaFAIR Project (www.hemafairproject.eu), including a very first introduction to the FAIR principles as well as lectures and presentation slides that provide more in-depth, technical insights.\r\n\r\nThe materials are suitable for a broad audience, from newcomers seeking a basic understanding of FAIR concepts to more experienced researchers and data professionals interested in practical and technical aspects of FAIR data implementation in hematology research.\r\n\r\nDeveloped in collaboration with the HELIOS COST Action network (www.heliosaction.eu)",
+  "id": 960,
+  "image_url": null,
+  "title": "HemaFAIR Training: Applying FAIR Principles in Hematology Research",
+  "url": "https://tess.elixir-europe.org/collections/hemafair-training-series-applying-fair-principles-in-hematology-research"
+ },
+ {
+  "description": "This Collection provides access to a range of impact-related materials and events that will be useful to those wishing to demonstrate and communicate the performance, impact, and ultimately public value of their research infrastructure.",
+  "id": 123,
+  "image_url": null,
+  "title": "Impact of research infrastructures",
+  "url": "https://tess.elixir-europe.org/collections/impact-of-research-infrastructures"
+ },
+ {
+  "description": "Discover the fascinating world of microorganisms with MMU Ambala's M.Sc https://www.mmambala.org/programmes/msc-medical-microbiology.php. Medical Microbiology program. This 3-years program integrates theoretical knowledge with practical skills in microbiological research and diagnostics.",
+  "id": 571,
+  "image_url": null,
+  "title": "msc medical microbiology fees",
+  "url": "https://tess.elixir-europe.org/collections/msc-medical-microbiology-fees"
+ },
+ {
+  "description": "The PHENotypig and EnviroTyping Training Collection consolidates the training activities that have been designed-developed-delivered from the European HORIZON-INFRA-2022-TECH-01-01 (no.101094587), PHENET. The collection aim to capture knowledge and skills needed for researchers and staff-scientists in the phenotyping and envirotyping areas as well as to include  area-agnostic skills and knowledge to support and develop the community.",
+  "id": 220,
+  "image_url": null,
+  "title": "PHENotyping and EnviroTyping (PHENET training collection)",
+  "url": "https://tess.elixir-europe.org/collections/phenotyping-and-envirotyping-phenet-training-collection"
+ },
+ {
+  "description": "Safe-and-Sustainable-by-Design (SSbD) advanced materials and chemicals (AdMas&Chems) are a central requirement for reaching the ambitious goal of making Europe the first digitally-enabled circular, climate-neutral and sustainable economy. Such new AdMas&Chems need to provide the high functionality required for their advanced applications, whilst simultaneously exhibiting improved safety and sustainability performances that take into account the complete value chain and life cycle of the material itself and its product(s). To facilitate adoption by industry and, by doing so, foster the twin green and digital transition of Europe’s economy, PINK’s overarching aim is to produce innovative modelling software and integrated workflows that are fully Findable, Accessible, Interoperable and Re-usable (FAIR) to underpin the development of Safe-and-Sustainable-by-Design (SSbD) AdMas&Chems, which are combined into an industry-ready open innovation and decision support platform, the PINK In Silico Hub (PINKISH). The platform will be tested on the real-life needs of industry partners in the PINK Developmental Case Studies and Industrial Demonstrators and iteratively refined / improved.",
+  "id": 476,
+  "image_url": null,
+  "title": "PINK project",
+  "url": "https://tess.elixir-europe.org/collections/pink-project"
+ },
+ {
+  "description": "A collection of bites of content – short videos of less than 5 minutes – produced by ELIXIR-UK Fellows. You can navigate this content to learn the essentials of data management in the life sciences. \r\nFor watching the entire collection visit the [YouTube playlist] (https://www.youtube.com/playlist?list=PLyCNTVs-UBvvJID9tHXsGgi0_PpsZHjq_)",
+  "id": 24,
+  "image_url": null,
+  "title": "RDMbites: Data management essentials",
+  "url": "https://tess.elixir-europe.org/collections/rdmbites-data-management-essentials"
+ },
+ {
+  "description": "A collection of bites of content – short videos of less than 5 minutes – produced by ELIXIR-UK Fellows. You can navigate this content to learn the essentials of data management in the life sciences.\r\nTo watch the entire collection, visit the [YouTube playlist](https://youtube.com/playlist?list=PLyCNTVs-UBvsLWzp5DIQNxGaMRzm_1WbL&feature=shared).",
+  "id": 209,
+  "image_url": null,
+  "title": "RDMbites: Equality, Diversity, Inclusion and Justice in RDM",
+  "url": "https://tess.elixir-europe.org/collections/rdmbites-equality-diversity-inclusion-and-justice-in-rdm"
+ },
+ {
+  "description": "A collection of bites of content – short videos of less than 5 minutes – produced by ELIXIR-UK Fellows. You can navigate this content to learn how to manage bioimage data.\r\nFor watching the entire collection visit the [YouTube playlist] (https://youtube.com/playlist?list=PLyCNTVs-UBvuJF7WausQ5q7v7pI1vEpI1)",
+  "id": 22,
+  "image_url": null,
+  "title": "RDMbites: Image data",
+  "url": "https://tess.elixir-europe.org/collections/rdmbites-data-sharing-collection"
+ },
+ {
+  "description": "A collection of bites of content – short videos of less than 5 minutes – produced by ELIXIR-UK Fellows. You can navigate this content to learn advanced functionalities of REDCap.\r\nFor watching the entire collection visit the [YouTube playlist] (https://youtube.com/playlist?list=PLyCNTVs-UBvuJF7WausQ5q7v7pI1vEpI1)",
+  "id": 21,
+  "image_url": null,
+  "title": "RDMbites: REDCap",
+  "url": "https://tess.elixir-europe.org/collections/rdmbites-redcap-collection"
+ },
+ {
+  "description": "A collection of bites of content – short videos of less than 5 minutes – produced by ELIXIR-UK Fellows. You can navigate this content to learn the essentials of managing sensitive data in the life sciences\r\nFor watching the entire collection visit the [YouTube playlist](https://youtube.com/playlist?list=PLyCNTVs-UBvtEvwHIo6XsCwYj0BfPTGy-)",
+  "id": 20,
+  "image_url": null,
+  "title": "RDMbites: Sensitive data",
+  "url": "https://tess.elixir-europe.org/collections/rdmbites-sensitive-data-collection"
+ },
+ {
+  "description": "A collection of bites of content – short videos of less than 5 minutes – produced by ELIXIR-UK Fellows. You can navigate this content to learnhow to manage sequencing data.\r\nFor watching the entire collection visit the [YouTube playlist] (https://youtube.com/playlist?list=PLyCNTVs-UBvsCeejMqPPw7BLjPp69MoPh)",
+  "id": 23,
+  "image_url": null,
+  "title": "RDMbites: Sequencing data",
+  "url": "https://tess.elixir-europe.org/collections/rdmbites-sequencing-data"
+ },
+ {
+  "description": "In this series of 1 h SIB e-learning courses, you will learn to find, use or interpret information about a virus using the SARS-CoV-2 virus as an example.",
+  "id": 58,
+  "image_url": null,
+  "title": "SARS-CoV-2 : Studying a new virus",
+  "url": "https://tess.elixir-europe.org/collections/sars-cov-2-studying-a-new-virus"
+ },
+ {
+  "description": "Single-cell omics community - collection of courses and materials.",
+  "id": 12,
+  "image_url": null,
+  "title": "Single-cell Omics Community - collection of courses and materials",
+  "url": "https://tess.elixir-europe.org/collections/single-cell"
+ },
+ {
+  "description": "This collection contains training materials developed during the training events of the RIS3CAT VEIS project.\r\n\r\nThe RIS3CAT VEIS project will create an open ecosystem of technologies that covers and adapts to the needs of analysis and interpretation of omic and clinical data in research and application environments in biomedicine, through the database EGA (European Genome-Phenome Archive). VEIS also aims to promote projects aimed at designing, evaluating and implementing the necessary infrastructure in clinical settings as a clear component of personalized medicine in Catalonia. \r\n\r\n_The VEIS project with file number 001-P-001647 has been 50% co-financed with € 1,951,429.38 by the European Regional Development Fund of the European Union within the framework of the ERDF Operational Program of Catalonia 2014-2020, with the support of the Generalitat of Catalonia._\r\n\r\nProject website: [https://veis.bsc.es/en](https://veis.bsc.es/en)",
+  "id": 15,
+  "image_url": null,
+  "title": "VEIS - Value of the EGA for Industry and Society",
+  "url": "https://tess.elixir-europe.org/collections/veis-value-of-the-ega-for-industry-and-society"
+ }
+]

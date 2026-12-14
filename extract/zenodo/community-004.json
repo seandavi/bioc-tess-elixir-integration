@@ -1,0 +1,3726 @@
+{
+ "aggregations": {
+  "access_status": {
+   "buckets": [
+    {
+     "doc_count": 96,
+     "is_selected": false,
+     "key": "open",
+     "label": "Open"
+    }
+   ],
+   "label": "Access status"
+  },
+  "file_type": {
+   "buckets": [
+    {
+     "doc_count": 66,
+     "is_selected": false,
+     "key": "pdf",
+     "label": "PDF"
+    },
+    {
+     "doc_count": 12,
+     "is_selected": false,
+     "key": "zip",
+     "label": "ZIP"
+    },
+    {
+     "doc_count": 8,
+     "is_selected": false,
+     "key": "rda",
+     "label": "RDA"
+    },
+    {
+     "doc_count": 7,
+     "is_selected": false,
+     "key": "csv",
+     "label": "CSV"
+    },
+    {
+     "doc_count": 5,
+     "is_selected": false,
+     "key": "html",
+     "label": "HTML"
+    },
+    {
+     "doc_count": 4,
+     "is_selected": false,
+     "key": "pptx",
+     "label": "PPTX"
+    },
+    {
+     "doc_count": 4,
+     "is_selected": false,
+     "key": "tsv",
+     "label": "TSV"
+    },
+    {
+     "doc_count": 3,
+     "is_selected": false,
+     "key": "bin",
+     "label": "BIN"
+    },
+    {
+     "doc_count": 3,
+     "is_selected": false,
+     "key": "gz",
+     "label": "GZ"
+    },
+    {
+     "doc_count": 3,
+     "is_selected": false,
+     "key": "rds",
+     "label": "RDS"
+    }
+   ],
+   "label": "File type"
+  },
+  "publication_date": {
+   "buckets": [
+    {
+     "doc_count": 1,
+     "is_selected": false,
+     "key": "2019",
+     "label": "2019"
+    },
+    {
+     "doc_count": 1,
+     "is_selected": false,
+     "key": "2020",
+     "label": "2020"
+    },
+    {
+     "doc_count": 0,
+     "is_selected": false,
+     "key": "2021",
+     "label": "2021"
+    },
+    {
+     "doc_count": 1,
+     "is_selected": false,
+     "key": "2022",
+     "label": "2022"
+    },
+    {
+     "doc_count": 5,
+     "is_selected": false,
+     "key": "2023",
+     "label": "2023"
+    },
+    {
+     "doc_count": 15,
+     "is_selected": false,
+     "key": "2024",
+     "label": "2024"
+    },
+    {
+     "doc_count": 39,
+     "is_selected": false,
+     "key": "2025",
+     "label": "2025"
+    },
+    {
+     "doc_count": 34,
+     "is_selected": false,
+     "key": "2026",
+     "label": "2026"
+    }
+   ],
+   "label": "Publication date"
+  },
+  "resource_type": {
+   "buckets": [
+    {
+     "doc_count": 36,
+     "inner": {
+      "buckets": []
+     },
+     "is_selected": false,
+     "key": "poster",
+     "label": "Poster"
+    },
+    {
+     "doc_count": 35,
+     "inner": {
+      "buckets": []
+     },
+     "is_selected": false,
+     "key": "presentation",
+     "label": "Presentation"
+    },
+    {
+     "doc_count": 17,
+     "inner": {
+      "buckets": []
+     },
+     "is_selected": false,
+     "key": "dataset",
+     "label": "Dataset"
+    },
+    {
+     "doc_count": 5,
+     "inner": {
+      "buckets": []
+     },
+     "is_selected": false,
+     "key": "software",
+     "label": "Software"
+    },
+    {
+     "doc_count": 1,
+     "inner": {
+      "buckets": [
+       {
+        "doc_count": 1,
+        "is_selected": false,
+        "key": "image-photo",
+        "label": "Photo"
+       }
+      ]
+     },
+     "is_selected": false,
+     "key": "image",
+     "label": "Image"
+    },
+    {
+     "doc_count": 1,
+     "inner": {
+      "buckets": []
+     },
+     "is_selected": false,
+     "key": "other",
+     "label": "Other"
+    },
+    {
+     "doc_count": 1,
+     "inner": {
+      "buckets": [
+       {
+        "doc_count": 1,
+        "is_selected": false,
+        "key": "publication-report",
+        "label": "Report"
+       }
+      ]
+     },
+     "is_selected": false,
+     "key": "publication",
+     "label": "Publication"
+    }
+   ],
+   "label": "Resource types"
+  },
+  "subject": {
+   "buckets": [
+    {
+     "doc_count": 31,
+     "is_selected": false,
+     "key": "Bioconductor",
+     "label": "Bioconductor"
+    },
+    {
+     "doc_count": 12,
+     "is_selected": false,
+     "key": "EuroBioC2025",
+     "label": "EuroBioC2025"
+    },
+    {
+     "doc_count": 10,
+     "is_selected": false,
+     "key": "bioinformatics",
+     "label": "bioinformatics"
+    },
+    {
+     "doc_count": 9,
+     "is_selected": false,
+     "key": "Bioinformatics",
+     "label": "Bioinformatics"
+    },
+    {
+     "doc_count": 5,
+     "is_selected": false,
+     "key": "EuroBioC2026",
+     "label": "EuroBioC2026"
+    },
+    {
+     "doc_count": 5,
+     "is_selected": false,
+     "key": "genomics",
+     "label": "genomics"
+    },
+    {
+     "doc_count": 5,
+     "is_selected": false,
+     "key": "mass spectrometry",
+     "label": "mass spectrometry"
+    },
+    {
+     "doc_count": 4,
+     "is_selected": false,
+     "key": "Mass Spectrometry",
+     "label": "Mass Spectrometry"
+    },
+    {
+     "doc_count": 4,
+     "is_selected": false,
+     "key": "R",
+     "label": "R"
+    },
+    {
+     "doc_count": 3,
+     "is_selected": false,
+     "key": "Proteomics",
+     "label": "Proteomics"
+    }
+   ],
+   "label": "Subjects"
+  }
+ },
+ "hits": {
+  "hits": [
+   {
+    "conceptdoi": "10.5281/zenodo.13768762",
+    "conceptrecid": "13768762",
+    "created": "2024-09-24T07:28:23.925328+00:00",
+    "doi": "10.5281/zenodo.13831966",
+    "doi_url": "https://doi.org/10.5281/zenodo.13831966",
+    "files": [
+     {
+      "checksum": "md5:242cbb40b4c88e1df8d9c4a689228d43",
+      "id": "574870ac-4532-4cdc-acb4-9b72952cb551",
+      "key": "TyrosineKinaseAnnotation.csv",
+      "links": {
+       "self": "https://zenodo.org/api/records/13831966/files/TyrosineKinaseAnnotation.csv/content"
+      },
+      "size": 7478
+     },
+     {
+      "checksum": "md5:7c2c86e866fbf6a47d67c1c4a74515ba",
+      "id": "10fbd064-960b-4902-85a1-9c5d2d6cabc8",
+      "key": "TyrosineKinaseBackgroundScores.csv.gz",
+      "links": {
+       "self": "https://zenodo.org/api/records/13831966/files/TyrosineKinaseBackgroundScores.csv.gz/content"
+      },
+      "size": 5294765
+     },
+     {
+      "checksum": "md5:a0f38aaeff2d36c223a7090da272d543",
+      "id": "f4eafaf2-212f-4e46-a18a-aa244acd3484",
+      "key": "TyrosineKinaseBackgroundQuantiles.csv.gz",
+      "links": {
+       "self": "https://zenodo.org/api/records/13831966/files/TyrosineKinaseBackgroundQuantiles.csv.gz/content"
+      },
+      "size": 760215
+     },
+     {
+      "checksum": "md5:56fbfac80dac081f20cf7d4675d94987",
+      "id": "fa709210-160a-4ad8-b223-c0a48f0830f1",
+      "key": "TyrosineKinasePWM.csv.gz",
+      "links": {
+       "self": "https://zenodo.org/api/records/13831966/files/TyrosineKinasePWM.csv.gz/content"
+      },
+      "size": 238760
+     }
+    ],
+    "id": 13831966,
+    "links": {
+     "access": "https://zenodo.org/api/records/13831966/access",
+     "access_grants": "https://zenodo.org/api/records/13831966/access/grants",
+     "access_links": "https://zenodo.org/api/records/13831966/access/links",
+     "access_request": "https://zenodo.org/api/records/13831966/access/request",
+     "access_users": "https://zenodo.org/api/records/13831966/access/users",
+     "communities": "https://zenodo.org/api/records/13831966/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/13831966/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.13831966",
+     "draft": "https://zenodo.org/api/records/13831966/draft",
+     "file_modification": "https://zenodo.org/api/records/13831966/file-modification",
+     "files": "https://zenodo.org/api/records/13831966/files",
+     "latest": "https://zenodo.org/api/records/13831966/versions/latest",
+     "latest_html": "https://zenodo.org/records/13831966/latest",
+     "media_files": "https://zenodo.org/api/records/13831966/media-files",
+     "parent": "https://zenodo.org/api/records/13768762",
+     "parent_doi": "https://doi.org/10.5281/zenodo.13768762",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13768762",
+     "parent_html": "https://zenodo.org/records/13768762",
+     "preview_html": "https://zenodo.org/records/13831966?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/13831966/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/13831966/request-deletion",
+     "requests": "https://zenodo.org/api/records/13831966/requests",
+     "reserve_doi": "https://zenodo.org/api/records/13831966/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/13831966",
+     "self_doi": "https://doi.org/10.5281/zenodo.13831966",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13831966",
+     "self_html": "https://zenodo.org/records/13831966",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:13831966/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:13831966/sequence/default",
+     "versions": "https://zenodo.org/api/records/13831966/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "contributors": [
+      {
+       "affiliation": null,
+       "name": "Springer Nature (Germany)",
+       "type": "DataManager"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "University of Basel",
+       "name": "Florian, Geier",
+       "orcid": "0000-0002-9076-9264"
+      }
+     ],
+     "custom": {
+      "code:codeRepository": "https://github.com/fgeier/JohnsonKinaseData"
+     },
+     "dates": [
+      {
+       "description": "Data download and processing",
+       "type": "collected"
+      }
+     ],
+     "description": "<p><strong>TyrosineKinaseData</strong> provides position specific weight matrices (PWMs) for 93 canonical and non-canonical human tyrosine kinases originally published in Yaron-Barir et al. 2024 (https://doi.org/10.1038/s41586-024-07407-y). It includes gene annotation for each kinase PWM and also includes PWM matching scores for a set of 6659 experimentally verified tyrosine phosphosites.</p>\n<p>The data is made available in the Bioconductor ExperimentHub package <strong>JohnsonKinaseData</strong>.</p>",
+     "doi": "10.5281/zenodo.13831966",
+     "keywords": [
+      "Kinase activity",
+      "Phosphoproteomics",
+      "Position weight matrix",
+      "Bioconductor",
+      "ExperimentHub package"
+     ],
+     "language": "eng",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "publication_date": "2024-09-24",
+     "references": [
+      "Yaron-Barir, T.M., Joughin, B.A., Huntsman, E.M. et al. The intrinsic substrate specificity of the human tyrosine kinome. Nature 629, 1174–1181 (2024). https://doi.org/10.1038/s41586-024-07407-y"
+     ],
+     "related_identifiers": [
+      {
+       "identifier": "10.1038/s41586-024-07407-y",
+       "relation": "isDerivedFrom",
+       "resource_type": "publication-article",
+       "scheme": "doi"
+      }
+     ],
+     "relations": {
+      "version": [
+       {
+        "index": 2,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "13768762"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+     },
+     "title": "TyrosineKinaseData",
+     "version": "v3"
+    },
+    "modified": "2024-09-24T07:28:24.188782+00:00",
+    "owners": [
+     {
+      "id": "611725"
+     }
+    ],
+    "recid": "13831966",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 2182,
+     "unique_downloads": 1434,
+     "unique_views": 554,
+     "version_downloads": 1578,
+     "version_unique_downloads": 853,
+     "version_unique_views": 209,
+     "version_views": 210,
+     "views": 562
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "TyrosineKinaseData",
+    "updated": "2024-09-24T07:28:24.188782+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.13755899",
+    "conceptrecid": "13755899",
+    "created": "2024-09-16T20:57:32.370655+00:00",
+    "doi": "10.5281/zenodo.13755900",
+    "doi_url": "https://doi.org/10.5281/zenodo.13755900",
+    "files": [
+     {
+      "checksum": "md5:7ebfc3725e416ee1c2173814b040bc3d",
+      "id": "8fefbce7-1cb6-4944-bc62-494d77ca411d",
+      "key": "ADeschenes_Bioc2024.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/13755900/files/ADeschenes_Bioc2024.pdf/content"
+      },
+      "size": 2290460
+     }
+    ],
+    "id": 13755900,
+    "links": {
+     "access": "https://zenodo.org/api/records/13755900/access",
+     "access_grants": "https://zenodo.org/api/records/13755900/access/grants",
+     "access_links": "https://zenodo.org/api/records/13755900/access/links",
+     "access_request": "https://zenodo.org/api/records/13755900/access/request",
+     "access_users": "https://zenodo.org/api/records/13755900/access/users",
+     "communities": "https://zenodo.org/api/records/13755900/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/13755900/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.13755900",
+     "draft": "https://zenodo.org/api/records/13755900/draft",
+     "file_modification": "https://zenodo.org/api/records/13755900/file-modification",
+     "files": "https://zenodo.org/api/records/13755900/files",
+     "latest": "https://zenodo.org/api/records/13755900/versions/latest",
+     "latest_html": "https://zenodo.org/records/13755900/latest",
+     "media_files": "https://zenodo.org/api/records/13755900/media-files",
+     "parent": "https://zenodo.org/api/records/13755899",
+     "parent_doi": "https://doi.org/10.5281/zenodo.13755899",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13755899",
+     "parent_html": "https://zenodo.org/records/13755899",
+     "preview_html": "https://zenodo.org/records/13755900?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/13755900/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/13755900/request-deletion",
+     "requests": "https://zenodo.org/api/records/13755900/requests",
+     "reserve_doi": "https://zenodo.org/api/records/13755900/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/13755900",
+     "self_doi": "https://doi.org/10.5281/zenodo.13755900",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13755900",
+     "self_html": "https://zenodo.org/records/13755900",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:13755900/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:13755900/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:13755900:ADeschenes_Bioc2024.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:13755900:ADeschenes_Bioc2024.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:13755900:ADeschenes_Bioc2024.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:13755900:ADeschenes_Bioc2024.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:13755900:ADeschenes_Bioc2024.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:13755900:ADeschenes_Bioc2024.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/13755900/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "Cold Spring Harbor Laboratory",
+       "name": "Deschênes, Astrid",
+       "orcid": "0000-0001-7846-6749"
+      },
+      {
+       "affiliation": "Cold Spring Harbor Laboratory",
+       "name": "Belleau, Pascal",
+       "orcid": "0000-0002-0802-1071"
+      },
+      {
+       "affiliation": "Université Laval",
+       "name": "Faure, Robert L",
+       "orcid": "0000-0003-1798-4723"
+      },
+      {
+       "affiliation": "Université Laval",
+       "name": "Fernandes, Maria J"
+      },
+      {
+       "affiliation": "Cold Spring Harbor Laboratory",
+       "name": "Krasnitz, Alex"
+      },
+      {
+       "affiliation": "Cold Spring Harbor Laboratory",
+       "name": "Tuveson, David A",
+       "orcid": "0000-0002-8017-2712"
+      }
+     ],
+     "custom": {
+      "code:codeRepository": "https://bioconductor.org/packages/enrichViewNet/",
+      "code:developmentStatus": {
+       "id": "active",
+       "title": {
+        "en": "Active"
+       }
+      },
+      "code:programmingLanguage": [
+       {
+        "id": "r",
+        "title": {
+         "en": "R"
+        }
+       }
+      ]
+     },
+     "description": "<p>Functional enrichment analysis has emerged as a valuable bioinformatics approach to investigate large-scale genomic, proteomic and transcriptomic datasets. This method assesses the over-representation of functional terms within a query dataset, leveraging biological databases such as Reactome, KEGG, TRANSFAC, and GO. Several tools, including Enrichr, David, g:Profiler and clusterProfiler, have been developed to facilitate this analysis.</p>\n<p>The output of functional enrichment analyses often consists of extensive lists of significantly over-represented terms. To enhance biological interpretation, these terms are frequently visualized using representations such as UpSet plots, bar charts, and dot plots. In contrast, network-based visualization provides a distinct advantage over these visual representations as it highlights relationships and potentially uncovers underlying biologically-relevant patterns and clusters. In network-based visualization, the information is often represented as two major object types: nodes and edges. The nodes usually represent entities while edges represent the interaction between those entities.</p>\n<p>The Bioconductor <strong>enrichViewNet </strong>package enables the visualization of enrichment results as biological network graphs. The package generates two types of network graphs: customizable gene-term networks and enrichment maps. The input format corresponds to the enrichment result format generated by the gprofiler2 package, a R client package for the g:Profiler web server. We chose the g:Profiler R client due to its fluid integration with the <strong>enrichViewNet </strong>package into a R pipeline, its popularity, as well as the continuous updating of its knowledge database.</p>\n<p>The first type of network graphs generated by the <strong>enrichViewNet </strong>package is a gene-term network. In gene-term networks, genes and functional terms are both represented as nodes, with edges connecting genes that are part of a given functional term. The networks are automatically loaded into Cytoscape software with the Bioconductor RCy3 package. Those graphs allow for the rapid exploration of gene-term relationships and identification of key functional groups as well as the personalisation of the network elements in Cytoscape.</p>\n<p>Enrichment maps, on the other hand, represent functional enriched terms as nodes connected by edges when these share a minimal ratio of elements (as specified by user). The <strong>enrichViewNet </strong>package incorporates functions from the Bioconductor enrichplot package to generate those maps. This approach allows for the visualization of intricate relationships between terms. Furthermore, results from more than one functional enrichment analyses can be visualized on the same network graph.</p>\n<p>To illustrate the positive benefit of <strong>enrichViewNet</strong>, we analyzed the protein-protein interactions of the inhibitory receptor, CLEC12A, identified in HEK293 cells by quantitative iTRAQ proteomics. The <strong>enrichViewNet </strong>package revealed a complex network of interactions that highlighted the potential roles for CLEC12A in cellular processes not previously associated with this myeloid inhibitory receptor.</p>\n<p>In conclusion, the <strong>enrichViewNet </strong>package is a flexible tool for the visualization of functional enrichment analysis results as biological network graphs. Its seamless integration with R pipeline, coupled with its ability to generate insightful network representations, makes it a valuable addition to the toolkit of biological researchers.</p>\n<p>The <strong>enrichViewNet </strong>package is available on Bioconductor: <a href=\"https://bioconductor.org/packages/enrichViewNet\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">https://bioconductor.org/packages/enrichViewNet</a></p>",
+     "doi": "10.5281/zenodo.13755900",
+     "grants": [
+      {
+       "code": "1555751-1501",
+       "funder": {
+        "acronym": "NSERC",
+        "doi": "10.13039/501100000038",
+        "name": "Natural Sciences and Engineering Research Council"
+       },
+       "internal_id": "10.13039/501100000038::1555751-1501",
+       "title": "The role of Cdk2 in the endosomal transport of the insulin receptor",
+       "url": "https://www.nserc-crsng.gc.ca"
+      },
+      {
+       "code": "142408",
+       "funder": {
+        "acronym": "CIHR",
+        "doi": "10.13039/501100000024",
+        "name": "Canadian Institutes of Health Research"
+       },
+       "internal_id": "10.13039/501100000024::142408",
+       "title": "The characterization of MICL, a novel negative regulator of the immune response in arthritis."
+      }
+     ],
+     "keywords": [
+      "CLEC12A",
+      "Biological networks",
+      "Visualization",
+      "Bioconductor package"
+     ],
+     "language": "eng",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "meeting": {
+      "acronym": "BioC2024",
+      "dates": "24-26 July 2024",
+      "place": "Grand Rapids, MI, Van Andel Institute",
+      "session": "Friday",
+      "session_part": "11:00AM",
+      "title": "BioC2024: Where Software and Biology Connect",
+      "url": "https://www.bioc2024.bioconductor.org/"
+     },
+     "publication_date": "2024-09-13",
+     "related_identifiers": [
+      {
+       "identifier": "10.18129/B9.bioc.enrichViewNet",
+       "relation": "describes",
+       "resource_type": "software",
+       "scheme": "doi"
+      }
+     ],
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "13755899"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Presentation",
+      "type": "presentation"
+     },
+     "title": "Visualization of functional enrichment results into biological networks with Bioconductor enrichViewNet package"
+    },
+    "modified": "2024-09-16T20:57:32.672769+00:00",
+    "owners": [
+     {
+      "id": "1188310"
+     }
+    ],
+    "recid": "13755900",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 350,
+     "unique_downloads": 312,
+     "unique_views": 416,
+     "version_downloads": 350,
+     "version_unique_downloads": 312,
+     "version_unique_views": 416,
+     "version_views": 437,
+     "views": 437
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "Visualization of functional enrichment results into biological networks with Bioconductor enrichViewNet package",
+    "updated": "2024-09-16T20:57:32.672769+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.13382961",
+    "conceptrecid": "13382961",
+    "created": "2024-08-29T01:20:51.475219+00:00",
+    "doi": "10.5281/zenodo.13382962",
+    "doi_url": "https://doi.org/10.5281/zenodo.13382962",
+    "files": [
+     {
+      "checksum": "md5:98d821fb8560ef71c37221b9b2cd61a5",
+      "id": "56b39021-ca8e-41d3-b0ce-fc317e3367ad",
+      "key": "Gatto_Laurent_RforMS.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/13382962/files/Gatto_Laurent_RforMS.pdf/content"
+      },
+      "size": 1691041
+     }
+    ],
+    "id": 13382962,
+    "links": {
+     "access": "https://zenodo.org/api/records/13382962/access",
+     "access_grants": "https://zenodo.org/api/records/13382962/access/grants",
+     "access_links": "https://zenodo.org/api/records/13382962/access/links",
+     "access_request": "https://zenodo.org/api/records/13382962/access/request",
+     "access_users": "https://zenodo.org/api/records/13382962/access/users",
+     "communities": "https://zenodo.org/api/records/13382962/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/13382962/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.13382962",
+     "draft": "https://zenodo.org/api/records/13382962/draft",
+     "file_modification": "https://zenodo.org/api/records/13382962/file-modification",
+     "files": "https://zenodo.org/api/records/13382962/files",
+     "latest": "https://zenodo.org/api/records/13382962/versions/latest",
+     "latest_html": "https://zenodo.org/records/13382962/latest",
+     "media_files": "https://zenodo.org/api/records/13382962/media-files",
+     "parent": "https://zenodo.org/api/records/13382961",
+     "parent_doi": "https://doi.org/10.5281/zenodo.13382961",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13382961",
+     "parent_html": "https://zenodo.org/records/13382961",
+     "preview_html": "https://zenodo.org/records/13382962?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/13382962/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/13382962/request-deletion",
+     "requests": "https://zenodo.org/api/records/13382962/requests",
+     "reserve_doi": "https://zenodo.org/api/records/13382962/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/13382962",
+     "self_doi": "https://doi.org/10.5281/zenodo.13382962",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13382962",
+     "self_html": "https://zenodo.org/records/13382962",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:13382962/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:13382962/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:13382962:Gatto_Laurent_RforMS.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:13382962:Gatto_Laurent_RforMS.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:13382962:Gatto_Laurent_RforMS.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:13382962:Gatto_Laurent_RforMS.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:13382962:Gatto_Laurent_RforMS.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:13382962:Gatto_Laurent_RforMS.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/13382962/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "Université Catholique de Louvain",
+       "name": "Gatto, Laurent",
+       "orcid": "0000-0002-1520-2268"
+      },
+      {
+       "affiliation": "UCLouvain",
+       "name": "Vanderaa, Christophe",
+       "orcid": "0000-0001-7443-5427"
+      },
+      {
+       "affiliation": "Universitätsklinikum Greifswald Klinik und Poliklinik für Anästhesiologie und Intensivmedizin",
+       "name": "Gibb, Sebastian",
+       "orcid": "0000-0001-7406-4443"
+      },
+      {
+       "affiliation": "Eurac Research",
+       "name": "Rainer, Johannes",
+       "orcid": "0000-0002-6977-7147"
+      }
+     ],
+     "custom": {
+      "code:codeRepository": "https://www.rformassspectrometry.org/",
+      "code:developmentStatus": {
+       "id": "active",
+       "title": {
+        "en": "Active"
+       }
+      },
+      "code:programmingLanguage": [
+       {
+        "id": "r",
+        "title": {
+         "en": "R"
+        }
+       }
+      ]
+     },
+     "description": "<p>A frequent problem with scientific research software is the lack of support, maintenance and further development. In particular, development by a single researcher can easily result in orphaned and dysfunctional software packages, especially if combined with poor documentation, missing unit tests or lack of adherence to open software development standards.</p>\n<p>The <a href=\"https://www.rformassspectrometry.org/\">RforMassSpectrometry</a>&nbsp; initiative aims to develop an efficient, scalable, and stable infrastructure for mass spectrometry (MS) based proteomics (Gatto et al. poster) and metabolomics (<a href=\"../records/13347220\">Rainer et al. poster</a>) data analysis. As part of this initiative, a growing ecosystem of R software packages is being developed covering different aspects of metabolomics and proteomics data analysis. To avoid the aforementioned problems, community contributions are fostered, and open development, documentation and long-term support emphasised.</p>\n<p>At the heart of the package ecosystem lies the <a href=\"https://doi.org/doi:10.18129/B9.bioc.Spectra\"><em>Spectra</em></a> package that provides the core infrastructure to handle, process and visualise MS data. Its design allows easy expansion to support existing and new file or data formats, including data representations with minimal memory footprint or remote data access. For proteomics data analysis, two packages in particular are dedicated to the analysis or quantitative and identification data. The <a href=\"https://bioconductor.org/packages/release/bioc/html/PSMatch.html\"><em>PSMatch</em></a> package handles and manages peptide identification data. It also provides functions to model and visualise peptide-protein relations to make informed decision about shared peptide filtering. The package also provides functions to calculate and visualise MS2 fragment ions, in conjunction with the <em>Spectra</em> package. The <a href=\"https://bioconductor.org/packages/release/bioc/html/QFeatures.html\"><em>QFeatures</em></a> package is the working horse for quantitative proteomics data. It builds on the familiar <a href=\"https://bioconductor.org/packages/release/bioc/html/SummarizedExperiment.html\"><em>SummarizedExperiment</em></a> and <a href=\"https://bioconductor.org/packages/release/bioc/html/MultiAssayExperiment.html\"><em>MultiAssayExperiment</em></a> infrastructure and provides a familiar <a href=\"https://bioconductor.org/\">Bioconductor</a> user experience to manage bulk and single-cell quantitative data across different assay levels (such as peptide spectrum matches, peptides and proteins) in a coherent and tractable way. These three packages rely on <a href=\"https://doi.org/doi:10.18129/B9.bioc.MsCoreUtils\"><em>MsCoreUtils</em></a> for efficient implementations of commonly used algorithms, designed to be re-used by other R packages.</p>\n<p>In contrast to a monolithic software design, the RforMassSpectrometry ecosystem enables to build customised, modular, and reproducible analysis workflows. Future proteomics-related development will focus on improved data structures and analysis methods, better support for third-party data import, and better interoperability with other open source software including a direct integration with Python MS libraries.</p>",
+     "doi": "10.5281/zenodo.13382962",
+     "keywords": [
+      "Mass Spectrometry",
+      "Proteomics",
+      "Open Software Development",
+      "R for Mass Spectrometry",
+      "Singe-cell Proteomics"
+     ],
+     "language": "eng",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "meeting": {
+      "acronym": "EuroBioC2024",
+      "dates": "4-6 September 2024",
+      "place": "Oxford, UK",
+      "title": "European Bioconductor Conference 2024",
+      "url": "https://eurobioc2024.bioconductor.org/"
+     },
+     "publication_date": "2024-08-28",
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "13382961"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Poster",
+      "type": "poster"
+     },
+     "title": "An Open Software Development-based Ecosystem of R Packages for Proteomics Data Analysis"
+    },
+    "modified": "2024-08-29T01:20:52.081441+00:00",
+    "owners": [
+     {
+      "id": "26258"
+     }
+    ],
+    "recid": "13382962",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 483,
+     "unique_downloads": 440,
+     "unique_views": 388,
+     "version_downloads": 483,
+     "version_unique_downloads": 440,
+     "version_unique_views": 388,
+     "version_views": 406,
+     "views": 406
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "An Open Software Development-based Ecosystem of R Packages for Proteomics Data Analysis",
+    "updated": "2024-08-29T01:20:52.081441+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.7936786",
+    "conceptrecid": "7936786",
+    "created": "2024-08-20T07:51:23.879051+00:00",
+    "doi": "10.5281/zenodo.13347220",
+    "doi_url": "https://doi.org/10.5281/zenodo.13347220",
+    "files": [
+     {
+      "checksum": "md5:37067e7f316a53c57418521bcb037666",
+      "id": "9568c92e-7e29-4181-8451-e43ef92670a6",
+      "key": "RforMassSpectrometry_metabolomics-EuroBioC2024.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/13347220/files/RforMassSpectrometry_metabolomics-EuroBioC2024.pdf/content"
+      },
+      "size": 1479386
+     }
+    ],
+    "id": 13347220,
+    "links": {
+     "access": "https://zenodo.org/api/records/13347220/access",
+     "access_grants": "https://zenodo.org/api/records/13347220/access/grants",
+     "access_links": "https://zenodo.org/api/records/13347220/access/links",
+     "access_request": "https://zenodo.org/api/records/13347220/access/request",
+     "access_users": "https://zenodo.org/api/records/13347220/access/users",
+     "communities": "https://zenodo.org/api/records/13347220/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/13347220/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.13347220",
+     "draft": "https://zenodo.org/api/records/13347220/draft",
+     "file_modification": "https://zenodo.org/api/records/13347220/file-modification",
+     "files": "https://zenodo.org/api/records/13347220/files",
+     "latest": "https://zenodo.org/api/records/13347220/versions/latest",
+     "latest_html": "https://zenodo.org/records/13347220/latest",
+     "media_files": "https://zenodo.org/api/records/13347220/media-files",
+     "parent": "https://zenodo.org/api/records/7936786",
+     "parent_doi": "https://doi.org/10.5281/zenodo.7936786",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.7936786",
+     "parent_html": "https://zenodo.org/records/7936786",
+     "preview_html": "https://zenodo.org/records/13347220?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/13347220/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/13347220/request-deletion",
+     "requests": "https://zenodo.org/api/records/13347220/requests",
+     "reserve_doi": "https://zenodo.org/api/records/13347220/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/13347220",
+     "self_doi": "https://doi.org/10.5281/zenodo.13347220",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13347220",
+     "self_html": "https://zenodo.org/records/13347220",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:13347220/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:13347220/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:13347220:RforMassSpectrometry_metabolomics-EuroBioC2024.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:13347220:RforMassSpectrometry_metabolomics-EuroBioC2024.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:13347220:RforMassSpectrometry_metabolomics-EuroBioC2024.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:13347220:RforMassSpectrometry_metabolomics-EuroBioC2024.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:13347220:RforMassSpectrometry_metabolomics-EuroBioC2024.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:13347220:RforMassSpectrometry_metabolomics-EuroBioC2024.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/13347220/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "Institute for Biomedicine, Eurac Research, Italy",
+       "name": "Rainer, Johannes",
+       "orcid": "0000-0002-6977-7147"
+      },
+      {
+       "affiliation": "Institute for Biomedicine, Eurac Research, Italy",
+       "name": "Louail, Philippine",
+       "orcid": "0009-0007-5429-6846"
+      },
+      {
+       "affiliation": "Computational Biology and Bioinformatics, de Duve Institute, UCLouvain, Belgium",
+       "name": "Vicini, Andrea",
+       "orcid": "0000-0001-9438-6909"
+      },
+      {
+       "affiliation": "Department of Electronic Engineering & IISPV, Universitat Rovira i Virgili, Spain",
+       "name": "Gine, Roger",
+       "orcid": "0000-0003-0288-9619"
+      },
+      {
+       "affiliation": "Department of Electronic Engineering & IISPV, Universitat Rovira i Virgili, Spain",
+       "name": "Badia, Josep M",
+       "orcid": "0000-0002-5704-1124"
+      },
+      {
+       "affiliation": "Department of Environmental Chemistry, Switzerland",
+       "name": "Stravs, Michele",
+       "orcid": "0000-0002-1426-8572"
+      },
+      {
+       "affiliation": "Metabolomics Unit, Research and Innovation Centre, Fondazione Edmund Mach, Italy",
+       "name": "Garcia-Aloy, Mar",
+       "orcid": "0000-0002-1330-6610"
+      },
+      {
+       "affiliation": "Department of Effect Directed Analysis, Helmholtz Center for Environmental Research, Germany",
+       "name": "Huber, Carolin",
+       "orcid": "0000-0002-9355-8948"
+      },
+      {
+       "affiliation": "Research Unit Analytical BioGeoChemistry, Helmholtz Munich, Germany",
+       "name": "Salzer, Liesa",
+       "orcid": "0000-0003-0761-0656"
+      },
+      {
+       "affiliation": "Department of Nutrition, Exercise and Sports, University of Copenhagen, Denmark",
+       "name": "Stanstrup, Jan",
+       "orcid": "0000-0003-0541-7369"
+      },
+      {
+       "affiliation": "Department of Plant and Environmental Sciences, Weizmann Institute of Science, Israel",
+       "name": "Shahaf, Nir",
+       "orcid": "0000-0003-0280-2616"
+      },
+      {
+       "affiliation": "Functional Genomics Center Zurich (FGCZ)-University of Zurich/ETH Zurich, Switzerland",
+       "name": "Panse, Christian",
+       "orcid": "0000-0003-1975-3064"
+      },
+      {
+       "affiliation": "Genome Biology Unit, EMBL, Germany",
+       "name": "Naake, Thomas",
+       "orcid": "0000-0001-7917-5580"
+      },
+      {
+       "affiliation": "Ingalls Lab at the School of Oceanography, University of Washington, USA",
+       "name": "Kumler, William",
+       "orcid": "0000-0002-5022-8009"
+      },
+      {
+       "affiliation": "Laboratory of Integrative Metabolomics (LIMET), Department of Translational Physiology, Infectiology and Public Health (DI04), Faculty of Veterinary Medicine, Ghent University",
+       "name": "Vangeenderhuysen, Pablo",
+       "orcid": "0000-0002-5492-6904"
+      },
+      {
+       "affiliation": "Department of Life Sciences, Chalmers University of Technology, Sweden",
+       "name": "Brunius, Carl",
+       "orcid": "0000-0003-3957-870X"
+      },
+      {
+       "affiliation": "RECETOX, Faculty of Science, Masaryk University, Czech Republic",
+       "name": "Hecht, Helge",
+       "orcid": "0000-0001-6744-996X"
+      },
+      {
+       "affiliation": "Computational Plant Biochemistry, MetaCom, Leibniz Institute of Plant Biochemistry, Germany",
+       "name": "Neumann, Steffen",
+       "orcid": "0000-0002-7899-7192"
+      },
+      {
+       "affiliation": "Metabolomics and Proteomics Core, Helmholtz Munich, Germany",
+       "name": "Witting, Michael",
+       "orcid": "0000-0002-1462-4426"
+      },
+      {
+       "affiliation": "Anesthesiology and Intensive Care Medicine, University Hospital Greifswald, Germany",
+       "name": "Gibb, Sebastian",
+       "orcid": "0000-0001-7406-4443"
+      },
+      {
+       "affiliation": "Computational Biology and Bioinformatics, de Duve Institute, UCLouvain, Belgium",
+       "name": "Gatto, Laurent",
+       "orcid": "0000-0002-1520-2268"
+      }
+     ],
+     "custom": {
+      "code:developmentStatus": {
+       "id": "active",
+       "title": {
+        "en": "Active"
+       }
+      },
+      "code:programmingLanguage": [
+       {
+        "id": "r",
+        "title": {
+         "en": "R"
+        }
+       },
+       {
+        "id": "python",
+        "title": {
+         "en": "Python"
+        }
+       },
+       {
+        "id": "rmarkdown",
+        "title": {
+         "en": "RMarkdown"
+        }
+       }
+      ]
+     },
+     "description": "<p>A frequent problem with scientific research software is the lack of support, maintenance and further development. In particular, development by a single researcher can easily result in orphaned software packages, especially if combined with poor documentation or lack of adherence to open software development standards.</p>\n<p>The <a href=\"https://www.rformassspectrometry.org/\" target=\"_blank\" rel=\"noopener\"><em>RforMassSpectrometry</em></a> initiative aims to develop an efficient and stable infrastructure for mass spectrometry (MS) data analysis. As part of this initiative, a growing ecosystem of R software packages is being developed covering different aspects of metabolomics and proteomics data analysis. &nbsp;To avoid the aforementioned problems, community contributions are fostered, and open development, documentation and long-term support emphasized.</p>\n<p>At the heart of the package ecosystem is the <a href=\"https://doi.org/doi:10.18129/B9.bioc.Spectra\" target=\"_blank\" rel=\"noopener\"><em>Spectra</em></a> package that provides the core infrastructure to handle and analyze MS data. Its design allows easy expansion to support additional file or data formats including data representations with minimal memory footprint or remote data access. The <a href=\"https://doi.org/doi:10.18129/B9.bioc.xcms\"><em>xcms</em></a> package for LC-MS data preprocessing was updated to reuse this infrastructure, enabling now also the analysis of very large, or remote, data. This integration simplifies in addition complete analysis workflows which can include the <a href=\"https://doi.org/doi:10.18129/B9.bioc.MsFeatures\"><em>MsFeatures</em></a> package for compounding, and the <a href=\"https://doi.org/doi:10.18129/B9.bioc.MetaboAnnotation\"><em>MetaboAnnotation</em></a> package for annotation of untargeted metabolomics experiments. Public annotation resources can be easily accessed through packages such as <a href=\"https://doi.org/doi:10.18129/B9.bioc.MsBackendMassbank\"><em>MsBackendMassbank</em></a>, <a href=\"https://doi.org/doi:10.18129/B9.bioc.MsBackendMgf\"><em>MsBackendMgf</em></a>, <a href=\"https://doi.org/doi:10.18129/B9.bioc.MsBackendMsp\"><em>MsBackendMsp</em></a> or <a href=\"https://doi.org/doi:10.18129/B9.bioc.CompoundDb\"><em>CompoundDb</em></a>, the latter also allowing to create and manage lab-specific compound databases. Finally, the <a href=\"https://doi.org/doi:10.18129/B9.bioc.MsCoreUtils\"><em>MsCoreUtils</em></a> and <a href=\"https://doi.org/doi:10.18129/B9.bioc.MetaboCoreUtils\"><em>MetaboCoreUtils</em></a> packages provide efficient implementations of commonly used algorithms, designed to be re-used in other R packages. Ultimately, and in contrast to a monolithic software design, the package ecosystem enables to build customized, modular, and reproducible analysis workflows.</p>\n<p>Future development will focus on improved data structures and analysis methods for chromatographic data, and better interoperability with other open source softwares including a direct integration with Python MS libraries.</p>",
+     "doi": "10.5281/zenodo.13347220",
+     "keywords": [
+      "Metabolomics",
+      "Mass Spectrometry",
+      "Open Software Development",
+      "Annotation"
+     ],
+     "language": "eng",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "meeting": {
+      "acronym": "EuroBioC2024",
+      "dates": "4-6 September 2024",
+      "place": "Oxford, UK",
+      "session": "1",
+      "title": "European Bioconductor Conference 2024",
+      "url": "https://eurobioc2024.bioconductor.org/"
+     },
+     "notes": "<p>contact: johannes.rainer@eurac.edu</p>\n<p>&nbsp;</p>\n<p>R for Mass Spectrometry documentation and tutorials/workshops:</p>\n<ul>\n<li><a href=\"https://rformassspectrometry.github.io/book/\" target=\"_blank\" rel=\"noopener\">R for Mass Spectrometry book</a></li>\n<li><a href=\"https://jorainer.github.io/SpectraTutorials/\" target=\"_blank\" rel=\"noopener\">Mass Spectrometry Data Analysis with Spectra</a></li>\n<li><a href=\"https://jorainer.github.io/xcmsTutorials/\" target=\"_blank\" rel=\"noopener\">Exploring and Analyzing LC-MS data with Spectra and xcms</a></li>\n<li><a href=\"https://doi.org/10.5281/zenodo.11370612\" target=\"_blank\" rel=\"noopener\">Streamlining LC-MS/MS data analysis in R with open-source xcms and RforMassSpectrometry: an end-to-end workflow</a></li>\n</ul>",
+     "publication_date": "2024-09-04",
+     "references": [
+      "Naake, Thomas et al (2023). MsQuality – an interoperable open-source package for the calculation of standardized quality metrics of mass spectrometry data. Bioinformatics https://doi.org/10.1093/bioinformatics/btad618",
+      "Rainer, Johannes et al. (2022). A Modular and Expandable Ecosystem for Metabolomics Data Annotation in R. Metabolites. https://doi.org/10.3390/metabo12020173",
+      "Kockmann, Thomas et al. (2021). The rawrr R Package: Direct Access to Orbitrap Data and Beyond. Journal of Proteome Research. https://doi.org/10.1021/acs.jproteome.0c00866",
+      "Huber, Florian et al. (2020). matchms – processing and similarity evaluation of mass spectrometry data. JOSS https://doi.org/10.21105/joss.02411",
+      "Jarmusch, Alan K et al. (2022). A Universal Language for Finding Mass Spectrometry Data Patterns. bioRxiv https://doi.org/10.1101/2022.08.06.503000"
+     ],
+     "relations": {
+      "version": [
+       {
+        "index": 2,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "7936786"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Poster",
+      "type": "poster"
+     },
+     "title": "An Open Software Development-based Ecosystem of R Packages for Metabolomics Data Analysis",
+     "version": "v2.0.1"
+    },
+    "modified": "2024-08-20T07:52:20.614813+00:00",
+    "owners": [
+     {
+      "id": "70642"
+     }
+    ],
+    "recid": "13347220",
+    "revision": 6,
+    "state": "done",
+    "stats": {
+     "downloads": 1134,
+     "unique_downloads": 957,
+     "unique_views": 2052,
+     "version_downloads": 303,
+     "version_unique_downloads": 276,
+     "version_unique_views": 302,
+     "version_views": 312,
+     "views": 2145
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "An Open Software Development-based Ecosystem of R Packages for Metabolomics Data Analysis",
+    "updated": "2024-08-20T07:52:20.614813+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.13294133",
+    "conceptrecid": "13294133",
+    "created": "2024-08-11T20:24:24.410368+00:00",
+    "doi": "10.5281/zenodo.13294134",
+    "doi_url": "https://doi.org/10.5281/zenodo.13294134",
+    "files": [
+     {
+      "checksum": "md5:ad11647e0f3e8ab8e6d1219675c07194",
+      "id": "650cac44-710c-413c-bebe-ae60b8db5e45",
+      "key": "Short Talk_Arnab_Mukherjee_BioC2024.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/13294134/files/Short%20Talk_Arnab_Mukherjee_BioC2024.pdf/content"
+      },
+      "size": 11771621
+     }
+    ],
+    "id": 13294134,
+    "links": {
+     "access": "https://zenodo.org/api/records/13294134/access",
+     "access_grants": "https://zenodo.org/api/records/13294134/access/grants",
+     "access_links": "https://zenodo.org/api/records/13294134/access/links",
+     "access_request": "https://zenodo.org/api/records/13294134/access/request",
+     "access_users": "https://zenodo.org/api/records/13294134/access/users",
+     "communities": "https://zenodo.org/api/records/13294134/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/13294134/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.13294134",
+     "draft": "https://zenodo.org/api/records/13294134/draft",
+     "file_modification": "https://zenodo.org/api/records/13294134/file-modification",
+     "files": "https://zenodo.org/api/records/13294134/files",
+     "latest": "https://zenodo.org/api/records/13294134/versions/latest",
+     "latest_html": "https://zenodo.org/records/13294134/latest",
+     "media_files": "https://zenodo.org/api/records/13294134/media-files",
+     "parent": "https://zenodo.org/api/records/13294133",
+     "parent_doi": "https://doi.org/10.5281/zenodo.13294133",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13294133",
+     "parent_html": "https://zenodo.org/records/13294133",
+     "preview_html": "https://zenodo.org/records/13294134?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/13294134/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/13294134/request-deletion",
+     "requests": "https://zenodo.org/api/records/13294134/requests",
+     "reserve_doi": "https://zenodo.org/api/records/13294134/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/13294134",
+     "self_doi": "https://doi.org/10.5281/zenodo.13294134",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13294134",
+     "self_html": "https://zenodo.org/records/13294134",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:13294134/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:13294134/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:13294134:Short%20Talk_Arnab_Mukherjee_BioC2024.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:13294134:Short%20Talk_Arnab_Mukherjee_BioC2024.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:13294134:Short%20Talk_Arnab_Mukherjee_BioC2024.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:13294134:Short%20Talk_Arnab_Mukherjee_BioC2024.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:13294134:Short%20Talk_Arnab_Mukherjee_BioC2024.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:13294134:Short%20Talk_Arnab_Mukherjee_BioC2024.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/13294134/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "Manipal Institute of Technology, Manipal Academy of Higher Education, Manipal, Karnataka, India",
+       "name": "Mukherjee, Arnab",
+       "orcid": "0000-0002-2147-5182"
+      },
+      {
+       "affiliation": "Pornchai Matangkasombut Center for Microbial Genomics (CENMIG), Faculty of Science, Mahidol University, Bangkok, Thailand",
+       "name": "Boonbangyang, Manon",
+       "orcid": "0009-0009-6480-1257"
+      },
+      {
+       "affiliation": "Manipal Institute of Technology, Manipal Academy of Higher Education, Manipal, Karnataka, India",
+       "name": "KS, Mukunthan",
+       "orcid": "0000-0001-9484-2556"
+      }
+     ],
+     "custom": {
+      "code:programmingLanguage": [
+       {
+        "id": "r",
+        "title": {
+         "en": "R"
+        }
+       }
+      ]
+     },
+     "description": "<p>Lung carcinoma is one of the most prevalent and life-threatening cancers globally, with tobacco smoking being the most significant cause of lung cancer deaths. Lung adenocarcinoma (LUAD) accounts for approximately 40% of reported lung cancer cases and unfolds in a sequential multistage pattern, gradually developing genetic and epigenetic alterations. Alterations in DNA methylation at CpG sites are associated with smoking-induced lung cancer. Smoking-related epigenetic alterations are involved in the modulation of multiple biological pathways. Numerous tumors exhibit atypical methylation patterns, which can involve either increased (hypermethylation) or decreased (hypomethylation) addition of a methyl group to the cytosine. Demethylation of CpG sites is associated with the upregulation of oncogenes and genomic instability observed in multiple solid tumors, including lung cancer. However, hypermethylation is linked to the downregulation of the genes and silencing of tumor suppressors. Enhancers govern gene expression across great distances by looping DNA and offering distant regulatory regions closer to their target gene promoters.<br>Therefore, we employed Illumina HM450k DNA methylation data of patients from The Cancer Genome Atlas (TCGA) to determine enhancers and link enhancer status with the expression of target genes to discover transcriptional targets using The Enhancer Linking by Methylation/Expression Relationship (ELMER) package of Bioconductor. In this study, we investigated a technique for predicting enhancer-target interactions by combining epigenomic and transcriptomic data from a substantial collection of primary tumor samples. This approach allowed us to identify target genes specifically regulated by enhancers with differential methylation patterns in LUAD and revealed the target genes of the differentially methylated sites and the enriched motifs modulating their expression in LUAD progression. The network-based approach aided in determining the hub genes playing a key role as central regulators of ribosome biogenesis, RNA processing, and cell cycle regulation in LUAD pathogenesis.</p>",
+     "doi": "10.5281/zenodo.13294134",
+     "keywords": [
+      "Epigenomics",
+      "Transcriptomics",
+      "Lung Adenocarcinoma",
+      "R",
+      "ELMER"
+     ],
+     "language": "eng",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "meeting": {
+      "dates": "24-26 July 2024",
+      "place": "Grand Rapids, MI, Van Andel Institute",
+      "session": "Short Talk",
+      "title": "BioC2024",
+      "url": "https://www.bioc2024.bioconductor.org/"
+     },
+     "publication_date": "2024-08-11",
+     "references": [
+      "Silva, T. C., Coetzee, S. G., Gull, N., Yao, L., Hazelett, D. J., Noushmehr, H., Lin, D. C., & Berman, B. P. (2019). ELMER v.2: an R/Bioconductor package to reconstruct gene regulatory networks from DNA methylation and transcriptome profiles. Bioinformatics (Oxford, England), 35(11), 1974–1977. https://doi.org/10.1093/BIOINFORMATICS/BTY902"
+     ],
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "13294133"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Presentation",
+      "type": "presentation"
+     },
+     "title": "Unraveling the Intricate Molecular Landscape and Potential Biomarkers in Lung Adenocarcinoma through Integrative Epigenomic and Transcriptomic Data Analysis"
+    },
+    "modified": "2024-08-11T20:24:24.865325+00:00",
+    "owners": [
+     {
+      "id": "1171847"
+     }
+    ],
+    "recid": "13294134",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 544,
+     "unique_downloads": 488,
+     "unique_views": 246,
+     "version_downloads": 544,
+     "version_unique_downloads": 488,
+     "version_unique_views": 246,
+     "version_views": 256,
+     "views": 256
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "Unraveling the Intricate Molecular Landscape and Potential Biomarkers in Lung Adenocarcinoma through Integrative Epigenomic and Transcriptomic Data Analysis",
+    "updated": "2024-08-11T20:24:24.865325+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.13243431",
+    "conceptrecid": "13243431",
+    "created": "2024-08-06T19:37:32.462010+00:00",
+    "doi": "10.5281/zenodo.13243432",
+    "doi_url": "https://doi.org/10.5281/zenodo.13243432",
+    "files": [
+     {
+      "checksum": "md5:db7e7e0938e0a7ce54cd88a96b9cf1e7",
+      "id": "f5d5a55b-d4c2-46bb-9034-31a2f9cdcc6e",
+      "key": "Multiomic_plasticity.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/13243432/files/Multiomic_plasticity.pdf/content"
+      },
+      "size": 3257310
+     }
+    ],
+    "id": 13243432,
+    "links": {
+     "access": "https://zenodo.org/api/records/13243432/access",
+     "access_grants": "https://zenodo.org/api/records/13243432/access/grants",
+     "access_links": "https://zenodo.org/api/records/13243432/access/links",
+     "access_request": "https://zenodo.org/api/records/13243432/access/request",
+     "access_users": "https://zenodo.org/api/records/13243432/access/users",
+     "communities": "https://zenodo.org/api/records/13243432/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/13243432/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.13243432",
+     "draft": "https://zenodo.org/api/records/13243432/draft",
+     "file_modification": "https://zenodo.org/api/records/13243432/file-modification",
+     "files": "https://zenodo.org/api/records/13243432/files",
+     "latest": "https://zenodo.org/api/records/13243432/versions/latest",
+     "latest_html": "https://zenodo.org/records/13243432/latest",
+     "media_files": "https://zenodo.org/api/records/13243432/media-files",
+     "parent": "https://zenodo.org/api/records/13243431",
+     "parent_doi": "https://doi.org/10.5281/zenodo.13243431",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13243431",
+     "parent_html": "https://zenodo.org/records/13243431",
+     "preview_html": "https://zenodo.org/records/13243432?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/13243432/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/13243432/request-deletion",
+     "requests": "https://zenodo.org/api/records/13243432/requests",
+     "reserve_doi": "https://zenodo.org/api/records/13243432/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/13243432",
+     "self_doi": "https://doi.org/10.5281/zenodo.13243432",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13243432",
+     "self_html": "https://zenodo.org/records/13243432",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:13243432/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:13243432/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:13243432:Multiomic_plasticity.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:13243432:Multiomic_plasticity.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:13243432:Multiomic_plasticity.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:13243432:Multiomic_plasticity.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:13243432:Multiomic_plasticity.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:13243432:Multiomic_plasticity.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/13243432/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "University of Southern California",
+       "name": "Street, Kelly",
+       "orcid": "0000-0001-6379-5013"
+      },
+      {
+       "affiliation": "University of Southern California",
+       "name": "Zhang, Yifan"
+      },
+      {
+       "affiliation": "University of Southern California",
+       "name": "Siegmund, Kimberly"
+      },
+      {
+       "affiliation": "University of Southern California",
+       "name": "Shibata, Darryl"
+      }
+     ],
+     "dates": [
+      {
+       "description": "Presented at BioC2024",
+       "type": "other"
+      }
+     ],
+     "description": "<p>Plasticity is a cell's ability to rapidly and reversibly alter its phenotype, typically without significant epigenetic remodeling. While plasticity is known to play an important role in many human systems, such as colon crypt maintenance, it may also help to explain how a single progenitor cell can give rise to a tumor with many different cellular phenotypes. We found evidence of phenotypic plasticity by examining DNA methylation profiles and single-cell RNA-Seq data from both normal colon crypts and colorectal cancers. Specifically, we found that genes with higher expression variability tended to have more conserved, or less variable, methylation profiles. However, many existing quantitative methods for the analysis of multi-omic data are designed to identify correlation or covariance between epigenetic features and gene expression. Such methods may not be well-calibrated to detect phenotypic plasticity, in which conservation, not variability, of the epigenome plays an important role.</p>",
+     "doi": "10.5281/zenodo.13243432",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "meeting": {
+      "dates": "24-26 July 2024",
+      "place": "Grand Rapids, MI, Van Andel Institute",
+      "title": "BioC2024",
+      "url": "https://www.bioc2024.bioconductor.org/"
+     },
+     "publication_date": "2024-08-06",
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "13243431"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Presentation",
+      "type": "presentation"
+     },
+     "title": "Multi-omic analysis reveals phenotypic plasticity in colorectal cancer"
+    },
+    "modified": "2024-08-06T19:37:32.671444+00:00",
+    "owners": [
+     {
+      "id": "1172030"
+     }
+    ],
+    "recid": "13243432",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 68,
+     "unique_downloads": 59,
+     "unique_views": 69,
+     "version_downloads": 68,
+     "version_unique_downloads": 59,
+     "version_unique_views": 69,
+     "version_views": 71,
+     "views": 71
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "Multi-omic analysis reveals phenotypic plasticity in colorectal cancer",
+    "updated": "2024-08-06T19:37:32.671444+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.13242898",
+    "conceptrecid": "13242898",
+    "created": "2024-08-06T18:53:52.817173+00:00",
+    "doi": "10.5281/zenodo.13242899",
+    "doi_url": "https://doi.org/10.5281/zenodo.13242899",
+    "files": [
+     {
+      "checksum": "md5:6e00fa3cda78434be48af53e7a2ed0c5",
+      "id": "4c4760ff-e74e-45f2-8b98-2b356a2836d0",
+      "key": "2024-07-25 - Sergushichev - phantasus.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/13242899/files/2024-07-25%20-%20Sergushichev%20-%20phantasus.pdf/content"
+      },
+      "size": 1394946
+     }
+    ],
+    "id": 13242899,
+    "links": {
+     "access": "https://zenodo.org/api/records/13242899/access",
+     "access_grants": "https://zenodo.org/api/records/13242899/access/grants",
+     "access_links": "https://zenodo.org/api/records/13242899/access/links",
+     "access_request": "https://zenodo.org/api/records/13242899/access/request",
+     "access_users": "https://zenodo.org/api/records/13242899/access/users",
+     "communities": "https://zenodo.org/api/records/13242899/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/13242899/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.13242899",
+     "draft": "https://zenodo.org/api/records/13242899/draft",
+     "file_modification": "https://zenodo.org/api/records/13242899/file-modification",
+     "files": "https://zenodo.org/api/records/13242899/files",
+     "latest": "https://zenodo.org/api/records/13242899/versions/latest",
+     "latest_html": "https://zenodo.org/records/13242899/latest",
+     "media_files": "https://zenodo.org/api/records/13242899/media-files",
+     "parent": "https://zenodo.org/api/records/13242898",
+     "parent_doi": "https://doi.org/10.5281/zenodo.13242898",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13242898",
+     "parent_html": "https://zenodo.org/records/13242898",
+     "preview_html": "https://zenodo.org/records/13242899?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/13242899/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/13242899/request-deletion",
+     "requests": "https://zenodo.org/api/records/13242899/requests",
+     "reserve_doi": "https://zenodo.org/api/records/13242899/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/13242899",
+     "self_doi": "https://doi.org/10.5281/zenodo.13242899",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13242899",
+     "self_html": "https://zenodo.org/records/13242899",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:13242899/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:13242899/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:13242899:2024-07-25%20-%20Sergushichev%20-%20phantasus.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:13242899:2024-07-25%20-%20Sergushichev%20-%20phantasus.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:13242899:2024-07-25%20-%20Sergushichev%20-%20phantasus.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:13242899:2024-07-25%20-%20Sergushichev%20-%20phantasus.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:13242899:2024-07-25%20-%20Sergushichev%20-%20phantasus.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:13242899:2024-07-25%20-%20Sergushichev%20-%20phantasus.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/13242899/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "Washington University in St. Louis",
+       "name": "Sergushichev, Alexey",
+       "orcid": "0000-0003-1159-7220"
+      }
+     ],
+     "custom": {
+      "code:codeRepository": "https://github.com/ctlab/phantasus"
+     },
+     "description": "<p>Transcriptomic profiling became a standard approach to quantify a cell state, which led to accumulation of huge amounts of public gene expression datasets. However, reuse of these datasets is inhibited by the lack of uniform format of how such data is deposited. This leads to the situation when actually getting the data ready for analysis requires many steps such as loading the gene expression values, feature and sample annotation, normalization, quality check and outlier filtering. Here we present Phantasus &ndash; a user-friendly web application for interactive gene expression analysis which provides streamlined access to almost 120,000 public gene expression datasets from Gene Expression Omnibus. Importantly, Phantasus supports both public microarray and RNA-seq datasets as quantified by ARCHS4 and DEE2 projects. With Phantasus, researchers can quickly and easily perform quality checks and analysis through its intuitive and highly interactive JavaScript user interface integrated with opencpu-based R backend. Phantasus is available at <a href=\"https://alserglab.wustl.edu/phantasus\" target=\"_blank\" rel=\"nofollow noopener\">https://alserglab.wustl.edu/phantasus</a> as well as the Bioconductor R package (<a href=\"https://bioconductor.org/packages/phantasus\" target=\"_blank\" rel=\"nofollow noopener\">https://bioconductor.org/packages/phantasus</a>). We further provide a lightweight phantasusLite package (<a href=\"https://bioconductor.org/packages/devel/bioc/html/phantasusLite.html\" target=\"_blank\" rel=\"nofollow noopener\">https://bioconductor.org/packages/devel/bioc/html/phantasusLite.html</a>) featuring helper R functions for working with public datasets, in particular providing an access for RNA-seq counts stored at the remote HSDS (Highly Scalable Data Service) server.</p>",
+     "doi": "10.5281/zenodo.13242899",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "publication_date": "2024-08-06",
+     "related_identifiers": [
+      {
+       "identifier": "10.7554/eLife.85722",
+       "relation": "isSupplementTo",
+       "resource_type": "publication",
+       "scheme": "doi"
+      }
+     ],
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "13242898"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Presentation",
+      "type": "presentation"
+     },
+     "title": "Easy access, interactive exploration and analysis of public gene expression datasets with Phantasus"
+    },
+    "modified": "2024-08-06T18:53:52.995339+00:00",
+    "owners": [
+     {
+      "id": "1172025"
+     }
+    ],
+    "recid": "13242899",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 528,
+     "unique_downloads": 491,
+     "unique_views": 80,
+     "version_downloads": 528,
+     "version_unique_downloads": 491,
+     "version_unique_views": 80,
+     "version_views": 81,
+     "views": 81
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "Easy access, interactive exploration and analysis of public gene expression datasets with Phantasus",
+    "updated": "2024-08-06T18:53:52.995339+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.13236865",
+    "conceptrecid": "13236865",
+    "created": "2024-08-06T13:54:08.841706+00:00",
+    "doi": "10.5281/zenodo.13236866",
+    "doi_url": "https://doi.org/10.5281/zenodo.13236866",
+    "files": [
+     {
+      "checksum": "md5:40d0b93eff34f47634e12a1c0fb47a1e",
+      "id": "6e5691a4-a4ef-4acd-b479-5eaded0a16b0",
+      "key": "index.html",
+      "links": {
+       "self": "https://zenodo.org/api/records/13236866/files/index.html/content"
+      },
+      "size": 7387464
+     }
+    ],
+    "id": 13236866,
+    "links": {
+     "access": "https://zenodo.org/api/records/13236866/access",
+     "access_grants": "https://zenodo.org/api/records/13236866/access/grants",
+     "access_links": "https://zenodo.org/api/records/13236866/access/links",
+     "access_request": "https://zenodo.org/api/records/13236866/access/request",
+     "access_users": "https://zenodo.org/api/records/13236866/access/users",
+     "communities": "https://zenodo.org/api/records/13236866/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/13236866/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.13236866",
+     "draft": "https://zenodo.org/api/records/13236866/draft",
+     "file_modification": "https://zenodo.org/api/records/13236866/file-modification",
+     "files": "https://zenodo.org/api/records/13236866/files",
+     "latest": "https://zenodo.org/api/records/13236866/versions/latest",
+     "latest_html": "https://zenodo.org/records/13236866/latest",
+     "media_files": "https://zenodo.org/api/records/13236866/media-files",
+     "parent": "https://zenodo.org/api/records/13236865",
+     "parent_doi": "https://doi.org/10.5281/zenodo.13236865",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13236865",
+     "parent_html": "https://zenodo.org/records/13236865",
+     "preview_html": "https://zenodo.org/records/13236866?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/13236866/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/13236866/request-deletion",
+     "requests": "https://zenodo.org/api/records/13236866/requests",
+     "reserve_doi": "https://zenodo.org/api/records/13236866/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/13236866",
+     "self_doi": "https://doi.org/10.5281/zenodo.13236866",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13236866",
+     "self_html": "https://zenodo.org/records/13236866",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:13236866/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:13236866/sequence/default",
+     "versions": "https://zenodo.org/api/records/13236866/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "Van Andel Institute",
+       "name": "Eapen, James",
+       "orcid": "0000-0001-6016-3598"
+      }
+     ],
+     "description": "<div>\n<div>\n\n\n<p>WGBS sequencing of the 28 million CpG loci in the human genome produces large quantities of data. Reading and storing this data is memory-intensive and can be slow. Further, while bulk WGBS data covers the majority of CpGs, single-cell WGBS data typically does not and requires a sparse matrix representation.</p>\n<p>iscream is designed to handle both bulk and single-cell WGBS methylation data from the BISCUIT and Bismark aligners. Its goal is to provide users a fast and memory efficient way to load WGBS data for analysis, whether full genomes or regions of interest. It aims to reduce the memory footprint and runtime of data loading by reading and manipulating the data in-place without deep copying. This is achieved using Rcpp for speed and fine-grained memory usage control. Rcpp also provides access to htslib for fast genomic region queries.</p>\n<p>iscream outputs data as sparse or dense matrices that can be used to create BSseq objects for analysis. Users can aggregate single-cell methylation information across regions of interest for analysis with scMET. Future work will include support to use the arrow library so that large datasets can be lazily queried without having to load them into memory first.</p>\n<p>The package is still under development, but may be found at <a href=\"https://github.com/huishenlab/iscream\" target=\"_blank\" rel=\"nofollow noopener\">https://github.com/huishenlab/iscream</a></p>\n\n\n\n\n\n</div>\n</div>",
+     "doi": "10.5281/zenodo.13236866",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "meeting": {
+      "dates": "24-26 July 2024",
+      "place": "Grand Rapids",
+      "session": "2",
+      "session_part": "1",
+      "title": "Bioconductor",
+      "url": "https://www.bioc2024.bioconductor.org/"
+     },
+     "publication_date": "2024-08-06",
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "13236865"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Presentation",
+      "type": "presentation"
+     },
+     "title": "iscream: Reading WGBS data into analysis-ready structures"
+    },
+    "modified": "2024-08-06T13:54:08.969499+00:00",
+    "owners": [
+     {
+      "id": "1015697"
+     }
+    ],
+    "recid": "13236866",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 64,
+     "unique_downloads": 61,
+     "unique_views": 135,
+     "version_downloads": 64,
+     "version_unique_downloads": 61,
+     "version_unique_views": 135,
+     "version_views": 140,
+     "views": 140
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "iscream: Reading WGBS data into analysis-ready structures",
+    "updated": "2024-08-06T13:54:08.969499+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.13236252",
+    "conceptrecid": "13236252",
+    "created": "2024-08-06T13:00:43.767351+00:00",
+    "doi": "10.5281/zenodo.13236253",
+    "doi_url": "https://doi.org/10.5281/zenodo.13236253",
+    "files": [
+     {
+      "checksum": "md5:696c7462ca25eb8ec9f808f86a374c43",
+      "id": "fb546c7e-d8b9-4375-8682-a8e06e359da9",
+      "key": "Outreachy_Bioconductor_BioC2024.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/13236253/files/Outreachy_Bioconductor_BioC2024.pdf/content"
+      },
+      "size": 1539151
+     }
+    ],
+    "id": 13236253,
+    "links": {
+     "access": "https://zenodo.org/api/records/13236253/access",
+     "access_grants": "https://zenodo.org/api/records/13236253/access/grants",
+     "access_links": "https://zenodo.org/api/records/13236253/access/links",
+     "access_request": "https://zenodo.org/api/records/13236253/access/request",
+     "access_users": "https://zenodo.org/api/records/13236253/access/users",
+     "communities": "https://zenodo.org/api/records/13236253/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/13236253/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.13236253",
+     "draft": "https://zenodo.org/api/records/13236253/draft",
+     "file_modification": "https://zenodo.org/api/records/13236253/file-modification",
+     "files": "https://zenodo.org/api/records/13236253/files",
+     "latest": "https://zenodo.org/api/records/13236253/versions/latest",
+     "latest_html": "https://zenodo.org/records/13236253/latest",
+     "media_files": "https://zenodo.org/api/records/13236253/media-files",
+     "parent": "https://zenodo.org/api/records/13236252",
+     "parent_doi": "https://doi.org/10.5281/zenodo.13236252",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13236252",
+     "parent_html": "https://zenodo.org/records/13236252",
+     "preview_html": "https://zenodo.org/records/13236253?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/13236253/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/13236253/request-deletion",
+     "requests": "https://zenodo.org/api/records/13236253/requests",
+     "reserve_doi": "https://zenodo.org/api/records/13236253/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/13236253",
+     "self_doi": "https://doi.org/10.5281/zenodo.13236253",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.13236253",
+     "self_html": "https://zenodo.org/records/13236253",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:13236253/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:13236253/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:13236253:Outreachy_Bioconductor_BioC2024.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:13236253:Outreachy_Bioconductor_BioC2024.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:13236253:Outreachy_Bioconductor_BioC2024.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:13236253:Outreachy_Bioconductor_BioC2024.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:13236253:Outreachy_Bioconductor_BioC2024.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:13236253:Outreachy_Bioconductor_BioC2024.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/13236253/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "contributors": [
+      {
+       "affiliation": "Harvard Medical School",
+       "name": "Carey, Vincent",
+       "orcid": "0000-0003-4046-0063",
+       "type": "Other"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "University of Trento",
+       "name": "Ugarcina Perovic, Svetlana",
+       "orcid": "0000-0001-7907-1597"
+      },
+      {
+       "affiliation": "City University of New York",
+       "name": "Mirzayi, Chloe",
+       "orcid": "0000-0002-9817-2868"
+      },
+      {
+       "affiliation": "City University of New York",
+       "name": "Wokaty, Jennifer"
+      },
+      {
+       "affiliation": "Bioconductor",
+       "name": "Doyle, Maria",
+       "orcid": "0000-0003-4847-8436"
+      },
+      {
+       "affiliation": "City University of New York",
+       "name": "Waldron, Levi",
+       "orcid": "0000-0003-2725-0694"
+      }
+     ],
+     "description": "<p>Access to the products and methods of modern genome-scale biology is inequitable, with many institutions and communities excluded owing to resource constraints and cultural and administrative barriers. In partnership with the Outreachy program, Bioconductor developers create internship opportunities in a number of different areas of software development and&nbsp;genomic data analysis. This talk describes the population of internship applicants, their application activities, the scope of mentoring activities, and the outcomes of awarded internships.</p>",
+     "doi": "10.5281/zenodo.13236253",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "meeting": {
+      "acronym": "BioC2024",
+      "dates": "24-26 July, 2024",
+      "place": "online and Grand Rapids, MI, Van Andel Institute",
+      "title": "BioC2024: Where Software and Biology Connect",
+      "url": "https://cfp.bioconductor.org/2024/talk/A9GNKY/"
+     },
+     "publication_date": "2024-08-06",
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "13236252"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Presentation",
+      "type": "presentation"
+     },
+     "title": "Inclusive internships in genomic data science: Outreachy and Bioconductor"
+    },
+    "modified": "2024-08-06T13:00:43.987540+00:00",
+    "owners": [
+     {
+      "id": "1171829"
+     }
+    ],
+    "recid": "13236253",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 139,
+     "unique_downloads": 129,
+     "unique_views": 159,
+     "version_downloads": 139,
+     "version_unique_downloads": 129,
+     "version_unique_views": 159,
+     "version_views": 163,
+     "views": 163
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "Inclusive internships in genomic data science: Outreachy and Bioconductor",
+    "updated": "2024-08-06T13:00:43.987540+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.11370611",
+    "conceptrecid": "11370611",
+    "created": "2024-05-30T13:41:29.301119+00:00",
+    "doi": "10.5281/zenodo.11370612",
+    "doi_url": "https://doi.org/10.5281/zenodo.11370612",
+    "files": [
+     {
+      "checksum": "md5:d6b0aafe31aed007cd0c88949dd1ffa8",
+      "id": "7350cde8-6237-4f41-ab87-0d0285adb045",
+      "key": "EndtoEndWorkflow_metabolomics.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/11370612/files/EndtoEndWorkflow_metabolomics.pdf/content"
+      },
+      "size": 2702747
+     }
+    ],
+    "id": 11370612,
+    "links": {
+     "access": "https://zenodo.org/api/records/11370612/access",
+     "access_grants": "https://zenodo.org/api/records/11370612/access/grants",
+     "access_links": "https://zenodo.org/api/records/11370612/access/links",
+     "access_request": "https://zenodo.org/api/records/11370612/access/request",
+     "access_users": "https://zenodo.org/api/records/11370612/access/users",
+     "communities": "https://zenodo.org/api/records/11370612/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/11370612/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.11370612",
+     "draft": "https://zenodo.org/api/records/11370612/draft",
+     "file_modification": "https://zenodo.org/api/records/11370612/file-modification",
+     "files": "https://zenodo.org/api/records/11370612/files",
+     "latest": "https://zenodo.org/api/records/11370612/versions/latest",
+     "latest_html": "https://zenodo.org/records/11370612/latest",
+     "media_files": "https://zenodo.org/api/records/11370612/media-files",
+     "parent": "https://zenodo.org/api/records/11370611",
+     "parent_doi": "https://doi.org/10.5281/zenodo.11370611",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.11370611",
+     "parent_html": "https://zenodo.org/records/11370611",
+     "preview_html": "https://zenodo.org/records/11370612?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/11370612/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/11370612/request-deletion",
+     "requests": "https://zenodo.org/api/records/11370612/requests",
+     "reserve_doi": "https://zenodo.org/api/records/11370612/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/11370612",
+     "self_doi": "https://doi.org/10.5281/zenodo.11370612",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.11370612",
+     "self_html": "https://zenodo.org/records/11370612",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:11370612/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:11370612/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:11370612:EndtoEndWorkflow_metabolomics.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:11370612:EndtoEndWorkflow_metabolomics.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:11370612:EndtoEndWorkflow_metabolomics.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:11370612:EndtoEndWorkflow_metabolomics.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:11370612:EndtoEndWorkflow_metabolomics.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:11370612:EndtoEndWorkflow_metabolomics.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/11370612/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      },
+      {
+       "id": "eu"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "Institute for Biomedicine, Eurac Research, Italy",
+       "name": "Louail, Philippine",
+       "orcid": "0009-0007-5429-6846"
+      },
+      {
+       "affiliation": "Sensing Technologies Laboratory (STL), Faculty of Engineering, Free University of Bozen-Bolzano , Italy",
+       "name": "Tagliaferri, Anna",
+       "orcid": "0009-0001-4044-4285"
+      },
+      {
+       "affiliation": "Institute for Biomedicine, Eurac Research, Italy",
+       "name": "Verri Hernandes, Vinicius",
+       "orcid": "0000-0002-3057-6460"
+      },
+      {
+       "affiliation": "Department of Chemistry, Aristotle University of Thessaloniki, Greece",
+       "name": "Silva, Daniel M. S."
+      },
+      {
+       "affiliation": "Institute for Biomedicine, Eurac Research, Italy",
+       "name": "Rainer, Johannes",
+       "orcid": "0000-0002-6977-7147"
+      }
+     ],
+     "custom": {
+      "code:codeRepository": "https://github.com/EuracBiomedicalResearch/end-to-end-untargeted-metabolomics",
+      "code:developmentStatus": {
+       "id": "active",
+       "title": {
+        "en": "Active"
+       }
+      },
+      "code:programmingLanguage": [
+       {
+        "id": "r",
+        "title": {
+         "en": "R"
+        }
+       },
+       {
+        "id": "rmarkdown",
+        "title": {
+         "en": "RMarkdown"
+        }
+       }
+      ]
+     },
+     "description": "<p>Despite untargeted LC-MS/MS data being a powerful approach for large-scale metabolomics analysis, a significant challenge in the field lies in the reproducible and efficient analysis of such data. The power of R-based analysis workflows lies in their high customizability and adaptability to specific instrumental and experimental setups, but while various specialized packages exist for individual analysis steps, their seamless integration and application to large cohort datasets remains elusive. Addressing this gap, we present a comprehensible end-to-end R workflow that leverages <em><a href=\"https://bioconductor.org/packages/release/bioc/html/xcms.html\" target=\"_blank\" rel=\"noopener\">xcms </a></em>and packages of the <a href=\"https://www.rformassspectrometry.org/\" target=\"_blank\" rel=\"noopener\"><em>RforMassSpectrometry </em></a>environment to encompass all aspects of pre-processing and downstream analyses for LC-MS/MS datasets in a reproducible manner.</p>\n<p>This poster/presentation delineates a step-by-step analysis of an example untargeted metabolomics dataset tailored to quantify the small polar metabolome in human plasma samples and aimed to identify differences between individuals suffering from cardiovascular disease and healthy controls. The objective of the workflow is to meticulously detail each step, from the preprocessing of raw mzML files to the annotation of differentially abundant ions between the two groups.</p>\n<p>Our workflow seamlessly integrates Bioconductor packages, offering adaptability to diverse study designs and analysis requirements. This workflow facilitates preprocessing, feature detection, alignment, normalization, statistical analysis, and annotation within a unified framework, thereby enhancing the efficiency of metabolomic investigations. We also discuss alternative approaches to accommodate various datasets and goals, while emphasizing proper quality management for LC-MS data analysis.</p>",
+     "doi": "10.5281/zenodo.11370612",
+     "grants": [
+      {
+       "acronym": "HUMAN",
+       "code": "101073062",
+       "doi": "10.3030/101073062",
+       "funder": {
+        "acronym": "EC",
+        "doi": "10.13039/501100000780",
+        "name": "European Commission"
+       },
+       "internal_id": "10.13039/501100000780::101073062",
+       "program": "HORIZON.1.2",
+       "title": "Harmonising and Unifying Blood Metabolomic Analysis Networks",
+       "url": "https://cordis.europa.eu/projects/101073062"
+      }
+     ],
+     "keywords": [
+      "Open Software Development",
+      "Metabolomics",
+      "Bioconductor",
+      "R",
+      "workflow",
+      "LC-MS/MS",
+      "xcms"
+     ],
+     "language": "eng",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "meeting": {
+      "acronym": "Metabolomics 2024",
+      "dates": "16-20 June 2024",
+      "place": "Osaka, Japan",
+      "title": "20th Annual Conference of the Metabolomics Society",
+      "url": "https://www.metabolomics2024.org/"
+     },
+     "notes": "<p>Contact: philippine.louail@eurac.edu</p>\n<p>Complementary documentation and tutorials/workshops:</p>\n<ul>\n<li><a href=\"https://rformassspectrometry.github.io/book/\" rel=\"noopener\">R for Mass Spectrometry book</a></li>\n<li><a href=\"https://jorainer.github.io/SpectraTutorials/\" rel=\"noopener\">Mass Spectrometry Data Analysis with Spectra</a></li>\n<li><a href=\"https://jorainer.github.io/xcmsTutorials/\" rel=\"noopener\">Exploring and Analyzing LC-MS data with Spectra and xcms</a></li>\n</ul>",
+     "publication_date": "2024-05-30",
+     "references": [
+      "Rainer, J., Louail, P., Vicini, A., Gine, R., Badia, J. M., Stravs, M., Garcia-Aloy, M., Huber, C., Salzer, L., Stanstrup, J., Shahaf, N., Panse, C., Naake, T., Kumler, W., Vangeenderhuysen, P., Brunius, C., Hecht, H., Neumann, S., Witting, M., … Gatto, L. (2024). An Open Software Development-based Ecosystem of R Packages for Metabolomics Data Analysis (v2.0.0). 20th Annual Conference of the Metabolomics Society; Metabolomics 2024 (METABOLOMICS 2024), Osaka, Japan. Zenodo. https://doi.org/10.5281/zenodo.11370345"
+     ],
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "11370611"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Poster",
+      "type": "poster"
+     },
+     "title": "Streamlining LC-MS/MS Data Analysis in R with Open-Source xcms and RforMassSpectrometry: An End-to-End Workflow",
+     "version": "v1"
+    },
+    "modified": "2025-02-10T08:01:49.554399+00:00",
+    "owners": [
+     {
+      "id": "1116232"
+     }
+    ],
+    "recid": "11370612",
+    "revision": 10,
+    "state": "done",
+    "stats": {
+     "downloads": 586,
+     "unique_downloads": 439,
+     "unique_views": 925,
+     "version_downloads": 586,
+     "version_unique_downloads": 439,
+     "version_unique_views": 925,
+     "version_views": 974,
+     "views": 974
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "Streamlining LC-MS/MS Data Analysis in R with Open-Source xcms and RforMassSpectrometry: An End-to-End Workflow",
+    "updated": "2025-02-10T08:01:49.554399+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.11210189",
+    "conceptrecid": "11210189",
+    "created": "2024-05-17T14:35:05.372698+00:00",
+    "doi": "10.5281/zenodo.11210190",
+    "doi_url": "https://doi.org/10.5281/zenodo.11210190",
+    "files": [
+     {
+      "checksum": "md5:90faf481518ee06e506d8489632b89a2",
+      "id": "4b172ee2-0880-43a2-be55-0685d176b615",
+      "key": "jorainer/SpectraTutorials-v1.0.0.zip",
+      "links": {
+       "self": "https://zenodo.org/api/records/11210190/files/jorainer/SpectraTutorials-v1.0.0.zip/content"
+      },
+      "size": 14239599
+     }
+    ],
+    "id": 11210190,
+    "links": {
+     "access": "https://zenodo.org/api/records/11210190/access",
+     "access_grants": "https://zenodo.org/api/records/11210190/access/grants",
+     "access_links": "https://zenodo.org/api/records/11210190/access/links",
+     "access_request": "https://zenodo.org/api/records/11210190/access/request",
+     "access_users": "https://zenodo.org/api/records/11210190/access/users",
+     "communities": "https://zenodo.org/api/records/11210190/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/11210190/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.11210190",
+     "draft": "https://zenodo.org/api/records/11210190/draft",
+     "file_modification": "https://zenodo.org/api/records/11210190/file-modification",
+     "files": "https://zenodo.org/api/records/11210190/files",
+     "latest": "https://zenodo.org/api/records/11210190/versions/latest",
+     "latest_html": "https://zenodo.org/records/11210190/latest",
+     "media_files": "https://zenodo.org/api/records/11210190/media-files",
+     "parent": "https://zenodo.org/api/records/11210189",
+     "parent_doi": "https://doi.org/10.5281/zenodo.11210189",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.11210189",
+     "parent_html": "https://zenodo.org/records/11210189",
+     "preview_html": "https://zenodo.org/records/11210190?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/11210190/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/11210190/request-deletion",
+     "requests": "https://zenodo.org/api/records/11210190/requests",
+     "reserve_doi": "https://zenodo.org/api/records/11210190/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/11210190",
+     "self_doi": "https://doi.org/10.5281/zenodo.11210190",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.11210190",
+     "self_html": "https://zenodo.org/records/11210190",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:11210190/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:11210190/sequence/default",
+     "versions": "https://zenodo.org/api/records/11210190/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "Institute for Biomedicine, Eurac Research",
+       "name": "Rainer, Johannes",
+       "orcid": "0000-0002-6977-7147"
+      },
+      {
+       "affiliation": "Institute for Biomedicine, Eurac Research",
+       "name": "Louail, Philippine",
+       "orcid": "0009-0007-5429-6846"
+      },
+      {
+       "affiliation": "Helmholtz Zentrum München Deutsches Forschungszentrum für Gesundheit und Umwelt",
+       "name": "Witting, Michael",
+       "orcid": "0000-0002-1462-4426"
+      },
+      {
+       "affiliation": "Université Catholique de Louvain",
+       "name": "Gatto, Laurent",
+       "orcid": "0000-0002-1520-2268"
+      },
+      {
+       "affiliation": "Universitätsklinikum Greifswald Klinik und Poliklinik für Anästhesiologie und Intensivmedizin",
+       "name": "Gibb, Sebastian",
+       "orcid": "0000-0001-7406-4443"
+      }
+     ],
+     "description": "<p>Tutorials and workshops describing the infrastructure for mass spectrometry (MS) data analysis centered around Bioconductor's <a href=\"https://bioconductor.org/packages/Spectra\">Spectra</a> package.</p>\n<p>The source code of the workshops along with installation information and the docker image with all required data and software package is available at the main <a href=\"https://github.com/jorainer/SpectraTutorials\">SpectraTutorials</a> github repository.</p>\n<p>This version of the tutorials bases on <strong>Bioconductor release 3.19</strong>.</p>\n<p>Pre-rendered versions of the tutorials are available <a href=\"https://jorainer.github.io/SpectraTutorials\">here</a>.</p>\n<p>The repository provides the following tutorials:</p>\n<ul>\n<li><p><em>Seamless integration of mass spectrometry data from different sources</em>: description of the infrastructure explaining the concept and use of different data <em>backends</em>. In the workflow, MS data is imported from mzML files and subsequently filtered, processed, cleaned and visualized. The tutorial shows also how MS2 spectra similarity scores can be calculated and how reference fragment libraries (MassBank) can be accessed through <code>Spectra</code>. At last, an alternative storage option for MS data, in a SQLite database, is presented. A rendered version of this tutorial is available <a href=\"https://jorainer.github.io/SpectraTutorials/articles/analyzing-MS-data-from-different-sources-with-Spectra.html\">here</a></p>\n</li>\n<li><p><em>Spectra: an expandable infrastructure to handle mass spectrometry data</em>: this workflow explains different <em>representations</em> of mass spectrometry data and how they can be used and implemented with <code>Spectra</code>. The tutorial provides in addition information on internal data handling and processing enabling also support for analysis of very large data resources. A rendered version of this tutorial is available <a href=\"https://jorainer.github.io/SpectraTutorials/articles/Spectra-backends.html\">here</a>.</p>\n</li>\n<li><p><em>MS/MS spectra matching with the MetaboAnnotation package</em>: this workflow describes the user-friendly functionality of the <code>MetaboAnnotation</code> package for spectra similarity scoring and matching of experimental MS2 spectra against a reference database common to LC-MS/MS based untargeted metabolomics experiments. A rendered version of this tutorial is available <a href=\"https://jorainer.github.io/SpectraTutorials/articles/Spectra-matching-with-MetaboAnnotation.html\">here</a>.</p>\n</li>\n</ul>",
+     "doi": "10.5281/zenodo.11210190",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "publication_date": "2024-05-17",
+     "related_identifiers": [
+      {
+       "identifier": "https://github.com/jorainer/SpectraTutorials/tree/v1.0.0",
+       "relation": "isSupplementTo",
+       "resource_type": "software",
+       "scheme": "url"
+      }
+     ],
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "11210189"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Software",
+      "type": "software"
+     },
+     "title": "jorainer/SpectraTutorials: SpectraTutorial version 1.0.0",
+     "version": "v1.0.0"
+    },
+    "modified": "2024-08-07T13:40:28.743624+00:00",
+    "owners": [
+     {
+      "id": "70642"
+     }
+    ],
+    "recid": "11210190",
+    "revision": 8,
+    "state": "done",
+    "stats": {
+     "downloads": 109,
+     "unique_downloads": 107,
+     "unique_views": 1046,
+     "version_downloads": 109,
+     "version_unique_downloads": 107,
+     "version_unique_views": 1046,
+     "version_views": 1072,
+     "views": 1072
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "jorainer/SpectraTutorials: SpectraTutorial version 1.0.0",
+    "updated": "2024-08-07T13:40:28.743624+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.11185520",
+    "conceptrecid": "11185520",
+    "created": "2024-05-13T12:31:06.586794+00:00",
+    "doi": "10.5281/zenodo.11185521",
+    "doi_url": "https://doi.org/10.5281/zenodo.11185521",
+    "files": [
+     {
+      "checksum": "md5:b6624a529f0d96bb4e2c2db5254e92d4",
+      "id": "c2f4c35d-f4c3-490f-96ac-2a18eb517e2e",
+      "key": "jorainer/xcmsTutorials-v1.1.0.zip",
+      "links": {
+       "self": "https://zenodo.org/api/records/11185521/files/jorainer/xcmsTutorials-v1.1.0.zip/content"
+      },
+      "size": 6044493
+     }
+    ],
+    "id": 11185521,
+    "links": {
+     "access": "https://zenodo.org/api/records/11185521/access",
+     "access_grants": "https://zenodo.org/api/records/11185521/access/grants",
+     "access_links": "https://zenodo.org/api/records/11185521/access/links",
+     "access_request": "https://zenodo.org/api/records/11185521/access/request",
+     "access_users": "https://zenodo.org/api/records/11185521/access/users",
+     "communities": "https://zenodo.org/api/records/11185521/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/11185521/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.11185521",
+     "draft": "https://zenodo.org/api/records/11185521/draft",
+     "file_modification": "https://zenodo.org/api/records/11185521/file-modification",
+     "files": "https://zenodo.org/api/records/11185521/files",
+     "latest": "https://zenodo.org/api/records/11185521/versions/latest",
+     "latest_html": "https://zenodo.org/records/11185521/latest",
+     "media_files": "https://zenodo.org/api/records/11185521/media-files",
+     "parent": "https://zenodo.org/api/records/11185520",
+     "parent_doi": "https://doi.org/10.5281/zenodo.11185520",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.11185520",
+     "parent_html": "https://zenodo.org/records/11185520",
+     "preview_html": "https://zenodo.org/records/11185521?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/11185521/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/11185521/request-deletion",
+     "requests": "https://zenodo.org/api/records/11185521/requests",
+     "reserve_doi": "https://zenodo.org/api/records/11185521/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/11185521",
+     "self_doi": "https://doi.org/10.5281/zenodo.11185521",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.11185521",
+     "self_html": "https://zenodo.org/records/11185521",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:11185521/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:11185521/sequence/default",
+     "versions": "https://zenodo.org/api/records/11185521/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "Institute for Biomedicine, Eurac Research",
+       "name": "Rainer, Johannes",
+       "orcid": "0000-0002-6977-7147"
+      },
+      {
+       "affiliation": "Institute for Biomedicine, Eurac Research",
+       "name": "Louail, Philippine",
+       "orcid": "0009-0007-5429-6846"
+      }
+     ],
+     "description": "<p>Version 1.1.0 of the <em>Exploring and analyzing LC-MS data with Spectra and xcms</em> tutorial. This version bases on (and uses) packages available through Bioconductor release 3.19.</p>\n<p>Associated with the source code is a docker image <a href=\"https://hub.docker.com/repository/docker/jorainer/xcms_tutorials\">xcms_tutorials</a> (tag <em>RELEASE_3_19</em>) that, based on Bioconductor's official <em>RELEASE_3_19</em> docker image, provides all required (and installed) software packages, data files and the source code of the tutorial.</p>",
+     "doi": "10.5281/zenodo.11185521",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "publication_date": "2024-05-13",
+     "related_identifiers": [
+      {
+       "identifier": "https://github.com/jorainer/xcmsTutorials/tree/v1.1.0",
+       "relation": "isSupplementTo",
+       "resource_type": "software",
+       "scheme": "url"
+      }
+     ],
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "11185520"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Software",
+      "type": "software"
+     },
+     "title": "jorainer/xcmsTutorials: xcmsTutorials version 1.1.0",
+     "version": "v1.1.0"
+    },
+    "modified": "2024-08-07T13:49:49.337645+00:00",
+    "owners": [
+     {
+      "id": "70642"
+     }
+    ],
+    "recid": "11185521",
+    "revision": 6,
+    "state": "done",
+    "stats": {
+     "downloads": 126,
+     "unique_downloads": 126,
+     "unique_views": 677,
+     "version_downloads": 126,
+     "version_unique_downloads": 126,
+     "version_unique_views": 677,
+     "version_views": 713,
+     "views": 713
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "jorainer/xcmsTutorials: xcmsTutorials version 1.1.0",
+    "updated": "2024-08-07T13:49:49.337645+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.10628873",
+    "conceptrecid": "10628873",
+    "created": "2024-02-07T10:55:05.248731+00:00",
+    "doi": "10.5281/zenodo.10628874",
+    "doi_url": "https://doi.org/10.5281/zenodo.10628874",
+    "files": [
+     {
+      "checksum": "md5:95356c4a99fc4954ba8f9427a8f7a7a8",
+      "id": "72e01a8a-2485-46ff-8d32-78f3ebbe5936",
+      "key": "JohnsonKinaseBackgroundScores.csv.gz",
+      "links": {
+       "self": "https://zenodo.org/api/records/10628874/files/JohnsonKinaseBackgroundScores.csv.gz/content"
+      },
+      "size": 217191232
+     },
+     {
+      "checksum": "md5:c7ae3162793888ac826f8d682d10fd62",
+      "id": "ce494bce-0731-426c-b406-4348d9a53449",
+      "key": "JohnsonKinasePWM.csv.gz",
+      "links": {
+       "self": "https://zenodo.org/api/records/10628874/files/JohnsonKinasePWM.csv.gz/content"
+      },
+      "size": 658066
+     },
+     {
+      "checksum": "md5:19805792154a94db02bbb0d6e78561e8",
+      "id": "95bfc421-1f3c-4a48-b35c-8bf508424e72",
+      "key": "JohnsonKinaseBackgroundQuantiles.csv.gz",
+      "links": {
+       "self": "https://zenodo.org/api/records/10628874/files/JohnsonKinaseBackgroundQuantiles.csv.gz/content"
+      },
+      "size": 2482595
+     },
+     {
+      "checksum": "md5:be32cc184a9244dc330947caef552959",
+      "id": "c0bb172c-ab62-461b-b0d4-954bf26d49ab",
+      "key": "JohnsonKinaseAnnotation.csv",
+      "links": {
+       "self": "https://zenodo.org/api/records/10628874/files/JohnsonKinaseAnnotation.csv/content"
+      },
+      "size": 22886
+     }
+    ],
+    "id": 10628874,
+    "links": {
+     "access": "https://zenodo.org/api/records/10628874/access",
+     "access_grants": "https://zenodo.org/api/records/10628874/access/grants",
+     "access_links": "https://zenodo.org/api/records/10628874/access/links",
+     "access_request": "https://zenodo.org/api/records/10628874/access/request",
+     "access_users": "https://zenodo.org/api/records/10628874/access/users",
+     "communities": "https://zenodo.org/api/records/10628874/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/10628874/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.10628874",
+     "draft": "https://zenodo.org/api/records/10628874/draft",
+     "file_modification": "https://zenodo.org/api/records/10628874/file-modification",
+     "files": "https://zenodo.org/api/records/10628874/files",
+     "latest": "https://zenodo.org/api/records/10628874/versions/latest",
+     "latest_html": "https://zenodo.org/records/10628874/latest",
+     "media_files": "https://zenodo.org/api/records/10628874/media-files",
+     "parent": "https://zenodo.org/api/records/10628873",
+     "parent_doi": "https://doi.org/10.5281/zenodo.10628873",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.10628873",
+     "parent_html": "https://zenodo.org/records/10628873",
+     "preview_html": "https://zenodo.org/records/10628874?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/10628874/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/10628874/request-deletion",
+     "requests": "https://zenodo.org/api/records/10628874/requests",
+     "reserve_doi": "https://zenodo.org/api/records/10628874/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/10628874",
+     "self_doi": "https://doi.org/10.5281/zenodo.10628874",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.10628874",
+     "self_html": "https://zenodo.org/records/10628874",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:10628874/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:10628874/sequence/default",
+     "versions": "https://zenodo.org/api/records/10628874/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "contributors": [
+      {
+       "affiliation": null,
+       "name": "Springer Nature (Germany)",
+       "type": "Distributor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "University of Basel",
+       "name": "Geier, Florian",
+       "orcid": "0000-0002-9076-9264"
+      }
+     ],
+     "dates": [
+      {
+       "description": "Data download",
+       "type": "collected"
+      }
+     ],
+     "description": "<p><strong>JohnsonKinaseData</strong> provides position specific weight matrices (PWMs) for 303 human serine/threonine kinases originally published in Johnson et al. 2023 (https://doi.org/10.1038/s41586-022-05575-3). It includes gene annotation for each kinase PWM and also includes PWM matching scores for a set of 85603 phosphosites.</p>\n<p>The data is made available in the Bioconductor ExperimentHub package <strong>JohnsonKinaseData</strong>.</p>\n<p>&nbsp;</p>",
+     "doi": "10.5281/zenodo.10628874",
+     "keywords": [
+      "Kinase activity",
+      "Position weight matrix",
+      "Phosphoproteomics",
+      "Bioconductor",
+      "ExperimentHub package"
+     ],
+     "language": "eng",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "publication_date": "2024-02-07",
+     "references": [
+      "Johnson, J.L., Yaron, T.M., Huntsman, E.M. et al. An atlas of substrate specificities for the human serine/threonine kinome. Nature 613, 759–766 (2023). https://doi.org/10.1038/s41586-022-05575-3"
+     ],
+     "related_identifiers": [
+      {
+       "identifier": "10.1038/s41586-022-05575-3",
+       "relation": "isDerivedFrom",
+       "resource_type": "dataset",
+       "scheme": "doi"
+      }
+     ],
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "10628873"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+     },
+     "title": "JohnsonKinaseData"
+    },
+    "modified": "2024-02-07T10:55:05.663025+00:00",
+    "owners": [
+     {
+      "id": "611725"
+     }
+    ],
+    "recid": "10628874",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 3582,
+     "unique_downloads": 1594,
+     "unique_views": 191,
+     "version_downloads": 3582,
+     "version_unique_downloads": 1594,
+     "version_unique_views": 191,
+     "version_views": 200,
+     "views": 200
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "JohnsonKinaseData",
+    "updated": "2024-02-07T10:55:05.663025+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.8400204",
+    "conceptrecid": "8400204",
+    "created": "2023-10-31T17:13:32.013783+00:00",
+    "doi": "10.5281/zenodo.8400205",
+    "doi_url": "https://doi.org/10.5281/zenodo.8400205",
+    "files": [
+     {
+      "checksum": "md5:b165f13a9008756d4788dd1e2bbae1fa",
+      "id": "8f6d66c1-45a9-4b76-936d-154ad06637e0",
+      "key": "Bioconductor_CSCCE_Community_Profile.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/8400205/files/Bioconductor_CSCCE_Community_Profile.pdf/content"
+      },
+      "size": 417112
+     }
+    ],
+    "id": 8400205,
+    "links": {
+     "access": "https://zenodo.org/api/records/8400205/access",
+     "access_grants": "https://zenodo.org/api/records/8400205/access/grants",
+     "access_links": "https://zenodo.org/api/records/8400205/access/links",
+     "access_request": "https://zenodo.org/api/records/8400205/access/request",
+     "access_users": "https://zenodo.org/api/records/8400205/access/users",
+     "communities": "https://zenodo.org/api/records/8400205/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/8400205/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.8400205",
+     "draft": "https://zenodo.org/api/records/8400205/draft",
+     "file_modification": "https://zenodo.org/api/records/8400205/file-modification",
+     "files": "https://zenodo.org/api/records/8400205/files",
+     "latest": "https://zenodo.org/api/records/8400205/versions/latest",
+     "latest_html": "https://zenodo.org/records/8400205/latest",
+     "media_files": "https://zenodo.org/api/records/8400205/media-files",
+     "parent": "https://zenodo.org/api/records/8400204",
+     "parent_doi": "https://doi.org/10.5281/zenodo.8400204",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.8400204",
+     "parent_html": "https://zenodo.org/records/8400204",
+     "preview_html": "https://zenodo.org/records/8400205?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/8400205/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/8400205/request-deletion",
+     "requests": "https://zenodo.org/api/records/8400205/requests",
+     "reserve_doi": "https://zenodo.org/api/records/8400205/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/8400205",
+     "self_doi": "https://doi.org/10.5281/zenodo.8400205",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.8400205",
+     "self_html": "https://zenodo.org/records/8400205",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:8400205/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:8400205/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:8400205:Bioconductor_CSCCE_Community_Profile.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:8400205:Bioconductor_CSCCE_Community_Profile.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:8400205:Bioconductor_CSCCE_Community_Profile.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:8400205:Bioconductor_CSCCE_Community_Profile.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:8400205:Bioconductor_CSCCE_Community_Profile.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:8400205:Bioconductor_CSCCE_Community_Profile.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/8400205/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      },
+      {
+       "id": "cscce"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "CSCCE",
+       "name": "Woodley, Lou",
+       "orcid": "0000-0002-9521-4663"
+      },
+      {
+       "affiliation": "CSCCE",
+       "name": "Pratt, Katie",
+       "orcid": "0000-0003-3962-9327"
+      },
+      {
+       "affiliation": "Bioconductor",
+       "name": "Doyle, Maria"
+      },
+      {
+       "affiliation": "Dana Farber Cancer Institute",
+       "name": "Culhane, Aedin",
+       "orcid": "0000-0002-1395-9734"
+      }
+     ],
+     "description": "<p><strong>Context for this profile</strong></p><p><a href=\"https://www.cscce.org/resources/scientific-community-profiles/(opens%20in%20a%20new%20tab)\">CSCCE Community Profiles</a>&nbsp;provide a snapshot of scientific communities. The data for these profiles were collected by surveying scientific community managers as part of a research project conducted by CSCCE staff. This profile showcases the Bioconductor community, with a focus on the impact of the first year of its CZI EOSS 4 funding. You can view and download all of the CSCCE Community Profiles&nbsp;<a href=\"https://zenodo.org/search?page=1&amp;size=20&amp;q=keywords:%22CSCCE%20Community%20Profile%22\">here</a>.&nbsp;If you would like CSCCE to create a profile for your scientific community or organization, please contact us:&nbsp;<a href=\"mailto:info@cscce.org\">info@cscce.org</a>.&nbsp;</p><p><strong>About CSCCE</strong></p><p>The Center for Scientific Collaboration and Community Engagement (CSCCE) champions the importance of human infrastructure for effective collaboration in STEM. We provide training and support for the people who make scientific collaborations succeed at scale - and we also research the impact of these emerging roles.&nbsp;Find out more about us on our website:&nbsp;<a href=\"http://cscce.org/\">CSCCE.org</a></p>",
+     "doi": "10.5281/zenodo.8400205",
+     "keywords": [
+      "CSCCE Community Profile",
+      "CSCCE",
+      "Describing STEM communities",
+      "open-source"
+     ],
+     "license": {
+      "id": "cc-by-nc-nd-4.0"
+     },
+     "publication_date": "2023-10-31",
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "8400204"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Other",
+      "type": "other"
+     },
+     "title": "CSCCE Community Profile: Bioconductor"
+    },
+    "modified": "2024-07-11T04:11:34.962570+00:00",
+    "owners": [
+     {
+      "id": "89574"
+     }
+    ],
+    "recid": "8400205",
+    "revision": 14,
+    "state": "done",
+    "stats": {
+     "downloads": 366,
+     "unique_downloads": 314,
+     "unique_views": 946,
+     "version_downloads": 366,
+     "version_unique_downloads": 314,
+     "version_unique_views": 946,
+     "version_views": 997,
+     "views": 997
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "CSCCE Community Profile: Bioconductor",
+    "updated": "2024-07-11T04:11:34.962570+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.10048077",
+    "conceptrecid": "10048077",
+    "created": "2023-10-27T15:56:58.392472+00:00",
+    "doi": "10.5281/zenodo.10048078",
+    "doi_url": "https://doi.org/10.5281/zenodo.10048078",
+    "files": [
+     {
+      "checksum": "md5:33b80838fc45c670488cc5bb2ea61ccf",
+      "id": "01bb823d-b2db-4279-aadc-fc80d7745be1",
+      "key": "smped/extraChIPs-v1.6.0.zip",
+      "links": {
+       "self": "https://zenodo.org/api/records/10048078/files/smped/extraChIPs-v1.6.0.zip/content"
+      },
+      "size": 2237068
+     }
+    ],
+    "id": 10048078,
+    "links": {
+     "access": "https://zenodo.org/api/records/10048078/access",
+     "access_grants": "https://zenodo.org/api/records/10048078/access/grants",
+     "access_links": "https://zenodo.org/api/records/10048078/access/links",
+     "access_request": "https://zenodo.org/api/records/10048078/access/request",
+     "access_users": "https://zenodo.org/api/records/10048078/access/users",
+     "communities": "https://zenodo.org/api/records/10048078/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/10048078/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.10048078",
+     "draft": "https://zenodo.org/api/records/10048078/draft",
+     "file_modification": "https://zenodo.org/api/records/10048078/file-modification",
+     "files": "https://zenodo.org/api/records/10048078/files",
+     "latest": "https://zenodo.org/api/records/10048078/versions/latest",
+     "latest_html": "https://zenodo.org/records/10048078/latest",
+     "media_files": "https://zenodo.org/api/records/10048078/media-files",
+     "parent": "https://zenodo.org/api/records/10048077",
+     "parent_doi": "https://doi.org/10.5281/zenodo.10048077",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.10048077",
+     "parent_html": "https://zenodo.org/records/10048077",
+     "preview_html": "https://zenodo.org/records/10048078?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/10048078/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/10048078/request-deletion",
+     "requests": "https://zenodo.org/api/records/10048078/requests",
+     "reserve_doi": "https://zenodo.org/api/records/10048078/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/10048078",
+     "self_doi": "https://doi.org/10.5281/zenodo.10048078",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.10048078",
+     "self_html": "https://zenodo.org/records/10048078",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:10048078/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:10048078/sequence/default",
+     "versions": "https://zenodo.org/api/records/10048078/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "Black Ochre Data Labs, Telethon Kids Institute",
+       "name": "Pederson, Stevie",
+       "orcid": "0000-0001-8197-3303"
+      },
+      {
+       "affiliation": "Bioconductor",
+       "name": "Wokaty, Jen"
+      },
+      {
+       "affiliation": "Biocondctor",
+       "name": "Turaga, Nitesh"
+      }
+     ],
+     "description": "<p>Archived source code from v1.6.0, as released with Bioconductor 3.18</p>",
+     "doi": "10.5281/zenodo.10048078",
+     "license": {
+      "id": "gpl-3.0-or-later"
+     },
+     "publication_date": "2023-10-27",
+     "related_identifiers": [
+      {
+       "identifier": "https://github.com/smped/extraChIPs/tree/v1.6.0",
+       "relation": "isSupplementTo",
+       "resource_type": "software",
+       "scheme": "url"
+      }
+     ],
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "10048077"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Software",
+      "type": "software"
+     },
+     "title": "smped/extraChIPs: RELEASE_3_18",
+     "version": "v1.6.0"
+    },
+    "modified": "2023-10-30T01:44:56.152801+00:00",
+    "owners": [
+     {
+      "id": "1010915"
+     }
+    ],
+    "recid": "10048078",
+    "revision": 10,
+    "state": "done",
+    "stats": {
+     "downloads": 15,
+     "unique_downloads": 15,
+     "unique_views": 97,
+     "version_downloads": 15,
+     "version_unique_downloads": 15,
+     "version_unique_views": 97,
+     "version_views": 107,
+     "views": 107
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "smped/extraChIPs: RELEASE_3_18",
+    "updated": "2023-10-30T01:44:56.152801+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.8417227",
+    "conceptrecid": "8417227",
+    "created": "2023-10-17T06:58:48.352305+00:00",
+    "doi": "10.5281/zenodo.8417228",
+    "doi_url": "https://doi.org/10.5281/zenodo.8417228",
+    "files": [
+     {
+      "checksum": "md5:f00e2bdb95eb729d709cf604146a8222",
+      "id": "2ed3c1ee-2aa3-4562-9819-d9b56ad75585",
+      "key": "raw.zip",
+      "links": {
+       "self": "https://zenodo.org/api/records/8417228/files/raw.zip/content"
+      },
+      "size": 37749818428
+     },
+     {
+      "checksum": "md5:f2c573ef89b543879dbe7936209d53de",
+      "id": "e46e3f5e-4cb0-43e4-8026-e3488b1ab164",
+      "key": "build_QF_dataset.Rmd",
+      "links": {
+       "self": "https://zenodo.org/api/records/8417228/files/build_QF_dataset.Rmd/content"
+      },
+      "size": 3216
+     },
+     {
+      "checksum": "md5:ad33229fa98753c8de0216bef3fe2355",
+      "id": "9c57c35e-601c-438a-afb0-4bf44d36d7ec",
+      "key": "d.zip",
+      "links": {
+       "self": "https://zenodo.org/api/records/8417228/files/d.zip/content"
+      },
+      "size": 7883667367
+     },
+     {
+      "checksum": "md5:c11ec70ca18915a4ec4b9d8a233fe2f9",
+      "id": "4a5e3ae6-213c-420c-95a6-1b2cd7debf18",
+      "key": "scp.rds",
+      "links": {
+       "self": "https://zenodo.org/api/records/8417228/files/scp.rds/content"
+      },
+      "size": 602396322
+     },
+     {
+      "checksum": "md5:8ca75506d726916a0226906dce87ec63",
+      "id": "e0334e32-eeaf-4d07-8626-cc1f1eb3b83b",
+      "key": "example_subset.zip",
+      "links": {
+       "self": "https://zenodo.org/api/records/8417228/files/example_subset.zip/content"
+      },
+      "size": 1259
+     },
+     {
+      "checksum": "md5:47b33c0f6e4a6b326035dfd51cf24313",
+      "id": "5953ef55-4839-40da-b047-f07910a5481d",
+      "key": "sample_annotation.zip",
+      "links": {
+       "self": "https://zenodo.org/api/records/8417228/files/sample_annotation.zip/content"
+      },
+      "size": 5838
+     },
+     {
+      "checksum": "md5:de97b0d493a3fbb26c4d06c51babec5f",
+      "id": "68b91e2f-7529-44d3-b78f-2891c11945a3",
+      "key": "README.txt",
+      "links": {
+       "self": "https://zenodo.org/api/records/8417228/files/README.txt/content"
+      },
+      "size": 1023
+     },
+     {
+      "checksum": "md5:38ff393095df2aaef3e19f7362293ad5",
+      "id": "86972c3e-f9b5-48f6-ba35-87da093f7ab7",
+      "key": "sage.zip",
+      "links": {
+       "self": "https://zenodo.org/api/records/8417228/files/sage.zip/content"
+      },
+      "size": 985789252
+     },
+     {
+      "checksum": "md5:8d09d98d50c565cc7773b2c9c123c237",
+      "id": "d10f8697-2184-4020-a4c6-481b2780cae9",
+      "key": "mzML.zip",
+      "links": {
+       "self": "https://zenodo.org/api/records/8417228/files/mzML.zip/content"
+      },
+      "size": 107237726130
+     }
+    ],
+    "id": 8417228,
+    "links": {
+     "access": "https://zenodo.org/api/records/8417228/access",
+     "access_grants": "https://zenodo.org/api/records/8417228/access/grants",
+     "access_links": "https://zenodo.org/api/records/8417228/access/links",
+     "access_request": "https://zenodo.org/api/records/8417228/access/request",
+     "access_users": "https://zenodo.org/api/records/8417228/access/users",
+     "communities": "https://zenodo.org/api/records/8417228/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/8417228/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.8417228",
+     "draft": "https://zenodo.org/api/records/8417228/draft",
+     "file_modification": "https://zenodo.org/api/records/8417228/file-modification",
+     "files": "https://zenodo.org/api/records/8417228/files",
+     "latest": "https://zenodo.org/api/records/8417228/versions/latest",
+     "latest_html": "https://zenodo.org/records/8417228/latest",
+     "media_files": "https://zenodo.org/api/records/8417228/media-files",
+     "parent": "https://zenodo.org/api/records/8417227",
+     "parent_doi": "https://doi.org/10.5281/zenodo.8417227",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.8417227",
+     "parent_html": "https://zenodo.org/records/8417227",
+     "preview_html": "https://zenodo.org/records/8417228?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/8417228/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/8417228/request-deletion",
+     "requests": "https://zenodo.org/api/records/8417228/requests",
+     "reserve_doi": "https://zenodo.org/api/records/8417228/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/8417228",
+     "self_doi": "https://doi.org/10.5281/zenodo.8417228",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.8417228",
+     "self_html": "https://zenodo.org/records/8417228",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:8417228/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:8417228/sequence/default",
+     "versions": "https://zenodo.org/api/records/8417228/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "UCLouvain",
+       "name": "Grégoire, Samuel",
+       "orcid": "0000-0002-0900-7677"
+      },
+      {
+       "affiliation": "UCLouvain",
+       "name": "Vanderaa, Christope",
+       "orcid": "0000-0001-7443-5427"
+      },
+      {
+       "affiliation": "UCLouvain",
+       "name": "Pyr dit Ruys, Sébastien"
+      },
+      {
+       "affiliation": "ULiège",
+       "name": "Kune, Christopher"
+      },
+      {
+       "affiliation": "ULiège",
+       "name": "Mazzucchelli, Gabriel"
+      },
+      {
+       "affiliation": "UCLouvain",
+       "name": "Vertommen, Didier"
+      },
+      {
+       "affiliation": "UCLouvain",
+       "name": "Gatto, Laurent",
+       "orcid": "0000-0002-1520-2268"
+      }
+     ],
+     "description": "<p>Data and scripts accompanying the paper <em>Standardised workflow for mass spectrometry-based single-cell proteomics data analysis using scp</em>.</p>\n\n<ul>\n\t<li>d.zip contains raw MS data from samples run on timsTOF SCP.</li>\n\t<li>raw.zip contains raw MS data from samples run on orbitrap mass spectrometers (Orbitrap Fusion Lumos Tribrid and Exploris 240).</li>\n\t<li>mzML.zip contains raw MS data in mzML format from all samples.</li>\n\t<li>sage.zip contains output results from the sage software (results.sage.tsv and quant.tsv) as well as configuration files (results.json) for both orbitrap (cbio) and timsTOF (giga) data.</li>\n\t<li>sample_annotation.zip contains csv files with samples annotation for each acquisition batch and used to build the colData.</li>\n\t<li>example_subset.zip contains csv files for short example datasets displayed in the paper.</li>\n\t<li>scp.rds file contains the initial QFeatures object of the full dataset with 56 PSM sets corresponding to the 56 MS runs.</li>\n\t<li>build_QF_dataset.Rmd file is the script used to build the scp.rds file described above from sage outputs and sample annotation.</li>\n</ul>\n\n<p>These file descriptions are also available in the README.txt file.</p>",
+     "doi": "10.5281/zenodo.8417228",
+     "keywords": [
+      "mass spectrometry",
+      "proteomics",
+      "single-cell",
+      "Bioconductor",
+      "scp"
+     ],
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "publication_date": "2023-10-17",
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "8417227"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+     },
+     "title": "Data accompanying \"Standardised workflow for mass spectrometry-based single-cell proteomics data analysis using the scp package\""
+    },
+    "modified": "2023-10-17T06:58:48.811218+00:00",
+    "owners": [
+     {
+      "id": "26258"
+     }
+    ],
+    "recid": "8417228",
+    "revision": 4,
+    "state": "done",
+    "stats": {
+     "downloads": 1026,
+     "unique_downloads": 900,
+     "unique_views": 509,
+     "version_downloads": 1026,
+     "version_unique_downloads": 900,
+     "version_unique_views": 509,
+     "version_views": 529,
+     "views": 529
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "Data accompanying \"Standardised workflow for mass spectrometry-based single-cell proteomics data analysis using the scp package\"",
+    "updated": "2023-10-17T06:58:48.811218+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.8353217",
+    "conceptrecid": "8353217",
+    "created": "2023-09-21T08:32:58.305923+00:00",
+    "doi": "10.5281/zenodo.8353218",
+    "doi_url": "https://doi.org/10.5281/zenodo.8353218",
+    "files": [
+     {
+      "checksum": "md5:a1bad9ec6c98942c1da875e5ed60d72f",
+      "id": "7fde24eb-15b6-48a7-b607-2da6aabbf238",
+      "key": "Astro.zip",
+      "links": {
+       "self": "https://zenodo.org/api/records/8353218/files/Astro.zip/content"
+      },
+      "size": 2182608878
+     },
+     {
+      "checksum": "md5:9a45f99fb747a4b0e9dd27b78e8d7f77",
+      "id": "944846b1-af39-4d5e-b723-d65c83ba9b1c",
+      "key": "sce_Alzheimer_Ann_Tsn.zip",
+      "links": {
+       "self": "https://zenodo.org/api/records/8353218/files/sce_Alzheimer_Ann_Tsn.zip/content"
+      },
+      "size": 1280977794
+     },
+     {
+      "checksum": "md5:a7c03e53d32997151ab8f84ec48e0fb2",
+      "id": "67275d09-56b9-40bf-bd47-a610f883279f",
+      "key": "Oligo.zip",
+      "links": {
+       "self": "https://zenodo.org/api/records/8353218/files/Oligo.zip/content"
+      },
+      "size": 1006909548
+     },
+     {
+      "checksum": "md5:e396aefafd89612c721c1e41fd515ce2",
+      "id": "ce988955-af06-4a86-a50d-de6f68e328af",
+      "key": "README",
+      "links": {
+       "self": "https://zenodo.org/api/records/8353218/files/README/content"
+      },
+      "size": 1030
+     },
+     {
+      "checksum": "md5:95309594dff36a17a3b1a94138423fde",
+      "id": "34600dfe-ff5f-417a-922c-7a727717caca",
+      "key": "RDS.tar.gz",
+      "links": {
+       "self": "https://zenodo.org/api/records/8353218/files/RDS.tar.gz/content"
+      },
+      "size": 763456456
+     }
+    ],
+    "id": 8353218,
+    "links": {
+     "access": "https://zenodo.org/api/records/8353218/access",
+     "access_grants": "https://zenodo.org/api/records/8353218/access/grants",
+     "access_links": "https://zenodo.org/api/records/8353218/access/links",
+     "access_request": "https://zenodo.org/api/records/8353218/access/request",
+     "access_users": "https://zenodo.org/api/records/8353218/access/users",
+     "communities": "https://zenodo.org/api/records/8353218/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/8353218/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.8353218",
+     "draft": "https://zenodo.org/api/records/8353218/draft",
+     "file_modification": "https://zenodo.org/api/records/8353218/file-modification",
+     "files": "https://zenodo.org/api/records/8353218/files",
+     "latest": "https://zenodo.org/api/records/8353218/versions/latest",
+     "latest_html": "https://zenodo.org/records/8353218/latest",
+     "media_files": "https://zenodo.org/api/records/8353218/media-files",
+     "parent": "https://zenodo.org/api/records/8353217",
+     "parent_doi": "https://doi.org/10.5281/zenodo.8353217",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.8353217",
+     "parent_html": "https://zenodo.org/records/8353217",
+     "preview_html": "https://zenodo.org/records/8353218?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/8353218/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/8353218/request-deletion",
+     "requests": "https://zenodo.org/api/records/8353218/requests",
+     "reserve_doi": "https://zenodo.org/api/records/8353218/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/8353218",
+     "self_doi": "https://doi.org/10.5281/zenodo.8353218",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.8353218",
+     "self_html": "https://zenodo.org/records/8353218",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:8353218/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:8353218/sequence/default",
+     "versions": "https://zenodo.org/api/records/8353218/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "Department of Statistical Sciences, University of Padova",
+       "name": "Dario Righelli",
+       "orcid": "0000-0003-1504-3583"
+      },
+      {
+       "affiliation": "Department of Statistical Sciences, University of Padova",
+       "name": "Elena Zuin"
+      },
+      {
+       "affiliation": "Department of Statistical Sciences, University of Padova",
+       "name": "Davide Risso"
+      }
+     ],
+     "description": "<p>Data collection for the Euro Bioc 23 workshop on detecting Differential Accessible Regions with&nbsp;10x Multiome ATAC data</p>\n\n<div>\n<div>\n<div class=\"highlighter--icon highlighter--icon-copy\">&nbsp;</div>\n\n<div class=\"highlighter--icon highlighter--icon-change-color\">&nbsp;</div>\n\n<div class=\"highlighter--icon highlighter--icon-delete\">&nbsp;</div>\n</div>\n</div>",
+     "doi": "10.5281/zenodo.8353218",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "publication_date": "2023-09-17",
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "8353217"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "subtype": "report",
+      "title": "Report",
+      "type": "publication"
+     },
+     "title": "Differential Accessible Regions  analysis of single-cell  10X Genomics multiome data"
+    },
+    "modified": "2023-09-21T14:26:57.358575+00:00",
+    "owners": [
+     {
+      "id": "352591"
+     }
+    ],
+    "recid": "8353218",
+    "revision": 2,
+    "state": "done",
+    "stats": {
+     "downloads": 103,
+     "unique_downloads": 103,
+     "unique_views": 119,
+     "version_downloads": 103,
+     "version_unique_downloads": 103,
+     "version_unique_views": 118,
+     "version_views": 122,
+     "views": 123
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "Differential Accessible Regions  analysis of single-cell  10X Genomics multiome data",
+    "updated": "2023-09-21T14:26:57.358575+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.8076990",
+    "conceptrecid": "8076990",
+    "created": "2023-06-24T09:04:45.987689+00:00",
+    "doi": "10.5281/zenodo.8076991",
+    "doi_url": "https://doi.org/10.5281/zenodo.8076991",
+    "files": [
+     {
+      "checksum": "md5:b69faee83cf404d4bcc05b5d3d90fb49",
+      "id": "51dce20a-0d82-4fb2-9c6b-c38eb48405dc",
+      "key": "ReprocessedAllenData_config_01.R",
+      "links": {
+       "self": "https://zenodo.org/api/records/8076991/files/ReprocessedAllenData_config_01.R/content"
+      },
+      "size": 114
+     },
+     {
+      "checksum": "md5:510e4bef956c2b99cc13f3b9525d9303",
+      "id": "5c8054db-64d8-432a-87aa-ae4da8ca9b77",
+      "key": "ReprocessedAllenData_config_02.R",
+      "links": {
+       "self": "https://zenodo.org/api/records/8076991/files/ReprocessedAllenData_config_02.R/content"
+      },
+      "size": 106
+     },
+     {
+      "checksum": "md5:2d978698d387e108c3e83b78e9163f12",
+      "id": "27369f1b-0011-4c55-8f3d-db35a6a64c81",
+      "key": "BuettnerESCData_config_01.R",
+      "links": {
+       "self": "https://zenodo.org/api/records/8076991/files/BuettnerESCData_config_01.R/content"
+      },
+      "size": 345
+     },
+     {
+      "checksum": "md5:d9a4288afa269e322708bc03dfedf6a0",
+      "id": "3ddc676e-ece8-4775-a873-731260a7872e",
+      "key": "ReprocessedAllenData.rds",
+      "links": {
+       "self": "https://zenodo.org/api/records/8076991/files/ReprocessedAllenData.rds/content"
+      },
+      "size": 22921186
+     },
+     {
+      "checksum": "md5:f15f9c3e8ef2da71302dbd6e84c8aebf",
+      "id": "5004fd1c-770a-4b64-8dbe-16bea3a53dc5",
+      "key": "BuettnerESCData.rds",
+      "links": {
+       "self": "https://zenodo.org/api/records/8076991/files/BuettnerESCData.rds/content"
+      },
+      "size": 20730072
+     }
+    ],
+    "id": 8076991,
+    "links": {
+     "access": "https://zenodo.org/api/records/8076991/access",
+     "access_grants": "https://zenodo.org/api/records/8076991/access/grants",
+     "access_links": "https://zenodo.org/api/records/8076991/access/links",
+     "access_request": "https://zenodo.org/api/records/8076991/access/request",
+     "access_users": "https://zenodo.org/api/records/8076991/access/users",
+     "communities": "https://zenodo.org/api/records/8076991/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/8076991/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.8076991",
+     "draft": "https://zenodo.org/api/records/8076991/draft",
+     "file_modification": "https://zenodo.org/api/records/8076991/file-modification",
+     "files": "https://zenodo.org/api/records/8076991/files",
+     "latest": "https://zenodo.org/api/records/8076991/versions/latest",
+     "latest_html": "https://zenodo.org/records/8076991/latest",
+     "media_files": "https://zenodo.org/api/records/8076991/media-files",
+     "parent": "https://zenodo.org/api/records/8076990",
+     "parent_doi": "https://doi.org/10.5281/zenodo.8076990",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.8076990",
+     "parent_html": "https://zenodo.org/records/8076990",
+     "preview_html": "https://zenodo.org/records/8076991?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/8076991/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/8076991/request-deletion",
+     "requests": "https://zenodo.org/api/records/8076991/requests",
+     "reserve_doi": "https://zenodo.org/api/records/8076991/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/8076991",
+     "self_doi": "https://doi.org/10.5281/zenodo.8076991",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.8076991",
+     "self_html": "https://zenodo.org/records/8076991",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:8076991/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:8076991/sequence/default",
+     "versions": "https://zenodo.org/api/records/8076991/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "Oxford University",
+       "name": "Rue-Albrecht, Kevin",
+       "orcid": "0000-0003-3899-3872"
+      }
+     ],
+     "description": "<p>Source code available at https://github.com/kevinrue/iSEEdatasets</p>",
+     "doi": "10.5281/zenodo.8076991",
+     "keywords": [
+      "bioconductor",
+      "iSEE"
+     ],
+     "language": "eng",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "publication_date": "2023-06-24",
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "8076990"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+     },
+     "title": "Demonstration data sets for iSEEindex"
+    },
+    "modified": "2023-06-25T14:27:08.563961+00:00",
+    "owners": [
+     {
+      "id": "39956"
+     }
+    ],
+    "recid": "8076991",
+    "revision": 3,
+    "state": "done",
+    "stats": {
+     "downloads": 394,
+     "unique_downloads": 370,
+     "unique_views": 244,
+     "version_downloads": 394,
+     "version_unique_downloads": 370,
+     "version_unique_views": 244,
+     "version_views": 249,
+     "views": 249
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "Demonstration data sets for iSEEindex",
+    "updated": "2023-06-25T14:27:08.563961+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.6628531",
+    "conceptrecid": "6628531",
+    "created": "2022-06-09T16:10:00.943351+00:00",
+    "doi": "10.5281/zenodo.6628532",
+    "doi_url": "https://doi.org/10.5281/zenodo.6628532",
+    "files": [
+     {
+      "checksum": "md5:7d92b470ecc01d4c21e4d54fe220fac3",
+      "id": "b565bed7-df6a-450c-9956-67c0a6bdf741",
+      "key": "metabolomics-2022-poster.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/6628532/files/metabolomics-2022-poster.pdf/content"
+      },
+      "size": 3173325
+     }
+    ],
+    "id": 6628532,
+    "links": {
+     "access": "https://zenodo.org/api/records/6628532/access",
+     "access_grants": "https://zenodo.org/api/records/6628532/access/grants",
+     "access_links": "https://zenodo.org/api/records/6628532/access/links",
+     "access_request": "https://zenodo.org/api/records/6628532/access/request",
+     "access_users": "https://zenodo.org/api/records/6628532/access/users",
+     "communities": "https://zenodo.org/api/records/6628532/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/6628532/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.6628532",
+     "draft": "https://zenodo.org/api/records/6628532/draft",
+     "file_modification": "https://zenodo.org/api/records/6628532/file-modification",
+     "files": "https://zenodo.org/api/records/6628532/files",
+     "latest": "https://zenodo.org/api/records/6628532/versions/latest",
+     "latest_html": "https://zenodo.org/records/6628532/latest",
+     "media_files": "https://zenodo.org/api/records/6628532/media-files",
+     "parent": "https://zenodo.org/api/records/6628531",
+     "parent_doi": "https://doi.org/10.5281/zenodo.6628531",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.6628531",
+     "parent_html": "https://zenodo.org/records/6628531",
+     "preview_html": "https://zenodo.org/records/6628532?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/6628532/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/6628532/request-deletion",
+     "requests": "https://zenodo.org/api/records/6628532/requests",
+     "reserve_doi": "https://zenodo.org/api/records/6628532/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/6628532",
+     "self_doi": "https://doi.org/10.5281/zenodo.6628532",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.6628532",
+     "self_html": "https://zenodo.org/records/6628532",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:6628532/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:6628532/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:6628532:metabolomics-2022-poster.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:6628532:metabolomics-2022-poster.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:6628532:metabolomics-2022-poster.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:6628532:metabolomics-2022-poster.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:6628532:metabolomics-2022-poster.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:6628532:metabolomics-2022-poster.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/6628532/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "Institute for Biomedicine, Eurac Research",
+       "name": "Andrea Vicini",
+       "orcid": "0000-0001-9438-6909"
+      },
+      {
+       "affiliation": "Department of Eect-Directed Analysis, Helmholtz Centre for Environmental Research - UFZ, Leipzig, Germany",
+       "name": "Carolin Huber",
+       "orcid": "0000-0002-9355-8948"
+      },
+      {
+       "affiliation": "Metabolomics and Proteomics Core, Helmholtz Zentrum München, Neuherberg, Germany",
+       "name": "Michael Witting",
+       "orcid": "0000-0002-1462-4426"
+      },
+      {
+       "affiliation": "Institute for Biomedicine, Eurac Research",
+       "name": "Johannes Rainer",
+       "orcid": "0000-0002-6977-7147"
+      }
+     ],
+     "description": "<p>We present the R package <em>MetaboAnnotation</em> designed to assist the end-user in<br>\nmetabolite annotation. Specifically, <em>MetaboAnnotation</em> provides the high level<br>\nfunctions <em>matchValues()</em> and <em>matchSpectra()</em> to perform MS1 and MS2-based<br>\nannotation. The former involves matching of measured <em>m/z</em> values and/or retention<br>\ntimes of LC&ndash;MS features against reference values; the latter a comparison of<br>\npotentially generated experimental MS2 spectra against reference spectra, either<br>\nfrom in-house or external libraries. The result objects returned by these<br>\nfunctions bundle the query and target spectra and internally represent the<br>\nrelationships between them in a data frame that also contains the score for each<br>\nmatch. Filtering, sub-setting, re-ordering and extracting matches, all<br>\npotentially error prone operations, are all handled by these result<br>\nobjects. Finally an interactive, <em>shiny</em>-based, validation of matching results<br>\nis also available with the <em>validateMatchedSpectra()</em> function. The package is a<br>\ncentral component of a complete ecosystem facilitating metabolite annotation and<br>\nis available on Bioconductor.</p>\n\n<p>&nbsp;</p>\n\n<p>&nbsp;</p>\n\n<p>&nbsp;</p>",
+     "doi": "10.5281/zenodo.6628532",
+     "keywords": [
+      "metabolomics",
+      "mass spectrometry",
+      "annotation"
+     ],
+     "language": "eng",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "meeting": {
+      "dates": "June 19-23 2022",
+      "place": "Valencia, Spain",
+      "title": "Metabolomics 2022",
+      "url": "https://www.metabolomics2022.org/"
+     },
+     "publication_date": "2022-06-09",
+     "references": [
+      "https://doi.org/10.3390/metabo12020173"
+     ],
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "6628531"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Poster",
+      "type": "poster"
+     },
+     "title": "MetaboAnnotation: simplifying metabolite annotation"
+    },
+    "modified": "2024-07-16T15:27:08.703722+00:00",
+    "owners": [
+     {
+      "id": "70642"
+     }
+    ],
+    "recid": "6628532",
+    "revision": 5,
+    "state": "done",
+    "stats": {
+     "downloads": 117,
+     "unique_downloads": 110,
+     "unique_views": 133,
+     "version_downloads": 117,
+     "version_unique_downloads": 110,
+     "version_unique_views": 133,
+     "version_views": 137,
+     "views": 137
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "MetaboAnnotation: simplifying metabolite annotation",
+    "updated": "2024-07-16T15:27:08.703722+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.4080895",
+    "conceptrecid": "4080895",
+    "created": "2020-10-13T11:42:55.421479+00:00",
+    "doi": "10.5281/zenodo.4080896",
+    "doi_url": "https://doi.org/10.5281/zenodo.4080896",
+    "files": [
+     {
+      "checksum": "md5:7758b279beac2f747c8c8b0820d737e5",
+      "id": "3ca3137a-e024-451c-8323-ece8e50a6911",
+      "key": "metabolomics-2020-poster.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/4080896/files/metabolomics-2020-poster.pdf/content"
+      },
+      "size": 1084088
+     }
+    ],
+    "id": 4080896,
+    "links": {
+     "access": "https://zenodo.org/api/records/4080896/access",
+     "access_grants": "https://zenodo.org/api/records/4080896/access/grants",
+     "access_links": "https://zenodo.org/api/records/4080896/access/links",
+     "access_request": "https://zenodo.org/api/records/4080896/access/request",
+     "access_users": "https://zenodo.org/api/records/4080896/access/users",
+     "communities": "https://zenodo.org/api/records/4080896/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/4080896/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.4080896",
+     "draft": "https://zenodo.org/api/records/4080896/draft",
+     "file_modification": "https://zenodo.org/api/records/4080896/file-modification",
+     "files": "https://zenodo.org/api/records/4080896/files",
+     "latest": "https://zenodo.org/api/records/4080896/versions/latest",
+     "latest_html": "https://zenodo.org/records/4080896/latest",
+     "media_files": "https://zenodo.org/api/records/4080896/media-files",
+     "parent": "https://zenodo.org/api/records/4080895",
+     "parent_doi": "https://doi.org/10.5281/zenodo.4080895",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.4080895",
+     "parent_html": "https://zenodo.org/records/4080895",
+     "preview_html": "https://zenodo.org/records/4080896?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/4080896/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/4080896/request-deletion",
+     "requests": "https://zenodo.org/api/records/4080896/requests",
+     "reserve_doi": "https://zenodo.org/api/records/4080896/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/4080896",
+     "self_doi": "https://doi.org/10.5281/zenodo.4080896",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.4080896",
+     "self_html": "https://zenodo.org/records/4080896",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:4080896/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:4080896/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:4080896:metabolomics-2020-poster.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:4080896:metabolomics-2020-poster.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:4080896:metabolomics-2020-poster.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:4080896:metabolomics-2020-poster.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:4080896:metabolomics-2020-poster.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:4080896:metabolomics-2020-poster.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/4080896/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "Institute for Biomedicine, Eurac Research, Bolzano, Italy",
+       "name": "Rainer, Johannes",
+       "orcid": "0000-0002-6977-7147"
+      },
+      {
+       "affiliation": "Department of Anaesthesiology and Intensive Care, University Medicine Greifswald, University of Greifswald, 17475 Greifswald, Germany",
+       "name": "Gibb, Sebastian",
+       "orcid": "0000-0001-7406-4443"
+      },
+      {
+       "affiliation": "Computational Biology Unit, de Duve Institute, Université catholique de Louvain, Brussels, 1200, Belgium",
+       "name": "Gatto, Laurent",
+       "orcid": "0000-0002-1520-2268"
+      }
+     ],
+     "description": "<p>The R statistical environment has become one of the most frequently used analysis platforms in (bio)statistical data analysis. Several software solutions exist also in R to handle, process and analyze metabolomics data or mass spectrometry (MS) data in general, but they mostly don&#39;t share data structures hence preventing interoperability.</p>\n\n<p>The objective of the R for Mass Spectrometry initiative is to provide a data analysis and development environment that is flexible (it must support user-centered applications such as data exploration and analysis, and developer-centered requirements such as enabling novel method development), efficient and scalable (applicable to small and large data sets on desktops, laptops or HPC systems), reproducible (to support reproducible research practices) and thoroughly tested and documented.</p>\n\n<p>As first packages we implemented the MsCoreUtils package that provides core functionality for MS data which is independent of any data structure, and the Spectra package to represent MS spectra data independently of its storage or origin and provide user functionality to visualize and process this data efficiently, including centroiding, smoothing, combining, normalizing, comparing<br>\nand matching of MS spectra e.g. against MS spectral databases. Adapting existing software packages such as xcms to these new infrastructure will simplify their integration into complete data analysis pipelines.</p>\n\n<p>The R for Mass Spectrometry initiative has a strong commitment to open source software and community contributions are highly welcome. All of its packages are, or will be, part of the Bioconductor project.</p>\n\n<p>&nbsp;</p>",
+     "doi": "10.5281/zenodo.4080896",
+     "keywords": [
+      "metabolomics",
+      "mass spectrometry"
+     ],
+     "language": "eng",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "meeting": {
+      "acronym": "Metabolomics2020",
+      "dates": "27-29 October 2020",
+      "place": "Online",
+      "title": "16th Annual Conference of the Metabolomics Society Metabolomics2020",
+      "url": "http://www.metabolomics2020.org/"
+     },
+     "publication_date": "2020-10-13",
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "4080895"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Poster",
+      "type": "poster"
+     },
+     "title": "Spectra: a Scalable and Flexible Infrastructure for Mass Spectrometry Data Analysis in R",
+     "version": "1.0.0"
+    },
+    "modified": "2024-07-19T15:03:51.761123+00:00",
+    "owners": [
+     {
+      "id": "70642"
+     }
+    ],
+    "recid": "4080896",
+    "revision": 5,
+    "state": "done",
+    "stats": {
+     "downloads": 293,
+     "unique_downloads": 277,
+     "unique_views": 399,
+     "version_downloads": 293,
+     "version_unique_downloads": 277,
+     "version_unique_views": 399,
+     "version_views": 423,
+     "views": 423
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "Spectra: a Scalable and Flexible Infrastructure for Mass Spectrometry Data Analysis in R",
+    "updated": "2024-07-19T15:03:51.761123+00:00"
+   },
+   {
+    "conceptdoi": "10.5281/zenodo.3566698",
+    "conceptrecid": "3566698",
+    "created": "2019-12-07T18:14:44.025363+00:00",
+    "doi": "10.5281/zenodo.3566699",
+    "doi_url": "https://doi.org/10.5281/zenodo.3566699",
+    "files": [
+     {
+      "checksum": "md5:1d2ac06241e5a19b9ceeeedb8fa89bc2",
+      "id": "d6c70f3b-f494-4185-8f6f-7b99860dd633",
+      "key": "Spectra.html",
+      "links": {
+       "self": "https://zenodo.org/api/records/3566699/files/Spectra.html/content"
+      },
+      "size": 3872994
+     },
+     {
+      "checksum": "md5:1fdbe3535b74405451753d7561aad0df",
+      "id": "831e5ffe-0760-43be-bf7c-5f9d57324020",
+      "key": "Spectra.pdf",
+      "links": {
+       "self": "https://zenodo.org/api/records/3566699/files/Spectra.pdf/content"
+      },
+      "size": 2155952
+     }
+    ],
+    "id": 3566699,
+    "links": {
+     "access": "https://zenodo.org/api/records/3566699/access",
+     "access_grants": "https://zenodo.org/api/records/3566699/access/grants",
+     "access_links": "https://zenodo.org/api/records/3566699/access/links",
+     "access_request": "https://zenodo.org/api/records/3566699/access/request",
+     "access_users": "https://zenodo.org/api/records/3566699/access/users",
+     "communities": "https://zenodo.org/api/records/3566699/communities",
+     "communities-suggestions": "https://zenodo.org/api/records/3566699/communities-suggestions",
+     "doi": "https://doi.org/10.5281/zenodo.3566699",
+     "draft": "https://zenodo.org/api/records/3566699/draft",
+     "file_modification": "https://zenodo.org/api/records/3566699/file-modification",
+     "files": "https://zenodo.org/api/records/3566699/files",
+     "latest": "https://zenodo.org/api/records/3566699/versions/latest",
+     "latest_html": "https://zenodo.org/records/3566699/latest",
+     "media_files": "https://zenodo.org/api/records/3566699/media-files",
+     "parent": "https://zenodo.org/api/records/3566698",
+     "parent_doi": "https://doi.org/10.5281/zenodo.3566698",
+     "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.3566698",
+     "parent_html": "https://zenodo.org/records/3566698",
+     "preview_html": "https://zenodo.org/records/3566699?preview=1",
+     "quota_increase": "https://zenodo.org/api/records/3566699/quota-increase",
+     "request_deletion": "https://zenodo.org/api/records/3566699/request-deletion",
+     "requests": "https://zenodo.org/api/records/3566699/requests",
+     "reserve_doi": "https://zenodo.org/api/records/3566699/draft/pids/doi",
+     "self": "https://zenodo.org/api/records/3566699",
+     "self_doi": "https://doi.org/10.5281/zenodo.3566699",
+     "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.3566699",
+     "self_html": "https://zenodo.org/records/3566699",
+     "self_iiif_manifest": "https://zenodo.org/api/iiif/record:3566699/manifest",
+     "self_iiif_sequence": "https://zenodo.org/api/iiif/record:3566699/sequence/default",
+     "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:3566699:Spectra.pdf/full/%5E10,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:3566699:Spectra.pdf/full/%5E100,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:3566699:Spectra.pdf/full/%5E1200,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:3566699:Spectra.pdf/full/%5E250,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:3566699:Spectra.pdf/full/%5E50,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:3566699:Spectra.pdf/full/%5E750,/0/default.jpg"
+     },
+     "versions": "https://zenodo.org/api/records/3566699/versions"
+    },
+    "metadata": {
+     "access_right": "open",
+     "communities": [
+      {
+       "id": "bioconductor"
+      }
+     ],
+     "creators": [
+      {
+       "affiliation": "De Duve Institute, UCLouvain, Brussels, Belgium",
+       "name": "Gatto, Laurent",
+       "orcid": "0000-0002-1520-2268"
+      },
+      {
+       "affiliation": "Institute for Biomedicine, Eurac Research, Bolzano, Italy",
+       "name": "Rainer, Johannes",
+       "orcid": "0000-0002-6977-7147"
+      },
+      {
+       "affiliation": "Department of Anaesthesiology and Intensive Care, University Medicine Greifswald, Germany",
+       "name": "Gibb, Sebastian",
+       "orcid": "0000-0001-7406-4443"
+      }
+     ],
+     "description": "<p>Mass spectrometry (MS) data consists mainly of either mass-to-charge (m/z) and intensity data pairs or retention time - intensity pairs enriched with additional metadata information. MS instruments store such data in vendor-specific formats which have to be converted to the open file formats mzML or mzXML for data transfer and import. In addition, MS data from spectral libraries or online annotation resources are usually stored and provided in a variety of different file formats ranging from the <em>standard</em> mgf file format to custom text-based file formats.</p>\n\n<p>Learning from experiences gained in the <code>MSnbase</code> and <code>xcms</code> Bioconductor packages we implemeted the new <code>Spectra</code> package that provides a common, flexible and a high-performance infrastructure to represent and handle MS data in R. The introduction of dedicated <em>backend</em> classes makes the main <code>Spectra</code> object independent of the origin and storage of the data. Depending on the backend used, MS data can be kept in memory for fast processing, or retrieved from disk on demand for a low memory footprint hence enabling the analysis of large MS data sets. Backends interfacing directly SQL based spectral libraries can in future facilitate the comparison of spectral data from experiments with reference spectra for annotation purposes.</p>",
+     "doi": "10.5281/zenodo.3566699",
+     "keywords": [
+      "mass spectrometry",
+      "metabolomics",
+      "proteomics"
+     ],
+     "language": "eng",
+     "license": {
+      "id": "cc-by-4.0"
+     },
+     "meeting": {
+      "acronym": "EuroBioc2019",
+      "dates": "09-11 December",
+      "place": "Brussels, Belgium",
+      "session": "Flashlight session 3",
+      "session_part": "1",
+      "title": "European Bioconductor Meeting 2019",
+      "url": "https://eurobioc2019.bioconductor.org/index"
+     },
+     "publication_date": "2019-12-09",
+     "relations": {
+      "version": [
+       {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+         "pid_type": "recid",
+         "pid_value": "3566698"
+        }
+       }
+      ]
+     },
+     "resource_type": {
+      "title": "Presentation",
+      "type": "presentation"
+     },
+     "title": "Flexible infrastructure for mass spectrometry data",
+     "version": "1.0.0"
+    },
+    "modified": "2024-07-22T15:37:58.939142+00:00",
+    "owners": [
+     {
+      "id": "70642"
+     }
+    ],
+    "recid": "3566699",
+    "revision": 5,
+    "state": "done",
+    "stats": {
+     "downloads": 861,
+     "unique_downloads": 820,
+     "unique_views": 274,
+     "version_downloads": 858,
+     "version_unique_downloads": 817,
+     "version_unique_views": 274,
+     "version_views": 292,
+     "views": 292
+    },
+    "status": "published",
+    "submitted": true,
+    "swh": null,
+    "title": "Flexible infrastructure for mass spectrometry data",
+    "updated": "2024-07-22T15:37:58.939142+00:00"
+   }
+  ],
+  "total": 96
+ },
+ "links": {
+  "prev": "https://zenodo.org/api/communities/bioconductor/records?page=3&size=25&sort=newest",
+  "self": "https://zenodo.org/api/communities/bioconductor/records?page=4&size=25&sort=newest"
+ }
+}

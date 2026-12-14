@@ -1,0 +1,1372 @@
+[
+ {
+  "contact": null,
+  "created_at": "2016-03-05T18:02:07.892Z",
+  "description": "iAnn is a portal for enabling collaborative announcement dissemination by providing providing relevant scientific announcements data and software tools to help annotation and curation of scientific announcements.",
+  "id": 5,
+  "image_url": "http://iann.pro/sites/default/files/itico_logo.png",
+  "title": "iAnn",
+  "updated_at": "2016-07-21T16:04:46.488Z",
+  "url": "https://tess.elixir-europe.org/content_providers/iann"
+ },
+ {
+  "contact": "",
+  "created_at": "2016-03-05T17:35:41.039Z",
+  "description": "EMBL-EBI provides freely available data from life science experiments, performs basic research in computational biology and offers an extensive user training programme, supporting researchers in academia and industry.",
+  "id": 2,
+  "image_url": "http://www.ebi.ac.uk/miriam/static/main/img/EBI_logo.png",
+  "title": "European Bioinformatics Institute (EBI)",
+  "updated_at": "2023-07-26T13:29:17.405Z",
+  "url": "https://tess.elixir-europe.org/content_providers/european-bioinformatics-institute-ebi"
+ },
+ {
+  "contact": null,
+  "created_at": "2016-03-05T19:34:33.222Z",
+  "description": "The Software Carpentry Foundation is a non-profit organization whose members teach researchers basic software skills.",
+  "id": 7,
+  "image_url": "http://software-carpentry.org/img/software-carpentry-banner.png",
+  "title": "Software Carpentry",
+  "updated_at": "2016-04-13T13:02:32.036Z",
+  "url": "https://tess.elixir-europe.org/content_providers/software-carpentry"
+ },
+ {
+  "contact": "",
+  "created_at": "2022-08-12T03:43:28.018Z",
+  "description": "VIB is a life sciences research institute in Flanders, Belgium. The institute is dedicated to showcasing its world-class research across all activities, including its training and conference initiatives. In addition, actively training scientists is one of VIB’s strategic objectives.\r\n\r\nVIB Training & Conferences includes a top-notch, fully integrated program covering science, technology, transferable skills, leadership, career and personal growth. Next to being an excellent scientist, being a great people and project manager, having clear communication and presentation skills, and many other soft skills are equally important in one’s career. \r\n\r\nVIB Training & Conferences offering is designed to align with VIB’s vision and address the needs of the scientific community and research support staff. The program strives to achieve the highest quality standards through promoting curiosity, creativity, research integrity, and responsibility. \r\n\r\nThe program aims to build a robust learning culture, improve skill imbalances and connect professionals in academia and industry. In doing so, VIB’s training and conference efforts contribute significantly to the economic and social advancement of Flanders and its global impact.",
+  "id": 649,
+  "image_url": null,
+  "title": "VIB Training & Conferences",
+  "updated_at": "2026-03-09T12:01:54.054Z",
+  "url": "https://tess.elixir-europe.org/content_providers/vib-training"
+ },
+ {
+  "contact": null,
+  "created_at": "2016-11-22T15:21:00.623Z",
+  "description": "Partnership for Advanced Computing in Europe",
+  "id": 59,
+  "image_url": "https://www.csc.fi/documents/10180/153484/prace-logo.png/1c2d412b-c20c-43b8-926d-6febf042f341?t=1403875523387",
+  "title": "PRACE",
+  "updated_at": "2016-11-22T15:21:00.623Z",
+  "url": "https://tess.elixir-europe.org/content_providers/prace"
+ },
+ {
+  "contact": "",
+  "created_at": "2017-08-02T12:36:03.206Z",
+  "description": "The GTN is a global community of teachers, trainers, developers, administrators, and learners based around the [Galaxy Platform](https://galaxyproject.org)! \r\n\r\n**For Learners**\r\nOur community provides over [370 high quality](https://training.galaxyproject.org/), peer-reviewed training materials from a global community of [330 instructors](https://training.galaxyproject.org/training-material/hall-of-fame/), with a focus on reproducibility and  [FAIRness](https://training.galaxyproject.org/training-material/faqs/gtn/fair_training.html).\r\n\r\n**Not Just Galaxy**\r\nWe've expanded our content to include data science, software development, and even alternative <abbr title=\"scientific workflow management systems\">SciWMSs</abbr> like snakemake!\r\n\r\n**For Teachers**\r\nAll of our materials are [FAIR](https://training.galaxyproject.org/training-material/faqs/gtn/fair_training.html), and we put a lot of effort into the platform's [accessibility for all audiences.](https://training.galaxyproject.org/accessibility.html). If you're interested in [contributing your own materials](https://training.galaxyproject.org/training-material/topics/contributing/) we'd love to help you share them with the world!\r\n\r\nMost of our materials are licensed CC-BY-SA so you're welcome to use these materials for your own course and classes! If you want to use a specific version of a material you may be interested in accessing them via [our archive](https://training.galaxyproject.org/archive/).\r\n\r\n**For Administrators**\r\nIf you're a budding Galaxy Administrator, or an experienced one looking to catch up, the GTN is the source for all of those materials. We also work to make it easy for you as an admin to support tutorials on your infrastructure, you'll find a list of tools and their installation instructions at the bottom of every tutorial.",
+  "id": 78,
+  "image_url": null,
+  "title": "GTN",
+  "updated_at": "2024-06-19T18:32:06.423Z",
+  "url": "https://tess.elixir-europe.org/content_providers/galaxy-training"
+ },
+ {
+  "contact": "info@glittr.org",
+  "created_at": "2023-11-01T13:03:22.345Z",
+  "description": "Glittr (https://glittr.org) is a web application that helps you find and compare bioinformatics training materials on GitHub and GitLab.",
+  "id": 692,
+  "image_url": null,
+  "title": "Glittr.org",
+  "updated_at": "2024-02-03T07:15:27.246Z",
+  "url": "https://tess.elixir-europe.org/content_providers/glittr-org"
+ },
+ {
+  "contact": null,
+  "created_at": "2016-11-01T11:10:53.677Z",
+  "description": "We offer a broad range of undergraduate and postgraduate hands-on training courses focused on bioinformatics and computational biology. These training activities aim at enabling life scientists to effectively handle and interpret biological data.",
+  "id": 57,
+  "image_url": "http://www.crim.cam.ac.uk/global/test/images/logo.png",
+  "title": "University of Cambridge Bioinformatics Training",
+  "updated_at": "2016-11-01T15:00:17.192Z",
+  "url": "https://tess.elixir-europe.org/content_providers/university-of-cambridge-bioinformatics-training"
+ },
+ {
+  "contact": "",
+  "created_at": "2016-03-08T10:20:05.449Z",
+  "description": "The SIB Swiss Institute of Bioinformatics is an academic, non-profit foundation recognised of public utility and established in 1998. SIB coordinates research and education in bioinformatics throughout Switzerland and provides high quality bioinformatics services to the national and international research community.",
+  "id": 11,
+  "image_url": null,
+  "title": "SIB Swiss Institute of Bioinformatics",
+  "updated_at": "2023-04-21T13:06:34.059Z",
+  "url": "https://tess.elixir-europe.org/content_providers/swiss-institute-of-bioinformatics"
+ },
+ {
+  "contact": null,
+  "created_at": "2018-06-27T03:19:00.439Z",
+  "description": "There are many approaches to learning how to use Galaxy. The most popular is probably to just dive in and use it. Galaxy is simple enough to use that you can do many analyses just by exploring the interface. However, you may miss much of the power this way.",
+  "id": 94,
+  "image_url": "https://galaxyproject.github.io/static/galaxyproject.png",
+  "title": "Galaxy Project",
+  "updated_at": "2018-06-29T14:04:36.535Z",
+  "url": "https://tess.elixir-europe.org/content_providers/galaxy-project"
+ },
+ {
+  "contact": "",
+  "created_at": "2016-06-14T17:23:24.134Z",
+  "description": "The French Institute of Bioinformatics (CNRS IFB) is a national service infrastructure in bioinformatics. IFB’s principal mission is to provide basic services and resources in bioinformatics for scientists and engineers working in the life sciences. IFB is the French node of the European research infrastructure, ELIXIR.",
+  "id": 49,
+  "image_url": "https://www.france-bioinformatique.fr/wp-content/uploads/logo-ifb-couleur.svg",
+  "title": "IFB French Institute of Bioinformatics",
+  "updated_at": "2022-09-21T11:09:27.072Z",
+  "url": "https://tess.elixir-europe.org/content_providers/ifb-french-institute-of-bioinformatics"
+ },
+ {
+  "contact": null,
+  "created_at": "2016-06-14T17:10:34.314Z",
+  "description": "Royal Statistical Society is a world-leading organisation promoting the importance of statistics and data - and a professional body for all statisticians and data analysts.",
+  "id": 48,
+  "image_url": "https://www2.warwick.ac.uk/fac/sci/statistics/courses/rss/rss-strapline-logo-360x180.jpg",
+  "title": "Royal Statistical Society",
+  "updated_at": "2016-07-21T16:40:04.719Z",
+  "url": "https://tess.elixir-europe.org/content_providers/stats-life"
+ },
+ {
+  "contact": "",
+  "created_at": "2016-12-01T11:00:48.791Z",
+  "description": "The 'German Network for Bioinformatics Infrastructure – de.NBI' is a national infrastructure supported by the Federal Ministry of Education and Research providing comprehensive, high-quality bioinformatics services to users in life sciences research and biomedicine. The partners organize training events, courses and summer schools on tools, standards and compute services provided by de.NBI to assist researchers to more effectively exploit their data.",
+  "id": 63,
+  "image_url": "http://www.openms.de/wp-content/uploads/2016/06/deNBI_Logo_rgb.jpg",
+  "title": "de.NBI",
+  "updated_at": "2026-04-07T15:00:54.838Z",
+  "url": "https://tess.elixir-europe.org/content_providers/de-nbi"
+ },
+ {
+  "contact": null,
+  "created_at": "2016-06-14T17:44:17.022Z",
+  "description": "Building a sustainable European infrastructure for biological information, supporting life science research and its translation to medicine, agriculture, bioindustries and society.\r\nELIXIR unites Europe’s leading life science organisations in managing and safeguarding the massive amounts of data being generated every day by publicly funded research. It is a pan-European research infrastructure for biological information.\r\nELIXIR provides the facilities necessary for life science researchers - from bench biologists to cheminformaticians - to make the most of our rapidly growing store of information about living systems, which is the foundation on which our understanding of life is built.",
+  "id": 50,
+  "image_url": "https://media.eurekalert.org/multimedia_prod/pub/web/38675_web.jpg",
+  "title": "ELIXIR",
+  "updated_at": "2017-09-19T14:31:21.394Z",
+  "url": "https://tess.elixir-europe.org/content_providers/elixir"
+ },
+ {
+  "contact": "",
+  "created_at": "2018-11-02T04:00:28.321Z",
+  "description": "Open development software project, based on the R programming language,\r\n                        providing tools for the analysis of high-throughput genomic data. The project aims to enable\r\n                        interdisciplinary research, collaboration and rapid development of scientific software.",
+  "id": 106,
+  "image_url": "https://www.bioconductor.org/images/logo_bioconductor.gif",
+  "title": "Bioconductor",
+  "updated_at": "2023-06-20T08:30:02.266Z",
+  "url": "https://tess.elixir-europe.org/content_providers/bioconductor"
+ },
+ {
+  "contact": null,
+  "created_at": "2016-03-05T17:47:19.565Z",
+  "description": "DTL focuses on the great potential of high-end technologies in pioneering life science research, and on the skills and solutions to professionally use computers to deal with the ever-growing data streams in research.",
+  "id": 3,
+  "image_url": "http://www.dtls.nl/wp-content/themes/dtls/images/logo.png",
+  "title": "DTLS - Dutch Techcentre For Life Sciences",
+  "updated_at": "2016-07-21T16:12:05.605Z",
+  "url": "https://tess.elixir-europe.org/content_providers/dtls-dutch-techcentre-for-life-sciences"
+ },
+ {
+  "contact": "",
+  "created_at": "2016-05-10T12:42:49.619Z",
+  "description": "Note: the materials from the VIB Bioinformtatics Core are no longer available since the service facility has been stopped.\r\n\r\nMore recent training material can be found via the provider VIB Training.",
+  "id": 42,
+  "image_url": null,
+  "title": "VIB Bioinformatics Core",
+  "updated_at": "2023-08-22T16:56:23.313Z",
+  "url": "https://tess.elixir-europe.org/content_providers/bitsvib"
+ },
+ {
+  "contact": null,
+  "created_at": "2017-03-07T16:50:05.237Z",
+  "description": "EMBL Australia Bioinformatics Resource (EMBL-ABR) is a distributed national research infrastructure providing bioinformatics support to life science researchers in Australia. \r\nEMBL-ABR aims to:\r\n\r\n1. increase Australia’s capacity to collect, integrate, analyse, exploit, share and archive the large heterogeneous data sets now part of modern life sciences research\r\n2. contribute to the development of and provide training in data, tools and platforms to enable Australia’s life science researchers to undertake research in the age of big data\r\n3. showcase Australian research and datasets at an international level\r\n4. enable engagement in international programs that create, deploy and develop best practice approaches to data management, software tools and methods, computational platforms and bioinformatics services.\r\n\r\nEMBL-ABR is structured as a hub/nodes model, with the Hub located at Melbourne Bioinformatics (formerly VLSCI), University of Melbourne. EMBL-ABR is also currently exploring engagement with the European infrastructure for biological information, ELIXIR, and other relevant international efforts.\r\n\r\nOne of EMBL-ABR Key areas is TRAINING, and as such we are involved in diverse projects relevant for bioinformatics training in Australia, with a current focus on Open Science and Bioinformatics.",
+  "id": 72,
+  "image_url": null,
+  "title": "EMBL-ABR",
+  "updated_at": "2017-03-07T16:50:05.237Z",
+  "url": "https://tess.elixir-europe.org/content_providers/embl-abr"
+ },
+ {
+  "contact": "",
+  "created_at": "2017-02-28T08:14:01.000Z",
+  "description": "NBIS is a distributed national bioinformatics infrastructure, supporting life sciences in Sweden",
+  "id": 71,
+  "image_url": null,
+  "title": "NBIS",
+  "updated_at": "2023-07-26T13:28:56.297Z",
+  "url": "https://tess.elixir-europe.org/content_providers/nbis"
+ },
+ {
+  "contact": "",
+  "created_at": "2016-04-07T15:06:32.227Z",
+  "description": "CSC - IT Center for Science Ltd. is a non-profit, state-owned company administered by the Finnish Ministry of Education and Culture. CSC maintains and develops the state-owned centralised IT infrastructure and uses it to provide nationwide IT services for research, libraries, archives, museums and culture as well as information, education and research management.\r\n    CSC has the task of promoting the operational framework of Finnish research, education, culture and administration. As a non-profit, government organisation, it is our duty to foster exemplary transparency, honesty and responsibility. Trust is the foundation of CSC's success. Customers, suppliers, owners and personnel alike must feel certain that we will fulfil our commitments and promises in an ethically sustainable manner.\r\n    CSC has offices in Espoo's Keilaniemi and in the Renforsin Ranta business park in Kajaani.",
+  "id": 16,
+  "image_url": "https://www.csc.fi/documents/10180/161914/CSC_2012_LOGO_RGB_72dpi.jpg/c65ddc42-63fc-44da-8d0f-9f88c54779d7?t=1411391121769",
+  "title": "CSC - IT Center for Science",
+  "updated_at": "2025-02-19T12:21:06.327Z",
+  "url": "https://tess.elixir-europe.org/content_providers/csc-it-center-for-science"
+ },
+ {
+  "contact": "training@erga-biodiversity.eu",
+  "created_at": "2025-09-23T14:36:26.362Z",
+  "description": "The ERGA Knowledge Hub is an open, global home for Biodiversity Genomics teaching resources and courses curated by the European Reference Genome Atlas (ERGA) Community where you can share your lectures, tutorials, workshop materials, other learning tools, or upcoming courses, workshops, and training events, in any language.",
+  "id": 827,
+  "image_url": null,
+  "title": "ERGA Knowledge Hub",
+  "updated_at": "2025-09-23T14:36:26.362Z",
+  "url": "https://tess.elixir-europe.org/content_providers/erga-knowledge-hub"
+ },
+ {
+  "contact": "",
+  "created_at": "2016-11-18T15:58:33.262Z",
+  "description": "Science for Life Laboratory, SciLifeLab, is a national center for molecular biosciences with focus on health and environmental research. SciLifeLab is a national resource and a collaboration between all major universities in Sweden.",
+  "id": 58,
+  "image_url": null,
+  "title": "SciLifeLab",
+  "updated_at": "2025-09-24T07:37:12.313Z",
+  "url": "https://tess.elixir-europe.org/content_providers/scilifelab"
+ },
+ {
+  "contact": null,
+  "created_at": "2016-03-07T10:15:06.158Z",
+  "description": "Data Carpentry's aim is to teach researchers basic concepts, skills, and tools for working with data so that they can get more done in less time, and with less pain.",
+  "id": 10,
+  "image_url": "http://www.datacarpentry.org/assets/img/DC_logo_vision.png",
+  "title": "Data Carpentry",
+  "updated_at": "2016-07-25T14:59:03.691Z",
+  "url": "https://tess.elixir-europe.org/content_providers/data-carpentry"
+ },
+ {
+  "contact": null,
+  "created_at": "2019-06-11T15:31:40.783Z",
+  "description": "Library Carpentry develops lessons and teaches workshops for and with people working in library- and information-related roles. Our goal is to create an on-ramp to empower this community to use software and data in their own work as well as be advocates for and train others in efficient, effective and reproducible data and software practices.",
+  "id": 113,
+  "image_url": null,
+  "title": "Library Carpentry",
+  "updated_at": "2019-06-12T08:22:45.355Z",
+  "url": "https://tess.elixir-europe.org/content_providers/library-carpentry"
+ },
+ {
+  "contact": null,
+  "created_at": "2016-03-05T17:50:22.322Z",
+  "description": "GOBLET, the Global Organisation for Bioinformatics Learning, Education and Training, is a legally registered foundation providing a global, sustainable support and networking structure for bioinformatics educators/trainers and students/trainees.",
+  "id": 4,
+  "image_url": "http://www.mygoblet.org/sites/default/files/logo_goblet_trans.png",
+  "title": "GOBLET",
+  "updated_at": "2016-07-18T16:11:23.353Z",
+  "url": "https://tess.elixir-europe.org/content_providers/goblet"
+ },
+ {
+  "contact": "training@bioinformatics.ca",
+  "created_at": "2024-03-14T21:28:25.186Z",
+  "description": "Bioinformatics.ca is the home of the Canadian Bioinformatics Workshops.",
+  "id": 745,
+  "image_url": null,
+  "title": "Canadian Bioinformatics Workshops",
+  "updated_at": "2025-12-15T21:18:42.326Z",
+  "url": "https://tess.elixir-europe.org/content_providers/bioinformatics-ca-1954b027-f954-41c7-9217-060b6ef1a59e"
+ },
+ {
+  "contact": "",
+  "created_at": "2020-02-01T08:51:52.107Z",
+  "description": "Australian BioCommons is a research infrastructure project building digital capability for life science research in Australia.",
+  "id": 123,
+  "image_url": null,
+  "title": "Australian BioCommons",
+  "updated_at": "2023-07-24T02:33:08.928Z",
+  "url": "https://tess.elixir-europe.org/content_providers/australian-biocommons"
+ },
+ {
+  "contact": null,
+  "created_at": "2018-04-25T16:01:58.019Z",
+  "description": "The Sheffield Bioinformatics Core Facility aims to develop and advance the training and application of bioinformatics and computational biology to biological research, biomedical research and public health in Sheffield",
+  "id": 90,
+  "image_url": null,
+  "title": "Sheffield Bioinformatics Core",
+  "updated_at": "2022-07-15T16:22:22.595Z",
+  "url": "https://tess.elixir-europe.org/content_providers/sheffield-bioinformatics-core"
+ },
+ {
+  "contact": null,
+  "created_at": "2017-06-29T03:23:17.607Z",
+  "description": "The Biological Visualisation Network (BiVi) provides a forum for dissemination, training and discussion for life-scientists to discover and promote complex data visualisation ideas and solutions. BiVi, funded by the BBSRC, is a central resource for information on bio-visualisation and is supplemented with annual meetings for networking and educational purposes, focussed around emerging trends in visualisation and challenges facing biology.",
+  "id": 77,
+  "image_url": "http://bivi.co/sites/default/files/logo.png",
+  "title": "Bioinformatics Visualization",
+  "updated_at": "2017-06-29T03:23:17.607Z",
+  "url": "https://tess.elixir-europe.org/content_providers/bioinformatics-visualization"
+ },
+ {
+  "contact": "",
+  "created_at": "2019-09-27T16:39:39.124Z",
+  "description": "ELIXIR-LU, the Luxembourgish node of ELIXIR, the European infrastructure for life science information, focuses on long-term sustainability of tools and data for Translational Medicine.\r\n          Translational Medicine data integrate clinical information with molecular and cellular data for a better understanding of diseases. They bridge the gap between the molecular level, findings from the laboratory, and the clinical observations and applications. \r\n          ELIXIR-LU aims to facilitate long-term access to those research data and to tools for scientists in both academia and industry. This will allow the reuse of previously generated translational data to address new research questions and dramatically save time and cost. To provide solutions ELIXIR-LU is establishing services that align with three ELIXIR platforms as shown below.",
+  "id": 118,
+  "image_url": "https://tess.oerc.ox.ac.uk/system/content_providers/images/000/000/048/original/Elixir_LU_logo_big.png?1569603039",
+  "title": "ELIXIR Luxembourg",
+  "updated_at": "2024-09-25T10:19:05.473Z",
+  "url": "https://tess.elixir-europe.org/content_providers/elixir-luxembourg"
+ },
+ {
+  "contact": " ",
+  "created_at": "2022-08-17T14:10:46.438Z",
+  "description": "In 2021, ELIXIR-UK was granted a UKRI award for the ELIXIR-UK DaSH Fellowship. The University of Bradford leads the project with a delivery team at Cardiff University, the Earlham Institute, the University of Manchester, and the University of Oxford.\r\n\r\nThe project aims to embed Research Data Management (RDM) know-how into UK universities and institutes by producing and delivering training in FAIR data stewardship using ELIXIR-UK knowledge and resources, such as the RDMkit and the FAIR Cookbook.\r\n\r\nIt focuses on building capacity and professionalising data stewardship while leveraging the local expertise within diverse UK institutions – creating a data management culture change from within the institutions.",
+  "id": 652,
+  "image_url": null,
+  "title": "ELXIR-UK DaSH",
+  "updated_at": "2024-05-22T10:03:20.408Z",
+  "url": "https://tess.elixir-europe.org/content_providers/elxir-uk-dash"
+ },
+ {
+  "contact": null,
+  "created_at": "2017-02-21T10:16:11.783Z",
+  "description": "The Flemish Supercomputer Centre (VSC) is a virtual centre making supercomputer infrastructure available for both the academic and industrial world. This centre is managed by the Research Foundation - Flanders (FWO) in partnership with the five Flemish university associations.",
+  "id": 67,
+  "image_url": null,
+  "title": "Flemish Supercomputer Centre",
+  "updated_at": "2017-02-21T10:16:39.089Z",
+  "url": "https://tess.elixir-europe.org/content_providers/flemish-supercomputer-centre"
+ },
+ {
+  "contact": null,
+  "created_at": "2016-11-30T12:23:39.881Z",
+  "description": "The Bioinformatics and Biomathematics Training Hub (BBTH) is a BBSRC-funded collaborative project to coordinate the development and sharing of training materials and expertise across the UK’s National Institutes of Bioscience (NIB — http://www.nib.ac.uk/) for the increasingly important areas of bioinformatics and biomathematics.\r\n\r\nGuided by our NIB partners, researcher surveys, and interactions with interested bodies such as Elixir-UK, we will work to ensure that best use is made of existing assets and capabilities, that best practice is shared across the NIB, and that redundant effort is minimised going forwards.",
+  "id": 61,
+  "image_url": null,
+  "title": "Bioinformatics and Biomathematics Training Hub",
+  "updated_at": "2016-11-30T12:35:16.124Z",
+  "url": "https://tess.elixir-europe.org/content_providers/bioinformatics-and-biomathematics-training-hub"
+ },
+ {
+  "contact": null,
+  "created_at": "2016-03-05T17:33:00.879Z",
+  "description": "GitLab repository and its Wiki companion containing a collection of training materials for teaching next generation sequencing data analysis.",
+  "id": 1,
+  "image_url": null,
+  "title": "NGS Registry",
+  "updated_at": "2016-07-21T16:04:15.651Z",
+  "url": "https://tess.elixir-europe.org/content_providers/ngs-registry"
+ },
+ {
+  "contact": "",
+  "created_at": "2026-03-06T19:32:02.216Z",
+  "description": null,
+  "id": 836,
+  "image_url": null,
+  "title": "ELIXIR-IT Training",
+  "updated_at": "2026-03-06T19:32:26.990Z",
+  "url": "https://tess.elixir-europe.org/content_providers/elixir-it"
+ },
+ {
+  "contact": "info@biodata.pt",
+  "created_at": "2024-09-13T13:29:15.927Z",
+  "description": "BioData.pt is a distributed Research Infrastructure dedicated to data management in the fields of life and health sciences. It has the mission is to support the organisation and valorisation of biological data generated by research, clinical, and industrial activities in Portugal, through informatics, bioinformatics, and data management resources. Additionally, it is responsible for managing the Portuguese node of ELIXIR.",
+  "id": 806,
+  "image_url": null,
+  "title": "BioData.pt",
+  "updated_at": "2025-06-16T15:01:47.092Z",
+  "url": "https://tess.elixir-europe.org/content_providers/biodata-pt"
+ },
+ {
+  "contact": "",
+  "created_at": "2024-02-08T19:20:26.118Z",
+  "description": null,
+  "id": 713,
+  "image_url": null,
+  "title": "ELIXIR Estonia",
+  "updated_at": "2024-03-22T12:38:12.775Z",
+  "url": "https://tess.elixir-europe.org/content_providers/elixir-estonia"
+ },
+ {
+  "contact": "info@elixir-portugal.org",
+  "created_at": "2017-02-24T15:38:32.795Z",
+  "description": "ELIXIR Portugal is organized as a consortium of Portuguese research institutions which are part of the national biological information network, BioData.pt. Like ELIXIR itself, the Portuguese node is a decentralized network of specialized centers, under a common hardware and software infrastructure, and with shared training and industry/entrepreneurship programmes.",
+  "id": 68,
+  "image_url": "https://tess.elixir-europe.org/assets/nodes/logos_svg/PT-0e669516dc5fb9386733dfbeb1c29c259c1131fcf64a34f0a085cbe97f3a53d7.svg",
+  "title": "ELIXIR Portugal",
+  "updated_at": "2025-09-02T12:36:10.907Z",
+  "url": "https://tess.elixir-europe.org/content_providers/elixir-portugal"
+ },
+ {
+  "contact": "genomics@ed.ac.uk",
+  "created_at": "2017-05-10T10:01:29.957Z",
+  "description": "Edinburgh Genomics is a Core Facility at the University of Edinburgh with a global reputation for providing advanced genomics and bioinformatics services. We offer a wide range of advanced [bioinformatics training courses](https://genomics.ed.ac.uk/service/training/) designed to upskill life scientists with the knowledge needed to analyse and interpret their genomics data.",
+  "id": 76,
+  "image_url": null,
+  "title": "Edinburgh Genomics",
+  "updated_at": "2024-06-19T14:03:43.187Z",
+  "url": "https://tess.elixir-europe.org/content_providers/edinburgh-genomics"
+ },
+ {
+  "contact": null,
+  "created_at": "2017-10-13T07:29:06.149Z",
+  "description": "ELIXIR CZ is the Czech Republic node of ELIXIR. It joins universities (Masaryk University Brno, Palacký University Olomouc, Charles University, University of Chemistry and Technology, Czech Technical University, University of West Bohemia and University of South Bohemia), research institutes (Czech Academy of Sciences, namely Institute of Organic Chemistry and Biochemistry, Institute of Molecular Genetics, Institute of Microbiology, Institute of Biotechnology and Biology Centre), IT infrastructures (CESNET) and University Hospital at Saint Anna in Brno.",
+  "id": 82,
+  "image_url": "https://www.elixir-czech.cz/@@site-logo/ELIXIR_CZECHREPUBLIC_white_background_small.png",
+  "title": "ELIXIR: The Czech Republic Node",
+  "updated_at": "2017-10-13T07:29:06.149Z",
+  "url": "https://tess.elixir-europe.org/content_providers/elixir-the-czech-republic-node"
+ },
+ {
+  "contact": "",
+  "created_at": "2022-02-07T16:26:43.861Z",
+  "description": "Bioinformatics courses\r\nWe provide training courses to support a range of capabilities including, for example, genome assembly, metabarcoding, population genomics and RNA sequencing. We aim to support the training that is in most demand from our community.\r\n\r\nThese are some of the training courses we are running online in 2021 and 2022. Our plan is to deliver these courses online until further notice, and we hope to be running workshops in person in future.\r\n\r\nRegistration closes on Monday at noon 2 weeks prior to the start of each course; selected attendees are then invited to confirm their attendance. If you have not heard from us then, please check your spam folder in case the message is there.",
+  "id": 638,
+  "image_url": null,
+  "title": "NEOF Training",
+  "updated_at": "2026-02-09T09:32:31.889Z",
+  "url": "https://tess.elixir-europe.org/content_providers/neof-training"
+ },
+ {
+  "contact": "",
+  "created_at": "2023-11-13T15:54:06.810Z",
+  "description": "OLS runs Open Seeds, a mentoring & training program for Open Science ambassadors. As part of this program, 500+ experts gave talks on several aspects of Open Science and Open Leadership. The  videos from these talks, with captions, are referenced and made available through  OLS website",
+  "id": 694,
+  "image_url": null,
+  "title": "OLS",
+  "updated_at": "2026-04-17T14:31:59.483Z",
+  "url": "https://tess.elixir-europe.org/content_providers/ols"
+ },
+ {
+  "contact": null,
+  "created_at": "2016-05-17T14:31:30.427Z",
+  "description": "Can I pick a red frog out of a bag that only contains marbles? Is it smart to buy a lottery ticket? Even if we are unsure about whether something will happen, can we start to be mathematical about the \"chances\" of an event (essentially realizing that some things are more likely than others). These tutorials will introduce us to the tools that allow us to think about random events.",
+  "id": 46,
+  "image_url": "https://fastly.kastatic.org/images/khan-logo-vertical-transparent.png",
+  "title": "Khan Academy Statistics",
+  "updated_at": "2016-07-21T16:03:55.981Z",
+  "url": "https://tess.elixir-europe.org/content_providers/khan-academy-statistics"
+ },
+ {
+  "contact": "",
+  "created_at": "2024-09-30T09:58:49.829Z",
+  "description": "BeYond-COVID (BY-COVID) aims to provide comprehensive open data on SARS-CoV-2 and other infectious diseases across scientific, medical, public health and policy domains. It strongly emphasises mobilising raw viral sequences, helping to identify and monitor the spread of SARS-CoV-2 variants. The project further accelerates access to SARS-CoV-2 and COVID-19 and linking patient and research data.\r\n\r\nTo ensure interoperability of national and global efforts, BY-COVID enables federated data analysis compliant with data protection regulations, harmonise and manage metadata and sample identifiers, and facilitate long-term cataloguing.\r\n\r\nIn an unprecedented and unique interdisciplinary effort, BY-COVID brings together 53 partners from 19 countries and stakeholders from the biomedical field, hospitals, public health, social sciences and humanities.\r\n\r\nUltimately, it will improve European readiness for future pandemics, enhance genomic surveillance and rapid-response capabilities. In addition, BY-COVID serves as a demonstrator of interdisciplinary work across country borders. The project's outputs will allow scientists across multiple domains, including SMEs and industry, to access varied data with the potential to generate new knowledge on infectious diseases.",
+  "id": 810,
+  "image_url": null,
+  "title": "BY-COVID",
+  "updated_at": "2024-09-30T09:58:49.829Z",
+  "url": "https://tess.elixir-europe.org/content_providers/by-covid"
+ },
+ {
+  "contact": null,
+  "created_at": "2018-01-23T14:39:03.510Z",
+  "description": null,
+  "id": 87,
+  "image_url": "https://www.elixir-europe.org/system/files/elixir_norway_white_background.png",
+  "title": "ELIXIR Norway",
+  "updated_at": "2018-06-29T14:05:11.759Z",
+  "url": "https://tess.elixir-europe.org/content_providers/elixir-norway"
+ },
+ {
+  "contact": null,
+  "created_at": "2019-08-07T08:42:39.016Z",
+  "description": "Wellcome Genome Campus Advanced Courses and Scientific Conferences fund, develop and deliver training and conferences that span basic research, cutting-edge biomedicine and the application of genomics in healthcare.",
+  "id": 115,
+  "image_url": "https://i.imgur.com/37JhL8c.png",
+  "title": "Wellcome Genome Campus",
+  "updated_at": "2019-08-07T08:42:39.016Z",
+  "url": "https://tess.elixir-europe.org/content_providers/wellcome-genome-campus"
+ },
+ {
+  "contact": null,
+  "created_at": "2017-10-16T12:30:28.449Z",
+  "description": "Providing training to empower the next generation of metabolomics researchers.\r\n\r\nThe Birmingham Metabolomics Training Centre provides training to the metabolomics community in both analytical and computational methods. The training centre partners with both the Phenome Centre Birmingham and the NERC Biomolecular Analysis Facility to provide vocational training courses in clinical and environmental metabolomics. We offer a combination of both face-to-face and online courses.\r\n\r\nThe Birmingham Metabolomics Training Centre is directed by Dr Warwick Dunn, Professor Mark Viant, Dr Ralf Weber and Dr Catherine Winder.",
+  "id": 84,
+  "image_url": null,
+  "title": "Birmingham Metabolomics Training Centre",
+  "updated_at": "2018-05-03T12:22:39.352Z",
+  "url": "https://tess.elixir-europe.org/content_providers/birmingham-metabolomics-training-centre"
+ },
+ {
+  "contact": null,
+  "created_at": "2016-05-12T16:41:37.541Z",
+  "description": "Discover the growing importance of genomics in healthcare research, diagnosis and treatment, with these free online courses. Learn with researchers and clinicians from leading universities and medical schools.",
+  "id": 44,
+  "image_url": "http://static.tumblr.com/1f4d7873a6ff8a8c0d571adf0d4e867f/ejyensv/ubIn1b1rl/tumblr_static_fl_logo_white.jpg",
+  "title": "Future Learn",
+  "updated_at": "2016-07-18T16:03:46.128Z",
+  "url": "https://tess.elixir-europe.org/content_providers/future-learn"
+ },
+ {
+  "contact": "mamana.mbiyavanga@uct.ac.za",
+  "created_at": "2024-09-11T09:33:07.449Z",
+  "description": "H3ABioNet is a Pan African Bioinformatics Network for the Human Heredity and Health in Africa (H3Africa) consortium. \r\nH3ABioNet was established to develop bioinformatics capacity in Africa and specifically to enable genomics data analysis by H3Africa researchers across the continent. H3ABioNet is developing human capacity through training and support for data analysis, and facilitating access to informatics infrastructure by developing or providing access to pipelines and tools for human, microbiome and pathogen genomic data analysis.",
+  "id": 803,
+  "image_url": null,
+  "title": "H3ABioNet",
+  "updated_at": "2024-09-11T09:33:07.449Z",
+  "url": "https://tess.elixir-europe.org/content_providers/h3abionet"
+ },
+ {
+  "contact": null,
+  "created_at": "2018-09-04T08:06:39.509Z",
+  "description": "NanoCommons will deliver a sustainable and openly accessible nanoinformatics framework (knowledgebase and integrated computational tools, supported by expert advice, data interpretation and training), for assessment of the risks of NMs, their products and their formulations. NanoCommons combines Joint Research Activities to implement the nanoinformatics Knowledge Commons, Networking Activities to facilitate engagement with the research community, industry and regulators, and provision of funded Access to the nanoinformatics tools via funded calls for Transnational Access.",
+  "id": 99,
+  "image_url": "https://www.nanocommons.eu/wp-content/uploads/2018/04/NanoCommons-Logo-Sphere-Trans-White-circle-512px.png",
+  "title": "NanoCommons",
+  "updated_at": "2022-06-07T15:13:31.963Z",
+  "url": "https://tess.elixir-europe.org/content_providers/nanocommons"
+ },
+ {
+  "contact": null,
+  "created_at": "2019-05-29T12:06:23.886Z",
+  "description": "The Characterisation Virtual Laboratory (CVL) community is a group of researchers, university lecturers, and health professionals who engage in developing and maintaining materials for training and practice and encourage best data practices, including the use of the CVL infrastructure.",
+  "id": 112,
+  "image_url": "https://characterisation-virtual-laboratory.github.io/CVL_Community/assets/images/logo.png",
+  "title": "Characterisation Virtual Laboratory",
+  "updated_at": "2019-05-29T12:06:23.886Z",
+  "url": "https://tess.elixir-europe.org/content_providers/characterisation-virtual-laboratory"
+ },
+ {
+  "contact": null,
+  "created_at": "2020-12-08T14:54:49.602Z",
+  "description": "The Centre for Digital Life Norway (DLN) is a national centre for biotechnology research, education and innovation. It is run as a collaborative project by the University of Oslo (UiO), University of Bergen (UiB), and the Norwegian University of Science and Technology (NTNU), supported by the Research Council of Norway. The activity is organised as a leadership and network project, including a research school and research projects. The centre facilitates transdisciplinary collaboration across institutions and fields of research, and between the research projects. The host institutions of the research projects constitute the hub- and node-structure of the network.",
+  "id": 168,
+  "image_url": null,
+  "title": "Centre for Digital Life Norway",
+  "updated_at": "2020-12-08T14:54:49.602Z",
+  "url": "https://tess.elixir-europe.org/content_providers/centre-for-digital-life-norway"
+ },
+ {
+  "contact": "Liam Berrisford (l.berrisford3@exeter.ac.uk)",
+  "created_at": "2025-11-07T11:17:35.928Z",
+  "description": "Training materials on programming, reproducible research & scientific computing",
+  "id": 830,
+  "image_url": null,
+  "title": "Coding for Reproducible Research (CfRR)",
+  "updated_at": "2025-11-07T11:17:35.928Z",
+  "url": "https://tess.elixir-europe.org/content_providers/coding-for-reproducible-research-cfrr"
+ },
+ {
+  "contact": null,
+  "created_at": "2018-10-18T07:26:51.711Z",
+  "description": "Slovenian national ELIXIR node",
+  "id": 103,
+  "image_url": null,
+  "title": "ELIXIR Slovenia",
+  "updated_at": "2018-12-06T07:57:51.139Z",
+  "url": "https://tess.elixir-europe.org/content_providers/elixir-slovenia"
+ },
+ {
+  "contact": null,
+  "created_at": "2016-05-12T16:44:38.540Z",
+  "description": "BioComp is one of the core facilities at the Vienna BioCenter Core Facilities (VBCF). We offer data analysis services for next-generation sequencing data and develop software solutions for biological experiments, with an emphasis on image and video processing and hardware control. We also provide custom-made data management solutions to research groups. BioComp offers trainings and consultations in the areas of bioinformatics, statistics and computational skills.",
+  "id": 45,
+  "image_url": "http://biocomp.vbcf.ac.at/training/biocomp.jpg",
+  "title": "VBCF BioComp",
+  "updated_at": "2016-05-12T16:44:38.540Z",
+  "url": "https://tess.elixir-europe.org/content_providers/vbcf-biocomp"
+ },
+ {
+  "contact": null,
+  "created_at": "2016-05-19T12:55:36.479Z",
+  "description": "Coursera is an education platform that partners with top universities and organizations worldwide, to offer courses online for anyone to take, for free.",
+  "id": 47,
+  "image_url": "http://logonoid.com/images/coursera-logo.png",
+  "title": "Coursera",
+  "updated_at": "2016-07-25T14:57:03.070Z",
+  "url": "https://tess.elixir-europe.org/content_providers/coursera"
+ },
+ {
+  "contact": null,
+  "created_at": "2016-09-26T10:44:16.885Z",
+  "description": "VIB is a life sciences research institute in Flanders, Belgium. More than 1470 scientists from over 66 countries perform basic research into the molecular foundations of life. The institute offers a program of international VIB conferences in various VIB research fields. From day one VIB has supported and sponsored scientific conferences to help VIB scientists network with their colleagues. In 2014 the VIB Conference Series was launched to further expand these activities and support them with a dedicated professional team.\r\n\r\nThe aims of the conference series are:\r\n\r\nto showcase cutting edge research and exciting technological solutions presented by leading scientist in the life sciences fields\r\n\r\nto offer junior researchers the opportunity to present their work during poster sessions and learn from the world’s experts during the Meet the Expert sessions\r\n\r\nto establish opportunities for collaborations between scientists during an accompanying social program including lunches, conference dinners and receptions",
+  "id": 54,
+  "image_url": null,
+  "title": "VIB Conferences",
+  "updated_at": "2018-10-04T09:29:38.941Z",
+  "url": "https://tess.elixir-europe.org/content_providers/vib-conferences"
+ },
+ {
+  "contact": null,
+  "created_at": "2020-05-19T08:05:46.688Z",
+  "description": "CINECA’s aim is to deliver a federated infrastructure for data discovery and sharing of human genetic and phenotypic data for research that is interoperable across continents. CINECA [Common Infrastructure for National Cohorts in Europe, Canada and Africa] is funded by the European Union Horizon 2020 programme and the Canadian Institutes of Health Research.",
+  "id": 140,
+  "image_url": null,
+  "title": "CINECA PROJECT",
+  "updated_at": "2020-05-20T15:04:01.536Z",
+  "url": "https://tess.elixir-europe.org/content_providers/cineca"
+ },
+ {
+  "contact": null,
+  "created_at": "2020-06-01T12:35:16.048Z",
+  "description": "The Earlham Institute (EI) is a research institute focused on exploring living systems by applying computational science and biotechnology to answer ambitious biological questions and generate enabling resources.",
+  "id": 145,
+  "image_url": null,
+  "title": "Earlham Institute",
+  "updated_at": "2021-02-08T15:27:37.656Z",
+  "url": "https://tess.elixir-europe.org/content_providers/earlham-institute"
+ },
+ {
+  "contact": "",
+  "created_at": "2016-08-04T10:23:28.031Z",
+  "description": "BioExcel is the leading European Centre of Excellence for Computational Biomolecular Research. BioExcel develops some of the most popular open-source applications for modelling and simulations of biomolecular systems along with user-friendly workflows and container solutions. The software stack comes with great performance and scalability capabilities for extreme-scale utilization of the world's largest high-performance computing (HPC) and high-throughput computing (HTC) compute resource.",
+  "id": 53,
+  "image_url": null,
+  "title": "BioExcel",
+  "updated_at": "2024-03-19T13:38:01.484Z",
+  "url": "https://tess.elixir-europe.org/content_providers/bioexcel"
+ },
+ {
+  "contact": "info@datenkompetenz.cloud",
+  "created_at": "2024-06-04T08:56:51.209Z",
+  "description": "The German Competence Center Cloud Technologies for Data Management and Processing (de.KCD) is a cross-location and cross-domain contact point for teaching skills in data handling particularly utilizing cloud-based technologies, resources and methods for institutions, interconnected centers and researchers at all career levels.",
+  "id": 767,
+  "image_url": null,
+  "title": "de.KCD",
+  "updated_at": "2025-10-30T09:59:32.825Z",
+  "url": "https://tess.elixir-europe.org/content_providers/de-kcd"
+ },
+ {
+  "contact": null,
+  "created_at": "2019-02-13T15:54:44.258Z",
+  "description": "The Spanish National Bioinformatics Institute (‘Instituto Nacional de Bioinformática’ in Spanish, or short INB), founded in 2003 following the decentralized model of nodes of the Swiss Institute of Bioinformatics (SIB), is the bioinformatics technology platform of the Carlos III Health Institute (‘Instituto de Salud Carlos III‘ or ISCIII) since January 2018. The INB has increased the participant nodes to 19 research groups distributed across 13 institutions in Spain. \r\n\r\nThe two main overarching objectives are maintaining and increasing the alignment of the INB with ELIXIR (European Life Science Infrastructure for Biological Information) looking for deeper synergies, while increasing the translational capacity of the INB towards the Spanish National Health System (SNS).\r\n\r\nThe INB serves in the coordination, integration and development of Spanish bioinformatics resources in projects in the areas of genomics, proteomics and translational medicine. It has contributed to the creation of a consistent computational infrastructure in the area of bioinformatics, participated in national and international genome projects, and trained bioinformatics users and developers.\r\n\r\nThe INB is in a strategic position as an interface between developments at the national and international level by research centers, initiatives such as the Global Alliance for Genomics and Health (GA4GH), and organizations such as ELIXIR, and bioinformatic groups directly related to clinical practice. **Spain is member of ELIXIR since 2015, with the INB as the Spanish national node**. Within ELIXIR, the INB is responsible for the bioinformatics infrastructure offered by Spain, and therefore, should guarantee its alignment to the strategic areas put forward by ELIXIR.",
+  "id": 110,
+  "image_url": null,
+  "title": "INB: Spanish National Bioinformatics Institute",
+  "updated_at": "2019-02-13T16:03:16.724Z",
+  "url": "https://tess.elixir-europe.org/content_providers/inb-spanish-national-bioinformatics-institute"
+ },
+ {
+  "contact": "",
+  "created_at": "2023-11-16T15:52:13.856Z",
+  "description": null,
+  "id": 695,
+  "image_url": null,
+  "title": "German Human Genome Phenome Archive (GHGA)",
+  "updated_at": "2024-11-07T10:47:15.166Z",
+  "url": "https://tess.elixir-europe.org/content_providers/german-human-genome-phenome-archive-ghga"
+ },
+ {
+  "contact": null,
+  "created_at": "2021-11-09T15:47:20.411Z",
+  "description": "PerMedCoE is the HPC/Exascale Centre of Excellence for Personalised Medicine in Europe.",
+  "id": 637,
+  "image_url": null,
+  "title": "PerMedCoE",
+  "updated_at": "2021-11-09T15:51:04.771Z",
+  "url": "https://tess.elixir-europe.org/content_providers/permedcoe"
+ },
+ {
+  "contact": null,
+  "created_at": "2017-10-16T14:13:32.575Z",
+  "description": "The Australian Bioinformatics and Computational Biology Society Inc or ABACBS (pronounced abacus) is the national scientific and professional society for bioinformatics and computational biology in Australia.  OUR AIMS\nBioinformatics and computational biology deal with the management, analysis and interpretation of biological information, especially at the molecular level.\nThe Australian Bioinformatics And Computational Biology Society (ABACBS, pron.ˈabəkəs) is focused on the science and profession of bioinformatics and computational biology in Australia.\nABACBS aims to strengthen the science and profession encourage and support students provide representation and advocacy promote interaction and awareness of bioinformatics and computational biology.",
+  "id": 85,
+  "image_url": "https://static1.squarespace.com/static/5423875be4b03f0c482a58c4/t/5428c055e4b04de32a8b0fd4/1500958230164/?format=1500w",
+  "title": "ABACBS",
+  "updated_at": "2017-10-16T14:13:32.575Z",
+  "url": "https://tess.elixir-europe.org/content_providers/abacbs"
+ },
+ {
+  "contact": "",
+  "created_at": "2023-10-02T09:11:58.370Z",
+  "description": "Material from the Dutch VHP4Safety project.",
+  "id": 688,
+  "image_url": "https://tess.elixir-europe.org/system/collections/images/000/000/118/original/6XmjhQ2C_400x400.jpg?1696186997",
+  "title": "VHP4Safety",
+  "updated_at": "2023-10-02T09:11:58.370Z",
+  "url": "https://tess.elixir-europe.org/content_providers/vhp4safety"
+ },
+ {
+  "contact": null,
+  "created_at": "2018-08-10T20:35:14.271Z",
+  "description": "The main objective of OpenRiskNet is to develop an open e-Infrastructure providing resources and services to a variety of communities requiring risk assessment, including chemicals, cosmetic ingredients, therapeutic agents and nanomaterials.\r\n\r\nOpenRiskNet is\r\n* a virtual research environment for predictive toxicology and chemical and nanomaterial risk assessment,\r\n* harmonising access to data and facilitating interoperability of software,\r\n* easily deployable to single computers, public and in-house cloud solutions,\r\n* addressing the needs of industry and academic researchers, risk assessors, regulators and informed public.\r\n\r\nOpenRiskNet (Grant Agreement 731075) is a 3-years project funded by the European Commission within the Horizon2020 Programme",
+  "id": 97,
+  "image_url": null,
+  "title": "OpenRiskNet",
+  "updated_at": "2018-08-10T20:49:01.366Z",
+  "url": "https://tess.elixir-europe.org/content_providers/openrisknet"
+ },
+ {
+  "contact": null,
+  "created_at": "2021-09-23T12:33:25.978Z",
+  "description": "BSC is at the service of the international scientific communιty and of industry that requires HPC resources. Our multidisciplinary research team and our computational facilities –including MareNostrum– make BSC an international centre of excellence in e-Science. Since its establishment in 2005, BSC has developed an active role in fostering HPC in Spain and Europe as an essential tool for international competitiveness in science and engineering. The centre manages the Red Española de Supercomputación (RES), and is a hosting member of the Partnership for Advanced Computing in Europe (PRACE) initiative. We actively participate in the main European HPC initiatives, in close cooperation with other European supercomputing centres. With a total staff of more than 500 R&D experts and professionals, BSC has been successful in attracting talent, and our research focuses on four fields: Computer Sciences, Life Sciences, Earth Sciences and Computer Applications in Science and Engineering.",
+  "id": 636,
+  "image_url": null,
+  "title": "Barcelona Supercomputing Center (BSC)",
+  "updated_at": "2021-09-23T12:33:25.978Z",
+  "url": "https://tess.elixir-europe.org/content_providers/barcelona-supercomputing-center-bsc"
+ },
+ {
+  "contact": null,
+  "created_at": "2018-06-06T19:36:23.228Z",
+  "description": "eNanoMapper developed a computational infrastructure for toxicological data management of engineered nanomaterials (ENMs) based on open standards, ontologies and an interoperable design to enable a more effective, integrated approach to European research in nanotechnology. eNanoMapper supports the collaborative safety assessment for ENMs by creating a modular, extensible infrastructure for transparent data sharing, data analysis, and the creation of computational toxicology models for ENMs. eNanoMapper was funded by the European Union’s Seventh Framework Programme for research, technological development and demonstration under grant agreement no 604134.",
+  "id": 92,
+  "image_url": null,
+  "title": "eNanoMapper",
+  "updated_at": "2018-06-06T19:36:23.228Z",
+  "url": "https://tess.elixir-europe.org/content_providers/enanomapper"
+ },
+ {
+  "contact": null,
+  "created_at": "2022-03-09T14:14:39.230Z",
+  "description": "Bioschemas aims to improve the Findability on the Web of life sciences resources such as datasets, software, and training materials.",
+  "id": 640,
+  "image_url": null,
+  "title": "Bioschemas",
+  "updated_at": "2022-05-30T12:34:03.206Z",
+  "url": "https://tess.elixir-europe.org/content_providers/bioschemas"
+ },
+ {
+  "contact": null,
+  "created_at": "2018-12-05T10:12:23.131Z",
+  "description": "ELIXIR-SI eLearning Platform (EeLP) is a learning management system (LMS) continuously administered and maintained by ELIXIR Slovenia.\r\n\r\nEeLP enables all-in-one-place access to materials, tools and services for any course, tutorial or webinar that is hosted on the platform.",
+  "id": 108,
+  "image_url": null,
+  "title": "ELIXIR-SI eLearning Platform (EeLP)",
+  "updated_at": "2018-12-06T08:01:51.318Z",
+  "url": "https://tess.elixir-europe.org/content_providers/elixir-si-elearning-platfrom-eelp"
+ },
+ {
+  "contact": "compdata@bradford.ac.uk",
+  "created_at": "2022-08-17T12:49:32.559Z",
+  "description": null,
+  "id": 651,
+  "image_url": null,
+  "title": "University of Bradford",
+  "updated_at": "2023-04-04T12:44:36.523Z",
+  "url": "https://tess.elixir-europe.org/content_providers/university-of-bradford"
+ },
+ {
+  "contact": null,
+  "created_at": "2016-03-05T19:30:41.939Z",
+  "description": "Genome3D provides consensus structural annotations and 3D models for sequences from model organisms, including human.\n  These data are generated by several UK based resources in the Genome3D consortium:\n   SCOP, CATH, SUPERFAMILY, Gene3D, FUGUE, THREADER, PHYRE.",
+  "id": 6,
+  "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwd3d_tBGpERIc1QYAWERLLdesDHr-k41oASnaoNHzLVXVBPtYaQ",
+  "title": "Genome 3D",
+  "updated_at": "2016-08-12T03:02:20.100Z",
+  "url": "https://tess.elixir-europe.org/content_providers/genome-3d"
+ },
+ {
+  "contact": null,
+  "created_at": "2018-06-07T10:15:10.367Z",
+  "description": "The department of Bioinformatics-BiGCaT is part of NUTRIM the school of Nutrition and Translational Research in Metabolism at Maastricht University, the Netherlands. It was founded in 2001 by Prof. dr. Chris Evelo aiming at employing bioinformatics approaches in systems biology to integrate experimental data and data with current knowledge. Integrative Systems Biology is being developed and applied in various research fields. The department has four core research areas; 1) Metabolic diseases, 2) Micronutrients, 3) Toxicity and risk Assessment and 4) Rare diseases. Within these areas different types of data, like transcriptomics, proteomics, metabolomics and (epi)genomics data, are collected , integrated and combined with existing knowledge",
+  "id": 93,
+  "image_url": "https://pbs.twimg.com/profile_images/1091401475/logo_05_72dpi.gif",
+  "title": "Department of Bioinformatics - BiGCaT, Maastricht University",
+  "updated_at": "2018-06-07T10:15:10.367Z",
+  "url": "https://tess.elixir-europe.org/content_providers/department-of-bioinformatics-bigcat-maastricht-university"
+ },
+ {
+  "contact": null,
+  "created_at": "2018-06-29T14:50:25.900Z",
+  "description": "InterMine integrates biological data sources, making it easy to query and analyse data.",
+  "id": 95,
+  "image_url": "https://cdn.rawgit.com/intermine/design-materials/ff1ec6bf/logos/intermine/intermine-300x37.png",
+  "title": "InterMine",
+  "updated_at": "2021-04-29T11:59:49.111Z",
+  "url": "https://tess.elixir-europe.org/content_providers/intermine"
+ },
+ {
+  "contact": null,
+  "created_at": "2022-08-02T10:00:04.292Z",
+  "description": "The CRG is an international biomedical research institute of excellence whose mission is to discover and advance knowledge for the benefit of society, public health and economic prosperity.",
+  "id": 647,
+  "image_url": null,
+  "title": "Centre for Genomic Regulation (CRG)",
+  "updated_at": "2022-08-02T10:42:06.591Z",
+  "url": "https://tess.elixir-europe.org/content_providers/centre-for-genomic-regulation-crg"
+ },
+ {
+  "contact": null,
+  "created_at": "2017-08-02T21:52:29.235Z",
+  "description": "CfPIE is a leading provider of quality training for the life sciences industry. For nearly 15 years, the world’s biggest brands and companies in the pharmaceutical, biotechnology, medical device, and skin/cosmetics markets have relied on our on-site and classroom courses.\r\n\r\nWe are dedicated to helping companies improve their performance in various business functions, including regulatory, product development, go-to-market, compliance, and more. We are also committed to helping individuals at these companies grow their careers and improve their knowledge bases.",
+  "id": 79,
+  "image_url": null,
+  "title": "The Center for Professional Innovation and Education",
+  "updated_at": "2017-08-02T21:53:57.244Z",
+  "url": "https://tess.elixir-europe.org/content_providers/the-center-for-professional-education-and-innovation"
+ },
+ {
+  "contact": null,
+  "created_at": "2018-11-02T04:00:07.892Z",
+  "description": "The Babraham Institute Bioinformatics Groupwprovides bioinformatics services\n                                              to the 30 research groups which form the institute as well as providing an\n                                              external commercial consultancy service. The group has experience in a wide\n                                              variety of areas of bioinformatics including genomics, proteomics, statistics\n                                              and microarrays as well as having extensive experience of custom software\n                                              development.",
+  "id": 105,
+  "image_url": "https://www.bioinformatics.babraham.ac.uk/images/babraham_bioinformatics.gif",
+  "title": "Babraham Institute Bioinformatics Group",
+  "updated_at": "2018-11-02T04:00:07.892Z",
+  "url": "https://tess.elixir-europe.org/content_providers/babraham-institute-bioinformatics-group"
+ },
+ {
+  "contact": null,
+  "created_at": "2020-12-08T15:29:53.024Z",
+  "description": null,
+  "id": 169,
+  "image_url": "https://osf.io/static/img/institutions/banners/ugent-banner.png",
+  "title": "Data Steward team Ghent University",
+  "updated_at": "2020-12-08T15:29:53.024Z",
+  "url": "https://tess.elixir-europe.org/content_providers/data-steward-team-ghent-university"
+ },
+ {
+  "contact": null,
+  "created_at": "2021-09-15T07:00:34.840Z",
+  "description": "An important foundation for the successful collaboration on e-infrastructure in Norway is NRIS - a collaboration of five organisations to pool competencies, resources and services. The collaboration was until recently known as \"the Metacenter\". \r\n\r\nNRIS consists of highly qualified IT staff at the four universities NTNU, the Universities of Bergen, Oslo and Tromsø and employees at Sigma2, counting almost 50 people. \r\n\r\nThe purpose is a geographically distributed competence network that ensures that all researchers who use the national e-infrastructure have quick and easy access to domain-specific support close to the user.",
+  "id": 635,
+  "image_url": "https://gitlab.sigma2.no/training/tutorials/unix-for-hpc/-/raw/sabry-new-content/content/images/NRIS-Logo.png?inline=false",
+  "title": "NRIS",
+  "updated_at": "2022-05-30T12:36:35.307Z",
+  "url": "https://tess.elixir-europe.org/content_providers/sigma2-nris"
+ },
+ {
+  "contact": "info@software.ac.uk",
+  "created_at": "2023-01-10T08:22:35.755Z",
+  "description": "[UNIVERSE-HPC project](https://excalibur.ac.uk/projects/universe-hpc/) is developing and piloting the curriculum and necessary course materials to underpin a professional training programme in RSE and HPC, supported by cohort- and community-building activities, acting as a knowledge integration hub for those with a stake in education and training for RSEs, including other [ExCALIBUR projects](https://excalibur.ac.uk/projects), those extending Carpentries training for HPC and RSE, and existing and future initiatives in this area. \r\n\r\nThe project brings together partners with expertise in training from different areas: Edinburgh (EPCC MSc in HPC and Edinburgh Carpentries), Oxford (SABS R3 CDT and RSE group), Southampton (research software engineering and Carpentries), and Imperial (community building and RSLondon).",
+  "id": 663,
+  "image_url": null,
+  "title": "UNIVERSE-HPC project",
+  "updated_at": "2023-01-10T08:23:33.616Z",
+  "url": "https://tess.elixir-europe.org/content_providers/universe-hpc-project"
+ },
+ {
+  "contact": "jose.romero@sund.ku.dk",
+  "created_at": "2023-03-14T20:24:42.226Z",
+  "description": "The Health Data Science Sandbox is a national project coordinated by the [Center for Health Data Science](https://heads.ku.dk/) at the University of Copenhagen. Advisors and project data scientists are located at five Danish universities. We are building a data science sandbox for students and researchers that contains non-person-sensitive datasets spanning key health data domains – electronic health records, omics data such as genomics and transcriptomics, images, and wearable device data. Datasets are sourced from public databases or generated via privacy-preserving approaches to synthetic health data. We are building modules that pair topical datasets with recommended analysis tools, pipelines, and learning materials/tutorials in a portable, containerized format. \r\n\r\nOur initial aim is to support university courses and programs in health data science and personal medicine, with broader environment access for researchers and university students planned in the future. Our sandbox for exploring health data science techniques will allow low-stakes guided learning and development followed by a smooth transition to a secure environment where users’ knowledge and tools can be applied to sensitive data. The sandbox environment is hosted on Danish supercomputers providing compute power while modules are publicly accessible on [GitHub](https://github.com/hds-sandbox). \r\n\r\nWe thank the Novo Nordisk Foundation for funding support via the Data Science Research Infrastructure initiative.",
+  "id": 669,
+  "image_url": "https://hds-sandbox.github.io/images/logo.png",
+  "title": "Danish National Health Data Science Sandbox",
+  "updated_at": "2023-03-15T09:28:17.294Z",
+  "url": "https://tess.elixir-europe.org/content_providers/danish-national-health-data-science-sandbox"
+ },
+ {
+  "contact": "https://www.lipidmaps.org/about/contact",
+  "created_at": "2023-04-20T09:04:49.248Z",
+  "description": "LIPID Metabolites And Pathways Strategy (LIPID MAPS®) is a multi-institutional supported website and database that provides access to a large number of globally used lipidomics resources. LIPID MAPS® has internationally led the field of lipid curation, classification, and nomenclature since 2003. We strive to produce new open-access databases, informatics tools and lipidomics-focused training activities will be generated and made publicly available for researchers studying lipids in health and disease.\r\n\r\nLIPID MAPS® Lipidomics Gateway was created in 2003 via an NIH “Glue Grant” to provide access to lipid nomenclature, databases, tools, protocols, standards, tutorials, meetings, publications, and other resources to serve the international lipid research community. LIPID MAPS® is currently funded by a multi-institutional grant from Wellcome, held jointly by Cardiff University, University of California San Diego, the Babraham Institute Cambridge, and Swansea University, as well as an Innovation Study funded by ELIXIR.\r\n\r\nLIPID MAPS® supports researchers to conduct integrative systems-level analyses of lipidomics in physiology and pathophysiology.",
+  "id": 672,
+  "image_url": null,
+  "title": "LIPID MAPS",
+  "updated_at": "2023-04-20T09:04:49.248Z",
+  "url": "https://tess.elixir-europe.org/content_providers/lipid-maps-8d2f062e-3051-4752-ba8d-0626399e2e91"
+ },
+ {
+  "contact": null,
+  "created_at": "2016-07-27T10:30:10.341Z",
+  "description": "Thermo Fisher Scientific is the world leader in serving science, a company with approximately 50,000 employees in 50 countries, creating products and services that enable our customers to make the world healthier, cleaner and safer.\r\n\r\nOur EMEA team runs workshops and a bioinformatics career professional development programme across Europe. Our bioinformatics training programme is not  limited to Ion Torrent™ users, but anybody dealing with NGS data analysis. Molecular biologists and bench scientists with an interest to go beyond the graphic interface will enjoy our courses. We offer you a chance to explore the open source world associated to bioinformatics with our experts.",
+  "id": 52,
+  "image_url": null,
+  "title": "Thermo Fisher Scientific",
+  "updated_at": "2016-07-27T10:43:09.610Z",
+  "url": "https://tess.elixir-europe.org/content_providers/thermo-fisher-scientific"
+ },
+ {
+  "contact": null,
+  "created_at": "2022-02-25T08:41:23.748Z",
+  "description": "CodeRefinery acts as a hub for FAIR (Findable, Accessible, Interoperable, and Reusable) software practices. It currently focuses on the Nordic/Baltic countries, but aims to expand beyond this region. CodeRefinery aims to operate as a community project with support from academic organizations.\r\n\r\nCodeRefinery provides:\r\n\r\n- For organizations: an opportunity to pool competence and offer more training and development opportunities than they could individually.\r\n- For volunteers and the team: a community around teaching and opportunity for skill development, both in pedagogy and practical skills.\r\n- For learners: a welcoming and useful environment for learning many necessary practical skills that may otherwise not be explicitly taught. This can be through courses, hackathons, and the like.",
+  "id": 639,
+  "image_url": "https://coderefinery.org/processed_images/d943f5d28a6cbba400.png",
+  "title": "CodeRefinery",
+  "updated_at": "2022-02-25T08:54:23.958Z",
+  "url": "https://tess.elixir-europe.org/content_providers/coderefinery"
+ },
+ {
+  "contact": null,
+  "created_at": "2022-07-06T10:44:40.036Z",
+  "description": "COG-Train is an international educational initiative providing open-access learning in SARS-CoV-2 genomics. It aims to facilitate an increase in global genome sequencing and analysis capacity, reduce sequencing inequality and enhance pathogen surveillance.\r\n\r\nThe programme’s training courses and development are built around our core concept of partnering with international researchers, public health experts and surveillance networks and providing open-access FREE training for all. COG-Train is funded by Wellcome Trust and the Foreign, Commonwealth & Development Office and led jointly by COVID-19 Genomics UK (COG-UK) consortium and Wellcome Connecting Science (WCS).\r\n\r\nWhole Viral Genome sequencing is an essential tool to identify and track the emergence and spread of SARS-CoV-2 variants as the COVID-19 pandemic progresses. Sequence data informs public health interventions and the further development of diagnostics, therapeutics and vaccines. There is inequity of access to pathogen sequencing worldwide, and COG-Train is committed to contributing towards efforts that close this gap.\r\n\r\nBy building global partnerships with sequencing networks and scientists around the world, we hope to build a truly inclusive training programme that shares the many challenges faced in sequencing efforts, as well as highlighting the numerous success stories, and facilitating knowledge sharing.\r\n\r\nOutputs include a series of massive online, open-access courses on all aspects of SARS-CoV-2 sequencing based on WCS’s successful use of the FutureLearn platform, as well as week-long intensive virtual training courses, short expert workshops and concurrent distributed Classrooms, the latter of which utilises blended training. The distributed classroom model will be used to increase reach and impact of the learning materials, with training being delivered simultaneously in multiple classrooms across many countries. The training programme includes train-the-trainer components to help further build capacity in-country, rather than rely on a one-hit train and leave model.\r\n\r\nThe COG-Train educational programme builds on the COG-UK values of data sharing, open collaboration, value for money, inclusivity and the prioritisation of public health impact.",
+  "id": 644,
+  "image_url": null,
+  "title": "COG-Train",
+  "updated_at": "2022-07-06T10:44:40.036Z",
+  "url": "https://tess.elixir-europe.org/content_providers/cog-train"
+ },
+ {
+  "contact": null,
+  "created_at": "2017-01-10T13:51:34.851Z",
+  "description": "EuPA Educational Committee\r\n\r\nThe EuPA Educational Committee supports educational initiatives in proteomics. Our aim is to make proteomics techniques affordable to all. We designed this website to provide the scientific community with free and open educational material.\r\nEuBIC\r\n\r\nThe European Bioinformatics Community (EuBIC) is a EuPA initiative for user-oriented bioinformatics. Our aim is to improve bioinformatics through the set-up of community driven dynamics improving the funding, publication, and work in user-oriented bioinformatics. In order to better disseminate bioinformatics among the scientific community, we also distribute educational material freely through this website, organize teaching, and a yearly conference. We function on a spontaneous voluntary basis, anyone is free to join, just contact us to stay tuned on the latest events!\r\nThe Proteomics Academy is a joint effort of the European Proteomics Association (EuPA) educational committee and the European Bioinformatics Community (EuBIC) initiative. Our aim is to foster interaction between scientists interested in proteomics in an open, constructive, and collaborative way. We will be happy to answer your questions, receive your suggestions, and we welcome anyone wanting to join this community effort!",
+  "id": 64,
+  "image_url": "https://static.wixstatic.com/media/97d05c_c3fb133973c34e318b81d122091dd238.png/v1/fill/w_1552,h_134,al_c,usm_0.66_1.00_0.01/97d05c_c3fb133973c34e318b81d122091dd238.png",
+  "title": "Proteomics Academy",
+  "updated_at": "2017-01-10T13:51:34.851Z",
+  "url": "https://tess.elixir-europe.org/content_providers/proteomics-academy"
+ },
+ {
+  "contact": "iduarte@pattern.institute",
+  "created_at": "2025-07-24T12:28:48.831Z",
+  "description": "**Mission** | The **Pattern Institute** is a nonprofit research organization dedicated to advancing scientific discovery, education, and outreach, with a particular emphasis on systems and complexity science. It applies mathematical and computational approaches to uncover patterns across the natural, formal, and social sciences.",
+  "id": 822,
+  "image_url": null,
+  "title": "Pattern Institute",
+  "updated_at": "2025-07-24T13:49:56.228Z",
+  "url": "https://tess.elixir-europe.org/content_providers/pattern-institute"
+ },
+ {
+  "contact": "",
+  "created_at": "2023-03-14T11:20:36.975Z",
+  "description": null,
+  "id": 668,
+  "image_url": null,
+  "title": "University of Edinburgh",
+  "updated_at": "2023-03-14T11:20:36.975Z",
+  "url": "https://tess.elixir-europe.org/content_providers/university-of-edinburgh"
+ },
+ {
+  "contact": "",
+  "created_at": "2022-09-06T08:59:48.522Z",
+  "description": "The ELIXIR Authentication and Authorization Infrastructure (AAI) lets you sign in to a range of services with the same account.  You can use your university or institute account, or an account with a with a company like Google, Apple or LinkedIn.",
+  "id": 654,
+  "image_url": null,
+  "title": "ELIXIR AAI",
+  "updated_at": "2025-01-21T13:09:36.981Z",
+  "url": "https://tess.elixir-europe.org/content_providers/elixir-aai"
+ },
+ {
+  "contact": null,
+  "created_at": "2018-03-04T09:13:34.644Z",
+  "description": "Novo Nordisk Foundation Center for Protein Research was established in 2007 at the [Faculty of Health and Medical Sciences](http://healthsciences.ku.dk/), [University of Copenhagen](http://www.ku.dk/), to promote basic and applied discovery research on human proteins of medical relevance.\r\n\r\nThe establishment of the center was made possible by a generous donation of 600 million DKK (~113 MUSD) from the [Novo Nordisk Foundation](http://www.novonordiskfonden.dk/en) as well as through significant contributions from the University of Copenhagen for the renovation of the center facilities.\r\n\r\nIn the beginning of 2015 the Novo Nordisk Foundation donated additional 180 million DKK for the next funding period.",
+  "id": 88,
+  "image_url": null,
+  "title": "Novo Nordisk Foundation Center for Protein Research",
+  "updated_at": "2018-03-04T09:13:34.644Z",
+  "url": "https://tess.elixir-europe.org/content_providers/novo-nordisk-foundation-center-for-protein-research"
+ },
+ {
+  "contact": "muellerr@zbmed.de",
+  "created_at": "2026-10-19T16:35:31.188Z",
+  "description": "ZB MED – Information Centre for Life Sciences offers hands-on workshops on programming and data skills for researchers in medicine and the life sciences, libraries and research data management. Many are based on The Carpentries.",
+  "id": 847,
+  "image_url": null,
+  "title": "ZB MED",
+  "updated_at": "2026-10-20T08:27:58.850Z",
+  "url": "https://tess.elixir-europe.org/content_providers/zb-med-information-centre-for-life-sciences"
+ },
+ {
+  "contact": "team@carpentries.org",
+  "created_at": "2023-04-14T11:15:11.010Z",
+  "description": "The Carpentries is a global community that teaches foundational coding and data science skills to researchers worldwide. Software Carpentry, Data Carpentry, and Library Carpentry workshops are based on The Carpentries' lessons. The global community includes instructors, helpers, trainers, maintainers, mentors, community champions, member organisations, supporters, workshop organisers, and the Carpentries core team.",
+  "id": 670,
+  "image_url": "https://carpentries.org/assets/img/TheCarpentries.svg",
+  "title": "The Carpentries",
+  "updated_at": "2023-04-14T11:15:11.010Z",
+  "url": "https://tess.elixir-europe.org/content_providers/the-carpentries"
+ },
+ {
+  "contact": null,
+  "created_at": "2018-09-06T14:47:25.587Z",
+  "description": "Research Infrastructure supporting life scientists in managing their data and models FAIRly. Specifically designed for interdisciplinary research such as systems biology, systems medicine, and synthetic biology.",
+  "id": 100,
+  "image_url": null,
+  "title": "FAIRDOM",
+  "updated_at": "2018-09-06T14:47:25.587Z",
+  "url": "https://tess.elixir-europe.org/content_providers/fairdom"
+ },
+ {
+  "contact": null,
+  "created_at": "2018-11-23T08:53:29.604Z",
+  "description": "The Hungarian ELIXIR Node will include twelve different Hungarian universities and research institutes. The participating institutes represent five major scientific focus:\n\n* Human genomics\n* Proteomics\n* Agricultural genomics\n* Veterinary sciences and Ecology.\n\nThe Node has not established a Service Delivery Plan yet, but it can be anticipated that:\n\n\n* Protein databases (e.g. IUPred, ANCHOR, UniTmp)\n* Biomarker assesment portals (e.g. G-2-O, Kaplan-Meier Plotter)\n* Data depositories (e.g. Hungarian Oncogenome Portal) and \n* Virtual research environments (e.g. Kooplex)\n\nwill be part of it.\n\nJoining ELIXIR, Hungary has the opportunity to strengthen collaboration among its diverse and scattered bioinformatics community. With the coordination of the resources at national level, the aforementioned services and tools will be more visible to the international research community. This goes hand in hand with the development of up to date bioinformatics courses in the education and training field.",
+  "id": 107,
+  "image_url": "http://elixir-hungary.org/sites/default/files/elixir-hungary.png",
+  "title": "ELIXIR Hungary",
+  "updated_at": "2018-11-23T08:53:29.604Z",
+  "url": "https://tess.elixir-europe.org/content_providers/elixir-hungary"
+ },
+ {
+  "contact": null,
+  "created_at": "2019-06-24T09:21:08.531Z",
+  "description": "The platform's goak is to collaborate throughput the scientific community at the UCLouvain and offer technical and methodological bioinformatics support, including, among others:\r\n\r\nsupport the bioinformatics aspects of grant proposals and experimental designs\r\nhigh throughput omics data analysis such as genomics, epigenetics and transcriptomics (RNASeq or microarrays) or mass spectrometry based proteomics and metabolomics\r\nhelp in utilisation of public databases (TCGA, Gtex, CCLE, ENCODE, ...)\r\ndevelopment of dedicated algorithms and software.\r\nThe platform also organises workshops in data analysis and bioinformatics to introduce particpants to widely used languages such as R, and get them started in the analysis of their own omics data.\r\n\r\nFor additional information and any collaboration requests, please contact us by email at contact-cbio@uclouvain.be describing your needs, including, if data is already available, the underlying technology and experimental design.\r\n\r\nMembers\r\nProf Laurent Gatto\r\nMr Theo Killian\r\nDr Axelle Loriot\r\n\r\nContact: contact-cbio@uclouvain.be\r\nCBIO - de Duve Institute - UCLouvain\r\nAvenue Hippocrate, 75 - bte B1.74.10\r\n1200 Brussels, Belgium",
+  "id": 114,
+  "image_url": null,
+  "title": "UCLouvain Bioinformatics Platform",
+  "updated_at": "2019-06-24T09:21:08.531Z",
+  "url": "https://tess.elixir-europe.org/content_providers/uclouvain-bioinformatics-platform"
+ },
+ {
+  "contact": null,
+  "created_at": "2019-09-18T12:23:13.909Z",
+  "description": "DeiC – Danish e-Infrastructure Cooperation has the stated aim of supporting the development of Denmark as an eScience nation through the delivery of e-infrastructure (computing, data warehousing, network connections and auxiliary services), guidance, and initiatives at national level. DeiC is a virtual unit under the Danish Ministry of Higher Education and Science and the result of an agreement concluded between the eight Danish universities and the Danish Agency for Science and Higher Education. For details, see www.deic.dk.",
+  "id": 117,
+  "image_url": "https://npapws.org/wp-content/uploads/2016/02/deic-logo.jpg",
+  "title": "DeiC – Danish e-Infrastructure Cooperation",
+  "updated_at": "2019-09-18T12:23:13.909Z",
+  "url": "https://tess.elixir-europe.org/content_providers/deic-danish-e-infrastructure-cooperation"
+ },
+ {
+  "contact": null,
+  "created_at": "2020-01-22T23:19:04.926Z",
+  "description": "QCIF (Queensland Cyber Infrastructure Foundation) provides high-performance services, infrastructure and expertise to enable excellence in data-centric, collaborative research.\r\n \r\nQCIF operates with its members and partners delivering high-value services to researchers throughout Queensland and Australia.\r\n \r\nQCIF’s members are six Queensland universities: The University of Queensland, Queensland University of Technology, Griffith University, James Cook University, CQUniversity, and the University of Southern Queensland. The University of the Sunshine Coast is an associate member.",
+  "id": 122,
+  "image_url": null,
+  "title": "QCIF",
+  "updated_at": "2020-01-22T23:19:04.926Z",
+  "url": "https://tess.elixir-europe.org/content_providers/qcif"
+ },
+ {
+  "contact": null,
+  "created_at": "2022-07-26T16:41:00.215Z",
+  "description": "Our research is shaping the future of engineering - and of society. Find out more about the impact we make.",
+  "id": 646,
+  "image_url": null,
+  "title": "UCL Engineering",
+  "updated_at": "2022-07-26T18:05:13.607Z",
+  "url": "https://tess.elixir-europe.org/content_providers/ucl-engineering"
+ },
+ {
+  "contact": "info@software.ac.uk",
+  "created_at": "2022-09-21T12:26:16.901Z",
+  "description": "Since 2010, the Software Sustainability Institute has facilitated the advancement of software in research by cultivating better, more sustainable, research software to enable world-class research (“Better software, better research”).",
+  "id": 656,
+  "image_url": "https://software.ac.uk/themes/ssi/images/ssi_logo_with_name-small2.png",
+  "title": "Software Sustainability Institute",
+  "updated_at": "2022-09-21T12:26:16.901Z",
+  "url": "https://tess.elixir-europe.org/content_providers/software-sustainability-institute"
+ },
+ {
+  "contact": null,
+  "created_at": "2017-11-01T11:42:58.362Z",
+  "description": "The ongoing development of next generation sequencing (NGS) technologies has meant that vast amounts of sequencing data is being produced, with researchers increasingly wanting the capability and knowledge to analyse their own data.  Over the past 3 years BBASH has developed a number of 1, 2 and 3 day hands-on, NGS analysis workshops designed specificially to meet the needs of laboratory based researchers with little or no experience of NGS data analysis and command line tools.  The workshops are held at the University of Leicester's state of the art College Court Conference Centre and consist of introductory presentations followed by practical sessions where delegates will gain hands-on experience of analysing and interpreting real data.  The BBASH trainers are University of Leicester bioinformaticians or researchers with many years experience in bioinformatics and bioinformatics training, having delivered many workshops across the UK and Europe.",
+  "id": 86,
+  "image_url": null,
+  "title": "University of Leicester Bioinformatics and Biostatistics Analysis Support Hub (BBASH)",
+  "updated_at": "2017-11-01T11:42:58.362Z",
+  "url": "https://tess.elixir-europe.org/content_providers/university-of-leicester-bioinformatics-and-biostatistics-analysis-support-hub-bbash"
+ },
+ {
+  "contact": null,
+  "created_at": "2018-04-26T09:45:46.098Z",
+  "description": "Jalview (www.jalview.org) is free-to-use sequence alignment and analysis visualisation software that links genomic variants, protein alignments and 3D structure.\r\n\r\nProtein, RNA and DNA data can be directly accessed from public databases (e.g. Pfam, Rfam, PDB, UniProt and ENA etc.). Jalview has editing and annotation functionality within a fully integrated, multiple window interface. The sequence alignment programs Clustal Omega, Muscle, MAFFT, ProbCons, T-COFFEE, ClustalW, MSA Prob and GLProb can be run directly from within Jalview. Jalview integrates protein secondary structure prediction (JPred), generate trees, assesses consensus and conservation across sequence families. Journal quality figures can be generated from the results.\r\n\r\nThe Jalview Desktop will run on Mac, MS Windows, Linux and any other platform that supports Java.\r\n\r\nIt has been developed in Geoff Barton's group (www.compbio.dundee.ac.uk) in the School of Life Sciences (www.lifesci.dundee.ac.uk) at the University of Dundee with funding from the BBSRC and the Wellcome Trust.",
+  "id": 91,
+  "image_url": null,
+  "title": "Jalview",
+  "updated_at": "2018-04-27T12:14:50.717Z",
+  "url": "https://tess.elixir-europe.org/content_providers/jalview"
+ },
+ {
+  "contact": "Mijke Jetten",
+  "created_at": "2025-11-27T11:19:39.246Z",
+  "description": "Health-RI mission is better health(care) for citizens and patients​ by​ reusing health data​ with​ an integrated health data infrastructure​ for​ research, policy and innovation.",
+  "id": 831,
+  "image_url": null,
+  "title": "Health-RI",
+  "updated_at": "2025-11-27T13:39:43.524Z",
+  "url": "https://tess.elixir-europe.org/content_providers/health-ri"
+ },
+ {
+  "contact": "",
+  "created_at": "2022-12-12T11:54:47.368Z",
+  "description": "As a partner for digitization, Industry 4.0 and the Internet of Things, the Fraunhofer Institute for Applied Information Technology FIT has been developing IT solutions tailored to people and seamlessly integrated into business processes for almost 40 years. As a driving force of innovation, FIT not only provides guidance, but also shapes the digital transformation in business, the environment and society.\r\n\r\nFIT’s interdisciplinary R&D teams are drawn from our staff of around 350 scientists from computer science, social science, business administration, economics, psychology, and engineering. They bring their expertise in designing and implementing information technology systems to bear on problems and needs from different areas of life.\r\n\r\nOur specific strength is our holistic approach to system development – from concept validation to implementation. We strategically evolve our expertise in IT, specific application fields, and our scientific excellence with the aim to be ahead of the market for our customers from industry and administration.",
+  "id": 661,
+  "image_url": "https://www.fit.fraunhofer.de/content/dam/fit/fit.svg",
+  "title": "Fraunhofer FIT",
+  "updated_at": "2022-12-12T11:54:47.368Z",
+  "url": "https://tess.elixir-europe.org/content_providers/fraunhofer-fit"
+ },
+ {
+  "contact": "https://excalibur.ac.uk/contact",
+  "created_at": "2023-01-10T08:47:50.158Z",
+  "description": "[Exascale Computing ALgorithms & Infrastructures Benefiting UK Research](https://excalibur.ac.uk/) (ExCALIBUR) is a UK research programme that aims to deliver the next generation of high-performance simulation software for the highest-priority fields in UK research. It started in October 2019 and will run through until March 2025, redesigning high priority computer codes and algorithms to meet the demands of both advancing technology and UK research.",
+  "id": 664,
+  "image_url": "https://e24fyb3fohz.exactdn.com/wp-content/uploads/Guidelines/ExCALIBUR_Brand%20Logos_ExCALIBUR_Preview_Negative.jpg?strip=all&lossy=1&w=1200&ssl=1",
+  "title": "ExCALIBUR",
+  "updated_at": "2023-01-10T08:49:35.044Z",
+  "url": "https://tess.elixir-europe.org/content_providers/excalibur"
+ },
+ {
+  "contact": "https://proteomicsml.org/contributing.html",
+  "created_at": "2023-06-13T11:20:45.643Z",
+  "description": "ProteomicsML provides ready-made datasets for machine learning models accompanied by tutorials on how to work with even the most complex data types in the field of proteomics. The resource is set up to evolve together with the field, and we welcome everyone to contribute to the project by adding new datasets and accompanying notebooks.\r\n\r\nProteomicsML was set up as a joint effort of SDU, CompOmics, LUMC, PeptideAtlas, NIST, PRIDE, and MSAID. We believe that ProteomicsML is solid step forward for the field towards more open and reproducible science!",
+  "id": 676,
+  "image_url": "https://raw.githubusercontent.com/ProteomicsML/ProteomicsML/main/static/img/proteomicsml-logo.png",
+  "title": "proteomicsML",
+  "updated_at": "2023-06-13T12:17:55.589Z",
+  "url": "https://tess.elixir-europe.org/content_providers/proteomicsml"
+ },
+ {
+  "contact": "",
+  "created_at": "2024-03-26T07:47:13.245Z",
+  "description": "EOSC4Cancer will make diverse types of cancer data accessible: genomics, imaging, medical, clinical, environmental and socio-economic. It will use and enhance federated and interoperable systems for securely identifying, sharing, processing and reusing FAIR data across borders and offer them via community-driven analysis environments.\r\n\r\nEOSC4Cancer’s well curated data sets will be essential input for reproducible and robust analytics and computational methods – including machine learning and artificial intelligence. EOSC4Cancer’s five use cases will cover the patient journey from cancer prevention over diagnosis to treatment, laying the foundation of data trajectories and workflows for future European Cancer Mission projects.",
+  "id": 747,
+  "image_url": null,
+  "title": "EOSC4Cancer",
+  "updated_at": "2024-03-26T07:47:13.245Z",
+  "url": "https://tess.elixir-europe.org/content_providers/eosc4cancer"
+ },
+ {
+  "contact": null,
+  "created_at": "2018-08-23T06:45:30.853Z",
+  "description": "NORBIS is the Norwegian research school in bioinformatics, biostatistics and systems biology, and was founded in 2015. The school is a collaboration between eight Norwegian universities, and aims to build and unite competences at a national level. We develop new courses, build educational tracks and promote a new scientific community for our students. It is our aim that our graduate students will contribute strongly to methods development within the fields covered by the school, and that they will drive and contribute to the most important scientific projects in molecular life sciences in Norway and internationally. \r\n\r\nThe NORBIS research school provides a high quality PhD education through its network of excellent research groups in Norway. We aim to educate method-oriented researchers, who in the next round will develop, teach, train, drive, and support use of bioinformatics, statistical genomics and computational biology within the wider area of molecular life science.",
+  "id": 98,
+  "image_url": null,
+  "title": "NORBIS, the Norwegian national research school in bioinformatics, biostatistics and systems biology",
+  "updated_at": "2018-08-23T06:45:30.853Z",
+  "url": "https://tess.elixir-europe.org/content_providers/norbis-the-norwegian-national-research-school-in-bioinformatics-biostatistics-and-systems-biology"
+ },
+ {
+  "contact": null,
+  "created_at": "2018-09-13T06:49:26.237Z",
+  "description": "Open Science MOOC is a mission-driven project to help make ‘Open’ the default setting for all global research. We want to help create a welcoming and supporting community, with good tools, teachers, and role-models, and built upon a solid values-based foundation of freedom and equitable access to research.",
+  "id": 101,
+  "image_url": "https://avatars0.githubusercontent.com/u/31343113?s=200&v=4",
+  "title": "Open Science MOOC",
+  "updated_at": "2018-09-13T06:49:26.237Z",
+  "url": "https://tess.elixir-europe.org/content_providers/open-science-mooc"
+ },
+ {
+  "contact": null,
+  "created_at": "2018-12-06T09:44:18.319Z",
+  "description": "FAIRsharing is a web-based, searchable portal of three interlinked registries, containing both in-house and crowdsourced manually curated descriptions of standards, databases and data policies, combined with an integrated view across all three types of resource. By registering your resource on FAIRsharing, you not only gain credit for your work, but you increase its visibility outside of your direct domain, so reducing the potential for unnecessary reinvention and proliferation of standards and databases.",
+  "id": 109,
+  "image_url": null,
+  "title": "FAIRsharing",
+  "updated_at": "2018-12-06T09:44:18.319Z",
+  "url": "https://tess.elixir-europe.org/content_providers/fairsharing"
+ },
+ {
+  "contact": "",
+  "created_at": "2019-03-28T11:10:01.337Z",
+  "description": "Seqera is the driving force behind Nextflow, MultiQC, and the Seqera Platform - the modern biotech stack. Seqera empowers scientists to solve today's most complex and essential challenges; from pioneering innovative therapeutics to unveiling the secrets of our universe.\r\n\r\nAcross personalized immunogenic vaccines and new diagnostics, our customers are performing the most critical work on this planet. We believe in a future in which scientific tools and open datasets combine to deliver incredible outcomes.",
+  "id": 111,
+  "image_url": null,
+  "title": "Seqera",
+  "updated_at": "2025-11-05T16:44:21.479Z",
+  "url": "https://tess.elixir-europe.org/content_providers/seqera-labs"
+ },
+ {
+  "contact": null,
+  "created_at": "2019-09-18T06:37:38.719Z",
+  "description": null,
+  "id": 116,
+  "image_url": "http://digitalhealth.nyc/wp-content/uploads/2017/09/nyu-langone-square.jpg",
+  "title": "NYU Langone Health",
+  "updated_at": "2019-09-18T06:41:31.112Z",
+  "url": "https://tess.elixir-europe.org/content_providers/nyu-langone-health"
+ },
+ {
+  "contact": null,
+  "created_at": "2020-07-08T07:25:48.751Z",
+  "description": null,
+  "id": 148,
+  "image_url": null,
+  "title": "RiskGONE",
+  "updated_at": "2022-06-07T15:14:30.841Z",
+  "url": "https://tess.elixir-europe.org/content_providers/riskgone"
+ },
+ {
+  "contact": null,
+  "created_at": "2021-07-28T14:31:01.026Z",
+  "description": null,
+  "id": 634,
+  "image_url": null,
+  "title": "Foundation for Research & Technology Hellas / Institute of Chemical Engineering Sciences (FORTH/ICE-HT)",
+  "updated_at": "2021-07-28T14:31:01.026Z",
+  "url": "https://tess.elixir-europe.org/content_providers/foundation-for-research-technology-hellas-institute-of-chemical-engineering-sciences-forth-ice-ht"
+ },
+ {
+  "contact": null,
+  "created_at": "2022-07-11T10:44:55.355Z",
+  "description": "The Centro Nacional de Análisis Genómico (CNAG-CRG) has the mission to carry out projects in DNA sequencing and analysis in collaboration with researchers from Catalonia, Spain and from the international research community.",
+  "id": 645,
+  "image_url": null,
+  "title": "CNAG-CRG",
+  "updated_at": "2022-07-11T10:44:55.355Z",
+  "url": "https://tess.elixir-europe.org/content_providers/cnag-crg"
+ },
+ {
+  "contact": "cloud-span-project@york.ac.uk",
+  "created_at": "2022-10-18T09:25:50.098Z",
+  "description": "Cloud-SPAN deploys high quality learning resources that will train researchers to effectively generate and analyse a range of 'omics data using Cloud computing resources. The following activities and learning materials related to the project:\r\n- Prenomics\r\n- Genomics\r\n- Create your own AWS instance\r\n- Metagenomics\r\n- Statistically useful experimental design\r\n- Automation & pipelines (WIP)\r\n- Core R (WIP)",
+  "id": 658,
+  "image_url": null,
+  "title": "Cloud-SPAN",
+  "updated_at": "2022-10-18T09:25:50.098Z",
+  "url": "https://tess.elixir-europe.org/content_providers/cloud-span"
+ },
+ {
+  "contact": "Martina Kutmon (mkutmon)",
+  "created_at": "2022-11-10T09:25:07.532Z",
+  "description": "WikiPathways is a database of biological pathways maintained by and for the scientific community.",
+  "id": 660,
+  "image_url": "https://new.wikipathways.org/assets/img/wikipathways-logo-horizontal.svg",
+  "title": "WikiPathways",
+  "updated_at": "2022-11-10T10:05:59.263Z",
+  "url": "https://tess.elixir-europe.org/content_providers/wikipathways"
+ },
+ {
+  "contact": null,
+  "created_at": "2016-07-11T14:53:54.989Z",
+  "description": "The Biomedical Sciences Research Center \"Alexander Fleming\" is a non-profit research organisation based in Vari, Athens, Greece. \r\n\r\nSince the beginning of its operations in 1998, the Center develops basic as well as translational and applied research programs at the cutting edge of modern biomedical sciences. Currently, the Center hosts 14 research groups distributed in 4 Institutes (Immunology, Molecular Oncology, Molecular Biology and Genetics, Cellular & Developmental Biology). Over the short period since its establishment, BSRC \"Alexander Fleming\" has gained extensive visibility in the European science arena.\r\n\r\nFleming researchers have established transgenic animal models for rheumatoid arthritis, inflammatory bowel disease and multiple sclerosis and these models have served as a basis for multiple collaborations with the international biopharmaceutical industry in the evaluation of novel therapeutic compounds, or as tools for collaborative R&D.\r\n\r\nThe Center is equipped with state-of-the-art Core Units which include: an Expression Profiling Facility, a Flow Cytometry Facility, a Protein Chemistry Lab, a Transgenics and gene targeting Unit, and a BioIT Unit, all of which serve internal collaborations, as well as external partners in academia and industry. The Center also runs an Innovation and Enterprise Unit that facilitates the protection and exploitation of the Center’s research and technologies.\r\n\r\nFleming operates its own Animal House, which can house up to 15,000 mice, and has its own complete mouse histopathology unit. Fleming’s Animal house (certified with ISO 9001) provides husbandry of animals and services to the biomedical research community since 2001. It covers an area of approximately 600 m2 within the Center and is equipped with highly automated systems that provide the best possible conditions for mouse reproduction and maintenance. Its main activity is the reproduction and maintenance of mice stocks either of inbred strains or genetically engineered mice, such as transgenic and knockout mouse lines, as well as chemically induced mutants developed by Fleming researchers. The Animal House has a capacity to house more than 18,000 mice and is currently the largest Mouse Unit in Greece in terms of number and variety of mice. The Facility became a full member of EMMA in 2009.\r\n\r\nMain areas of research: Functional genomics and proteomics; Molecular and cellular immunology; Animal models of human disease; Transcriptional and post-transcriptional mechanisms of gene regulation; DNA repair; Stem Cell differentiation; Epigenetics; Learning and memory; ECM biology. Fields of excellence: Molecular mechanisms of disease (inflammation, cancer, metabolic syndrome, CNS disorders).",
+  "id": 51,
+  "image_url": "https://www.fleming.gr/templates/ja_university/images/logo.png",
+  "title": "Biomedical Sciences Research Center \"Alexander Fleming\"",
+  "updated_at": "2016-07-11T14:53:54.989Z",
+  "url": "https://tess.elixir-europe.org/content_providers/biomedical-sciences-research-center-alexander-fleming"
+ },
+ {
+  "contact": null,
+  "created_at": "2017-03-08T11:02:18.118Z",
+  "description": "The Genomics Core is a facility that advances the development and implementation of novel genomic technologies. The facility provides technological and intellectual support for scientific applications as well as next generation genetic diagnosis. \r\nThe genomics core partners within the Universitaire ziekenhuizen KULeuven to enable the BELAC-accredited breast cancer (BRCA) genetic test as well as  non-invasive prenatal testing (NIPT).",
+  "id": 73,
+  "image_url": null,
+  "title": "Genomics Core KU Leuven/UZ Leuven",
+  "updated_at": "2017-03-08T11:02:18.118Z",
+  "url": "https://tess.elixir-europe.org/content_providers/genomics-core-ku-leuven-uz-leuven"
+ },
+ {
+  "contact": "",
+  "created_at": "2026-07-20T20:10:14.833Z",
+  "description": null,
+  "id": 840,
+  "image_url": null,
+  "title": "PaN Training",
+  "updated_at": "2026-07-20T20:10:14.833Z",
+  "url": "https://tess.elixir-europe.org/content_providers/pan-training"
+ },
+ {
+  "contact": "",
+  "created_at": "2024-09-13T07:44:47.391Z",
+  "description": null,
+  "id": 804,
+  "image_url": null,
+  "title": "Mamana Test",
+  "updated_at": "2024-09-13T07:44:47.391Z",
+  "url": "https://tess.elixir-europe.org/content_providers/mamana-test"
+ },
+ {
+  "contact": "",
+  "created_at": "2024-09-13T07:49:29.938Z",
+  "description": null,
+  "id": 805,
+  "image_url": null,
+  "title": "Mamana Test",
+  "updated_at": "2024-09-13T07:49:29.938Z",
+  "url": "https://tess.elixir-europe.org/content_providers/mamana-test-312a36b4-d293-43c7-8f5b-3dde2df69029"
+ },
+ {
+  "contact": "skhalil7@bradford.ac.uk",
+  "created_at": "2025-07-08T09:38:38.547Z",
+  "description": null,
+  "id": 821,
+  "image_url": null,
+  "title": "ELIXIR Toxicology community",
+  "updated_at": "2025-07-08T09:39:20.597Z",
+  "url": "https://tess.elixir-europe.org/content_providers/elixir-toxicology-community"
+ },
+ {
+  "contact": "",
+  "created_at": "2026-05-28T14:39:07.513Z",
+  "description": "The UKRI Digital Research Skills Catalyst connects researchers and innovators across the UK with cutting-edge training opportunities and sector expertise to power their professional growth. Researchers training needs are supported at a practical level, through the provision of the following features:\r\n\r\nA searchable Learning portal to high quality resources developed through UKRI funding\r\nConsultation service - access guidance from digital research specialists\r\nWorkshops and events - occasional online and in-person events to facilitate networking and address training needs\r\n\r\nThe learning portal has 50+ learning resources, providing a centralised and easily accessible hub to accelerate learning for UK based researchers and innovators. Designed to save time and enhance the user’s learning experience, the portal allows users to quickly locate resources tailored to their expertise, research area, and preferred study mode. Current training resources focus on building digital research skills for bioscientists and health professionals, with plans to expand the offering with additional materials in the future.",
+  "id": 839,
+  "image_url": "https://digitalskillscatalyst.ac.uk/assets/catalyst-logo.svg",
+  "title": "UKRI Digital Research Skills Catalyst",
+  "updated_at": "2026-05-28T14:39:07.513Z",
+  "url": "https://tess.elixir-europe.org/content_providers/ukri-digital-research-skills-catalyst"
+ },
+ {
+  "contact": "help@jalview.org",
+  "created_at": "2023-09-19T06:53:59.659Z",
+  "description": "An easy to use interactive platform for creation, visualisation and analysis of multiple sequence alignments linked to 3D structure and phylogenetic trees, in the context of functional annotation and genomic variation.\r\n\r\nRecognised as an ELIXIR-UK resource, Jalview development is Wellcome funded and coordinated by the [Barton Group](https://www.compbio.dundee.ac.uk), part of the [School of Life Science's Division of Computational Biology](https://www.dundee.ac.uk/life-sciences/research/computational-biology) at the University of Dundee in Scotland, UK.",
+  "id": 685,
+  "image_url": null,
+  "title": "Jalview",
+  "updated_at": "2023-09-19T06:53:59.659Z",
+  "url": "https://tess.elixir-europe.org/content_providers/jalview-658bf3af-3cd2-4ae1-a832-18910e04cf57"
+ },
+ {
+  "contact": "mwang20@bradford.ac.uk",
+  "created_at": "2024-03-04T05:10:53.888Z",
+  "description": "Test for Elixir fellowship",
+  "id": 728,
+  "image_url": null,
+  "title": "Mingkai's Website",
+  "updated_at": "2024-03-04T05:10:53.888Z",
+  "url": "https://tess.elixir-europe.org/content_providers/mingkai-s-website"
+ },
+ {
+  "contact": "Contact@PINK-Project.eu",
+  "created_at": "2024-07-02T11:23:47.303Z",
+  "description": "Safe-and-Sustainable-by-Design (SSbD) advanced materials and chemicals (AdMas&Chems) are a central requirement for reaching the ambitious goal of making Europe the first digitally-enabled circular, climate-neutral and sustainable economy. Such new AdMas&Chems need to provide the high functionality required for their advanced applications, whilst simultaneously exhibiting improved safety and sustainability performances that take into account the complete value chain and life cycle, as outlined in the SSbD framework proposed by the EU Joint Research Centre and adopted in the Commission Recommendation of 8 Dec. 2022. To facilitate adoption by industry and, by doing so, foster the twin green and digital transition of Europe’s economy, PINK’s overarching aim is to produce innovative modelling software and integrated workflows for the development of AdMas&Chems, which are combined into an industry-ready open innovation platform, the PINK In Silico Hub (PINKISH).",
+  "id": 777,
+  "image_url": null,
+  "title": "PINK project",
+  "updated_at": "2024-07-02T11:23:47.303Z",
+  "url": "https://tess.elixir-europe.org/content_providers/pink-project"
+ },
+ {
+  "contact": null,
+  "created_at": "2018-10-18T07:38:41.284Z",
+  "description": "Faculty of Medicine is part of University of Ljubljana, the oldest and largest institution of higher education in Slovenia. The faculty carries out research and provides training in the fields of medicine, dental medicine and life sciences.",
+  "id": 104,
+  "image_url": null,
+  "title": "University of Ljubljana, Faculty of Medicine",
+  "updated_at": "2018-10-18T07:38:41.284Z",
+  "url": "https://tess.elixir-europe.org/content_providers/university-of-ljubljana-faculty-of-medicine"
+ },
+ {
+  "contact": null,
+  "created_at": "2022-08-11T13:47:26.849Z",
+  "description": null,
+  "id": 648,
+  "image_url": null,
+  "title": "University College London",
+  "updated_at": "2022-08-11T13:47:26.849Z",
+  "url": "https://tess.elixir-europe.org/content_providers/university-college-london"
+ },
+ {
+  "contact": "contact@workflow4metabolomics.org",
+  "created_at": "2022-11-08T11:05:58.412Z",
+  "description": "In the context of collaboration between metabolomics (MetaboHUB French infrastructure) and bioinformatics platforms (IFB: Institut Français de Bioinformatique), we have developed full LC/MS, FIA-MS, GC/MS and NMR pipelines using Galaxy framework for data analysis including preprocessing, normalization, quality control, statistical analysis (Univariate, Multivariate PLS/OPLS) and annotation steps. Those modular and extensible workflows are composed with existing components (XCMS and CAMERA packages, etc.) but also a whole suite of complementary homemade tools. This implementation is accessible through a web interface, which guarantees the parameters completeness. The advanced features of Galaxy have made possible the integration of components from different sources and of different types. Thus, an extensible Virtual Research Environment (VRE) is offered to metabolomics communities (platforms, end users, etc.), and enables preconfigured workflows sharing for new users, but also experts in the field.",
+  "id": 659,
+  "image_url": null,
+  "title": "Workflow4metabolomics",
+  "updated_at": "2022-11-08T11:20:07.042Z",
+  "url": "https://tess.elixir-europe.org/content_providers/workflow4metaolomics"
+ },
+ {
+  "contact": null,
+  "created_at": "2017-04-07T01:35:14.226Z",
+  "description": "The Australian Bioinformatics And Computational Biology Society (ABACBS, pron.ˈabəkəs) is focused on the science and profession of bioinformatics and computational biology in Australia.\r\n\r\nABACBS aims to:\r\n- strengthen the science and profession\r\n- encourage and support students\r\n- provide representation and advocacy\r\n- promote interaction and awareness\r\nof bioinformatics and computational biology.",
+  "id": 74,
+  "image_url": null,
+  "title": "The Australian Bioinformatics And Computational Biology Society (ABACBS)",
+  "updated_at": "2017-04-07T01:35:14.226Z",
+  "url": "https://tess.elixir-europe.org/content_providers/the-australian-bioinformatics-and-computational-biology-society-abacbs"
+ },
+ {
+  "contact": "",
+  "created_at": "2026-08-12T10:26:58.088Z",
+  "description": "The FRDN supports individual institutions in implementing the Open Science policy of the Flemish government and fosters connections with international initiatives, including the European Open Science Cloud (EOSC).",
+  "id": 842,
+  "image_url": null,
+  "title": "FRDN",
+  "updated_at": "2026-08-12T10:26:58.088Z",
+  "url": "https://tess.elixir-europe.org/content_providers/frdn"
+ },
+ {
+  "contact": "",
+  "created_at": "2026-10-13T13:38:29.050Z",
+  "description": "Scientific progress in UKRI-funded research increasingly depends on sizable, cutting-edge computing resources to enable the analysis of complex datasets. Needs have grown significantly with the advent of large machine learning models for data analysis and information processing at all stages of the research lifecycle.\r\n\r\nThe SusTraIN project will support the transition of DRIs towards environmentally sustainable computing through the creation of training resources and reproducible workflow examples, designed for diverse stakeholder groups, including researchers, digital research technical professionals (dRTPs), infrastructure managers, and students. These resources will be hosted on a light-weight accessible training infrastructure that can be sustained in time and become a source for NetDRIVE and UKRI platforms.\r\n\r\nThis project will provide training material to be included in catalogues, and a living review of green software training and good practices to support the Net Zero transition of DRI stakeholders. Procedures to collect and include further material in EVERSE-TeSS, and to seamlessly include selected material into a central UKRI hub (as per UKRI-Net-Zero scoping report recommendations ) will also be developed.",
+  "id": 845,
+  "image_url": null,
+  "title": "SusTraIN",
+  "updated_at": "2026-10-13T13:38:29.050Z",
+  "url": "https://tess.elixir-europe.org/content_providers/sustrain"
+ },
+ {
+  "contact": "jorge.miguel.ferreira.silva@ua.pt",
+  "created_at": "2026-10-11T23:29:14.118Z",
+  "description": "BioChef is a visual workflow builder for genomics that runs bioinformatics tools in the browser with WebAssembly. Hands-on tutorials: read QC, mapping, variants, assembly, gene prediction and phylogenetics.",
+  "id": 844,
+  "image_url": "https://home.biochef.app/img/biochef-logo.png",
+  "title": "BioChef",
+  "updated_at": "2026-10-11T23:29:14.118Z",
+  "url": "https://tess.elixir-europe.org/content_providers/biochef"
+ },
+ {
+  "contact": "feser@ipk-gatersleben.de",
+  "created_at": "2026-11-20T10:16:16.324Z",
+  "description": "Scorpion is the KPI monitoring software of de.NBI / ELIXIR-DE and some NFDI consortia. This provider lists training, hackathons and other events related to Scorpion.",
+  "id": 850,
+  "image_url": null,
+  "title": "Scorpion",
+  "updated_at": "2026-11-20T10:16:16.324Z",
+  "url": "https://tess.elixir-europe.org/content_providers/scorpion"
+ },
+ {
+  "contact": "Konstantinos Daniilidis",
+  "created_at": "2026-10-16T09:00:50.679Z",
+  "description": "The Sustainable Healthcare with Digital Health Data Competence is a transformative initiative aiming to address the pressing need for advanced digital skills in healthcare by preparing professionals to navigate a rapidly digitizing landscape and empowering them to leverage data for sustainable healthcare solutions.",
+  "id": 846,
+  "image_url": null,
+  "title": "Sustainable Healthcare with Digital Health Data Competence",
+  "updated_at": "2026-10-16T09:03:25.883Z",
+  "url": "https://tess.elixir-europe.org/content_providers/sustainable-healthcare-with-digital-health-data-competence"
+ },
+ {
+  "contact": "info@sequentiabiotech.com",
+  "created_at": "2026-12-12T18:58:17.931Z",
+  "description": "**Sequentia Biotech** is a bioinformatics company specializing in multi-omics data analysis, software development, and scientific consulting for academia, healthcare, and industry.\r\n\r\nThrough **Sequentia Academy**, we provide practical, expert-led bioinformatics training designed to help researchers, clinicians, and life-science professionals analyze and interpret omics data independently. Our live, interactive online courses combine theoretical foundations with hands-on computational sessions in real-world analysis environments.\r\n\r\n### Key Training Areas\r\n* **Foundations & Workflows:** Linux command line, R programming, reproducible bioinformatics pipelines with Nextflow, and AI/LLM integration for omics data.\r\n* **Transcriptomics & Epigenomics:** End-to-end RNA-seq data analysis, single-cell transcriptomics, and chromatin profiling.\r\n* **Microbiology & Metagenomics:** Microbiome analysis and applied microbial genomics (including antimicrobial resistance and virulence markers).\r\n* **Genomics:** Somatic and germline variant analysis, cancer genomics, and downstream biological interpretation.\r\n\r\nExplore our upcoming courses and custom training programs at [Sequentia Academy](https://www.sequentiabiotech.com/training/).",
+  "id": 856,
+  "image_url": null,
+  "title": "Sequentia Biotech SL",
+  "updated_at": "2026-12-12T18:58:17.931Z",
+  "url": "https://tess.elixir-europe.org/content_providers/sequentia-biotech-sl"
+ }
+]
