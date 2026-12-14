@@ -17,3 +17,10 @@ jobs:
       - run: uv run pytest -q
       - name: validate checked-in data
         run: uv run bits validate
+      - name: committed outputs match a rebuild from snapshots
+        run: |
+          uv run bits harvest --no-fetch
+          uv run bits build
+          uv run bits render
+          git status --porcelain
+          git diff --exit-code

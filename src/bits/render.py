@@ -46,6 +46,17 @@ DEFAULT_KEYWORDS = ["Bioconductor"]
 @cache
 def _validator(profile: str) -> Draft7Validator:
     schema = json.loads((SCHEMAS / "bioschemas" / f"{profile}_1.0-RELEASE.json").read_text())
+    # Upstream quirk: the profiles define Duration and DateTime as objects only,
+    # but schema.org (and the profile's own examples, e.g. 'PT30M') use ISO 8601
+    # text. Accept both; the text forms stay disjoint from sibling 'date' strings
+    # in oneOf.
+    text = {
+        "duration": {"type": "string", "pattern": "^P"},
+        "datetime": {"type": "string", "format": "date-time"},
+    }
+    for name, alt in text.items():
+        if name in schema.get("definitions", {}):
+            schema["definitions"][name] = {"anyOf": [schema["definitions"][name], alt]}
     # Format checking matters: e.g. Course keywords is oneOf[string, string+uri],
     # which only discriminates when 'uri' is actually checked.
     return Draft7Validator(schema, format_checker=Draft7Validator.FORMAT_CHECKER)
@@ -87,6 +98,46 @@ def _keywords(e: dict) -> list[str]:
     return list(dict.fromkeys(kws + DEFAULT_KEYWORDS))
 
 
+# R/SPDX-ish license strings seen in sources -> SPDX ids. The profile wants a URL.
+_LICENSES = {
+    "ccby40": "CC-BY-4.0",
+    "ccbysa40": "CC-BY-SA-4.0",
+    "cc040": "CC0-1.0",
+    "cc0": "CC0-1.0",
+    "ccbync40": "CC-BY-NC-4.0",
+    "ccbyncsa40": "CC-BY-NC-SA-4.0",
+    "mit": "MIT",
+    "artistic20": "Artistic-2.0",
+    "gpl3": "GPL-3.0-only",
+    "gpl2": "GPL-2.0-only",
+    "gpl>=3": "GPL-3.0-or-later",
+    "gpl>=2": "GPL-2.0-or-later",
+    "apache20": "Apache-2.0",
+    "bsd3clause": "BSD-3-Clause",
+    "bsd2clause": "BSD-2-Clause",
+    "lgpl3": "LGPL-3.0-only",
+}
+
+
+def license_url(s: str) -> str | None:
+    """'MIT + file LICENSE' -> https://spdx.org/licenses/MIT; URLs pass through;
+    unknown strings ('file LICENSE', 'other') -> None."""
+    s = s.strip()
+    if s.startswith(("http://", "https://")):
+        return s
+    first = s.split("|")[0].split("+")[0]
+    key = first.lower().replace("license", "").replace("version", "")
+    key = "".join(c for c in key if c.isalnum() or c in ">=")
+    key = key.replace("gpl>=30", "gpl>=3").replace("gpl30", "gpl3")
+    spdx = _LICENSES.get(key)
+    return f"https://spdx.org/licenses/{spdx}" if spdx else None
+
+
+def _date(s: str | None) -> str | None:
+    """Profile wants a full date: truncate datetimes, drop year-only/year-month."""
+    return s[:10] if s and len(s) >= 10 else None
+
+
 def _ref(target: str, entities: dict) -> dict | None:
     """A {'@id': url, 'name': ...} reference to another entity, if we know it."""
     t = entities.get(target)
@@ -114,8 +165,8 @@ def _common(e: dict, profile: str, type_: str) -> dict:
         out["educationalLevel"] = e["level"]
     if e.get("audience"):
         out["audience"] = [{"@type": "Audience", "audienceType": a} for a in e["audience"]]
-    if e.get("license"):
-        out["license"] = e["license"]
+    if e.get("license") and (lic := license_url(e["license"])):
+        out["license"] = lic
     if e.get("duration"):
         out["timeRequired"] = e["duration"]
     if e.get("packages"):
@@ -178,8 +229,8 @@ def course_instance(run: dict) -> dict:
     elif run.get("course_mode") == "online":
         out["location"] = {"@type": "VirtualLocation", "url": run["url"]}
     for src, dst in (("start_date", "startDate"), ("end_date", "endDate")):
-        if run.get(src):
-            out[dst] = run[src]
+        if d := _date(run.get(src)):
+            out[dst] = d
     instructors = [p for p in run.get("people", []) if p.get("role") in (None, "instructor")]
     if instructors:
         out["instructor"] = [_person(p) for p in instructors]

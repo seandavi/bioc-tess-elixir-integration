@@ -1,1 +1,574 @@
-[]
+[
+ {
+  "@context": "https://schema.org/",
+  "@type": "Course",
+  "@id": "https://biocorecrg.github.io/CoursesCRG_Containers_Nextflow_May_2022/",
+  "http://purl.org/dc/terms/conformsTo": {
+   "@id": "https://bioschemas.org/profiles/Course/1.0-RELEASE",
+   "@type": "CreativeWork"
+  },
+  "name": "biocorecrg/CoursesCRG_Containers_Nextflow_May_2022",
+  "description": "Slow-paced containers and Nextflow course for beginners.",
+  "keywords": "Nextflow, Workflows, Bioconductor",
+  "url": "https://biocorecrg.github.io/CoursesCRG_Containers_Nextflow_May_2022/",
+  "sameAs": [
+   "https://github.com/biocorecrg/CoursesCRG_Containers_Nextflow_May_2022"
+  ]
+ },
+ {
+  "@context": "https://schema.org/",
+  "@type": "Course",
+  "@id": "https://biocorecrg.github.io/ELIXIR_containers_nextflow/",
+  "http://purl.org/dc/terms/conformsTo": {
+   "@id": "https://bioschemas.org/profiles/Course/1.0-RELEASE",
+   "@type": "CreativeWork"
+  },
+  "name": "biocorecrg/ELIXIR_containers_nextflow",
+  "description": "ELIXIR VIB-CRG courses on containers (Docker + Singularity) and Nextflow.",
+  "keywords": "Nextflow, Workflows, Bioconductor",
+  "url": "https://biocorecrg.github.io/ELIXIR_containers_nextflow/",
+  "sameAs": [
+   "https://github.com/biocorecrg/ELIXIR_containers_nextflow"
+  ]
+ },
+ {
+  "@context": "https://schema.org/",
+  "@type": "Course",
+  "@id": "https://biocorecrg.github.io/PhD_course_genomics_format/",
+  "http://purl.org/dc/terms/conformsTo": {
+   "@id": "https://bioschemas.org/profiles/Course/1.0-RELEASE",
+   "@type": "CreativeWork"
+  },
+  "name": "biocorecrg/PhD_course_genomics_format",
+  "description": "PhD course about genomics format",
+  "keywords": "Genomics, Next generation sequencing, Transcriptomics, Variant analysis, Bioconductor",
+  "url": "https://biocorecrg.github.io/PhD_course_genomics_format/",
+  "sameAs": [
+   "https://github.com/biocorecrg/PhD_course_genomics_format"
+  ]
+ },
+ {
+  "@context": "https://schema.org/",
+  "@type": "Course",
+  "@id": "https://biocorecrg.github.io/RNAseq_course_2019/",
+  "http://purl.org/dc/terms/conformsTo": {
+   "@id": "https://bioschemas.org/profiles/Course/1.0-RELEASE",
+   "@type": "CreativeWork"
+  },
+  "name": "biocorecrg/RNAseq_course_2019",
+  "description": "Material for the RNAseq course",
+  "keywords": "RNA-seq, Transcriptomics, Bioconductor",
+  "url": "https://biocorecrg.github.io/RNAseq_course_2019/",
+  "sameAs": [
+   "https://github.com/biocorecrg/RNAseq_course_2019"
+  ]
+ },
+ {
+  "@context": "https://schema.org/",
+  "@type": "Course",
+  "@id": "https://biocorecrg.github.io/SIB_course_nextflow_Nov_2021/docs/",
+  "http://purl.org/dc/terms/conformsTo": {
+   "@id": "https://bioschemas.org/profiles/Course/1.0-RELEASE",
+   "@type": "CreativeWork"
+  },
+  "name": "biocorecrg/SIB_course_nextflow_Nov_2021",
+  "description": "Nextflow course 2021",
+  "keywords": "Nextflow, Workflows, Bioconductor",
+  "url": "https://biocorecrg.github.io/SIB_course_nextflow_Nov_2021/docs/",
+  "sameAs": [
+   "https://github.com/biocorecrg/SIB_course_nextflow_Nov_2021"
+  ]
+ },
+ {
+  "@context": "https://schema.org/",
+  "@type": "Course",
+  "@id": "https://github.com/Bioconductor/BiocAdvanced",
+  "http://purl.org/dc/terms/conformsTo": {
+   "@id": "https://bioschemas.org/profiles/Course/1.0-RELEASE",
+   "@type": "CreativeWork"
+  },
+  "name": "Training material for advanced R / Bioconductor courses",
+  "description": "This package contains training material for advanced R and Bioconductor courses. Each course is git branch; the README file links to the github-based source repository.",
+  "keywords": "Bioconductor",
+  "url": "https://github.com/Bioconductor/BiocAdvanced",
+  "license": "https://spdx.org/licenses/Artistic-2.0"
+ },
+ {
+  "@context": "https://schema.org/",
+  "@type": "Course",
+  "@id": "https://github.com/Bioconductor/BiocIntro",
+  "http://purl.org/dc/terms/conformsTo": {
+   "@id": "https://bioschemas.org/profiles/Course/1.0-RELEASE",
+   "@type": "CreativeWork"
+  },
+  "name": "Training Material for Introductory R Courses",
+  "description": "Vignettes and resources to support introductory R training courses.",
+  "keywords": "Bioconductor",
+  "url": "https://github.com/Bioconductor/BiocIntro",
+  "license": "https://spdx.org/licenses/Artistic-2.0"
+ },
+ {
+  "@context": "https://schema.org/",
+  "@type": "Course",
+  "@id": "https://github.com/Bioconductor/BiocTrainer",
+  "http://purl.org/dc/terms/conformsTo": {
+   "@id": "https://bioschemas.org/profiles/Course/1.0-RELEASE",
+   "@type": "CreativeWork"
+  },
+  "name": "Notes for 'train-the-trainer' sessions",
+  "description": "This package contains notes and lessons for 'train-the-trainer' sessions, emphasizing pedagogic approaches rather than learning material.",
+  "keywords": "Bioconductor",
+  "url": "https://github.com/Bioconductor/BiocTrainer"
+ },
+ {
+  "@context": "https://schema.org/",
+  "@type": "Course",
+  "@id": "https://github.com/Bioconductor/IntermediateR",
+  "http://purl.org/dc/terms/conformsTo": {
+   "@id": "https://bioschemas.org/profiles/Course/1.0-RELEASE",
+   "@type": "CreativeWork"
+  },
+  "name": "Training Material for Intermediate R Workshop",
+  "description": "This package contains material used during Intermediate R workshops.",
+  "keywords": "Bioconductor",
+  "url": "https://github.com/Bioconductor/IntermediateR",
+  "license": "https://spdx.org/licenses/Artistic-2.0"
+ },
+ {
+  "@context": "https://schema.org/",
+  "@type": "Course",
+  "@id": "https://github.com/Bioconductor/LearnBioconductor",
+  "http://purl.org/dc/terms/conformsTo": {
+   "@id": "https://bioschemas.org/profiles/Course/1.0-RELEASE",
+   "@type": "CreativeWork"
+  },
+  "name": "Learning R / Bioconductor for Sequence Analysis",
+  "description": "This course is directed at beginning and intermediate students who would like an introduction to the analysis and comprehension of high-throughput sequence data using R and Bioconductor. Day 1 focuses on learning essential background: an introduction to the R programming language; central concepts for effective use of Bioconductor software; and an overview of high-throughput sequence analysis work flows. Day 2 emphasizes use of Bioconductor for specific tasks: an RNA-seq differential expression work flow; exploratory, machine learning, and other statistical tasks; gene set enrichment; and annotation.  Day 3 transitions to understanding effective approaches for managing larger challenges: strategies for working with large data, writing re-usable functions, developing reproducible reports and work flows, and visualizing results. The course combines lectures with extensive hands-on practicals; students are required to bring a laptop with wireless internet access and a modern version of the Chrome or Safari web browser.",
+  "keywords": "Bioconductor",
+  "url": "https://github.com/Bioconductor/LearnBioconductor",
+  "license": "https://spdx.org/licenses/Artistic-2.0"
+ },
+ {
+  "@context": "https://schema.org/",
+  "@type": "Course",
+  "@id": "https://github.com/Bioconductor/UseBioconductor",
+  "http://purl.org/dc/terms/conformsTo": {
+   "@id": "https://bioschemas.org/profiles/Course/1.0-RELEASE",
+   "@type": "CreativeWork"
+  },
+  "name": "Use R / Bioconductor for Sequence Analysis",
+  "description": "This course is directed at intermediate users wanting to make effective use of R / Bioconductor for the analysis and comprehension of high-throughput sequence data using R and Bioconductor. The README.md file in the root directory of the package gitub repository outlines detailed content. The course combines lectures with extensive hands-on practicals; participants are required to bring a laptop with wireless internet access and a modern version of the Chrome or Safari web browser.",
+  "keywords": "Bioconductor",
+  "url": "https://github.com/Bioconductor/UseBioconductor",
+  "license": "https://spdx.org/licenses/Artistic-2.0",
+  "mentions": [
+   {
+    "@type": "SoftwareApplication",
+    "name": "devtools",
+    "url": "https://bioconductor.org/packages/devtools"
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org/",
+  "@type": "Course",
+  "@id": "https://www.physalia-courses.org/courses-workshops/course18/",
+  "http://purl.org/dc/terms/conformsTo": {
+   "@id": "https://bioschemas.org/profiles/Course/1.0-RELEASE",
+   "@type": "CreativeWork"
+  },
+  "name": "Single-cell RNA-seq analysis with R/Bioconductor",
+  "description": "Course: Single-cell RNA-seq analysis with R/Bioconductor.",
+  "keywords": "Bioconductor",
+  "url": "https://www.physalia-courses.org/courses-workshops/course18/",
+  "hasCourseInstance": [
+   {
+    "@type": "CourseInstance",
+    "name": "single-cell RNA-seq analysis with R/Bioconductor",
+    "url": "https://bioconductor.org/help/events/?event=physalia-june-2022",
+    "courseMode": "online",
+    "location": "virtual",
+    "startDate": "2022-06-06",
+    "endDate": "2022-06-10"
+   },
+   {
+    "@type": "CourseInstance",
+    "name": "Single-Cell RNAseq with R/Bioconductor",
+    "url": "https://bioconductor.org/help/events/?event=physalia-jun-2023",
+    "courseMode": "online",
+    "location": "Online",
+    "startDate": "2023-06-05",
+    "endDate": "2023-06-09"
+   },
+   {
+    "@type": "CourseInstance",
+    "name": "Single-cell RNA-seq analysis with R/Bioconductor (17-21 November 2025)",
+    "url": "https://training.bioconductor.org/workshops/index.html?run=physalia-single-cell-rna-seq-analysis-with-r-bioconductor-2025-11-17",
+    "courseMode": "online",
+    "location": "Online",
+    "startDate": "2025-11-17",
+    "endDate": "2025-11-21",
+    "instructor": [
+     {
+      "@type": "Person",
+      "name": "Fabricio Almeida-Silva"
+     },
+     {
+      "@type": "Person",
+      "name": "Jacques Serizay"
+     },
+     {
+      "@type": "Person",
+      "name": "Orr Ashenberg"
+     }
+    ]
+   },
+   {
+    "@type": "CourseInstance",
+    "name": "Single-cell RNA-seq analysis with R/Bioconductor (16-20 November 2026)",
+    "url": "https://training.bioconductor.org/workshops/index.html?run=physalia-single-cell-rna-seq-analysis-with-r-bioconductor-2026-11-16",
+    "courseMode": "online",
+    "location": "Online",
+    "startDate": "2026-11-16",
+    "endDate": "2026-11-20",
+    "instructor": [
+     {
+      "@type": "Person",
+      "name": "Fabricio Almeida-Silva"
+     },
+     {
+      "@type": "Person",
+      "name": "Jacques Serizay"
+     },
+     {
+      "@type": "Person",
+      "name": "Orr Ashenberg"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org/",
+  "@type": "Course",
+  "@id": "https://www.physalia-courses.org/courses-workshops/course55/",
+  "http://purl.org/dc/terms/conformsTo": {
+   "@id": "https://bioschemas.org/profiles/Course/1.0-RELEASE",
+   "@type": "CreativeWork"
+  },
+  "name": "Metabolomics with R/Bioconductor",
+  "description": "Course: Metabolomics with R/Bioconductor.",
+  "keywords": "Bioconductor",
+  "url": "https://www.physalia-courses.org/courses-workshops/course55/",
+  "hasCourseInstance": [
+   {
+    "@type": "CourseInstance",
+    "name": "Metabolomics with R/Bioconductor (16,17,18,20 November 2026)",
+    "url": "https://training.bioconductor.org/workshops/index.html?run=physalia-metabolomics-with-r-bioconductor-2026-11-16",
+    "courseMode": "online",
+    "location": "Online",
+    "startDate": "2026-11-16",
+    "endDate": "2026-11-20",
+    "instructor": [
+     {
+      "@type": "Person",
+      "name": "Pietro Franceschi"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org/",
+  "@type": "Course",
+  "@id": "https://www.physalia-courses.org/courses-workshops/course59b/",
+  "http://purl.org/dc/terms/conformsTo": {
+   "@id": "https://bioschemas.org/profiles/Course/1.0-RELEASE",
+   "@type": "CreativeWork"
+  },
+  "name": "Epigenomics Data Analysis",
+  "description": "Course: Epigenomics Data Analysis.",
+  "keywords": "Bioconductor",
+  "url": "https://www.physalia-courses.org/courses-workshops/course59b/",
+  "hasCourseInstance": [
+   {
+    "@type": "CourseInstance",
+    "name": "Epigenomics Data Analysis (13-17 April 2026)",
+    "url": "https://training.bioconductor.org/workshops/index.html?run=physalia-epigenomics-data-analysis-2026-04-13",
+    "courseMode": "online",
+    "location": "Online",
+    "startDate": "2026-04-13",
+    "endDate": "2026-04-17",
+    "instructor": [
+     {
+      "@type": "Person",
+      "name": "Jacques Serizay"
+     }
+    ]
+   },
+   {
+    "@type": "CourseInstance",
+    "name": "Epigenomics Data Analysis (22-26 February 2027)",
+    "url": "https://training.bioconductor.org/workshops/index.html?run=physalia-epigenomics-data-analysis-2027-02-22",
+    "courseMode": "online",
+    "location": "Online",
+    "startDate": "2027-02-22",
+    "endDate": "2027-02-26",
+    "instructor": [
+     {
+      "@type": "Person",
+      "name": "Jacques Serizay"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org/",
+  "@type": "Course",
+  "@id": "https://www.physalia-courses.org/courses-workshops/isee/",
+  "http://purl.org/dc/terms/conformsTo": {
+   "@id": "https://bioschemas.org/profiles/Course/1.0-RELEASE",
+   "@type": "CreativeWork"
+  },
+  "name": "Exploring and Visualizing Omics Data with iSEE",
+  "description": "Course: Exploring and Visualizing Omics Data with iSEE.",
+  "keywords": "Bioconductor",
+  "url": "https://www.physalia-courses.org/courses-workshops/isee/",
+  "hasCourseInstance": [
+   {
+    "@type": "CourseInstance",
+    "name": "Exploring and Visualizing Omics Data with iSEE (25-26 November 2026)",
+    "url": "https://training.bioconductor.org/workshops/index.html?run=physalia-exploring-and-visualizing-omics-data-with-isee-2026-11-25",
+    "courseMode": "online",
+    "location": "Online",
+    "startDate": "2026-11-25",
+    "endDate": "2026-11-26",
+    "instructor": [
+     {
+      "@type": "Person",
+      "name": "Federico Marini"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org/",
+  "@type": "Course",
+  "@id": "https://www.physalia-courses.org/courses-workshops/metatranscriptomics/",
+  "http://purl.org/dc/terms/conformsTo": {
+   "@id": "https://bioschemas.org/profiles/Course/1.0-RELEASE",
+   "@type": "CreativeWork"
+  },
+  "name": "Statistical Methods for Metatranscriptomics",
+  "description": "Course: Statistical Methods for Metatranscriptomics.",
+  "keywords": "Bioconductor",
+  "url": "https://www.physalia-courses.org/courses-workshops/metatranscriptomics/",
+  "hasCourseInstance": [
+   {
+    "@type": "CourseInstance",
+    "name": "Statistical Methods for Metatranscriptomics (27-29 April 2026)",
+    "url": "https://training.bioconductor.org/workshops/index.html?run=physalia-statistical-methods-for-metatranscriptomics-2026-04-27",
+    "courseMode": "online",
+    "location": "Online",
+    "startDate": "2026-04-27",
+    "endDate": "2026-04-29",
+    "instructor": [
+     {
+      "@type": "Person",
+      "name": "Himel Mallick"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org/",
+  "@type": "Course",
+  "@id": "https://www.physalia-courses.org/courses-workshops/multiomicsbioconductor/",
+  "http://purl.org/dc/terms/conformsTo": {
+   "@id": "https://bioschemas.org/profiles/Course/1.0-RELEASE",
+   "@type": "CreativeWork"
+  },
+  "name": "Orchestrating Multi-omics Analysis with Bioconductor",
+  "description": "Course: Orchestrating Multi-omics Analysis with Bioconductor.",
+  "keywords": "Bioconductor",
+  "url": "https://www.physalia-courses.org/courses-workshops/multiomicsbioconductor/",
+  "hasCourseInstance": [
+   {
+    "@type": "CourseInstance",
+    "name": "Orchestrating Multi-omics Analysis with Bioconductor (19-23 April 2027)",
+    "url": "https://training.bioconductor.org/workshops/index.html?run=physalia-orchestrating-multi-omics-analysis-with-bioconductor-2027-04-19",
+    "courseMode": "online",
+    "location": "Online",
+    "startDate": "2027-04-19",
+    "endDate": "2027-04-23",
+    "instructor": [
+     {
+      "@type": "Person",
+      "name": "Himel Mallick"
+     },
+     {
+      "@type": "Person",
+      "name": "Leo Lahti"
+     },
+     {
+      "@type": "Person",
+      "name": "Tuomas Borman"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org/",
+  "@type": "Course",
+  "@id": "https://www.physalia-courses.org/courses-workshops/network-analysis-in-r/",
+  "http://purl.org/dc/terms/conformsTo": {
+   "@id": "https://bioschemas.org/profiles/Course/1.0-RELEASE",
+   "@type": "CreativeWork"
+  },
+  "name": "Network Analysis in R",
+  "description": "Course: Network Analysis in R.",
+  "keywords": "Bioconductor",
+  "url": "https://www.physalia-courses.org/courses-workshops/network-analysis-in-r/",
+  "hasCourseInstance": [
+   {
+    "@type": "CourseInstance",
+    "name": "Network Analysis in R (4-7 May 2026)",
+    "url": "https://training.bioconductor.org/workshops/index.html?run=physalia-network-analysis-in-r-2026-05-04",
+    "courseMode": "online",
+    "location": "Online",
+    "startDate": "2026-05-04",
+    "endDate": "2026-05-07",
+    "instructor": [
+     {
+      "@type": "Person",
+      "name": "Fabricio Almeida-Silva"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org/",
+  "@type": "Course",
+  "@id": "https://www.physalia-courses.org/courses-workshops/network-in-systems-biology/",
+  "http://purl.org/dc/terms/conformsTo": {
+   "@id": "https://bioschemas.org/profiles/Course/1.0-RELEASE",
+   "@type": "CreativeWork"
+  },
+  "name": "Network Analysis in Systems Biology with R/Bioconductor",
+  "description": "This course will introduce participants with the inference and analysis of biological networks from RNA-seq data using R and Bioconductor packages. The course will cover data structures for quantitative data and graphs, statistical methods for network inference, functional analyses of biological networks, and network comparison. At the end of the course, participants will be able to infer and analyze gene coexpression networks (GCNs) and gene regulatory networks (GRNs), compare networks, and integrate GCNs with genetic markers to prioritize candidate genes associated with traits.",
+  "keywords": "physalia-Sep-2023, Bioconductor",
+  "url": "https://www.physalia-courses.org/courses-workshops/network-in-systems-biology/",
+  "hasCourseInstance": [
+   {
+    "@type": "CourseInstance",
+    "name": "Network Analysis in Systems Biology with R/Bioconductor (5-8 October 2026)",
+    "url": "https://training.bioconductor.org/workshops/index.html?run=physalia-network-analysis-in-systems-biology-with-r-bioconductor-2026-10-05",
+    "courseMode": "online",
+    "location": "Online",
+    "startDate": "2026-10-05",
+    "endDate": "2026-10-08",
+    "instructor": [
+     {
+      "@type": "Person",
+      "name": "Fabricio Almeida-Silva"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org/",
+  "@type": "Course",
+  "@id": "https://www.physalia-courses.org/courses-workshops/spatial-omics-1/",
+  "http://purl.org/dc/terms/conformsTo": {
+   "@id": "https://bioschemas.org/profiles/Course/1.0-RELEASE",
+   "@type": "CreativeWork"
+  },
+  "name": "Spatial Omics in R/Bioconductor",
+  "description": "Course: Spatial Omics in R/Bioconductor.",
+  "keywords": "Bioconductor",
+  "url": "https://www.physalia-courses.org/courses-workshops/spatial-omics-1/",
+  "hasCourseInstance": [
+   {
+    "@type": "CourseInstance",
+    "name": "Spatial Omics in R/Bioconductor (18-20 May 2026)",
+    "url": "https://training.bioconductor.org/workshops/index.html?run=physalia-spatial-omics-in-r-bioconductor-2026-05-18",
+    "courseMode": "online",
+    "location": "Online",
+    "startDate": "2026-05-18",
+    "endDate": "2026-05-20",
+    "instructor": [
+     {
+      "@type": "Person",
+      "name": "Stefano Mangiola"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org/",
+  "@type": "Course",
+  "@id": "https://www.physalia-courses.org/courses-workshops/spatial-proteomics-in-r/",
+  "http://purl.org/dc/terms/conformsTo": {
+   "@id": "https://bioschemas.org/profiles/Course/1.0-RELEASE",
+   "@type": "CreativeWork"
+  },
+  "name": "Spatial Proteomics Data Analysis in R/Bioconductor: From Mass Spectrometry to Subcellular Maps",
+  "description": "Course: Spatial Proteomics Data Analysis in R/Bioconductor: From Mass Spectrometry to Subcellular Maps.",
+  "keywords": "Bioconductor",
+  "url": "https://www.physalia-courses.org/courses-workshops/spatial-proteomics-in-r/",
+  "hasCourseInstance": [
+   {
+    "@type": "CourseInstance",
+    "name": "Spatial Proteomics Data Analysis in R/Bioconductor: From Mass Spectrometry to Subcellular Maps (10-12 November 2026)",
+    "url": "https://training.bioconductor.org/workshops/index.html?run=physalia-spatial-proteomics-data-analysis-in-r-bioconductor-from-mass-spectrometry-to-subcellular-maps-2026-11-10",
+    "courseMode": "online",
+    "location": "Online",
+    "startDate": "2026-11-10",
+    "endDate": "2026-11-12",
+    "instructor": [
+     {
+      "@type": "Person",
+      "name": "Lisa Breckels"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org/",
+  "@type": "Course",
+  "@id": "https://www.physalia-courses.org/courses-workshops/st4beginners/",
+  "http://purl.org/dc/terms/conformsTo": {
+   "@id": "https://bioschemas.org/profiles/Course/1.0-RELEASE",
+   "@type": "CreativeWork"
+  },
+  "name": "Spatial Transcriptomics for Beginners",
+  "description": "Course: Spatial Transcriptomics for Beginners.",
+  "keywords": "Bioconductor",
+  "url": "https://www.physalia-courses.org/courses-workshops/st4beginners/",
+  "hasCourseInstance": [
+   {
+    "@type": "CourseInstance",
+    "name": "Spatial Transcriptomics for Beginners (9,11,13,16,18,20 March 2027)",
+    "url": "https://training.bioconductor.org/workshops/index.html?run=physalia-spatial-transcriptomics-for-beginners-2027-03-09",
+    "courseMode": "online",
+    "location": "Online",
+    "startDate": "2027-03-09",
+    "endDate": "2027-03-20",
+    "instructor": [
+     {
+      "@type": "Person",
+      "name": "Ludwig Geistlinger"
+     }
+    ]
+   }
+  ]
+ }
+]
