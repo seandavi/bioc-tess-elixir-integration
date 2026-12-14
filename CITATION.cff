@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or its data, please cite it as below."
+title: "BITS: Bioconductor into TeSS and Beyond"
+type: software
+authors:
+  - family-names: Davis
+    given-names: Sean
+license: MIT
+repository-code: "https://github.com/seandavi/bioc-tess-elixir-integration"
+keywords: [Bioconductor, TeSS, Bioschemas, ELIXIR, training, FAIR]
