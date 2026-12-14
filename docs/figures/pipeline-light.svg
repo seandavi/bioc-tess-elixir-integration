@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1290 560" width="1290" height="560" role="img" aria-label="BITS pipeline: sources to TeSS">
+<title>BITS pipeline: sources to TeSS</title>
+<defs><marker id="ah-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5a6e"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6fb2"/></marker><marker id="ah-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3f7f16"/></marker><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a86a00"/></marker><marker id="ah-coral" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c23b2a"/></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6a4fc7"/></marker></defs>
+<text x="20" y="30" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#a86a00" font-weight="700" text-anchor="start">SOURCES</text>
+<rect x="20" y="45" width="170" height="30" rx="10" fill="#a86a00" fill-opacity="0.13" stroke="#a86a00" stroke-width="2"/>
+<text x="105.0" y="71" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#14202e" font-weight="650" text-anchor="middle"></text>
+<text x="105" y="65" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#14202e" font-weight="500" text-anchor="middle">bioconductor.org</text>
+<path d="M190,60 L250,230" fill="none" stroke="#a86a00" stroke-width="2.2" marker-end="url(#ah-amber)"/>
+<rect x="20" y="83" width="170" height="30" rx="10" fill="#a86a00" fill-opacity="0.13" stroke="#a86a00" stroke-width="2"/>
+<text x="105.0" y="109" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#14202e" font-weight="650" text-anchor="middle"></text>
+<text x="105" y="103" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#14202e" font-weight="500" text-anchor="middle">YouTube</text>
+<path d="M190,98 L250,230" fill="none" stroke="#a86a00" stroke-width="2.2" marker-end="url(#ah-amber)"/>
+<rect x="20" y="121" width="170" height="30" rx="10" fill="#a86a00" fill-opacity="0.13" stroke="#a86a00" stroke-width="2"/>
+<text x="105.0" y="147" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#14202e" font-weight="650" text-anchor="middle"></text>
+<text x="105" y="141" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#14202e" font-weight="500" text-anchor="middle">Zenodo</text>
+<path d="M190,136 L250,230" fill="none" stroke="#a86a00" stroke-width="2.2" marker-end="url(#ah-amber)"/>
+<rect x="20" y="159" width="170" height="30" rx="10" fill="#a86a00" fill-opacity="0.13" stroke="#a86a00" stroke-width="2"/>
+<text x="105.0" y="185" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#14202e" font-weight="650" text-anchor="middle"></text>
+<text x="105" y="179" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#14202e" font-weight="500" text-anchor="middle">Orchestra</text>
+<path d="M190,174 L250,230" fill="none" stroke="#a86a00" stroke-width="2.2" marker-end="url(#ah-amber)"/>
+<rect x="20" y="197" width="170" height="30" rx="10" fill="#a86a00" fill-opacity="0.13" stroke="#a86a00" stroke-width="2"/>
+<text x="105.0" y="223" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#14202e" font-weight="650" text-anchor="middle"></text>
+<text x="105" y="217" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#14202e" font-weight="500" text-anchor="middle">conference sites</text>
+<path d="M190,212 L250,230" fill="none" stroke="#a86a00" stroke-width="2.2" marker-end="url(#ah-amber)"/>
+<rect x="20" y="235" width="170" height="30" rx="10" fill="#a86a00" fill-opacity="0.13" stroke="#a86a00" stroke-width="2"/>
+<text x="105.0" y="261" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#14202e" font-weight="650" text-anchor="middle"></text>
+<text x="105" y="255" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#14202e" font-weight="500" text-anchor="middle">GitHub</text>
+<path d="M190,250 L250,230" fill="none" stroke="#a86a00" stroke-width="2.2" marker-end="url(#ah-amber)"/>
+<rect x="20" y="273" width="170" height="30" rx="10" fill="#a86a00" fill-opacity="0.13" stroke="#a86a00" stroke-width="2"/>
+<text x="105.0" y="299" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#14202e" font-weight="650" text-anchor="middle"></text>
+<text x="105" y="293" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#14202e" font-weight="500" text-anchor="middle">books, workflows</text>
+<path d="M190,288 L250,230" fill="none" stroke="#a86a00" stroke-width="2.2" marker-end="url(#ah-amber)"/>
+<rect x="20" y="311" width="170" height="30" rx="10" fill="#a86a00" fill-opacity="0.13" stroke="#a86a00" stroke-width="2"/>
+<text x="105.0" y="337" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#14202e" font-weight="650" text-anchor="middle"></text>
+<text x="105" y="331" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#14202e" font-weight="500" text-anchor="middle">training site</text>
+<path d="M190,326 L250,230" fill="none" stroke="#a86a00" stroke-width="2.2" marker-end="url(#ah-amber)"/>
+<rect x="20" y="349" width="170" height="30" rx="10" fill="#a86a00" fill-opacity="0.13" stroke="#a86a00" stroke-width="2"/>
+<text x="105.0" y="375" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#14202e" font-weight="650" text-anchor="middle"></text>
+<text x="105" y="369" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#14202e" font-weight="500" text-anchor="middle">Glittr</text>
+<path d="M190,364 L250,230" fill="none" stroke="#a86a00" stroke-width="2.2" marker-end="url(#ah-amber)"/>
+<rect x="20" y="387" width="170" height="30" rx="10" fill="#a86a00" fill-opacity="0.13" stroke="#a86a00" stroke-width="2"/>
+<text x="105.0" y="413" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#14202e" font-weight="650" text-anchor="middle"></text>
+<text x="105" y="407" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#14202e" font-weight="500" text-anchor="middle">TeSS (baseline)</text>
+<path d="M190,402 L250,230" fill="none" stroke="#a86a00" stroke-width="2.2" marker-end="url(#ah-amber)"/>
+<rect x="255" y="170" width="170" height="120" rx="10" fill="#3f7f16" fill-opacity="0.13" stroke="#3f7f16" stroke-width="2"/>
+<text x="340.0" y="196" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#14202e" font-weight="650" text-anchor="middle">extract</text>
+<text x="340.0" y="220" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">harvest/&lt;source&gt;</text>
+<text x="340.0" y="240" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">extract()</text>
+<text x="340.0" y="260" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">network only</text>
+<rect x="255" y="330" width="170" height="70" rx="10" fill="#6a4fc7" fill-opacity="0.13" stroke="#6a4fc7" stroke-width="2"/>
+<text x="340.0" y="356" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#14202e" font-weight="650" text-anchor="middle">extract/</text>
+<text x="340.0" y="380" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">raw snapshots</text>
+<path d="M340,290 L340,328" fill="none" stroke="#6a4fc7" stroke-width="2.2" marker-end="url(#ah-violet)"/>
+<rect x="470" y="170" width="170" height="120" rx="10" fill="#3f7f16" fill-opacity="0.13" stroke="#3f7f16" stroke-width="2"/>
+<text x="555.0" y="196" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#14202e" font-weight="650" text-anchor="middle">normalize</text>
+<text x="555.0" y="220" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">normalize()</text>
+<text x="555.0" y="240" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">no network</text>
+<text x="555.0" y="260" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">schema-checked</text>
+<path d="M425,230 L468,230" fill="none" stroke="#4a5a6e" stroke-width="2.2" marker-end="url(#ah-muted)"/>
+<rect x="470" y="330" width="170" height="70" rx="10" fill="#6a4fc7" fill-opacity="0.13" stroke="#6a4fc7" stroke-width="2"/>
+<text x="555.0" y="356" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#14202e" font-weight="650" text-anchor="middle">observations/</text>
+<text x="555.0" y="380" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">&lt;source&gt;.jsonl</text>
+<path d="M555,290 L555,328" fill="none" stroke="#6a4fc7" stroke-width="2.2" marker-end="url(#ah-violet)"/>
+<rect x="685" y="170" width="170" height="120" rx="10" fill="#3f7f16" fill-opacity="0.13" stroke="#3f7f16" stroke-width="2"/>
+<text x="770.0" y="196" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#14202e" font-weight="650" text-anchor="middle">build</text>
+<text x="770.0" y="220" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">dedup by strong</text>
+<text x="770.0" y="240" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">keys + merge</text>
+<text x="770.0" y="260" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">fields</text>
+<path d="M640,230 L683,230" fill="none" stroke="#4a5a6e" stroke-width="2.2" marker-end="url(#ah-muted)"/>
+<rect x="685" y="30" width="170" height="90" rx="10" fill="#c23b2a" fill-opacity="0.13" stroke="#c23b2a" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="770.0" y="56" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#14202e" font-weight="650" text-anchor="middle">overrides/</text>
+<text x="770.0" y="80" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">merge split</text>
+<text x="770.0" y="100" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">hide set</text>
+<path d="M770,120 L770,168" fill="none" stroke="#c23b2a" stroke-width="2.2" marker-end="url(#ah-coral)"/>
+<rect x="685" y="330" width="170" height="70" rx="10" fill="#6a4fc7" fill-opacity="0.13" stroke="#6a4fc7" stroke-width="2"/>
+<text x="770.0" y="356" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#14202e" font-weight="650" text-anchor="middle">entities.jsonl</text>
+<text x="770.0" y="380" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">+ crosswalk</text>
+<path d="M770,290 L770,328" fill="none" stroke="#6a4fc7" stroke-width="2.2" marker-end="url(#ah-violet)"/>
+<rect x="900" y="170" width="170" height="120" rx="10" fill="#3f7f16" fill-opacity="0.13" stroke="#3f7f16" stroke-width="2"/>
+<text x="985.0" y="196" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#14202e" font-weight="650" text-anchor="middle">render</text>
+<text x="985.0" y="220" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">Bioschemas</text>
+<text x="985.0" y="240" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">JSON-LD</text>
+<text x="985.0" y="260" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">profile-validated</text>
+<path d="M855,230 L898,230" fill="none" stroke="#4a5a6e" stroke-width="2.2" marker-end="url(#ah-muted)"/>
+<rect x="900" y="330" width="170" height="82" rx="10" fill="#1f6fb2" fill-opacity="0.13" stroke="#1f6fb2" stroke-width="2"/>
+<text x="985.0" y="356" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#14202e" font-weight="650" text-anchor="middle">render/</text>
+<text x="985.0" y="380" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">materials.jsonld</text>
+<text x="985.0" y="400" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">courses.jsonld</text>
+<path d="M985,290 L985,328" fill="none" stroke="#1f6fb2" stroke-width="2.2" marker-end="url(#ah-blue)"/>
+<rect x="1120" y="330" width="150" height="70" rx="10" fill="#1f6fb2" fill-opacity="0.13" stroke="#1f6fb2" stroke-width="2"/>
+<text x="1195.0" y="356" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#14202e" font-weight="650" text-anchor="middle">TeSS</text>
+<text x="1195.0" y="380" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">Bioschemas</text>
+<text x="1195.0" y="400" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">ingestor</text>
+<path d="M1070,365 L1118,365" fill="none" stroke="#1f6fb2" stroke-width="2.2" marker-end="url(#ah-blue)"/>
+<rect x="1120" y="440" width="150" height="60" rx="10" fill="#1f6fb2" fill-opacity="0.13" stroke="#1f6fb2" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="1195.0" y="466" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#14202e" font-weight="650" text-anchor="middle">other uses</text>
+<text x="1195.0" y="490" font-family="'JetBrains Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="middle">website, search</text>
+<path d="M1070,380 L1118,465" fill="none" stroke="#1f6fb2" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#ah-blue)"/>
+<rect x="255" y="439" width="14" height="14" rx="3" fill="#a86a00" fill-opacity="0.13" stroke="#a86a00" stroke-width="2"/>
+<text x="277" y="450" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="start">external source</text>
+<rect x="255" y="461" width="14" height="14" rx="3" fill="#3f7f16" fill-opacity="0.13" stroke="#3f7f16" stroke-width="2"/>
+<text x="277" y="472" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="start">pipeline step (bits CLI)</text>
+<rect x="255" y="483" width="14" height="14" rx="3" fill="#6a4fc7" fill-opacity="0.13" stroke="#6a4fc7" stroke-width="2"/>
+<text x="277" y="494" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="start">version-controlled data</text>
+<rect x="255" y="505" width="14" height="14" rx="3" fill="#c23b2a" fill-opacity="0.13" stroke="#c23b2a" stroke-width="2"/>
+<text x="277" y="516" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="start">human curation</text>
+<rect x="255" y="527" width="14" height="14" rx="3" fill="#1f6fb2" fill-opacity="0.13" stroke="#1f6fb2" stroke-width="2"/>
+<text x="277" y="538" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#4a5a6e" font-weight="400" text-anchor="start">product and consumers</text>
+</svg>
