@@ -1,0 +1,6 @@
+{
+ "branch": "devel",
+ "commit": "497908f6ebb38258b50e1a9999d5941dd55bce54",
+ "path": "etc/course_descriptions.tsv",
+ "repo": "Bioconductor/bioconductor.org"
+}
