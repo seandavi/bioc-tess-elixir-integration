@@ -55246,6 +55246,29 @@
  {
   "@context": "https://schema.org/",
   "@type": "LearningResource",
+  "@id": "https://github.com/BiocPy/BiocWorkshop2024",
+  "http://purl.org/dc/terms/conformsTo": {
+   "@id": "https://bioschemas.org/profiles/TrainingMaterial/1.0-RELEASE",
+   "@type": "CreativeWork"
+  },
+  "name": "R / Bioconductor Jupyter Workshop",
+  "description": "Interoperability between R and Python using BiocPy",
+  "keywords": [
+   "BioC2024",
+   "Bioconductor"
+  ],
+  "url": "https://github.com/BiocPy/BiocWorkshop2024",
+  "learningResourceType": "workshop",
+  "isPartOf": [
+   {
+    "@id": "https://bioc2024.bioconductor.org/",
+    "name": "BioC2024: Where Software and Biology Connect"
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org/",
+  "@type": "LearningResource",
   "@id": "https://github.com/Bioconductor/AdvancedR_stage1",
   "http://purl.org/dc/terms/conformsTo": {
    "@id": "https://bioschemas.org/profiles/TrainingMaterial/1.0-RELEASE",
@@ -56892,32 +56915,6 @@
    {
     "@id": "https://eurobioc2023.bioconductor.org/",
     "name": "EuroBioC2023"
-   }
-  ]
- },
- {
-  "@context": "https://schema.org/",
-  "@type": "LearningResource",
-  "@id": "https://github.com/prabhakarlab/Banksy",
-  "http://purl.org/dc/terms/conformsTo": {
-   "@id": "https://bioschemas.org/profiles/TrainingMaterial/1.0-RELEASE",
-   "@type": "CreativeWork"
-  },
-  "name": "Package Demo: Banksy",
-  "description": "Spatial transcriptomic clustering with BANKSY",
-  "keywords": [
-   "BioC2024",
-   "Bioconductor"
-  ],
-  "url": "https://github.com/prabhakarlab/Banksy",
-  "sameAs": [
-   "https://github.com/Bioconductor/workshop-contributions/issues/83"
-  ],
-  "learningResourceType": "workshop",
-  "isPartOf": [
-   {
-    "@id": "https://bioc2024.bioconductor.org/",
-    "name": "BioC2024: Where Software and Biology Connect"
    }
   ]
  },
@@ -64626,36 +64623,6 @@
  {
   "@context": "https://schema.org/",
   "@type": "LearningResource",
-  "@id": "https://ttriche.github.io/MakeAPackageWorkshop/",
-  "http://purl.org/dc/terms/conformsTo": {
-   "@id": "https://bioschemas.org/profiles/TrainingMaterial/1.0-RELEASE",
-   "@type": "CreativeWork"
-  },
-  "name": "Workshop: Intro to BioC Package Development",
-  "description": "A Dockerized automated version of CreateAPackage",
-  "keywords": [
-   "Bioconductor"
-  ],
-  "url": "https://ttriche.github.io/MakeAPackageWorkshop/",
-  "sameAs": [
-   "https://github.com/ttriche/MakeAPackageWorkshop"
-  ],
-  "license": "https://spdx.org/licenses/MIT",
-  "mentions": [
-   {
-    "@type": "SoftwareApplication",
-    "name": "devtools",
-    "url": "https://bioconductor.org/packages/devtools"
-   }
-  ],
-  "learningResourceType": "workshop",
-  "datePublished": "2024-07-15T14:51:03Z",
-  "dateModified": "2024-07-24T11:15:04Z",
-  "version": "2.0.1"
- },
- {
-  "@context": "https://schema.org/",
-  "@type": "LearningResource",
   "@id": "https://uclouvain-cbio.github.io/BSS2019/#schedule",
   "http://purl.org/dc/terms/conformsTo": {
    "@id": "https://bioschemas.org/profiles/TrainingMaterial/1.0-RELEASE",
@@ -65774,6 +65741,10 @@
    "Bioconductor"
   ],
   "url": "https://workshop.bioconductor.org/tool_runner?tool_id=interactivetool_biocworkshop_banksybioc2024",
+  "sameAs": [
+   "https://github.com/prabhakarlab/Banksy",
+   "https://github.com/Bioconductor/workshop-contributions/issues/83"
+  ],
   "learningResourceType": "workshop",
   "isPartOf": [
    {
@@ -65797,30 +65768,22 @@
    "Bioconductor"
   ],
   "url": "https://workshop.bioconductor.org/tool_runner?tool_id=interactivetool_biocworkshop_bioc2024makepkg",
-  "learningResourceType": "workshop",
-  "isPartOf": [
-   {
-    "@id": "https://bioc2024.bioconductor.org/",
-    "name": "BioC2024: Where Software and Biology Connect"
-   }
-  ]
- },
- {
-  "@context": "https://schema.org/",
-  "@type": "LearningResource",
-  "@id": "https://workshop.bioconductor.org/tool_runner?tool_id=interactivetool_biocworkshop_jupyterbioc2024",
-  "http://purl.org/dc/terms/conformsTo": {
-   "@id": "https://bioschemas.org/profiles/TrainingMaterial/1.0-RELEASE",
-   "@type": "CreativeWork"
-  },
-  "name": "R / Bioconductor Jupyter Workshop",
-  "description": "Interoperability between R and Python using BiocPy",
-  "keywords": [
-   "BioC2024",
-   "Bioconductor"
+  "sameAs": [
+   "https://ttriche.github.io/MakeAPackageWorkshop/",
+   "https://github.com/ttriche/MakeAPackageWorkshop"
   ],
-  "url": "https://workshop.bioconductor.org/tool_runner?tool_id=interactivetool_biocworkshop_jupyterbioc2024",
+  "license": "https://spdx.org/licenses/MIT",
+  "mentions": [
+   {
+    "@type": "SoftwareApplication",
+    "name": "devtools",
+    "url": "https://bioconductor.org/packages/devtools"
+   }
+  ],
   "learningResourceType": "workshop",
+  "datePublished": "2024-07-15T14:51:03Z",
+  "dateModified": "2024-07-24T11:15:04Z",
+  "version": "2.0.1",
   "isPartOf": [
    {
     "@id": "https://bioc2024.bioconductor.org/",

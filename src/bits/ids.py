@@ -4,7 +4,7 @@ Harvesters use these helpers to fill `ids` and relation targets consistently;
 dedup uses `strong_keys()` to link observations of the same resource.
 
 Key forms: doi:<doi>  github:<owner>/<repo>  youtube:<id>  url:<normalized url>
-           package:<name>  event:<slug>
+           package:<name>  event:<slug>  youtube_playlist:<id>
 """
 
 import re
@@ -109,6 +109,8 @@ def strong_keys(obs: dict) -> set[str]:
         keys.add(f"github:{v.lower()}")
     if v := ids.get("youtube"):
         keys.add(f"youtube:{v}")
+    if v := ids.get("youtube_playlist"):
+        keys.add(f"youtube_playlist:{v}")
     if v := ids.get("package"):
         keys.add(f"package:{v}")
     if obs.get("kind") == "event" and obs.get("event"):
@@ -126,7 +128,7 @@ def strong_keys(obs: dict) -> set[str]:
 
 
 # Entity id = best key in a cluster, by kind priority, then lexical (deterministic).
-_PRIORITY = ["doi", "github", "package", "event", "url", "youtube"]
+_PRIORITY = ["doi", "github", "package", "event", "url", "youtube", "youtube_playlist"]
 
 
 def best_key(keys: set[str]) -> str:

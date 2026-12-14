@@ -1,0 +1,5 @@
+# Field fixes on entities.
+- op: set
+  id: "orchestra:jupyterbioc2024"
+  fields: {url: "https://github.com/BiocPy/BiocWorkshop2024"}
+  reason: workshop-contributions#89 names BiocPy/BiocWorkshop2024 as the source repo (PR #29)

@@ -18,6 +18,7 @@ github:davislaboratory/geomxanalysisworkflow: 3 observations, same source repeat
 github:estellad/eurobioc2025_osta_workshop: 3 observations, same source repeated ['orchestra']
 github:microbiome/omatutorials: 4 observations, same source repeated ['orchestra']
 github:osca-source/osca: 4 observations, same source repeated ['tess']
+github:prabhakarlab/banksy: 2 observations, same source repeated ['orchestra']
 github:shians/differential_methylation_workshop: 3 observations, same source repeated ['orchestra']
 github:trichelab/bamslicer: 2 observations, same source repeated ['orchestra']
 github:waldronlab/multiassayworkshop: 3 observations, same source repeated ['orchestra']
