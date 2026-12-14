@@ -24,6 +24,10 @@ harvest *sources:
 normalize *sources:
     uv run bits harvest --no-fetch {{sources}}
 
+# dedup observations + apply overrides -> normalize/entities.jsonl
+build:
+    uv run bits build
+
 # validate checked-in data against schemas
 validate:
     uv run bits validate

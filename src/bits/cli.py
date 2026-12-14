@@ -3,7 +3,8 @@
 import argparse
 import sys
 
-from bits import OBSERVATIONS
+from bits import NORMALIZE, OBSERVATIONS
+from bits.build import build
 from bits.harvest import discover
 from bits.io import write_jsonl
 from bits.model import errors, validate_file
@@ -42,6 +43,21 @@ def cmd_validate(args) -> int:
     return 1 if probs else 0
 
 
+def cmd_build(args) -> int:
+    entities, xw, warnings, probs = build()
+    write_jsonl(NORMALIZE / "entities.jsonl", entities)
+    write_jsonl(NORMALIZE / "crosswalk.jsonl", xw)
+    (NORMALIZE / "build-warnings.txt").write_text("".join(f"{w}\n" for w in sorted(warnings)))
+    for p in probs:
+        print(f"override error: {p}", file=sys.stderr)
+    multi = sum(len(e["observations"]) > 1 for e in entities)
+    print(
+        f"{len(xw)} observations -> {len(entities)} entities ({multi} merged), "
+        f"{len(warnings)} warnings (normalize/build-warnings.txt)"
+    )
+    return 1 if probs else 0
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="bits")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -50,6 +66,7 @@ def main(argv=None) -> int:
     h.add_argument("--no-fetch", action="store_true", help="normalize existing snapshots only")
     h.set_defaults(func=cmd_harvest)
     sub.add_parser("validate", help="validate normalize/ data").set_defaults(func=cmd_validate)
+    sub.add_parser("build", help="dedup + overrides -> entities").set_defaults(func=cmd_build)
     args = ap.parse_args(argv)
     return args.func(args)
 
