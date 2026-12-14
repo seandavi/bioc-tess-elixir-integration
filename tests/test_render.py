@@ -76,3 +76,12 @@ def test_course_run_without_location_is_rejected():
     ents = [ENTS[3], {**ENTS[4], "location": None, "course_mode": "onsite"}]
     _, courses, rejected = render(ents)
     assert courses == [] and rejected[0]["profile"] == "Course"
+
+
+def test_license_url():
+    from bits.render import license_url
+
+    assert license_url("MIT + file LICENSE") == "https://spdx.org/licenses/MIT"
+    assert license_url("cc-by-4.0") == "https://spdx.org/licenses/CC-BY-4.0"
+    assert license_url("GPL (>= 3)") == "https://spdx.org/licenses/GPL-3.0-or-later"
+    assert license_url("file LICENSE") is None
